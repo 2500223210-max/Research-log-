@@ -8,7 +8,7 @@ Let \(b_f=c_f(1)G_f(I)/r_f\) on the real classical cuspidal spectrum with \(r_f>
  +O_{\varepsilon,\delta,W}\left(K^{1+\varepsilon}d^\varepsilon+
                    \frac{d^{1/2+\varepsilon}}K\right).                 \tag{1}
 \]
-This holds uniformly for \(d\le K^{2-\delta}\). For a square \(d=n^2\) it holds in the substantially larger range \(n\le K^{2-\delta}\), for each fixed \(\delta>0\). Selberg and Dirichlet GRH are not needed.
+This holds uniformly for \(d\le K^{2-\delta}\). For a square \(d=n^2\) it holds in the substantially larger range \(n\le K^{2-\delta}\), for each fixed \(\delta>0\). The extension to all polynomial indices is proved at the end. The argument is unconditional.
 
 ## Geometry and spectral cutoff
 
@@ -46,3 +46,40 @@ For \(n l^2\le K^{1+\eta}\) with small \(\eta>0\), apply (1) to \(d=n^2\). Even 
  +O(K^{3/2+O(\eta)+O(\varepsilon)}).
 \]
 The error follows by absolute summation since \(\sum_{nl^2\le L}1/(l\sqrt n)\ll\sqrt L\). Slight symbol-derivative losses \(K^{O_j(\eta)}\) are admissible by using a sufficiently wider time cutoff and then choosing \(\eta\) small. The sum has the square-index shape of a symmetric-square approximate functional equation, including the local character on the square divisor inside its coefficients. The [high Hermite reduction](quadratic-anchor-hermite-pair.md) gives just such an Eisenstein component. To use this result in the full shell one must still insert the actual archimedean weights and both sides of that functional equation, combine any main terms with the other spectra, and control the bounded-parameter metaplectic cusp coefficients. The signed polynomial calculation alone makes no assertion about the size of the original sphere remainder.
+
+## A bound at all polynomial indices and the square-index Gram matrix
+
+In fact (1), with the factor \(O_{B,\varepsilon,W}(K^\varepsilon(K+\sqrt d/K))\), extends unconditionally to **every** \(1\le d\le K^B\), for any fixed \(B\). To see this without a gap assumption, use the same time cutoff \(L/K\) with \(L=K^\eta\) and let \(T=\sqrt d\). On its support \(\sinh w\ll L/K\), hence \(|v|\ll TL/K\) and \(0\le a-T\ll T L^2/K^2\). The noncentral multiplicity at any active time is \(r_3(a^2-d)\ll_{B,\varepsilon}K^\varepsilon TL/K\), by the elementary two-square divisor bound applied to one spatial coordinate. If \(TL/K\) is smaller than a sufficiently small constant there is no nonzero spatial vector. The normalized geometric kernel has absolute size \(O(K^2/T)\), using the sine integral or its value bound at zero. All noncentral terms together therefore cost at most
+\[
+ O_{B,\varepsilon}\left(K^\varepsilon(K L+T L^3/K)\right).
+\]
+Taking \(\eta\) arbitrarily small and keeping the continuous estimate above proves the assertion. It can remain preferable to use the earlier strict gap because then every contributing geometric term is known exactly.
+
+For odd \(m,n\), the good-prime Hecke relation gives
+\(\lambda_f(m)\overline{\lambda_f(n)}
+=\chi_{-4}(n)\sum_{l\mid(m,n)}\chi_{-4}(l)\lambda_f(mn/l^2)\).
+Consequently the first-moment main term on such products, divided by \(2K^2\int vW(v)dv/\pi^{3/2}\), is
+\[
+  1_{mn=\square}\frac{\chi_{-4}(n)}{\sqrt{mn}}
+                \sum_{l\mid(m,n)}\chi_{-4}(l)l .
+\]
+In particular, for \(\lambda_f(m^2)\overline{\lambda_f(n^2)}\), with \(m,n\le K^{1+\eta}\) odd, its absolute value is at most
+\(K^\varepsilon (m,n)^2/(mn)\). This matrix has operator norm \(O_\varepsilon(K^\varepsilon)\), by taking absolute row sums and using
+\(m^{-1}\sum_{l\mid m}l\sum_{j\le K^{1+\eta}/l}j^{-1}\ll_\varepsilon K^\varepsilon\).
+The error per pair after spectral summation is \(O_\varepsilon(K^{1+O(\eta)+\varepsilon})\), including the divisor sum. This statement is a signed weighted Gram identity; positivity of each individual \(b_f\) is unnecessary.
+
+For a concrete central polynomial take only odd good-prime coefficients. Set \(A(s)=\zeta(s)(1-2^{-s})\), and
+\[
+ P_f(K)=\sum_{\substack{l^2n\le K\\ln\ {\rm odd}}}
+           \frac{\lambda_f(n^2)}{l\sqrt n}.
+\]
+Then for the same dyadic bump the signed moment is
+\[
+ \sum_f b_f W(r_f/K)P_f(K)
+ =
+ \frac{2K^2}{\pi^{3/2}}\Big(\int vW(v)\,dv\Big)
+ \left\{\tfrac14 A(3/2)\log K+\tfrac14A'(3/2)
+       +\tfrac12(\gamma_{\rm E}+\log2)A(3/2)\right\}
+ +O_{\varepsilon,W}(K^{3/2+\varepsilon}).
+\]
+Here \(\gamma_{\rm E}\) is Euler's constant. Indeed \(\sum_{l\le Z,\ l\ \mathrm{odd}}l^{-1}=\tfrac12\log Z+(\gamma_{\rm E}+\log2)/2+O(1/Z)\), and \(\sum_{n\le K}n^{-3/2}O(\sqrt{n/K})=O(K^{-1/2}\log K)\). The omitted tail of the main term is \(O(K^{-1/2})\) after combining the two logarithms. The nonzero logarithmic coefficient is another reason to retain the squared-index main terms. A complete symmetric-square central value has its own second approximate-functional-equation piece and local factor at two.
