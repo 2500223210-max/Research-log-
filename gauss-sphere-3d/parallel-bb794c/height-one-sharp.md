@@ -1,6 +1,6 @@
 # Uniform sharp determinant intervals for the full height-one family
 
-Let \(\mathcal C_1(t,J)\) be the contribution of reduced height \(H=1\) to the [positive marked formula](gaussian-direction-partition.md), with **all** \(1\le d\le J\), \(g,M\ge1\). For \(1\le J\le4t\) the constants of the [smooth main term](height-one-main-term.md) give the unconditional sharp formula
+Let \(\mathcal C_1(t,J)\) be the contribution of reduced height \(H=1\) to the [positive marked formula](gaussian-direction-partition.md), with **all** \(1\le d\le J\), \(g,M\ge1\). For sufficiently large positive integers \(t\) and \(1\le J\le4t\) the constants of the [smooth main term](height-one-main-term.md) give the unconditional sharp formula
 \[
  \mathcal C_1(t,J)=2\pi\int_0^J\sqrt d
  \left[A_1\log\sqrt d+A_0-
