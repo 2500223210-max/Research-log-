@@ -1,0 +1,29 @@
+# One and the same analytic candidate excludes every finite spectral type in every finite Euclidean target
+
+In note 18 the polynomial perturbation can be replaced by an arbitrarily small analytic equivariant perturbation satisfying countably many further generic conditions. The resulting fixed analytic metric g has the following additional property: on no nonempty open set is there an isometric immersion G into any finite R^D satisfying P(Δ_g)G=0 for a nonzero scalar polynomial P with constant coefficients. In particular no smooth closed isometric realization has coordinate functions supported on finitely many eigenspaces of the intrinsic Laplacian; neither the degree nor the ambient dimension is bounded beforehand. This restriction concerns the nonround generic metric built here. All unrestricted smooth local immersions already present on the candidate are compatible with the statement.
+
+## Jet size of metrics induced by finite-type immersions
+
+Fix D≥n and a monic polynomial degree r≥1, allowing its r remaining coefficients to vary over R. Near any point of an immersed graph, after a constant ambient rigid motion and a local coordinate change y, write G=(y,u(y)). Set g=G*e and define the identification of the normal quotient with the vertical coordinates by V↦V_z−Du V_y. The leading order of the normal part of Δ_g^r G in this identification is
+
+    g^{i₁j₁}⋯g^{i_rj_r} ∂_{i₁j₁…i_rj_r}u.
+
+For r=1, the mean-curvature formula Δ_gG=projection_to_normal(0,g^{ij}u_ij) gives the assertion, up to an immaterial Laplacian sign. Further applications of Δ_g differentiate this leading term twice; differentiating a metric or a normal-projection coefficient, which depends on Du, introduces at most 2r−1 derivatives of u. Terms with a Christoffel coefficient and fewer derivatives are lower order as well. Identifying the normal quotient removes the output projection in the principal term. Lower powers of the Laplacian cannot change it.
+
+The coefficient of the pure derivative ∂₁^{2r}u is (g^{11})^r times the identity, invertible. The normal part of P(Δ_g)G=0 therefore determines this derivative in terms of other orders ≤2r. Repeated differentiation, with induction on total order and then on the number of indices equal to 1, expresses every derivative of exponent at least 2r in the first coordinate by derivatives with strictly smaller first exponent or total order. For a jet through L+1 only O_{n,r,D}(L^{n−1}) graph parameters remain. Including arbitrary choices of domain coordinates y=y(x) gives n C(L+1) further parameters, where C(L)=binom(n+L,n). Rigid motions and polynomial coefficients have bounded dimension. Hence all induced metric L-jets have dimension at most
+
+    n C(L+1) + O_{n,r,D}(L^{n−1}).
+
+These conditions can be enlarged to a real algebraic jet subset of that same dimension: the graph normal equation and its prolongations are rational in immersion jets, the graph recursion uses the nonzero factor g^{11}, and coordinate changes and metric pullback are rational or polynomial. Projection and real Zariski closure preserve the semialgebraic dimension bound. Only the normal part was used, so this is a valid upper bound even if further tangential constraints shrink the set.
+
+## Comparing with jets of the reference metric
+
+For a reference immersion f into R^d with a nonzero scalar second form h on a neighborhood of a jet center, the map from (L+1)-jets of f to L-jets of f*e has rank at least
+
+    (n+1) C(L) − O_{n,d}(L^{n−1}).
+
+Indeed, linearize using tangent amplitudes X and the amplitude v in one normal with form h. The metric variation is 2 sym ∇X−2vh. Give v weight 1 relative to X. At a generic covector ξ, the n tangent directions ξ⊙T* and h are independent since a fixed nonzero quadratic cannot be divisible by every generic ξ. Thus n+1 independent polynomial symbol rows over the fraction field can be prolonged by independent monomials, with different weights triangular. The top layers and moving-frame jet changes affect only O(L^{n−1}) coefficients, as detailed in note 11. Equivalently choose just these n+1 columns and the nonvanishing symbol minor. The rank exceeds the dimension of the finite-type metric locus above for sufficiently large L depending on r,D. Consequently the algebraic preimage of that locus in reference jets is proper. A single such reference-jet exclusion at a single free sign-orbit point suffices for each pair r,D.
+
+Use a fixed small complex neighborhood of the real unit sphere in its complex quadric, invariant under coordinate signs and conjugation. The real Banach space of bounded holomorphic equivariant maps with the reality condition (or maps continuous on a fixed compact closure) admits arbitrary finite jets at a free real orbit point, by equivariant polynomial interpolation. Finite jets depend continuously; a proper algebraic restriction on them therefore has closed nowhere-dense preimage. A countable intersection over all positive integers r and D≥n is residual in any prescribed small open neighborhood. Intersect also the finitely many good-jet conditions of note 18. Smallness on the complex neighborhood ensures C¹ smallness on the real sphere; the reference remains embedded and odd. If a smooth finite-type isometric competitor existed anywhere on the projective candidate, lift to the connected stereographic chart containing the chosen point. The polynomial relations on metric jets there would vanish on an open patch; real analyticity of g propagates them to the chosen point, a contradiction. This argument makes no analytic assumption on the competing G.
+
+On a closed connected manifold the Laplacian has discrete spectrum, so the stated polynomial condition is equivalent to all coordinates lying in a common finite spectral sum. Ordinary smooth or analytic coordinates may have infinite spectral expansion. This result alone cannot exclude those competitors in R^N.
