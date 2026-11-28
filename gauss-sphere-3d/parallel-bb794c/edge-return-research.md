@@ -1,0 +1,18 @@
+# Beyond the two-fifths spectral cutoff: a joint transform at the small determinant edge
+
+This is an unresolved continuation of the [signed positive return](fricke-return-and-overlap.md). The small original determinant range $D\asymp K$ and the transition $nD\asymp K^2$ need additional work to extend the complete spectral range. Here $n$ is a returned positive magnitude and, in the physical sums below, its determinant may have either sign. This note records the phase geometry so another group can test the conjectural bounds without reverting to the previously resolved same-sign large-$D$ case.
+
+Write $u\asymp D$ for the physical determinant endpoint, $r=\rho/2\asymp K$, $\tau$ for the imaginary coordinate of the scalar Dirichlet functional equation, and $w$ for the geometric distance. Away from the bounded-argument strips $|\tau\pm r|\ll1$ the leading Stirling phase, up to affine constants determined by the Fourier convention, is
+$$
+ \tau\log(cnu)-(\tau+r)\log|\tau+r|-(\tau-r)\log|\tau-r|
+       +2\tau+2r(\ell-w),\qquad \ell=\log(2s/\sqrt u).
+$$
+Its Hessian in $(\tau,r)$ has determinant $4/(\tau^2-r^2)$. In particular it stays nondegenerate at $\tau=0$, where performing stationary phase in $\tau$ first creates a turning point. The coordinates $\tau+r$ and $\tau-r$ separate the logarithms. Put
+$$
+ P=\sqrt{cnu}\,e^{\ell-w},\qquad Q=\sqrt{cnu}\,e^{-\ell+w}.
+$$
+At a stationary point $\tau+r=\sigma_1 P$, $\tau-r=\sigma_2 Q$ with the appropriate signs, and the resulting phase is $\sigma_1 P+\sigma_2 Q$. If the returned integer time is $a$ on the physical mass shell, $P\asymp tn/a$ and $Q\asymp ua/t$. Thus one expects a reciprocal term and a linear term; the exact $e^{\pm w}$ retain $a\pm\sqrt{a^2\mp4n}$ and matter when their phase error is not small. The near-edge Mellin denominator is of size $Q$ when $Q\gg1$. Both signed coefficient channels are present at bounded $|\tau-r|$, even for a positive original determinant. For $Q\gg1$ on the two sides of that edge the dominant channel changes.
+
+For $P,Q\gg1$, $PQ\asymp nD$, the joint stationary factors suggest a term of the form $(P/n)\sum_{a\asymp tn/P} b(a^2\mp4n)e(F(a))$ with the relevant weights, after undoing the hyperbolic inverse transform and the three-square representation factor. The normalized phase derivative is of order $K$ since $|\sigma_1P-\sigma_2Q|\asymp K$; its second derivative at the scale of $a$ is of order $P$ as long as the signs and the correction terms are controlled. For the positive packet $\sqrt{a^2-4n}/\sinh(w)=2\sqrt n$; for a negative signed plane $\sqrt{a^2+4n}/\cosh(w)=2\sqrt n$. The inverse cosine transform in the negative case also accounts for the missing $1/\rho$ in the negative theta coefficient. The negative continuous period requires a cusp truncation, addressed separately in [the spacelike normalization](spacelike-eisenstein-regularization.md).
+
+For orientation only, an estimate for the normalized periodic weights $b(a^2\mp4n)$ with finite conductor cutoff $C$ would have nonzero ordinary Fourier labels of size $qK/A$ for $A=tn/P$, with one-dimensional saddle cost $A/\sqrt P$. In the nondegenerate setting the two costs, before restoring $P/n$, are of sizes $K\sqrt{C/P}$ and (under Dirichlet GRH) $A/\sqrt C$. The balance predicts $t^{1/2}K^{1/2}P^{1/4}/\sqrt n$ per returned index. An unconditional sparse fourth-moment treatment has a different tail. The actual signed symbols, including the bounded gamma strip, the archimedean weights on both physical sheets, completion errors and the uniform transition when $nD\asymp K^2$, have to be controlled before combining these predicted costs with any global estimate. The candidate is an estimate on a spectral subfamily, not the sphere-error exponent.
