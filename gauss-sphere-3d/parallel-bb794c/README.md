@@ -36,6 +36,8 @@
 
 其他可复核结论包括[所有局部公因子](gcd-euler-factors.md)与[全部高度的有限 Fourier 界](all-height-fourier.md)、[高度一的完整尖锐估计](height-one-sharp.md)与[锐端点均方](height-one-endpoint-mean.md)、[普通整数位移的特征相关](unrestricted-character-shifts.md)、[另一套 \(5/8\) 条件全局推导](farey-wave-bound.md)及[负 Pell 的局部均方](pell-frequency-spacing.md)。个别固定空间频率、离散均方和光滑迹均不能直接代替原逐点命题。
 
+[理想末端间距的参数检验](ratio-strip-spacing.md)表明只把现有大筛的左近对换成最优时同套方法仍止于 \(431/696\)。[原始有理波的 Zagier 精确恒等式](zagier-short-wave.md)及[7,840 项完整 Gauss 系数复算](check-zagier-series.py)将保留符号的研究转为半整权 Eisenstein 系数的短和。针对固定迹，[紧 Fourier 支持的基数插值](cardinal-integer-trace.md)给出了精确抽取一个整数迹的测试，并逐个排除了正指数的零距离主驻点。[非紧平面的有限尖点截断](truncated-spacelike-offset.md)与[分母及分子平均](endpoint-level-and-averages.md)扩展了特殊半径的正负偏移。锐偏移公式另有[闭端点直接枚举](check-sharp-offset-traces.py)。
+
 ## 研究记录索引
 
 目前的一致逐点目标仍未证明。设 \(R=\sqrt X\)，表中的半径均指 \(R\)。
