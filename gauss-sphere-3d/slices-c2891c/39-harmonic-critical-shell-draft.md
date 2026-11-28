@@ -60,3 +60,45 @@ After Poisson in b the residual Fourier symbol decays as (1+|r∓L|B/c)^{-J}. Th
 The factor γ≤2^{|j|}n^{O(1)} is canceled in summing the geometric 2^{- |j|} weights up to |j|≪log R; at critical A∼R all n^{O(1)} costs are summable against the dual cutoffs. Summation over dyadic b and division by A gives O(R^ε). The same b bound with 1+γR/T applies if A∼R but D is small and T grows, with a special check of very small t and no stationary inversion required when T is bounded.
 
 This argument controls the genuine cuspidal spectral part of smoothly localized off-square shifts, including the full gamma quotient, in the integer critical shell. It has not estimated the regularizing Eisenstein counterterms in every shell, unsmoothed nearest-integer boundaries across all scales, or the sum with arbitrary noninteger center R. In particular for R=j+τ the original radial exponential also contains e(τa) after the integer translation, which is different from the harmless fractional part of L in the final Poisson step. For smaller A a straight application yields approximately R/A after normalization, before any savings in the c and dual n averages; this is a real gap to a uniform pointwise proof.
+
+### Exact continuous period and its independent estimate
+
+The explicit Eisenstein period from the preceding audit in fact agrees with the cuspidal algebraic coefficient applied to an Eisenstein system. Write u=1/2+it, v=2^{-2it}. At cusps ∞,0 the values of the unramified character of π₂ at 2 are 2^{-it},2^{it}, respectively. The common good-index numerator is
+
+    Ug=(2/π)(1−v/2)(1−v^{-1}/2) ζ(1+2it)ζ(1−2it).
+
+Indeed the good Sym² factors are ζ^{(2)}(1±2it)L(1,χ) and the denominator is ζ^{(2)}(2), with L(1,χ)/ζ^{(2)}(2)=2/π. The explicit negative Fourier coefficients from the earlier audit give
+
+    ρ∞(−1,u)=−2·4^{-2u}π^u/[Γ(it)L(2u,χ)],
+    ρ₀(−1,u)=4^{-u}π^u/[Γ(it)L(2u,χ)].
+
+The full U∞,U₀ are Ug divided by 1−v/2, 1−v^{-1}/2. Their weighted sum times the cuspidal period prefactor is
+     
+    2 Γ(u)Γ(1−u)/Γ(3/2) [ρ∞(−1,u)U∞+ρ₀(−1,u)U₀]
+       = 2(4π)^{-u} Γ(u) Z(2u),
+
+using the ζ functional equation ζ(2it)=π^{2it−1/2}Γ(1−u)ζ(1−2it)/Γ(it). At −it the formula exchanges the branches; at t=0 use continuation of the combined expression. This identity concerns the earlier regularized V period, not the separately subtracted fixed eigenvalue E(.,1). It allows the original cuspidal and continuous principal spectra to be combined before taking a Kuznetsov transform of a finite square-index prefix (a bound for the Eisenstein prefix tail is then required separately).
+
+For a bound on the **original** full continuous component, independent of the artificial prefix, multiply its exact period by conjugate(ρ_α(d,u)) and the two Barnes branches. In the positive-d case the remaining gamma quotient after the same ζ functional equation is
+
+    Γ(u)Γ(1−u)/[Γ(1−it)Γ(it)] = i tanh πt.
+
+For negative d there is the extra −it from the Whittaker coefficient and precisely the reciprocal factor from the signed Barnes quotient. Apart from absolute constants, primes 2 and |π| factors leave only fixed constants to imaginary powers. All the remaining t-dependence is a product of
+
+    tanh(πt)(1−2^{-2it}) |ζ(1+2it)/L(1+2it,χ)|²
+
+and phases of the form (y/x)^{±2it}, with y a positive function of q and a divisor b|q, times fixed powers of 2; importantly y is independent of x. The q^{-1/2} size of ρ cancels sqrt q, as in the cusp case.
+
+For t below C log R the combined expression is polylogarithmic after integration (at t=0 the factor tanh(πt)(1−2^{-2it}) cancels the double pole); its contribution is O(R^ε/A) per q. For larger |t| up to a polynomial in R, assume GRH for the single Dirichlet L(s,χ₋₄). The ratio ζ(1+2it)/L(1+2it,χ) is represented with error O(R^{-J}) by its exponentially smoothed Dirichlet sum of length R^{C_J}. Mellin shift to Re w=−1/2+ε gives this by polynomial convexity of ζ and GRH control of 1/L; the extra crossed ζ pole contributes Γ(−2it)R^{−2it C_J}, negligible for |t|≥C(J)log R. The coefficients of ζ/L are divisor bounded, and their absolute normalized sums through these polynomial lengths are polylogarithmic. Incorporating the conjugate polynomial and the harmless multiplier 1−2^{-2it} produces new y values but preserves the independent-of-x phase structure. On each dyadic |t|∼S first integrate a smooth partition times (y/x)^{±2it} in t, giving O_J(S(1+S|log(y/x)|)^{-J}). Integration in dx/x over the fixed-width interval x∼D/A costs O(1), uniformly in y; the unswapped radial e(±Rx) has modulus 1. For S≫T one may instead bound the original x integral by integration by parts with phase ±Rx∓2t log x; the elementary scalar is polynomially bounded there. This proves O_ε(R^ε/A) per q, and O_ε(R^ε D/A) on the shift block. This bounds the original continuous contribution at every A,D under the one fixed GRH.
+
+The explicit regularizer at u=1 has Mellin quotient Γ(s−1)/Γ(s−κ/2), whose inverse at C>1 is C(1−1/C)^{−κ/2}/Γ(1−κ/2) by the elementary beta integral. The factor 4πq C/A² is bounded on the dyad. Its normalized remainder is a uniformly smooth weight times e(±Rx), so integration by parts gives O_J(q^ε(1+RD/A)^{-J}) per shift. For A≤R this is summable over the dyadic range since T≥D. These two computations replace the corresponding pending qualifications above: for smooth integer A,D∼R, all three transformed spectral components give the required normalized O(R^ε), assuming GRH only for χ₋₄ for the stated proof of the true continuous estimate.
+
+### What remains for genuinely small A
+
+Before the q functional equation the exact x-coordinate gives the two Bessel phases
+
+    e(±bq/(cx) ± b x/c),
+
+besides the radial e(±Rx). A stationary integral then requires c comparable to bA/T. Thus when b is smaller than T/A by a fixed power, the full geometric numerator prefix at that dyadic b (including the corresponding continuous part, when combined through the identity above) is rapidly decreasing: there are no positive level-4 moduli in the stationary range. This is complementary to the post-functional-equation modulus c∼bR/T. At D∼A, T∼R and M=R/A≫1 the transition is b∼M. In the latter description both c and the dual n are then of scale M. Completing b gives, at a good prime, a quadratic character of r²−4σn, where r is close to 2R, and completing n next suggests oscillation e(k r²/(4c)) in the c sum. Estimating this reciprocal phase uniformly at general M, including the nonprime and bad-2 factors, is not part of the critical-shell proof. This explains why the local shell bound is not yet a uniform pointwise sphere theorem.
+
+For real-radius shells see [the two-shift transform](42-two-real-fourier-shifts.md). An elementary second radial Poisson summation already bounds the total high shell at A comparable to R. The spectral work here treats components separately. See [the parity computation](44-reciprocal-alias-parity.md) for the surviving low aliases.
