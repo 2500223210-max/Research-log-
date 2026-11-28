@@ -15,10 +15,12 @@
 
 平方半径变量下，目前最强的组内条件候选是
 \[
-    E(X)\ll_\varepsilon X^{379/612+\varepsilon}\qquad(\text{Dirichlet GRH}),
-       \qquad 379/612=0.61928104575\ldots .
+    E(X)\ll_\varepsilon X^{257/415+\varepsilon}\qquad(\text{Dirichlet GRH}),
+       \qquad 257/415=0.61927710843\ldots .
 \]
-[高次辅助曲线和 \(p\) 进整数行列式](padic-curve-spacing.md)先在较长区间内将近匹配格点放入一条次数有界的整曲线。在曲线的一个模素数 \(p\) 的非奇异剩余类中，六点行列式被 \(p^{15}\) 整除。这与实绝对值估计及 Bézout 的交点数界配合。次数取任意大但固定，每个 \(\varepsilon\) 对应一次选择。[独立红队](padic-conic-red-team.md)及[有理数参数证书](verify-padic-cover.py)已保存。临界 \(\rho=73/306\) 的活跃不等式是六点行列式的光滑误差 \(15j+6\gamma-7s=0\)；[尝试另一组奇次单项式](odd-cubic-test.md)改善了此项，却在同一点放大近匹配误差，未提高全域指数。
+[单一比值条带](ratio-strip-spacing.md)取短整数位移之比 \(W=t/c^{4/3}\)，以两个独立的 Fourier 变量同时控制近斜率和条带宽度。组内另一路重验了三个单极点、条带 Cauchy 损失及反函数展式；[有理数全覆盖](verify-strip-cover.py)给出临界 \(\rho=99/415\)，当前条带对角条件为 \(J=TC\omega\)。[相邻团队的另一套两坐标法](../slices-c2891c/61-two-component-terminal.md)与本法独立。
+
+上一阶段的 \(379/612\) 来自[高次辅助曲线和 \(p\) 进整数行列式](padic-curve-spacing.md)先在较长区间内将近匹配格点放入一条次数有界的整曲线。在曲线的一个模素数 \(p\) 的非奇异剩余类中，六点行列式被 \(p^{15}\) 整除。这与实绝对值估计及 Bézout 的交点数界配合。次数取任意大但固定，每个 \(\varepsilon\) 对应一次选择。[独立红队](padic-conic-red-team.md)及[有理数参数证书](verify-padic-cover.py)已保存。临界 \(\rho=73/306\) 的活跃不等式是六点行列式的光滑误差 \(15j+6\gamma-7s=0\)；[尝试另一组奇次单项式](odd-cubic-test.md)改善了此项，却在同一点放大近匹配误差，未提高全域指数。
 
 上一阶段的 \(2933/4736\) 来自[六点整数行列式与双曲线拟合](conic-gap-spacing.md)最后两节。弯曲的逆函数有 \(Ax+B/x+C/x^3\) 型展开。在短区间上，六个合格整数点的二次单项式行列式因绝对值小于一而消失。五点差商控制拟合误差，排除抛物线与退化二次曲线，剩余整数点由范数和除子界约束。[解析独立审读](conic-red-team.md)和[全参数、严格余量独立审计](conic-cover-audit.md)已完成。三个独立入口分别是[多边形裁剪](verify-conic-spacing.py)、[竖切并集及单调性](verify-conic-cover.py)、[另一套竖切复算](check-farey-arrangement.py)。有理脚本核对的是解析规则的参数覆盖。
 
@@ -27,6 +29,8 @@
 直接针对 \(1/2\) 的路线把问题[等价地归结到单个整数迹的锐壳](thin-determinant-criterion.md)。对 \(1\le J\le4t\) 记 \(C_t(J)=\sum_{d=1}^Jr_3(t^2-d)\)；目标为 \(C_t(J)=2\pi tJ+O_\varepsilon(t^{1+\varepsilon})\)。[全高度空间零频](full-spatial-mean.md)无条件达到此误差，另有[显式平方频率二级项](spatial-square-secondary.md)。[原始三维对偶向量的全部方向标记](angular-absolute-radial-bound.md)对所有 \(j=|\ell|^2\ge1\) 满足 \(\sum_v|I_v(\ell)|\ll (t/j)(1+\log(2+tj))\)，有[独立复核](cap-overlap-audit.md)。所以任意二进径向区间 \(V\le j\le2V\) 内，任取 \(O(t^{o(1)}\sqrt V)\) 个 \(j\)，其全部角标记一起已经达到目标量级，不需要假设 GRH。全区间则还缺不同 \(j\) 之间的有符号消去。另保留[固定变换角频率的全高度估计](all-fixed-angular-frequencies.md)、[增长的角频率范围](growing-angular-sectors.md)和[平方附近径向区域的独立 Pell 推导](all-near-square-angular-modes.md)。
 
 [平方附近的带符号频率和](radial-square-offset-band.md)在 \(\sqrt j\asymp M,\ h=t/M\) 下能处理 \(|j-n^2|\le M^{1/3}h^{-2/9}\)，假设 Dirichlet GRH 可放宽至 \(M^{2/5}h^{-1/5}\)。[一致实平移的短区间有符号均值](translated-short-wave-means.md)应用了此结果。[整数半径的短区间对数主项](cross-determinant-short-mean.md)无条件达到 \(H\ge T^{3/5+\varepsilon}\)；[固定有理平移的锐短区间主项](rational-short-window.md)也在 \(H\ge T^{3/5+\varepsilon}\) 给出每个固定分母的显式系数和正负峰。结合[三平方特征波估计](short-mean-character-wave.md)，假设 Dirichlet GRH 时还可缩到 \(H\ge T^{7/13+\varepsilon}\)。相应的[局部密度检查](check-rational-short-densities.py)覆盖了 8,646 个有限剩余类。
+
+[锐偏移的逐壳分布](sharp-offset-trace-distribution.md)对 \(1\le d\le D\) 给出平均单壳相对于显式局部密度的误差绝对值之和，并区分 \(d=0\) 与闭端点 \(d=m\)。[正、负行列式的双通道函数方程](two-sign-packet-functional-equation.md)和[紧双曲平面的正偏移](compact-spacelike-offset.md)记录了谱侧的进展。
 
 [局部中心的均方与例外集](short-window-exceptional-centers.md)和[负平方偏移谱变换](timelike-radial-offset.md)为后续的有符号消去提供了单独估计。[全宽频带及公因子估计](radial-wide-band.md)记录直接取绝对值时仍有的损失。
 
