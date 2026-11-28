@@ -32,6 +32,8 @@
 
 [极长辅助时间下的对数谱截断](polylogarithmic-trace-spectrum.md)按每个 $h$ 重建 $r_3(h)$。测试的常数谱严格为零；当球壳在 $h\asymp R^2$ 时，稿件把所需实谱上限降为 $(\log R)^{3+\alpha}$，任取固定 $\alpha>0$。代价是 $a\asymp R^M$ 中任意长的 Hecke 系数求和，且非恒谱承担包括体积主项在内的整个计数。[对数平方到对数立方的谱环带](exact-cubic-log-annulus.md)给出更强的工作稿结果。任取固定 $B>0$，可以选择随 $R$ 变化的测试，使 $(\log R)^2<|\rho|\le C_B(\log R)^3$ 上的实离散谱与连续谱合起来，逐个 $h$ 以误差 $O_B(R^{-B})$ 重建 $r_3(h)$。[独立上截核对](log-cubed-trace-cutoff.md)及[独立下截核对](log-squared-lower-trace-cutoff.md)分别检查了有限阶导数和随阶数变化的 Cauchy 圆。长时间下的 Hecke 参数仍高达 $R^{2M}$。这和前面的固定比例单谱带使用不同的核与归一化。[弦长测试的独立复算](chordal-zero-volume-audit.md)核对了闭端点附近遗漏的小区间和 Hecke 权重。[时标 Mellin 乘子的下界](trace-scale-mellin-obstruction.md)表明任意归一化辅助时间平均在整条连续参数轴上都付出至少 $\sqrt{A_0}$ 的加权绝对均值，其中 $A_0$ 为平均的最小时间尺度。
 
+[辅助时间尺度的 Mellin 平均](long-anchor-mellin-filter.md)在工作稿中消去二次 Hecke 和经 Templier–Tsimerman 展开后的半整权尖点谱。连续谱中有一个具体的[四分之一参数留数](metaplectic-quarter-resonance.md)：无穷尖点标准归一时，权 $-3/2$ 的 Eisenstein 级数在 $s=1/4$ 的留数为 $-\pi y^{3/4}\overline{\theta(z)}^3/(12\log 2)$。它在 $-h$ 的 Fourier 系数含 $r_3(h)$。[源权的转向区间](quarter-resonance-weight-range.md)说明在上述对数谱环带内，固定源权的投影极小，但随 $r$ 增长的负权 $-k\asymp r^2$ 仍须合并。两个尖点和所有相关权的总留数系数，以及两种连续谱合成后的锐壳误差，尚未算出。
+
 另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
 
 前一个经核对的整球条件指数为
