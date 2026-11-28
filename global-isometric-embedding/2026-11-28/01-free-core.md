@@ -1,0 +1,23 @@
+# Restoring the deleted Veronese coordinate
+
+Write $m=n-1$, $s_m=m(m+1)/2$ and $N=m+s_m+1$. Let $V([x])=xx^{T}-I/n$ for $|x|=1$, valued in the Euclidean trace-zero symmetric matrices. These have dimension $N-1$. Let $b=B/|B|$ with $B=\operatorname{diag}(-2,1,1,0,\ldots)$, $f=\langle V,b\rangle$, $U_0=V-fb$, $E=b^\perp\cap\operatorname{Sym}^2_0$, and $h_0=U_0^*e$.
+
+**Proposition, conditional on a stated smooth correction theorem.** The metric $h_0$ has a global smooth free isometric embedding in $E\oplus\mathbb R=\mathbb R^{N-1}$, for $m\ge2$. Here free means independence of all $m+s_m$ first and second derivative vectors in local coordinates. The only external input in this construction is Proposition 3.1 of Yang and Wang, [Hexagon 2611.00824v1](https://hexagonmath.org/pdf/2611.00824v1), used in the *core dimension* $m$, not in the dimension $n$ of the tube. Its statement and hypotheses were checked; the recent paper explicitly reports partial human understanding. The application below does not presuppose its much stronger global main theorem.
+
+1. At a unit representative $x$, the first derivatives of $V$ are the off-diagonal blocks $xv^T+vx^T$, $v\perp x$. Round covariant Hessians with coefficient $C\in\operatorname{Sym}^2(x^\perp)$ are the block diagonal matrices $2(C-\operatorname{tr}(C)xx^T)$. Together these are an isomorphism onto the trace-zero matrices. Thus $V$ is free. Projecting removes exactly one linear relation from this basis. No nonzero tangent or secant of $V$ can be a multiple of $B$: such tangents and secants have matrix rank at most two. Thus $U_0$ is an embedding.
+2. The normal second fundamental form of $U_0$ has a line of relations generated up to scale by $C_x=P_xBP_x|_{x^\perp}$, with $P_x=I-xx^T$. This tensor is nonzero since otherwise $B$ would consist solely of its first row and column in the splitting $x\oplus x^\perp$, hence have rank at most two. Select a covector $\xi$ with $C_x\xi\ne0$; then $C_x\notin\operatorname{Sym}^2(\ker\xi)$. The normal second fundamental form is injective on the latter space. This is precisely phase regularity. Local persistence and compactness give a uniform positive phase margin. The target $E$ has dimension $s_m+m-1\ge s_m+1$.
+3. Set the allowed $C^2$ displacement of $U_0$ so small that $(u,f)$ is free and $u$ remains embedded throughout this neighborhood. This is possible since $(U_0,f)=V$ is free on a compact source. For sufficiently small $a>0$, the positive definite metrics $h_0-a^2df\otimes df$ approach $h_0$ in $C^{440}$. The quoted proposition, with full tangent distribution on the compact core, supplies an $E$-valued $u$ in that predetermined neighborhood inducing the decreased metric. Hence $U=(u,af)$ induces $h_0$. Scaling the last target coordinate by $a\ne0$ preserves rank, so $U$ is free. No rate comparing the size of the perturbation in $u$ to $a$ is required.
+
+## Consequences at a totally geodesic core
+
+Embed $U$ in a hyperplane in $\mathbb R^N$ and use the constant perpendicular unit vector $V_1$ as initial transverse velocity. For a target $dt^2+h_t$ with $h_{t=0}=h_0$ and $h'_0=0$, the Gaussian coordinate evolution prescribes
+$$
+ F_{tt}\cdot F_t=0,\quad F_{tt}\cdot F_i=0,\qquad
+ F_{tt}\cdot F_{ij}=F_{ti}\cdot F_{tj}-\tfrac12 h''_{ij}.
+$$
+Indeed the first two identities preserve the $tt$ and mixed metric components from their initial values. Differentiating $F_{tt}\cdot F_i=0$ in the spatial directions shows that the last identity gives precisely the required second $t$-derivative of the tangential metric. Its value and first derivative agree at the core. At $t=0$ the testing vectors $F_t,F_i,F_{ij}$ are a basis of $\mathbb R^N$.
+
+* For *smooth* data one recursively differentiates this system in $t$ to obtain global smooth transverse jets of every order. The coefficient of the highest unknown never changes. A Borel extension and, if desired, Gaussian normal reparametrization supply another smooth tube metric agreeing to infinite order with the prescribed metric. This is not a smooth Cauchy existence statement for the prescribed tube.
+* For *analytic* initial map and tube metric, the system is in Cauchy–Kowalevski normal form. Local uniqueness with the same core data glues the germs on the compact core into a two-sided collar. Compact embedded initial data and invertible differential make the resulting immersion an embedding on a possibly smaller collar. Analytic replacement of a smooth free core in the same dimension is treated separately.
+
+Thus, under the quoted correction theorem, a contradiction using only the transverse jets of the metric cannot exclude every realization of this core. The sought examples of closed manifolds in dimension $n$ remain open.
