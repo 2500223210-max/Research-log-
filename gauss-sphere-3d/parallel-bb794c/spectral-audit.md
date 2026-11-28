@@ -14,7 +14,7 @@
 
 ## Mellin 反演的极限
 
-置 \(Z_3(s)=\sum_{n\ge1}r_3(n)n^{-s}\)。唯一极点在 \(s=3/2\)，留数是 \(2\pi\)。Poisson 的 theta 反演给出
+置 \(Z_3(s)=\sum_{n\ge1}r_3(n)n^{-s}\)。单峰在 \(s=3/2\)，留数是 \(2\pi\)。Poisson 的 theta 反演给出
 \[
  \pi^{-s}\Gamma(s) Z_3(s)
  =\pi^{s-3/2}\Gamma(3/2-s)Z_3(3/2-s).
@@ -99,3 +99,60 @@ D(R)=-\frac R\pi\sum_{n\le R^2}\frac{r_3(n)}n\widehat\rho(\sqrt n/R)\cos(2\pi R\
  \gg_\delta T^{1/2-2\delta}.
 \]
 这给出在该线上先取绝对值的反演路线不可避免的损失。它并未限制保留 \(X^{it}\) 相位后的积分，也没有排除用专门选取的非恒定核。
+
+## 对偶反演消去最大频段
+
+设 \(w\in C_c^\infty((1/2,2))\)，\(V_M(R)=\sum r_3(n)w(n/M)e(R\sqrt n)\)，\(1\le M\le R^2\) 并写 \(Y=R/\sqrt M\)。令 \(F(t)=\int_0^\infty v w(v^2)e(tv)\,dv\)。在光滑波和自身应用三维径向 Poisson，可得
+\[
+ \frac{V_M(R)}M=O_A\big(M^{1/2}(1+R\sqrt M)^{-A}\big)
+ +\frac1i\sum_{n\ge1}\frac{r_3(n)}{\sqrt n}
+ \{F(\sqrt M(R+\sqrt n))-F(\sqrt M(R-\sqrt n))\}.
+\]
+因为 \(F\) 是 Schwartz 函数，第一个 \(F\) 项任意幂小。第二项限制在 \(|n-R^2|\ll YR^\varepsilon\)。无条件地逐项估计系数即给
+\[
+ |V_M(R)|/M\ll_{w,\varepsilon}R^\varepsilon(1+Y).
+\]
+故接近 \(R^2\) 的顶端频段可以处理。
+
+在二次 Dirichlet GRH 下，还可得
+\[
+ |V_M(R)|/M\ll_{w,\varepsilon}R^\varepsilon(1+\sqrt Y).
+\]
+事实上，Gauss 公式、[Heath-Brown 的短族均值](https://ora.ox.ac.uk/objects/uuid%3A4b17126d-c3a0-4827-8fa2-0ad82872d17e/files/me7f34dbccd8f722360ff3e424379cec9) 及分部求和意味着对基点 \(U\asymp R^2\)、\(0<K\le cR\) 一致地有
+\[
+ \sum_{U<n\le U+K}\frac{r_3(n)}{\sqrt n}=2\pi K+O_\varepsilon(R^\varepsilon(1+\sqrt K)).
+\]
+各公因子 \(d\) 权重为 \(1/d\)、区间长度为 \(K/d^2\)；逐个余项总和 \(\ll R^\varepsilon\sum_{d\ll R}d^{-1}(1+\sqrt K/d)\)。主项由 Gauss 权重合计 \(112\)、每个允许模八类的均值 \(3\zeta(2)/(28\zeta(3))\)、公因子和 \(\sum d^{-3}\)、以及 \(1/\pi\) 给出 \(2\pi\)。个别 \(n/d^2=1\) 的例外可包含在 \(R^\varepsilon\) 项。对更长的 \(K\) 且仍在 \(U\asymp R^2\) 的范围，拆为 \(O(1+K/R)\) 个区间，累计误差为 \(O_\varepsilon(R^\varepsilon(1+\sqrt K+K/\sqrt R))\)。
+
+对带通权 \(F(\sqrt M(R-\sqrt n))\) 分部求和，误差 \(\ll R^\varepsilon(1+\sqrt Y+Y/\sqrt R)\)，而 \(Y\le R\)。常数密度 \(2\pi\) 的积分任意幂小，因为换元 \(t=\sqrt M(R-\sqrt n)\) 之后，被积振幅是 \(t\) 的一次多项式乘以 \(F(t)\)，并且 \(\int_\mathbb R F(t)\,dt=\int_\mathbb R tF(t)\,dt=0\)：其 Fourier 原函数在原点附近恒为零。这样避免把局部均值当成误差。该控制在低频时尚不足，和 Bourgain 单块界相交的尺度为 \(M=R^{142/181}\)。
+
+## 同一模数的二次互反：一个有条件的局部和
+
+为避免将未完成的全波和估计写成结果，先严格给出下列独立子模型。设 \(X=R^2\) 为正整数、\(1\le M\le R^2\)、\(Y=R/\sqrt M\)、\(H=DY\)，\(1\le D\le\sqrt M\)。令 \(f\in C_c^\infty((1/2,2)^2)\)。对奇、平方自由的 \(h\)，及奇 \(d\) 且 \((d,h)=1\)，定义
+\[
+ T=\sum_{h\asymp H}^{\mathrm{odd,sf}}
+   \sum_{d\asymp D}^{\mathrm{odd}}
+   \chi_4(d)\epsilon_d (h/d)e(Xd/(4h))f(d/D,h/H).
+\]
+Jacobi 符号使非互素项自动消失。在二次 Dirichlet GRH 下，
+\[
+ |T|\ll_{f,\varepsilon}R^\varepsilon D(Y+\sqrt H).
+ \tag{6}
+\]
+对于原模型的该子族，归一化 \(|V_M|/M\) 的尺度因子为 \(D^{-3/2}Y^{-1/2}\)，故这给出 \(O(R^\varepsilon(1+\sqrt{Y/D}))\)。
+
+证明如下。按 \(d\bmod 4\) 和 \(h\bmod8\) 拆开，二次互反将 \((h/d)\) 换成 \((d/h)\) 乘固定符号。以 \(4h\) 为周期在 \(d\) 上 Poisson。对偶指标 \(j\) 上的完全和恰为
+\[
+ e_4((X+j)a\bar h)\,\tau(\chi_h)\,\chi_h((X+j)\bar4),\qquad
+ a=d\bmod4,\quad \chi_h(t)=(t/h).
+\]
+逆元各取相应模数；\(\tau(\chi_h)=\epsilon_h\sqrt h\)。因此每一支等于常数倍的
+\[
+ \frac{D}{\sqrt H}\sum_{j\in\mathbb Z}c_{j\bmod4}\!
+ \sum_{h\equiv b\ (8)}\mu^2(h)((X+j)/h) f_j(h/H).
+\]
+\(f_j\) 的任意阶导数均 \(\ll_{A,k,f}(1+|j|/Y)^{-A}\)，因为它来自对 \(f\) 第一个变量的 Fourier 变换，参数为 \(jD/(4h)\)。固定 \(h\bmod8\) 后，除 \(X+j\in\{0,\pm s^2,\pm 2s^2\}\) 的情形外，内和是对非主二次特征的平滑平方自由加权和，绝对值 \(\ll R^\varepsilon H^{1/2}(1+|j|/Y)^{-A}\)，可将 \(|j|\gg R^3\) 的尾项按平凡估计单独处理。此界用 Mellin 将 \(L(s,\psi)/L(2s,\psi^2)\) 移至 \(\Re s=1/2+\varepsilon\) 得到，不原始特征省略的 Euler 因子仅有 \(R^\varepsilon\) 代价。非例外 \(j\) 总贡献 \(\ll R^\varepsilon DY\)，例外 \(j\) 按平凡界给 \(\ll D\sqrt H(1+Y/R)\)：在 \(X+j\asymp X\) 的段上，这些平方或二倍平方的间距各为 \(\gg R\)，远端由快衰减得出。因 \(Y\le R\) 得 (6)。
+
+此处特意只证明平方自由且无公因子的横频零模型。非平方自由 \(h=b^2\ell\) 可引入 \(e\mid b\) 分解互素性，此时 Fourier 中心变成 \(Xe/b^2\)，宽度为 \(eY/b^2\)，并需处理 \((b,\ell)\) 和坏素因子。一般先取 \(g=(d,h)\) 时 \(G(h,0;d)=gG(h/g,0;d/g)\)，而 \(Xd/(4h)\) 与 \(g\) 无关；短除数带 \(\chi_4\) 时，光滑大 \(g\) 块会因 \(\chi_4(g)\) 相消。以上提示并未覆盖非零横频、长除数携带 \(\chi_4\) 的分支和整个 dyadic 范围。
+
+对非零横频 \(v\)，在 \((4h,d)=1\) 时，完整 Gauss 和另引入 \(e_d(-\overline{4h}v^2)\)。加性互反使它等于 \(e_{4h}(\bar d v^2)e(-v^2/(4hd))\)。接着在 \(d\) 上 Poisson 出现 Salié 型完全和，而非单一 Dirichlet 特征。相邻的可用文献是 [Duke–Friedlander–Iwaniec, Weyl Sums for Quadratic Roots](https://doi.org/10.1093/imrn/rnr112)，其输入为实二次根模数平均，需逐项核对判别式、模数范围和 Fourier 指数后方可使用；此处并未将其用于得出全问题的新指数。
