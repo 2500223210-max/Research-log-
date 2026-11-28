@@ -44,3 +44,13 @@ The remaining starting points for a given true parameter pair are separated by \
    =\frac{H^4}{Z\mu_0(L_0')^4}\asymp H^2\mu_0(J')^2/Z .
 \]
 The old smooth remainders may all use the original \(\mu\); the measurement noise in the initial and modular six-point determinants may use the true \(\mu_0\le\mu_{\max}\). In fact the smooth remainder also satisfies an intermediate estimate from the coarse parameter perturbation. The true pair count \(O(Y^2UV)\) times \(O_\epsilon(HR^\epsilon/J)\) per pair is precisely sufficient after the outer Cauchy penalty \(1/(UV)\). The active long condition is \(\mu_0\gg H/(J^2J')\), not the old \(\mu_0\gg H/J^3\). This completes the local short/long compatibility audit. It does not verify an outer coverage exponent.
+
+## A verified endpoint for the fixed conservative rule
+
+Using the [root group's unchanged six-parameter rule](invariant-curvature-strip.md), its 30 vertex tests are feasible at
+\[
+ \rho=\frac{7577}{31817},\qquad (1+\rho)/2=\frac{19697}{31817}=0.6190715655152905\ldots .
+\]
+The [standard-library certificate](verify-invariant-strip-endpoint.py) adds seven rational width witnesses to the existing geometry and checks all faces through the original vertex argument. At the zero-deficit point \((u,v)=(21574,3210)/31817\) the witnesses \((\beta_x,\beta_f,h)=(96,544,192)/31817\) make constraints \(1,2,24,27,34\) in the zero-based source ordering equalities. The other coordinates \(s,d,e,a,w,b,p,j,z\) have respective numerators \(6420,3018,6036,3146,20998,14962,1573,5524,17724\).
+
+To obtain strict analytic inequalities while keeping the same endpoint in the bound with an arbitrary epsilon, reduce the actual terminal \(j\) by \(\eta>0\), and increase the coarse-loss exponent \(h\) by \(\eta/2\). Requiring the weaker spacing \(1/(H J R^{-\eta})\) costs \(R^\eta\) only in the outer bound. At every vertex a single rational witness works both at \(\eta=0\) and at \(\eta=10^{-6}\), with all new rows strictly negative at the latter and largest residual \(-1/2000000\). Affine interpolation verifies strictness for all intermediate positive \(\eta\) and then for every point of each six-dimensional polytope. Choose \(\eta\) small enough in terms of the final \(\epsilon\) before selecting the fixed auxiliary polynomial degree and absorbing constants. This certifies the stated candidate within the inherited estimates; it does not establish optimality among all possible local rules.
