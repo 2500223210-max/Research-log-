@@ -54,3 +54,14 @@ Indeed $B$ uses the **open** disk so is right-continuous as a function of $d$. T
 for $D\le 4t+1$. Dyadically sum the bounds for the integral from zero up to $J$. On $d<1$ the derivative decays arbitrarily fast in $gM/\sqrt d$; for instance use the radial estimate for an interval of $d$-length one and Cauchy–Schwarz on $(0,1)$, which gives $O_\epsilon(t^{1/2+\epsilon})$ after the same summations. The Mellin calculation of the height-one main-term note replaces the actual zero frequency by the displayed main term with accumulated error $O_\epsilon(t^\epsilon(D+1))$, acceptable on every such block.
 
 Finally the marked contribution at an integer $J$ is constant as a function of the real cutoff on $[J,J+1)$. The integral main term changes by $O(\sqrt D\log(2t))$ there, including across a jump in its integrand. Integrate over those unit intervals to get the asserted discrete estimate. The preceding real-variable proof allows an upper limit $4t+1$; the Mellin exclusions $M=1,2$ still cover this endpoint for sufficiently large $t$.
+
+### All odd reduced heights
+
+The full periodic bound in the companion all-height Fourier calculation is
+$|\widehat F(k)|\ll_\epsilon (2Hg)^\epsilon(k_1,k_2,q)/(Hq)$ with $q=H^2g$, including all common prime powers. The even $g$ case is twice its odd counterpart. Thus the preceding radial lemma at period $q$ comes with an external $1/H$. Here an interval of determinant length $D$ has length $H^2D$ in squared radius, and the radius bound becomes $R_M=\sqrt{2tHM}$. The resulting individual three terms are $Hg,\sqrt{R_Mg},R_Mg/\sqrt D$. With the same unrestricted $g,M$ sums one obtains
+\[
+ \|\mathcal C_H(t,\cdot)-B_H(t,\cdot)\|_{L^2([D,2D],dJ/D)}
+ \ll_\epsilon (Ht)^\epsilon
+ [HD+(tH)^{1/4}D^{3/4}+\sqrt{tHD}].
+\]
+Restricting $(H,M)=1$ when applying upper bounds only decreases the right side. Large $g$ have rapid tails, and $M<2tH$ on the support. This holds for polynomially bounded odd $H$. For discrete $J$ the variation of $B_H$ in a unit interval is $O_\epsilon(t^\epsilon\sqrt D)$, uniformly in $H$, by $H^2\eta_H(g)\ll_\epsilon (Ht)^\epsilon$ on the effective support and $\sum_{g,M}(1+gM/\sqrt D)^{-N}\ll\sqrt D\log(2D)$. The same bound therefore holds on integer endpoints. Minkowski yields $O_\epsilon((Bt)^\epsilon[DB^2+\sqrt{tD}B^{3/2}])$ for the total through $H\le B$. At $D=t^{2/3}$ it allows all $H\le t^{1/9}$ at target scale in mean square.
