@@ -19,11 +19,11 @@ for P of polynomial size in R. The first follows immediately from smooth dyadic 
 
 ## Exact parity and Gauss factors
 
-The scalar Poisson transform in n from the preceding RMS note has stationary phase e(s²/(4z)), z=k−a/q≈H, and amplitude
+The scalar Poisson transform in n from the preceding RMS note has stationary phase e(s²/(4z)), z=k+a/q≈H, and amplitude
     
     √2 e(−1/8) z^{−1/2} · complex smooth symbol.
     
-This follows exactly by Fourier inversion of W and the Gaussian oscillatory integral; insert a smooth stationary-range cutoff z/H. The discarded portion contributes O_A(R^{-A}) for each P of fixed polynomial size by nonstationary integration by parts. The remaining symbol is smooth with uniformly bounded derivatives of every fixed order in the rescaled ratios q/P, z/H, s/R: the integral involves only sv/(2Mz) and v²/(4M²z) with a Schwartz v-weight. In the stationary part put d₀=kq−a>0. For fixed q the surviving d₀ are all the positive integers in the support coprime to q, with multiplicity one. This uses the original complete set of reduced numerators a modulo q and all k.
+This follows exactly by Fourier inversion of W and the Gaussian oscillatory integral; insert a smooth stationary-range cutoff z/H. The discarded portion contributes O_A(R^{-A}) for each P of fixed polynomial size by nonstationary integration by parts. The remaining symbol is smooth with uniformly bounded derivatives of every fixed order in the rescaled ratios q/P, z/H, s/R: the integral involves only sv/(2Mz) and v²/(4M²z) with a Schwartz v-weight. In the stationary part put d₀=kq+a>0 (so d₀≡a mod q, in the sign convention of A_q above). For fixed q the surviving d₀ are all the positive integers in the support coprime to q, with multiplicity one. This uses the original complete set of reduced numerators a modulo q and all k.
 
 After omitting the common Fresnel scalar, the arithmetic factor is
     
