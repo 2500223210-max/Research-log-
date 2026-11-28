@@ -21,3 +21,14 @@ $$
        \ll_\varepsilon t^{1+\varepsilon}
 $$
 unconditionally, and with $13/31$ replaced by $7/16$ under Dirichlet GRH. The sum over spectral dyads is a smooth cutoff, unlike the sharp cutoff on $d$ in the counted shell. All powers refer to the Bianchi spectral parameter in the original single-trace reduction. They do not change the [joint whole-ball pointwise candidate](anisotropic-joint.md). The cutoff must still be extended to order $t$ for that reduction to settle the conjecture. A [separate large-time representation](wide-anchor-sphere.md) changes both the low- and the high-frequency ranges.
+
+## Two more modulus transformations
+
+The earlier powers above give a reference bound that avoids the new modulus transforms. The [second Kuznetsov over the density denominator](returned-denominator-kuznetsov.md) bounds the high-return dyad, and its [low-conductor and fold counterpart](low-edge-denominator-kuznetsov.md) treats the two-edge transition and the opposite sign. The latter costs at most (t^{1/4}K^{3/2}) apart from arbitrarily small powers on (Nle N_c); the large-index input above applies on the other side. The lower-sign Eisenstein regularization in that argument uses the [finite-cusp subtraction](spacelike-eisenstein-regularization.md). The [independent audit and finite sums](returned-kuznetsov-red-team.md) isolate the weight-one normalizations. These supply the target throughout the smooth tempered cuspidal spectrum up to (K=t^{4/9}), unconditionally as a project inference.
+
+On the high-return branch a further [completion of both arithmetic variables](returned-cross-completion.md) has been checked against a [separate evaluation using exact stationary equations](third-completion-at-the-return.md). At (Nle N_*=K^8D/t^4), the two choices of the modulus Weil bound followed by balancing against the second Kuznetsov bound yield
+[
+ t^{1/4+\varepsilon}K^{5/4}(ND)^{1/8}
+ min(1,D^{1/4}/\sqrt N)le t^{1/4+\varepsilon}K^{5/4}D^{3/16}.
+]
+The maximum over (N) occurs at (N=\sqrt D). At the endpoint (D=t) the powers give (1/4+(5/4)(9/20)+3/16=1). The truncation condition (K^{11}le t^5), the low-return cost, and the unit-width determinant edge also hold in this range. This gives the newer working cutoff (Kle t^{9/20}) in the *original fixed-trace* smooth tempered cuspidal spectral family. The higher frequencies through order (t) are still needed. All these bounds concern the spectral family, and the whole-ball pointwise exponent is tracked separately.
