@@ -1,0 +1,73 @@
+# Exact rationally shifted radii on short intervals
+
+Fix a reduced \(s=a/q\in[0,1)\), \(q\ge1\). Let \(D(r)=N(r^2)-4\pi r^3/3\), and let \(W\in C_c^\infty((0,1))\) have integral one. For every \(\varepsilon>0\), uniformly in \(T^{2/3+\varepsilon}\le H\le T\),
+\[
+ \frac1H\sum_{k\in\mathbb Z} W((k+s-T)/H)\frac{D(k+s)}{k+s}
+     =-C(q)\log T+O_{\varepsilon,q,W}(1).                    \tag{1}
+\]
+All radii in this assertion are the indicated exact translates of integers. Writing \(\chi=\chi_{-4}\), \(C(1)=\pi/(2L(2,\chi))\), and \(q=2^e b\) with \(b\) odd, the coefficient is
+\[
+ C(q)=C(1)\,t_e\prod_{p^\nu\parallel b}
+       \frac{(1-\chi(p))p^{-2\nu}}{1-\chi(p)p^{-2}},
+ \qquad t_0=1,\quad t_e=-2\cdot4^{-e}\quad(e>0).
+\]
+In every such interval there is both an exact integer radius exhibiting a negative error of normalized size at least \(C(1)\log T-O(1)\), and an exact half-integer exhibiting a positive error of normalized size at least \(C(1)\log T/2-O(1)\). A prescribed single radius can still deviate from these signed means. This note extends the [sharp integer short mean](short-integer-radius-mean.md) using a fixed level. No uniformity in \(q\) is claimed.
+
+## The boundary layer at fixed congruence level
+
+The inwardly mollified average with radius decrement \(y/H\) and \(y\) weighted by a smooth nonnegative probability density \(\phi\) supported in \((1,2)\) is \(-C(q)\log H+O(1)\). The proof of the integer case carries over unchanged in the nonsquare estimate, because the extra phase \(e(s\sqrt j)\) has modulus one. The square terms are weighted by \(\cos(2\pi as'/q)\) at integer frequency \(s'\); their harmonic sum is computed in the [rational-shift note](rational-shifts.md). A one-sided smoothing can be used since replacing its transform by the sharp cutoff costs a bounded amount on the square terms.
+
+Set \(z=qk+a\), \(y'=q x\), and \(d=z^2-|y'|^2\). In terms of integral Lorentz coordinates the constraints are
+\[
+ z\equiv a\pmod q,\qquad y'\equiv0\pmod q .
+\]
+The physical radius is \(r=z/q\). For \(q>1\) no point with \(d=0\) can satisfy these constraints. Use the bound in the integer note when \(q=1\). Only \(0<d\ll_q K\), \(K=T/H\), occur in the layer. Its averaging test in the positive hyperboloid uses
+\[
+ f_d(z)=\frac{q}{Hz} W((z/q-T)/H)
+           \Phi\big((H/q)(z-\sqrt{z^2-d})\big),
+ \qquad\Phi(v)=\int_v^\infty\phi(y)\,dy .
+\]
+Pass to a fixed principal congruence subgroup of the Picard group deep enough to preserve the Lorentz residue classes (identity modulo \(2q\) on Gaussian columns suffices). The restricted integral Hermitian forms form a finite weighted packet on that quotient, with stabilizers taken in that group. Its quotient volume and constants can depend on \(q\). Its mass is \(O_q(d^{1+\eta})\) by the mass bound on the whole packet and the fixed index. Its distinct lifts in hyperbolic space still have separation \(\gg d^{-1/2}\). Consequently every step of the single-\(d\) spectral estimate in the [integer case](short-integer-radius-mean.md) applies: replacing \(T,H\) by quantities comparable with \(qT,qH\) costs only constants depending on \(q\). The base point has a discrete orbit, and its fixed congruence quotient has the same Vignéras spectral gap. The nonconstant part is bounded by
+\[
+ O_{q,\eta}\left(T^{-1+\eta}(1+K)^3
+                  +T^{-1/2+\eta}(1+K)^{3/2}\right).
+\]
+It suffices to compute the restricted invariant volume.
+
+## Local densities
+
+Write \(\mathfrak S(d)\) for the unrestricted singular series. The packet mass divided by quotient volume is \(d\,\mathfrak S_{q,a}(d)/2\), where \(\mathfrak S_{q,a}\) is the same product of local densities with the indicated congruences imposed. For fixed \(d>0\), compare the hyperbolic orbit main term on the congruence quotient with the strongly Hardy–Littlewood count on the positive real sheet with these exact finite local neighborhoods. Then let the height cutoff tend to infinity. This identification is used for fixed \(d\) only, exactly as in the [unrestricted mass computation](thin-determinant-criterion.md). When local conditions have no solutions both sides vanish. For the four-variable strong Hardy–Littlewood input see [Borovoi–Rudnick, Theorem 0.3](https://doi.org/10.1007/BF01245174) or [Cao–Huang, §1.2.2](https://archive.mpim-bonn.mpg.de/id/eprint/4585/1/mpim-preprint_2021-27.pdf).
+
+Put \(m=q\) for odd \(q\), \(m=2q\) for even \(q\). With the product below over the odd primes dividing \(q\), the restricted density is
+\[
+ \mathfrak S_{q,a}(d)=c_q\,1_{d\equiv a^2\bmod m}\mathfrak S(d),
+ \qquad c_q=q^{-3}\big(1+3\,1_{2\mid q}\big)
+       \prod_{p\mid b}(1-\chi(p)p^{-2})^{-1}.                    \tag{2}
+\]
+At odd \(p^v\parallel q\), \(a\) is a unit. For each permitted \(y'\), Hensel gives a unique root \(z\equiv a\bmod p^v\) at high levels if \(d\equiv a^2\bmod p^v\), whence the restricted factor \(p^{-3v}\). The old factor for unit \(d\) was \(1-\chi(p)p^{-2}\). At \(2^e\parallel q\), \(e\ge2\), the squares of \(z\equiv a\bmod 2^e\) fill \(a^2\bmod2^{e+1}\) with two lifts at each sufficiently high level. The spatial part is divisible by \(2^{2e}\). For \(e=1\), odd \(z\) has four roots for each square residue \(1\bmod 8\), and exactly half the choices \(y'=2y''\) give the required parity of \(|y''|^2\) when \(d\equiv1\bmod4\). In both cases the restricted density is \(2^{1-3e}\) on the permitted residue. The unrestricted dyadic density for \(d\equiv1\bmod4\) is \(1/2\). These calculations give (2).
+
+## Two residues that determine the signed mean
+
+For each Dirichlet character \(\psi\bmod m\), complete multiplicativity applied to the convolution in the [integer case](short-integer-radius-mean.md) gives the exact meromorphic identity
+\[
+ \sum_{d\ge1}\mathfrak S(d)\psi(d)d^{-w}
+ =\frac{ L(w,\psi)L(w+1,\chi\psi)
+              -\tfrac12 L(w,\chi\psi)L(w+1,\psi)}{L(2,\chi)} .
+\]
+Multiply by \(c_q\overline{\psi(a^2)}/\varphi(m)\) and sum. At \(w=1\) the residue of the restricted series is \(q^{-4}\). To check it, the principal \(\psi\) contributes \(c_q m^{-1}\prod_{p\mid b}(1-\chi(p)p^{-2})\). For even \(q\) the character induced by \(\chi\) also contributes minus half this value. At \(w=0\) the restricted residue is
+\[
+ R_0=\begin{cases}
+ -c_q(4mL(2,\chi))^{-1}\displaystyle\prod_{p\mid b}(1-\chi(p)),& q\ {\rm odd},\\
+ +c_q(4mL(2,\chi))^{-1}\displaystyle\prod_{p\mid b}(1-\chi(p)),& q\ {\rm even}.
+ \end{cases}
+\]
+Indeed \(L(0,\chi\psi_0)=\frac12\prod_{p\mid b}(1-\chi(p))\). The principal character occurs with coefficient \(-1/2\) in the pole at zero. The character induced by \(\chi\) occurs in the other term only for even \(q\), and adds coefficient 1. Both characters take value 1 at \(a^2\). This proves **\(2\pi q^2 R_0=-C(q)\)**, including every vanishing case.
+
+Mellin inversion of \(\Phi(d/K')\), with \(K'=2q^2r/H\), therefore gives \(q^{-4}K'\int\Phi+R_0\log K'+O_{q,\phi}(1)\). The pole of \(\widehat\Phi\) at zero has residue one; the contour can be moved to \(\Re w=-1/2\) by rapid decay and fixed-level Dirichlet bounds. In the averaged spectrum the real density is \(2\pi\sqrt{z^2-d}\,dz\). After substituting \(z=qr\), the constant term is
+\[
+ \frac{2\pi q^2}{H}\int W((r-T)/H)
+   \sum_{d\ge1}\mathfrak S_{q,a}(d)
+         \frac{\sqrt{q^2r^2-d}}{qr}
+         \Phi\big((H/q)(qr-\sqrt{q^2r^2-d})\big)\,dr .
+\]
+Uniformly for fixed \(q\), replacing the square-root ratio by one and the argument by \(d/K'\) costs \(O_q(1)\) after summation; the contributing \(d\) are \(O_q(K)\) and \(\sum_{d\le Y}\mathfrak S_{q,a}(d)\ll_q Y\). The linear term gives the missing Euclidean volume \(4\pi(r/H)\int y\phi(y)\,dy\) after normalizing the average. Comparing its smooth integral with its sample over \(k+s\) costs \(O(1)\) by Poisson on length \(H\). The log term is \(-C(q)\log(T/H)+O_q(1)\). Adding back the inwardly smoothed mean proves (1).
