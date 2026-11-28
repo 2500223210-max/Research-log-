@@ -94,3 +94,65 @@ The inverses are unit-modulus numbers by the elementary isometry proof in the tw
  \begin{pmatrix}1&-d/4\\0&1\end{pmatrix}.
 \]
 The first matrix acts by \(\chi(d)=\chi(a)\). The terms \(a=0,2\) are respectively \((f|W_4)(4z)\) and \((f|\sigma)(4z-1/2)\), which have only even integral frequencies; the latter uses the half-integral support just proved. Therefore the odd \(n\) coefficient of \(\lambda_2^2 f|W_4\) is \(\tfrac12(e(-n/4)-e(-3n/4))c_f(n)=-i\chi(n)c_f(n)\). The previously derived half-cusp identity and \(e(n/4)=i\chi(n)\) give the second formula in (2). In particular for negative odd \(-m\) the Fricke multiplier is \(+i\chi(m)\lambda_2^{-2}\), while the half-cusp multiplier is the same \(\sqrt2\lambda_2^{-1}\) on both signs.
+
+## The combined prime-two multiplier and a single Hecke packet bound
+
+Use the three-cusp Gaussian expansion of \(E=\sqrt y|\theta|^2\) with common Mellin multiplier \((4/\pi)^s\Gamma(s)\zeta(2s)\) for the infinite and Fricke cusps and the additional factor \(2^{1-2s}-1\) for the half cusp. A possible constant term pairs to zero since \(\sqrt y\,\overline{\theta^2}\) has weight \(-1\) eigenvalue \(1/4\). Let \(z_2=\lambda_f(2)\), \(x=2^{-s}\), and use negative Fourier coefficients because the second factor of the weight \(-1\) special-point kernel is antiholomorphic. On the odd integers, with \(r_2=4(1*\chi)\),
+\[
+ \sum_{m\ {m odd}}r_2(m)\overline{\lambda_f(m)}m^{-s}
+  =4\frac{L^{(2)}(s,f)L^{(2)}(s,\widetilde f)}
+                {\zeta^{(2)}(2s)} .
+\]
+This follows from the unramified Hecke Euler factors; the contragredient is the \(\chi\)-twist. The three multipliers to be applied to this *same odd series* are, respectively,
+\[
+ \frac1{1-\bar z_2x},\qquad \frac{z_2^2}{1-z_2x},\qquad
+                     \frac{z_2(2x^2-1)}{x}. 
+\]
+At the Fricke cusp the odd \(\chi(m)\) in (2) is one on the support of \(r_2(m)\), and the Fricke factor of the nonholomorphic weight \(-1\) version of \(\theta^2\) is \(+i\). At the half cusp, (2) applied to both the weight-one Eisenstein coefficient and the cusp coefficient gives the factor \(2^s z_2\), including the Mellin change from frequency \(m\) to \(m/2\). For the theta-square row this can also be checked directly using its periodic Fourier series and the identical slash calculation, since the constant Fourier term does not enter the cusp projection.
+
+With \(h=z_2+\bar z_2\) their sum is
+\[
+ \frac{z_2(1-x^2)(-1+2hx-2x^2)}
+                  {x(1-z_2x)(1-\bar z_2x)} .
+\]
+Multiplying by \(\zeta(2s)/\zeta^{(2)}(2s)\) and restoring both missing standard local Euler factors gives exactly
+\[
+                  M_f(s)=z_2\{2h-2^s-2^{1-s}\}.                   \tag{3}
+\]
+It is invariant under \(s\mapsto1-s\). At the central line its nonconstant part is \(-2\sqrt2\,z_2\cos(\Im(s)\log2)\).
+
+In these Mellin normalizations the full unfolded formula is
+\[
+ G_f(I)=8\sqrt\pi\,\overline{c_f(-1)}
+ \int_{(\sigma)}\pi^{-2s}\Gamma(s+ir)\Gamma(s-ir)
+           L(s,f)L(s,\widetilde f)M_f(s)\,\frac{ds}{2\pi i},
+                   \qquad \sigma>1.                                \tag{4}
+\]
+Indeed the remaining archimedean integral of the negative-frequency Whittaker row is \((4\pi n)^{1/2-s}\Gamma(s+ir)\Gamma(s-ir)/\Gamma(s)\). The factor four from \(r_2\), the constant \((4\pi)^{1/2}\) and the given Gaussian Mellin multiplier give exactly (4). In standard conductor-four completed \(L\)-functions the product \(\Lambda(s,f)\Lambda(s,\widetilde f)\) equals \(4\pi^{-2s}\Gamma(s+ir)\Gamma(s-ir)L(s,f)L(s,\widetilde f)\), by duplication of the two opposite parity archimedean gamma factors in each column. Thus the constant with this product is \(2\sqrt\pi\). A common overall factor multiplying all three Gaussian Mellin kernels would multiply (4) by that same constant.
+
+There is an unconditional individual Hecke-packet consequence of (4). First take \(\|f\|_Y=1\) and \(D_f(s)=\sum_n|\lambda_f(n)|^2n^{-s}\). Unfolding \(|f|^2\) against the infinite cusp Eisenstein series at its residue and using \(\mathrm{vol}(Y)=2\pi\) gives
+\[
+ |c_f(1)c_f(-1)|=\frac{\sinh(\pi r)}{2\pi^2\operatorname{Res}_{s=1}D_f(s)}.
+                                                                    \tag{5}
+\]
+Here reflection gives \(|c_f(-1)|=|c_f(1)|/r\). The sum of the two archimedean norm integrals after taking out \(|c_f(1)c_f(-1)|\) is
+\[
+ \int_0^\infty (r|W_{-1/2,ir}(y)|^2+r^{-1}|W_{1/2,ir}(y)|^2)\frac{dy}y
+ =\frac4{\pi r}\int_0^\infty x|K_{1/2+ir}(x)|^2\,dx
+ =\frac{\pi}{\sinh\pi r}.
+\]
+The last step is the ordinary Mellin integral of a product of two \(K\)-Bessel functions. The positive Rankin–Selberg residue is \(\gg_\epsilon(1+r)^{-\epsilon}\) by the adjoint lower bound of [Hoffstein and Lockhart, Theorem 0.2 and the following nonzero-weight remark](https://www.math.columbia.edu/~goldfeld/CoeffMaassForms.pdf); omitting the fixed prime two costs an absolute factor.
+
+Shift (4) to \(\sigma=1/2\). The gamma product is bounded by a constant times \(e^{-\pi\max(r,|\Im s|)}\), exactly by the hyperbolic-cosine formula, and (3) is bounded there. For \(r\ge2\) the ordinary vertical mean value satisfies
+\[
+ \int_{-2r}^{2r}|L(1/2+iv,f)|^2\,dv\ll_\epsilon r^{1+\epsilon}
+\]
+uniformly in such fixed-level newforms. In detail the approximate functional equation has conductor \(\ll (1+|v-r|)(1+|v+r|)\ll r^2\); both sums may be truncated to \(n\le r^{1+\eta}\), with arbitrarily small power tail, using a Gaussian Mellin kernel. To apply the Dirichlet polynomial mean-value theorem to the varying weights, use their Mellin representations on \(\Re w=1/\log r\) after truncating. The gamma ratios on this line are \(O((1+|\Im w|)^C e^{C|\Im w|})\) uniformly throughout the range, absorbed by the Gaussian; the dual functional-equation factor is of modulus one. Minkowski and the mean-value theorem then cost \(O(r^{1+\eta}\sum_{n\le r^{1+\eta}} |\lambda_f(n)|^2/n)\), up to logarithms. The last sum is \(O_\epsilon(r^\epsilon)\) by positivity and the conductor-to-an-arbitrary-power bound at \(1+\epsilon\) for the Rankin–Selberg function; see [Xiannan Li, Upper bounds on L-functions at the edge of the critical strip](https://arxiv.org/abs/0904.0850). Take \(\eta\) sufficiently small. The same bound holds for \(\widetilde f\); outside \([-2r,2r]\) exponential decay absorbs polynomial convexity bounds. Applying Cauchy in \(v\), (4) and (5) give
+\[
+                  |c_f(1)G_f(I)|\ll_\epsilon(1+r)^{1+\epsilon}.
+\]
+The two-seed argument shows that any fixed active packet of split-prime Hecke parameters uses at most the two classical newform lines \(f,Cf\); distinct such packets have disjoint sets of classical newform lines. Projecting (1) onto that Hecke packet by this exact decomposition, and taking \(d=1\), yields
+\[
+ \sum_{u\ {m in\ one\ joint\ packet}} |u(I)|^2\ll_\epsilon (1+r)^{1+\epsilon}.
+\]
+This applies to orthonormal bases and includes any Bianchi multiplicity at the same parameter and split Hecke system. For general odd \(d\), the same identity gives the bound \(O_\epsilon(\sqrt d\,|\lambda_f(d)|(1+r)^{1+\epsilon})\) for the packet's mixed correlation. Controlling the signed sum across many such packets with the oscillatory trace multipliers is a further problem.
