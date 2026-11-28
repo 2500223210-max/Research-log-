@@ -1,0 +1,47 @@
+# Keeping the two smooth factors and lengthening one of two differences
+
+This branch starts one step earlier than the post-Poisson spacing rules. The first q-Poisson stationary expansion has left a signed triple sum in $h\asymp H$, $a\asymp A$, $m\asymp M$. All three weights are smooth except that the $h$ dyad cutoff may have hard endpoints. The formerly arithmetic coefficient $C_a(q)$ has already been eliminated by the simultaneous $a,q$ Cauchy. Retain $a,m$ as separate coordinates. In particular a putative arbitrary coefficient of the product $am$ cannot be used in this branch.
+
+Put $s=\log_R H$, $v=\log_R A$, $m_0=k+s-u=\log_R M$, $y=k+s$, and $g=(3s+k-2u)/2$ in the notation of the neighboring first-Poisson proof. We need a normalized saving $R^{-g}$. The analytic phase is a constant times $h^{1/3}a^{2/3}m^{2/3}$ at scale $R^y$, with an error of scaled smooth size $O(R^y\Xi)$, $\Xi=(HA/Q)^2$. Use ordinary van der Corput twice on $m$, retaining both positive integer shifts inside the signed sum. The first window length is $R^{d_*}$, the second $R^{e_*}$, with $d_*\ge2g$, $e_*=4g$. These sizes may be multiplied by small positive constants. At the second Cauchy retain the first shift in the external tuple; the diagonal terms cost $R^{-d_*/2}$ and $R^{-e_*/4}$ before any dyadic subdivision. For dyads $d_1\asymp R^d$, $d_2\asymp R^e$, $0\le d\le d_*$ and $0\le e\le e_*$, the final signed average carries the fraction $R^{d-d_*+e-e_*}$. Its square must give $R^{-8g}$ after this fraction is squared. Differencing alters neither $h$ nor $a$, so fixed hard $h$ endpoints and arbitrary unit phases on that variable are harmless in the later positive counts.
+
+Put $w=y+d+e-2m_0$ and $Z=R^w$. The twice-differenced original error becomes $O_{C^j}(Z\Xi)$ by integrating the $m$ derivative twice. Center the first difference at $z=m+d_1/2$. Taylor expansion of the centered $d_1$ difference and integration of the $d_2$ derivative yield, up to nonzero fixed scalars, the phase
+\[
+ h^{1/3}a^{2/3}d_1\big[(z+d_2)^{-1/3}-z^{-1/3}\big]
+ +O_{C^j}(Z[(d_1/M)^2+\Xi]).
+\]
+The $O_{C^j}$ refers to scaled derivatives in all five dyadic arguments. Taking the derivative in the outer finite difference before estimating the Taylor remainder gains the full factor $d_2/M$, including when $d_2$ is very short. The enlarged coordinate $2z$ is integral and the parity of $d_1$ can be split off. Translated compact cutoffs are smooth in all the scaled variables. When the error is bounded it yields a smooth amplitude of bounded separable Fourier mass.
+
+Let $N_x=HA R^d$ and $N_y=MR^e$. The first set is an exact monomial of three independent integer coordinates. Its normalized logarithmic pair count at tolerance $\delta$ is $\ll R^\epsilon(N_x^{-1}+\delta)$ by the RH Mellin argument for three smooth Dirichlet polynomials (each nonzero power, common poles at zero only). All support restrictions and original weights can be dropped when making this positive count. The second set is an exact short difference of power $-1/3$, with the same optimal count for $d_2\ll M^{3/5}$ by Fouvry–Iwaniec as in [the second-family difference](45-second-family-shift.md). Double large sieve at $\delta=1/Z$ thus gives the squared normalized bound
+\[
+ R^\epsilon[Z/(N_xN_y)+1/N_x+1/N_y+1/Z].
+\]
+Once multiplied by $R^{2(d-d_*+e-e_*)}$ every term is nondecreasing in $d,e$, so the maxima are the largest dyads. Write
+\[
+ d_*=\max(2g,8g-s-v,4g+2m_0-k-s),\quad e_*=4g .
+\]
+The first expression balances the first diagonal, $N_x\ge R^{8g}$, and $Z\ge R^{8g}$, respectively. The remaining tests are $20g\le3m_0$ (also gives $N_y\ge R^{8g}$), $8g+k-v-3m_0\le0$ (double diagonal), $d_*\le m_0$, $w_*+2(d_*-m_0)\le0$, and $w_*+2(s+v-u)\le0$, where $w_*=k+s+d_*+4g-2m_0$. For uniform large scale add $k+s-2m_0\ge1/100$. Test each lower candidate for $d_*$ separately in these upper constraints. All upper constraints in left-minus-right form increase in $s$, since $m_0$ has slope one, $g$ slope $3/2$, and the candidates for $d_*$ have slopes $3,11,7$. The large-scale lower bound is weakest at largest $s$. Thus the certificate applies them at $s=u-2\rho$, with $g\le0$ treated by the inherited trivial bound.
+
+For the companion second-family shift, its first residual monomial in the post-Legendre action can also be retained when slightly greater than 1. The angular Legendre expansion is a power series in the square of $r/B$: the next term after $X_t(h) r^{3/4}\ell^{1/4}$ is a fixed constant times $X_t(h)^{-1} r^{5/4}\ell^{7/4}$, with the coefficient adjusted for the ambient radius. This follows by scaling $j=r y$ before Legendre transformation of the exact centered $2/3$ difference. The dimensionless Legendre function is $\eta^{1/4}(c_0+c_1\eta^{3/2}+O(\eta^3))$ with $\eta^{3/2}\asymp(r/B)^2$. After either the $r$ or $\ell$ difference its correction remains a separated product, of size $R^\delta$, $\delta=w+2p-D+2(e-b)$ with $D=e$ or $w-b$. Dilate its first coordinate to $x=X_t(h)$ of bounded positive size. A smooth cutoff Fourier expansion of $e(R^\delta x^{-1}v)$ in $x$ has $\ell^1$ mass $O(R^{\max(0,\delta)/2+\epsilon})$ uniformly for $v$ in the compact signed annulus: $O(R^\delta)$ relevant coefficients each have size $O(R^{-\delta/2})$ by the second derivative test, and exterior frequencies decay by repeated integration by parts. The same majorants hold without summing suprema at a stationary degeneracy since the curvature in $x$ is uniformly nonzero. This contributes $\max(0,\delta)$ to each **squared** terminal log bound. Only the fourth-power and unchanged $\Xi$ errors must be uniformly bounded, and the highest possible $a,d,e,s$ still give worst errors in the nontrivial bounds. In the lone $2p\le e+w-b$ term use the original stronger $8g\le b$ to handle the smaller $e$ dyads. The script includes its penalized version $8g-b+\delta\le0$ where $\delta$ is largest at maximal $e$.
+
+Joint exact-rational polygon subtraction, reproduced in the standalone certificate below, gives the candidate $\rho=61/256$ and hence $E_3(x)\ll_\epsilon x^{317/512+\epsilon}$ under the inherited GRH reductions. Without the relaxed correction rule the candidate from this new branch is $\rho=46/193$. At the old $41/172$ contact, in units $1/43$ the tuple $(s,v,m_0,d_*,e_*,w_*)$ may be chosen as $(7,3.5,17.5,4+\sigma,8,22+\sigma)$ for $1.5<\sigma<5/3$. This strictly satisfies both the first-size lower threshold and the shorter-shift Taylor error threshold, while keeping the double diagonal bounded with room. At the new $61/256$ contact $u=81/128$, $v=5/64$, the active constraint is the shorter-shift Taylor size. These are internal conditional bounds. The sharp target exponent $1/2$ remains open.
+
+## Signed placement and the standalone global certificate
+
+For clarity, the actual first shift uses
+\[
+ |S|^2\ll R^\epsilon\left(D_1^{-1}+
+ \left|\frac1{HAMD_1}\sum_{h,a,m,\ 0<b_1<D_1}
+  W_1(h,a,m,b_1)e(\Delta_{b_1}f)\right|\right).
+\]
+The negative shifts pair by conjugation after translation of $m$. Before taking any absolute value in $b_1$, apply the second shift average to the displayed signed sum, with external tuple $(h,a,m,b_1)$ for Cauchy. Thus $b_1$ is identical on the two sides of that Cauchy product. The resulting off-diagonal is the single signed sum of $e(\Delta_{b_2}\Delta_{b_1}f)$ over all five coordinates, with the shift autocorrelations as bounded smooth weights. Only then take absolute values over the logarithmically many dyads. The final smooth separable amplitude may give arbitrary bounded coefficients *within* the two large-sieve families; positivity is used only when bounding their near-pair counts. The original $h$ cutoff is unaffected by either translation. Positive and negative stationary frequencies from the earlier q integral were already separated there; no sign cancellation between those branches is required.
+
+The simplest portable certificate is [verify-317-512.py](verify-317-512.py). It uses only Python's standard library and contains its own rational polygon clipping, all seven necessary rules, the exact success and failure tests, and the contact check. It was run from a directory outside the project. The three-variable predecessor needed by this shorter certificate is only the basic inverse-Poisson pair bound
+\[
+ N_{H,T,C}(\delta)/(HTC)^2\ll R^\epsilon[(HTC)^{-1}+\delta+(T+C)/H^2].
+\]
+Its proof is the first inverse-graph estimate in [the inverse spacing estimate](41-inverse-spacing.md) with the three-factor positive ratio count (6); neither curvature stratification nor the later localized improvement is needed. The applicable additional second-family branch may be restricted to the difference on the dual integer $\ell$ and the retained first Legendre correction. Its four terminal left sides are
+\[
+ 4p-s-d,\quad 8g-b,\quad 2p-w+(w-b),\quad
+ 4p+w-(w-b)-s-d-e-(w-b).
+\]
+Test these and also each plus $[w+2p-(w-b)+2(e-b)]$, which implements the nonnegative correction penalty. The fourth-power Taylor remainder and the $\Xi$ remainder are tested separately. The remaining four rules are the established dyadic estimates $I,II$, the one-signed-shift Bourgain estimate, and the earlier periodic arithmetic A step. The standalone script dispenses with the preceding $493/796$ curvature branch and all unneeded auxiliary rules. Exact clipping of nonzero-area pieces suffices since the complement of a finite union of closed rules in the initial triangle is relatively open.
