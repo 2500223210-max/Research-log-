@@ -53,3 +53,12 @@ For \(d\asymp D\), use **one** smooth low block \(0\le m/\sqrt d\lesssim1\) of s
  \ll_N (t/j)(1+L)^{-N}
 \]
 for each \(D,A,L\), after absorbing the at-most-quadratic growth of overlaps. The number of dyadic \(A\)'s with \(AD\ll tM\) is \(O(1+\log_+(tL/\sqrt D))\). Summing the geometric \(L\)-blocks and then the remaining \(D\)-blocks gives (3). The smooth symbols and primitive count used in this argument have absolute constants independent of \(j\).
+
+The second logarithm can be removed:
+\[
+      \sum_v|I_v(\ell)|\ll \frac{t}{j}\left(1+\log(2+tj)\right),
+                \qquad j=|\ell|^2\ge1.                            \tag{4}
+\]
+Here is the additional height summation at each \(D,L\). For \(\lambda\delta_A^2\ge1\), count all dyadic heights *together* near a pole of the angular phase. If a center of dyadic height \(A\) has distance \(O(2^p\delta_A)\) from the pole for \(p\ge0\), its determinant-normalized value at that same pole is \(O((1+L)(1+4^p))\). Thus the number of all these marks across every height is \(O((1+L)^2 16^p)\). For the central caps use \(\lambda^{-1}\); for a separated annulus \(p\ge1\) (starting after a fixed large constant) use
+\(\delta_A^2(1+c\,2^p\lambda\delta_A^2)^{-N}\ll_N\lambda^{-1}2^{-pN}\).
+The whole sum in this regime is \(O((1+L)^2/\lambda)\), with arbitrary extra high-\(L\) decay from the symbol. Heights with \(\lambda\delta_A^2<1\) use their previous separate bound \(O((1+L)^2/(\lambda^2\delta_A^2))\). The geometric sum of \(\delta_A^{-2}=At/M\) over these heights is \(O(t^2/D)\) by \(A\ll tM/D\). This is admissible with the radial length \(D\). In the far-normal region the dyadic parameters \(\lambda\delta_A\) increase geometrically as the heights decrease, and their minimum is \(\gg\sqrt{Dj}\gg1\), since \(d<1/j\) was removed by positivity. Their decaying factors therefore sum to \(O_N((1+\sqrt{Dj})^{-N})\) up to constants. If the cap radius was clamped to a fixed chart radius, all such \(A\) satisfy \(At\ll M\); at one fixed direction all of their normalized values are \(O(1+L)\), so these heights are counted together by \(O((1+L)^2)\). Smooth partitioning among a fixed number of charts is harmless. Summing \(L\) now costs a constant, and only the \(O(1+\log(2+tj))\) determinant dyads remain. The separate angular reviewer also checked this simultaneous height argument.
