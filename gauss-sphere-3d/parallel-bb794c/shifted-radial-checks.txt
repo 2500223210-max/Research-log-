@@ -1,0 +1,1 @@
+195 rational-center complete coefficients verified; maximum absolute difference 9.355e-16.
