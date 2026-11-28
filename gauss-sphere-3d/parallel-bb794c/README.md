@@ -15,12 +15,14 @@
 
 本组最新的整球逐点候选为
 \[
- E(X)\ll_\varepsilon X^{1227/1982+\varepsilon},\qquad
- 1227/1982=0.619071644803229\ldots\quad(\text{Dirichlet GRH}).
+ E(X)\ll_\varepsilon X^{19697/31817+\varepsilon},\qquad
+ 19697/31817=0.6190715655152905\ldots\quad(\text{Dirichlet GRH}).
 \]
-[直接按反函数首曲率系数分带](invariant-curvature-strip.md)利用该系数中两个短参数之间的消去。[局部独立推导](curved-strip-short-gap-audit.md)分别核查短间隙与长窗口，[标准库证书](verify-invariant-strip.py)核查 30 个六维顶点。此数是沿用相邻团队七条规则及本项目前序解析链的工作稿结论。完整论证尚待独立审阅，\(1/2\) 的逐点目标仍然开放。
+[直接按反函数首曲率系数分带](invariant-curvature-strip.md)利用该系数中两个短参数之间的消去。[局部独立推导](curved-strip-short-gap-audit.md)分别核查短间隙与长窗口，[标准库证书](verify-invariant-strip.py)核查 30 个六维顶点。[端点证书](verify-invariant-strip-endpoint.py)用相同顶点和任意小的严格余量把中间值 \(1227/1982\) 推至上述端点，已从 Git 中重新下载整套依赖复跑。此数是沿用相邻团队七条规则及本项目前序解析链的工作稿结论。完整论证尚待独立审阅，\(1/2\) 的逐点目标仍然开放。
 
-在单迹 \(t\) 的锐壳上，[两组不同顺序的模数变换与当前拼接](combined-return-ranges.md)将可按目标量级 \(t^{1+\varepsilon}\) 控制的平滑温和尖点谱范围推至 \(K\le t^{9/20}\)，不需 GRH。\(9/20\) 度量可处理的频率范围。原尖壳还要求直到 \(K\) 为 \(t\) 量级的贡献。
+在单迹 \(t\) 的锐壳上，[谱范围的拼接](combined-return-ranges.md)和[两侧返回密度的独立审读](mirrored-density-audit.md)给出工作稿结论：假设 Dirichlet GRH，任意固定 \(\delta>0\) 时，\(K\le t^{1/2-\delta}\) 的平滑温和尖点谱贡献达到目标量级 \(t^{1+\varepsilon}\)。不使用 GRH 的[二次差分稿](returned-second-determinant-difference.md)另有 \(K\le t^{9/19}\) 的候选谱范围。原尖壳还需要频率直到 \(K\asymp t\)。
+
+[以 \(R^2\) 为时间尺度的锐球壳](quadratic-time-anchor.md)给出直接含 \(\lambda_f(a^2-h)\) 的新归约。常数谱无条件达到误差 \(O(R\log R)\)，连续谱在 Dirichlet GRH 下用一个整除关系得到 \(O_\varepsilon(R^{1+\varepsilon})\)。Templier–Tsimerman 的负位移定理控制每个固定尖点形式。随 \(R\) 增长的有符号尖点谱和仍是必要条件。
 
 另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
 
