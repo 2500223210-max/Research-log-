@@ -11,6 +11,18 @@
 
 文献基准：Bellotti–Kerr 的[预印本](https://arxiv.org/html/2610.29636v1)定理 1.1 的无条件指数为 $55/84$（平方半径变量）。同文引言给出 GRH 比较指数 $5/8$，其与早期论文所写额外指数对猜想的区别见[原始来源与假设核查](baseline-and-assumptions.md)。所有记录使用平方半径 $X$，半径另记 $R=\sqrt X$；推导中使用半径的地方明确标注。
 
+## 当前可复核的逐点结果与开放步骤
+
+平方半径变量下，已经写成证明并经过组内独立复核的条件候选为
+\[
+ E(X)\ll_\epsilon X^{57/92+\epsilon}\qquad(\text{Dirichlet GRH}).
+\]
+见[第三次移位与单轴 Poisson](post-poisson-spacing.md)及[有理覆盖程序](verify-post-poisson-spacing.py)。其前一步 \(119/192\) 另有[独立逐行核查](bilateral-red-team.md)。同期邻组沿另一套终端估计记录了[正文 \(9991/16120\) 与附录 \(2851/4600\)](../astra-20261128-1517/README.md)。候选的解析证明及参数验证应分别审核。
+
+直接针对 \(1/2\) 的另一条路线已得到以下无条件结果。对整数 \(1\le J\le4t\) 令 \(C_t(J)=\sum_{d=1}^Jr_3(t^2-d)\)。要证的是 \(C_t(J)=2\pi tJ+O_\epsilon(t^{1+\epsilon})\)。[所有约化高度的空间零频总和](full-spatial-mean.md)已达到此误差，包括尖锐端点。有两套推导，分别使用 Mellin 恒等式和对所有 Gaussian 方向做精确球面平均。[不约去高度的公式](unreduced-height.md)把偶高度完全并入奇高度，留下有符号根 \(w^2+|k|^2=jh^2\)。[固定非零 \(k\) 的全高度估计](all-fixed-angular-frequencies.md)保持真实锐边，以角向驻相及 Pell 范数理想计数得到 \(O_{\epsilon,k}(t^{1+\epsilon})\)。在 \(j\asymp V\) 的本原分支还可同时纳入 \(|k|\le V^{1/4}\)。剩下的是更大角频率以及高公因子频率跨 \(j\) 的共同消去。
+
+其他可复核结论包括[所有局部公因子](gcd-euler-factors.md)与[全部高度的有限 Fourier 界](all-height-fourier.md)、[高度一的完整尖锐估计](height-one-sharp.md)与[锐端点均方](height-one-endpoint-mean.md)、[普通整数位移的特征相关](unrestricted-character-shifts.md)、[另一套 \(5/8\) 条件全局推导](farey-wave-bound.md)及[负 Pell 的局部均方](pell-frequency-spacing.md)。个别固定空间频率、离散均方和光滑迹均不能直接代替原逐点命题。
+
 ## 研究记录索引
 
 目前的一致逐点目标仍未证明。设 \(R=\sqrt X\)，表中的半径均指 \(R\)。
