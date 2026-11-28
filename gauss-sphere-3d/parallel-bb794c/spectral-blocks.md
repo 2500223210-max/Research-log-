@@ -113,3 +113,33 @@ The real-parameter Kuznetsov prefactor, after inserting the Hankel integral in B
 The second inequality uses $K\ll T^2 L$, which is the full determinant range from $c\ll T^4$. Thus $U^9H^7\le T^8$ is sufficient for a conjectural-size scalar plus-space cusp block, uniformly throughout its determinant range. This is a theorem about the fixed component; transferring it to all finite congruence pieces and the continuous spectrum is a separate problem.
 
 Sources: [Andersen–Duke, Theorem 4.1](https://msp.org/ant/2020/14-6/ant-v14-n6-p06-s.pdf), [Blomer, formula (2.9)](https://arxiv.org/pdf/0803.4301).
+
+## The exactly signed Rankin–Selberg residue of the entire determinant average
+
+Here is an alternative to the fundamental-index expansion for the main pole. Let $f,g$ be cuspidal Maaß forms of identical half-integral weight $\kappa$, multiplier and real spectral parameter $t$ in a scalar congruence group. Fix an integer $m\ge1$. Work in a common finite-index congruence subgroup $\Gamma'$ of cusp width one at infinity on which $f(z)$ and $g(m^2 z)$ have the same multiplier. Such a subgroup exists for the standard scalar theta multiplier and finite-order congruence character at infinity; one may use an appropriate $\Gamma_1$ subgroup. Write $A_f(n)=\sqrt{|n|}\rho_f(n)$ in the Whittaker normalization. Define
+\[
+ D_\pm(s)=\sum_{h\ge1} A_f(\pm m^2h)\overline{A_g(\pm h)}h^{-s}.
+\]
+Put $a=\kappa/2$, $W_\pm(Y)=W_{\pm a,it}(Y)$,
+\[
+ I_\pm=\int_0^\infty W_\pm(Y)^2\,dY/Y,\quad
+ K_\pm=\int_0^\infty W_\pm(Y)^2\,dY,\quad
+ J_\pm=aI_\pm\mp K_\pm/2,\quad
+ \mathfrak D=(I_+K_-+I_-K_+)/2>0.
+\]
+Then the two signed Dirichlet series extend meromorphically to a neighborhood of one with at most a simple pole there, and
+\[
+ \operatorname {Res}_{s=1}D_+(s)= m\,\frac{J_-}{\mathfrak D}
+   \frac{\langle f,g(m^2\cdot)\rangle_{\Gamma'}}{\operatorname{vol}(\Gamma'\backslash\mathbb H)},
+ \qquad
+ \operatorname {Res}_{s=1}D_-(s)=-m\,\frac{J_+}{\mathfrak D}
+   \frac{\langle f,g(m^2\cdot)\rangle_{\Gamma'}}{\operatorname{vol}(\Gamma'\backslash\mathbb H)} .
+\]
+
+Unfold the integral of $f(z)\overline{g(m^2z)}$ times the weight-zero Eisenstein series at infinity. Its residue is the normalized inner product displayed above. The unfolded series has the common prefactor $(4\pi m^2)^{1-s}/m$ and coefficient integrals $\int W_\pm(Y)^2Y^{s-2}dY$. Next use the raising operator $R_\kappa=iy\partial_x+y\partial_y+a$ on $f$ and pair the weight-two product with the Eisenstein series of weight minus two. The latter is regular at one: it is a scalar multiple, regular there, of the corresponding lowering of the weight-zero Eisenstein series, whose constant residue is annihilated. The new integrals at one are
+\[
+ \int_0^\infty (YW_\pm'(Y)\mp YW_\pm(Y)/2+aW_\pm(Y))W_\pm(Y)\,dY/Y=J_\pm.
+\]
+The derivative term integrates to zero by the endpoint behavior of the Whittaker function. Both pairs of integrals are holomorphic near one. Their determinant at one is $\mathfrak D$, so one can invert the two equations before taking residues. This separates the positive and negative indices without assuming equality of their coefficients.
+
+For unramified $m=p$ prime, the multiple of $g(p^2z)$ in the normalized inner product is the matrix coefficient of the primitive spherical double coset. In the standard normalization $T(p^2)=p^{-1}$ times its $p^2+p$ translates, with the canonical theta lifts. Averaging translates against an invariant $f$ at the base level shows that the normalized inner product is $\lambda(p)/(p+1)$ times the base one when $g$ is a $T(p^2)$ eigenform of real eigenvalue $\lambda(p)$ and trivial nebentypus. This gives a main residue proportional to $p\lambda(p)/(p+1)$, and explains why the formal second-trace model contains an integral-weight Hecke eigenvalue. The signed-residue calculation does not supply the uniform bound on the remaining vertical integral.
