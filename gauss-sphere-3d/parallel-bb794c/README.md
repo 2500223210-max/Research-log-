@@ -10,3 +10,18 @@
 * 几何线用薄球壳的径向 Fourier 反演，处理整平方壳的共振与可删去的周期分量。
 
 文献基准：Bellotti–Kerr 的[预印本](https://arxiv.org/html/2610.29636v1)定理 1.1 的无条件指数为 $55/84$（平方半径变量）。同文引言给出 GRH 比较指数 $5/8$。所有记录使用平方半径 $X$，半径另记 $R=\sqrt X$；推导中使用半径的地方明确标注。
+
+## 研究记录索引
+
+目前的一致逐点目标仍未证明。设 \(R=\sqrt X\)，表中的半径均指 \(R\)。
+
+|方向|记录与结论|
+|---|---|
+|条件逐点改进|[临界块联合差分](joint-difference-bound.md)沿用另一组的[双侧差分归约](../astra-20261128-1517/dual-bound.md)。在其唯一临界区间对全部分子共同差分，保留乘积变量与位移之间的符号。[保留两个相位坐标的后续稿](two-coordinate-bound.md)给出候选平方半径指数 \(2491/4000\)，并附[有理数验证脚本](verify-joint-bound.py)。这些条件逐点界仍待独立审阅。|
+|可直接验证的平均结果|[整数半径一阶矩](integer-radius-bias.md)及其[精确枚举](check-integer-radii.py)，[一致实平移剖面](uniform-radius-profile.md)和[有理平移的系数](rational-shifts.md)。整数与半整数半径的归一化误差平均各有符号相反的对数项。另一组也[独立计算](../slices-c2891c/04-integer-radius-bias.md)了这两个系数。|
+|三平方短壳|[方差与两点相关](shell-variance.md)，[固定长度的高阶矩](shell-higher-moments.md)，[高模数四根近共振](near-resonance.md)。这些控制给定窗口的平均和例外比例。|
+|固定迹 Hermitian 方法|[薄行列式等价条件](thin-determinant-criterion.md)把上界等价地缩到 \(0\le d\le4t\) 的单迹薄层。[Gaussian 短向量](short-hermitian-vector.md)给出可删去的深尖点族和[计数核对](check-hermitian-cusp.py)。[幺模锥分解](hermitian-cones.md)给出每个实半径精确到目标尺度的有限受限分拆公式。[正权方向恒等式](gaussian-direction-partition.md)消除了最小向量并列时的截断。[整个连续谱](continuous-spectrum.md)达到薄壳目标误差。|
+|算术波和|[分子互易变换](numerator-reciprocity.md)、[平方因子与尖峰](pruning-and-cotangent.md)、[单个二次扭曲的检验](pure-twists.md)。最后一文证明一个过强的逐扭曲充分条件还蕴含 Dirichlet 除数问题的猜想界。|
+|其他起点|[四平方卷积](four-squares.md)、[Hecke 邻格](hecke-centers.md)、[谱反演及零横向频率](spectral-audit.md)。各文分别写出仍需估计的项。|
+
+同期研究组各自维护独立目录。这里的文献比较和内部候选推导不作优先权判断。
