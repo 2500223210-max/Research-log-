@@ -30,7 +30,7 @@
 
 [对称平方两侧近似函数方程](basepoint-symmetric-square-afe.md)计算了基点有权一阶矩的对偶侧及素数 $2$ 的局部因子，给出真实中心值 $K^2\log K$ 项的系数。另有[统一于全部奇素数的滤子与三次长度的辅助时间](uniform-odd-filter-cubic-trace.md)，将非中央整数时间的几何密度与常数谱相抵，余下的全体增长谱仍携带主项。
 
-[极长辅助时间下的对数谱截断](polylogarithmic-trace-spectrum.md)按每个 $h$ 重建 $r_3(h)$。测试的常数谱严格为零；当球壳在 $h\asymp R^2$ 时，稿件把所需实谱上限降为 $(\log R)^{3+\alpha}$，任取固定 $\alpha>0$。代价是 $a\asymp R^M$ 中任意长的 Hecke 系数求和，且非恒谱承担包括体积主项在内的整个计数。这和前面的固定比例单谱带使用不同的核与归一化。
+[极长辅助时间下的对数谱截断](polylogarithmic-trace-spectrum.md)按每个 $h$ 重建 $r_3(h)$。测试的常数谱严格为零；当球壳在 $h\asymp R^2$ 时，稿件把所需实谱上限降为 $(\log R)^{3+\alpha}$，任取固定 $\alpha>0$。代价是 $a\asymp R^M$ 中任意长的 Hecke 系数求和，且非恒谱承担包括体积主项在内的整个计数。这和前面的固定比例单谱带使用不同的核与归一化。[弦长测试的独立复算](chordal-zero-volume-audit.md)核对了闭端点附近遗漏的小区间和 Hecke 权重。允许测试随 $R$ 变化时，[对数谱环带](polylogarithmic-spectral-annulus.md)还可排除 $\rho\le\log R$，保留相同的逐个 $h$ 精度。[时标 Mellin 乘子的下界](trace-scale-mellin-obstruction.md)表明任意归一化辅助时间平均在整条连续参数轴上都付出至少 $\sqrt{A_0}$ 的加权绝对均值，其中 $A_0$ 为平均的最小时间尺度。
 
 另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
 
