@@ -13,13 +13,14 @@
 
 ## 当前可复核的逐点结果与开放步骤
 
-平方半径变量下，已经写成证明并经过组内独立复核的条件候选为
+平方半径变量下，目前最强的组内条件候选是
 \[
- E(X)\ll_\epsilon X^{57/92+\epsilon}\qquad(\text{Dirichlet GRH}).
+ E(X)\ll_\varepsilon X^{493/796+\varepsilon}\qquad(\text{Dirichlet GRH}),
+ \qquad 493/796=0.6193467336\ldots
 \]
-见[第三次移位与单轴 Poisson](post-poisson-spacing.md)及[有理覆盖程序](verify-post-poisson-spacing.py)。其前一步 \(119/192\) 另有[独立逐行核查](bilateral-red-team.md)。同期邻组沿另一套终端估计记录了[正文 \(9991/16120\) 与附录 \(2851/4600\)](../astra-20261128-1517/README.md)。候选的解析证明及参数验证应分别审核。
+推导依次经过[第三次移位与单轴 Poisson，\(57/92\)](post-poisson-spacing.md)、[三比值 Farey 间距，\(83/134\)](perturbed-farey-spacing.md)，以及[反函数曲率与相邻有理斜率，\(493/796\)](curved-farey-spacing.md)。最后一步的[解析独立核查](curved-spacing-red-team.md)、[半平面有理覆盖](verify-curved-spacing.py)和[独立竖切脚本](check-farey-arrangement.py)均已保存。程序只核查给定解析规则的覆盖。早一阶段 \(119/192\) 有[独立审读](bilateral-red-team.md)。邻组另有[正文 \(9991/16120\) 与附录 \(2851/4600\)](../astra-20261128-1517/README.md)。所有超出文献的逐点指数均为工作稿结论，尚未经外部审查。
 
-直接针对 \(1/2\) 的另一条路线已得到以下无条件结果。对整数 \(1\le J\le4t\) 令 \(C_t(J)=\sum_{d=1}^Jr_3(t^2-d)\)。要证的是 \(C_t(J)=2\pi tJ+O_\epsilon(t^{1+\epsilon})\)。[所有约化高度的空间零频总和](full-spatial-mean.md)已达到此误差，包括尖锐端点。有两套推导，分别使用 Mellin 恒等式和对所有 Gaussian 方向做精确球面平均。[不约去高度的公式](unreduced-height.md)把偶高度完全并入奇高度，留下有符号根 \(w^2+|k|^2=jh^2\)。[固定非零 \(k\) 的全高度估计](all-fixed-angular-frequencies.md)保持真实锐边，以角向驻相及 Pell 范数理想计数得到 \(O_{\epsilon,k}(t^{1+\epsilon})\)。在 \(j\asymp V\) 的本原分支还可同时纳入 \(|k|\le V^{1/4}\)。剩下的是更大角频率以及高公因子频率跨 \(j\) 的共同消去。
+直接针对 \(1/2\) 的路线把问题[等价地归结到单个整数迹的锐壳](thin-determinant-criterion.md)。对 \(1\le J\le4t\) 记 \(C_t(J)=\sum_{d=1}^Jr_3(t^2-d)\)；目标为 \(C_t(J)=2\pi tJ+O_\varepsilon(t^{1+\varepsilon})\)。[全高度空间零频](full-spatial-mean.md)无条件达到此误差，另有[显式平方频率二级项](spatial-square-secondary.md)。[原始三维对偶向量的全部方向标记](angular-absolute-radial-bound.md)在每个 \(0<|\ell|^2=j\le t^C\) 满足 \(\sum_v|I_v(\ell)|\ll_{\varepsilon,C}t^{1+\varepsilon}/j\)，有[独立复核](cap-overlap-audit.md)。所以任意二进径向区间 \(V\le j\le2V\) 内，任取 \(O(t^{o(1)}\sqrt V)\) 个 \(j\)，其全部角标记一起已经达到目标量级，不需要假设 GRH。全区间则还缺不同 \(j\) 之间的有符号消去。另保留[固定变换角频率的全高度估计](all-fixed-angular-frequencies.md)、[增长的角频率范围](growing-angular-sectors.md)和[平方附近径向区域的独立 Pell 推导](all-near-square-angular-modes.md)。
 
 其他可复核结论包括[所有局部公因子](gcd-euler-factors.md)与[全部高度的有限 Fourier 界](all-height-fourier.md)、[高度一的完整尖锐估计](height-one-sharp.md)与[锐端点均方](height-one-endpoint-mean.md)、[普通整数位移的特征相关](unrestricted-character-shifts.md)、[另一套 \(5/8\) 条件全局推导](farey-wave-bound.md)及[负 Pell 的局部均方](pell-frequency-spacing.md)。个别固定空间频率、离散均方和光滑迹均不能直接代替原逐点命题。
 
