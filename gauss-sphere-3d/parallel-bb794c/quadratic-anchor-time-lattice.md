@@ -71,3 +71,20 @@ It follows that, uniformly for \(|I|\ll R\),
 The exact reference in (1), rather than just the first asymptotic term in (2), is appropriate when precision \(O(R^{1+\epsilon})\) is required.
 
 For \(W\) supported sufficiently close to the right of 1 in its normalized argument \(a/S\), the \(c\) values stay close to \(1/2\), where \(\zeta(-1/2,1/2)=(2^{-1/2}-1)\zeta(-1/2)>0\). For \(|I|\asymp R\) the leading term in (2) is then positive and \(\asymp K^3/R\). The elementary sharp sphere discrepancy \(O(R^{3/2+\epsilon})\) on both endpoints gives a contribution from the first term on the right of (1) of size \(O_\epsilon((K/R)^3 R^{3/2+\epsilon})\), smaller by a power. This elementary bound follows by smoothing the spatial ball on radius \(R^{-1/2}\): the volume cost is \(O(R^{3/2})\) and the absolute nonzero dual cosine kernel sums to \(O(R\sum_{|\ell|\lesssim \sqrt R}|\ell|^{-2})=O(R^{3/2})\), including the Schwartz tail and the lower-order sine term. For \(0<\delta<1/5\) and sufficiently small \(\eta,\epsilon\), the other error in (1) is also \(o(K^3/R)\). Thus the real band genuinely has a term of this order. The original quadratic-anchor Bianchi continuous integral on such a band is \(O_\epsilon(R^{1+\epsilon})\) under its Dirichlet-GRH estimate, and the constant and complementary multipliers of this band are negligible. In particular under Dirichlet GRH the cuspidal part of this individual band can substantially exceed the target shell error. Cancellation or subtraction of its explicit deterministic time-lattice term is indispensable.
+
+## Exact rational-density form of the noncentral reference
+
+The arithmetic reference can be retained if finer precision is needed. For every \(l\ge1\), ordinary additive character orthogonality gives
+\[
+ C_l(h)=\sum_{q\mid 2l} S_q(h+l^2)=\sum_{q\mid 2l}S_q(h),
+\qquad S_q(h)=q^{-3}\sum_{b(q)}^*g_q(-b)^3e_q(bh).
+\]
+If \(l\) is even, \(2l\mid l^2\). If \(l\) is odd, the terms with \(2\mid q\mid2l\) vanish by the quadratic Gauss sum modulo two, and every odd \(q\mid2l\) divides \(l\). Thus the second equality includes the entire two-adic contribution. Without replacing \(C_l(h)\) by its mean, the entire noncentral reference is accurate to an arbitrary negative power, since only spatial Poisson has been used. This part of the statement extends to \(K\ge R^\delta\) for any fixed \(\delta>0\), provided \(K/R\) is still bounded above by a negative power for the small-angle conclusions about \(\alpha_K\).
+
+If one also inserts the three-square singular series \(r_3(h)/(2\pi\sqrt h)=\sum_q S_q(h)\) in its usual smoothed limiting sense, the whole right side has the following denominator filter: at a fixed \(q\), sum the explicit real radial weights only on \(l\in (q/(q,2))\mathbb Z_{\ge0}\). The common term \(l=0\) is always included. For \(v=q/(q,2)\ll L\), its time-lattice expansion contains \(\zeta(-1/2,c/v)(v/L)^{1/2}\) instead of \(\zeta(-1/2,c)L^{-1/2}\); for sufficiently large denominators only the term \(l=0\) remains. No absolute convergence of the singular series is needed to rearrange the finitely many nonzero \(l\)'s. Finally
+\[
+ \zeta(-1/2,c)=\frac{2\Gamma(3/2)}{(2\pi)^{3/2}}
+       \sum_{n\ge1}\frac{\sin(2\pi n c-\pi/4)}{n^{3/2}},
+ \qquad 0<c<1,
+\]
+exhibits the same Dirichlet coefficients as the \(\zeta(3/2-2i\tau)\) emerging from the leading square-Hecke moment of the metaplectic Eisenstein projection. This coefficient comparison alone does not identify all the weighted continuous and cuspidal terms.
