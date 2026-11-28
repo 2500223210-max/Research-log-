@@ -12,7 +12,7 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 
 ## 当前可核查的上界
 
-- 全变量逐点的项目研究稿，在 Dirichlet GRH 和[邻组的有符号 Poisson 归约](../parallel-bb794c/post-poisson-spacing.md)上给出候选 $E(x)\ll_\varepsilon x^{629/1016+\varepsilon}$。这一指数约为 $0.61909449$。证明保留两组短差的独立变量，按真实曲率分箱。[最后一步及解析依赖](63-exact-curvature-bin.md)，[精确有理数覆盖脚本](verify-629-1016.py)。脚本只核对参数区间。整条解析归约仍需独立审阅。
+- 全变量逐点的项目研究稿，在 Dirichlet GRH 和[邻组的有符号 Poisson 归约](../parallel-bb794c/post-poisson-spacing.md)上给出候选 $E(x)\ll_\varepsilon x^{629/1016+\varepsilon}$。这一指数约为 $0.61909449$。证明保留两组短差的独立变量，按真实曲率分箱。[最后一步及解析依赖](63-exact-curvature-bin.md)，[精确有理数覆盖脚本](verify-629-1016.py)。脚本只核对参数区间。整条解析归约仍需独立审阅。[退化情形与移位长度的独立检查](66-pointwise-route-audit.md)表明，保持现有六条规则时，即便假定终端间距最优，平方半径指数仍无法低于 $21/34$。
 - 可追溯的中间估计有 [$493/796$ 的曲率与间距](40-curved-triple-spacing.md)、[间距复核](41-inverse-spacing.md)、[$213/344$ 的两组差分](45-second-family-shift.md)、[$317/512$ 的光滑终端估计](59-unmerged-smooth-terminal.md)、[$499/806$ 的双分量局部化](61-two-component-terminal.md)与[$564/911$ 的矩形曲率](62-rectangular-curvature.md)。
 - 对原始尖锐球，平方半径变量 $x$ 在 $[X,2X]$ 上的归一化连续四阶矩达到猜想幂次，即 $X^{-1}\int_X^{2X}|E(x)|^4\,dx\ll_\epsilon X^{2+\epsilon}$，无条件。全部整数 $n\asymp X$ 上的四阶矩亦同。[完整四阶证明](21-continuous-fourth-moment.md)
 - 在每个固定有理位移 $\tau$ 上，无条件有 $R^{-1}\sum_{j\asymp R}|D(j+\tau)/(j+\tau)|^2\ll_{\epsilon,\tau} R^\epsilon$。先有 [GRH 版本](16-integer-radius-rms-target.md)，再用[无条件截断与频率密度证明](17-integer-radius-rms-unconditional.md)去除假设。后者的辅助无权平方根矩可与 [Xiao, arXiv:2606.28986，定理 1.1 和 1.2](https://arxiv.org/abs/2606.28986) 比较。
@@ -40,12 +40,12 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 - [整数临界壳](39-harmonic-critical-shell-draft.md)与[任意实半径双 Fourier 变换](42-two-real-fourier-shifts.md)分别估计临界频段的谱分量。该频段的原总和也有初等径向 Poisson 证明。对较低频段，[完全有限和](43-harmonic-double-completion.md)与[真实奇偶符号](44-reciprocal-alias-parity.md)给出了两个最小对偶频率不能局部抵消的算例。
 - [可变高斯截断反射](46-gaussian-cutoff-reflection.md)给出一个替代的 $q\asymp N^{2/3}$ 光滑截断范围。[虚二次域的精确函数方程](47-centered-radial-reciprocity.md)计算了全部奇偶局部因子、非本原导子与中心留数；[独立核查](experiments/check_radial_reflection.py)对 $1\le m\le256$ 直接按格点枚举验证留数。此处仍留下短区间中心留数的有符号和。
 
-- 对每个实半径的真实对偶波，令 $R=\sqrt x$，$a\asymp A$，以 $a^2+d$ 表示平方附近的指标。[短偏移的逐项估计](56-short-offset-pointwise.md)在 $A\asymp\sqrt R$、$1\le |d|\le R^{1/10}$ 给出目标大小，见[类数与导子分离](57-small-shifts-by-class-numbers.md)。[对偏移保留符号的估计](continuations/20261129-0228-signed-offset-completion.md)在 $\sqrt R\le A\le R$、$D\le (A^2/R)^{1/3}$ 也达到目标大小。两者都保留实际半径逐点的量词，只控制所列频段。
+- 对每个实半径的真实对偶波，令 $R=\sqrt x$，$a\asymp A$，以 $a^2+d$ 表示平方附近的指标。[短偏移的逐项估计](56-short-offset-pointwise.md)在 $A\asymp\sqrt R$、$1\le |d|\le R^{1/10}$ 给出目标大小，见[类数与导子分离](57-small-shifts-by-class-numbers.md)。[对偏移保留符号的估计](continuations/20261129-0228-signed-offset-completion.md)在 $\sqrt R\le A\le R$、$D\le (A^2/R)^{1/3}$ 也达到目标大小。[再作一次二次 Gauss 变换](65-real-radius-signed-offsets.md)，并[用 Ramanujan 和处理实位移的零频](67-all-scale-signed-offsets.md)，对所有实半径得到 $|\mathcal P_{A,D}(R)|\ll_\epsilon R^\epsilon[1+R^{1/2}A^{-1/4}(D/A)^{3/4}]$。如 $A=R^{3/4}$ 时，现在覆盖 $D\le R^{1/3}$。[直接枚举奇偶 Gauss 相位](experiments/check_real_gauss_offsets.py)覆盖 17,955 个算例。这些结论控制所列频段。
 - [第二次 Gauss 互反](continuations/20261129-0230-two-gauss-reciprocity.md)把整数平方半径的两重对偶相位改写成一个模 $4n$ 的二次逆元相位。[原始端点处的互素分组](60-coprime-packet-carry.md)留下另一种有限有符号和。[全四维齐次共振](48-homogeneous-dual-resonance.md)及[近共振中的小平方自由核](continuations/20261129-0223-near-resonant-squarefree-kernels.md)标明另一条路中仍需处理的范围。
-- [近期 Dirichlet GRH 证明与本题素数项的接口](49-grh-prime-transfer.md)逐项检查了所需相位。[单尺度高斯归约](54-single-gaussian-power-saving.md)对每个整数平方半径用一项有符号和代替原余项，并量化归约误差。保留符号的整数半径平均另有[无条件短窗](52-special-sieve-window.md)与[GRH 下长度 $R^{5/11+\eta}$ 的光滑窗口](64-five-elevenths-window.md)。
+- [近期 Dirichlet GRH 证明与本题素数项的接口](49-grh-prime-transfer.md)逐项检查了所需相位。[单尺度高斯归约](54-single-gaussian-power-saving.md)对每个整数平方半径用一项有符号和代替原余项，并量化归约误差。保留符号的整数半径平均另有[无条件短窗](52-special-sieve-window.md)与[GRH 下长度 $R^{5/11+\eta}$ 的光滑窗口及硬窗口延伸稿](64-five-elevenths-window.md)。
 
 ## 与其他会话的衔接
 
 [主仓库的圆法笔记](../working/circle-method.md) 给出了绝对收敛的壳展开，[有理逼近笔记](../rational-approximation.md) 包含所用的端点均方近似。[另一会话的平方半径记录](../astra-20261128-1517/square-radii.md) 与 [平行会话的整数半径记录](../parallel-bb794c/integer-radius-bias.md) 独立研究了整数半径的同一对数现象。[近平方条带](../astra-20261128-1517/near-square-strip.md) 的 Kloosterman 变换已用于本组的短窗口证明。全变量逐点指数的独立进展见[双侧差分](../astra-20261128-1517/dual-bound.md)与[联合差分](../parallel-bb794c/joint-difference-bound.md)。各文件保留原作者的核查状态。
 
-邻组沿[受扰 Farey 间距](../parallel-bb794c/perturbed-farey-spacing.md)继续推进，见其[圆锥覆盖核查](../parallel-bb794c/conic-cover-audit.md)。后续工作分别写在本组目录下，追加记录前先核查最新提交。
+邻组沿[受扰 Farey 间距](../parallel-bb794c/perturbed-farey-spacing.md)继续推进，见其[圆锥覆盖核查](../parallel-bb794c/conic-cover-audit.md)及[最新的单比值条带论证](../parallel-bb794c/ratio-strip-spacing.md)。后续工作分别写在本组目录下，追加记录前先核查最新提交。
