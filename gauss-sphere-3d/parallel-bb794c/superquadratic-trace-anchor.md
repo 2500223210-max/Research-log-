@@ -56,3 +56,30 @@ For \(T\le\sqrt A\) the sine integral divided by \(\rho\) is \(O(R/A)\) for the 
  \left\{R^{3/2}A^{-1/2}T^3+R^{1/2}T^3(T^2/A)^D\right\}. \tag{4}
 \]
 For any fixed \(B>0\), choose \(A=R^M,\ M>\max(2,6B+1)\) and then \(D\) sufficiently large. Formula (4) proves that all nonconstant tempered cuspidal parameters up to \(R^B\) together are \(O_\epsilon(R^{1+\epsilon})\) for this representation. If \(M>\max(2,6B+3)\) with a strict margin, the same total is \(O(1)\). The unproved range starts beyond any *prescribed* polynomial in the physical radius when its own long trace has been chosen accordingly; its upper cutoff grows along with \(A\).
+
+## A completely separated scalar shell in a high spectral annulus
+
+A fixed \(A\)-independent test suffices if one allows a negligible geometric error. Fix \(D\ge1\) and choose even \(\phi\in C_c^\infty((-4/5,4/5))\), equal to one near zero, with \(\int_0^\infty u^{2j+2}\phi(u)\,du=0\) for \(0\le j<D\); existence follows from the same polynomial moment matrix. Replace (1) by
+\[
+ \frac{W(a/A)}{AZ_A}\frac{a}{\sqrt d}\frac{w}{\sinh w}\phi(\sqrt A w).
+\]
+At \(s=a\) the two middle factors are precisely
+\(\operatorname{arctanh}(\sqrt h/a)/(\sqrt h/a)=1+O(R^2/A^2)\).
+The geometric change in the whole shell is \(O_\epsilon(R^{4+\epsilon}/A^2)\). The volume integral after stripping \(W/(AZ_A)\) is
+\[
+ \frac{a\sqrt d}{A}\int_0^\infty u\,\sinh(u/\sqrt A)\phi(u)\,du
+ =O_D(A^{1/2-D}) .
+\]
+After the local singular factor and all \(a,h\) this is \(O_{\epsilon,D}(R A^{1/2-D+\epsilon})\). The continuous estimate above applies since \(w/\sinh w\) and \(a/\sqrt d\) are bounded. The sine factor after \(ds=\sqrt d\sinh w\,dw\), **including the initial averaging weight**, is exactly
+\[
+  \frac{a W(a/A)}{A^2 Z_A}\,H(\rho/\sqrt A),\qquad
+  H(b)=\int_0^\infty u\phi(u)\sin(bu)\,du .      \tag{5}
+\]
+In particular \(H\) is Schwartz and \(H(b)=O_D(|b|^{2D+1})\) at zero. For each fixed \(\eta>0\) the small-\(T\) term of (4), now using only the second summand, removes \(|\rho|<\sqrt A R^{-\eta}\) to any fixed negative power by choice of \(D\). Schwartz decay similarly removes \(|\rho|>\sqrt A R^\eta\). With the universal constants of the scalar adjunction, the remaining sum is proportional to
+\[
+ \frac1{A Z_A}\!
+ \sum_{\sqrt A R^{-\eta}<|2r_f|<\sqrt A R^\eta}
+ c_f(1)\langle K_o,f\rangle\frac{H(2r_f/\sqrt A)}{2r_f}
+ \sum_{a,h\in I'} \frac aA W(a/A)\lambda_f(a^2-h),            \tag{6}
+\]
+where the \(a\)-sum runs over all positive integers in the support of \(W(a/A)\), and the notation \(h\in I'\) restricts only the second index. On Dirichlet GRH this *single annulus* of the signed tempered cusp spectrum, with its inherited normalization, equals \(\sum_{h\in I'}r_3(h)+O_\epsilon(R^{1+\epsilon})\), assuming the previously established vanishing or continuation of exceptional scalar projections in the parent trace. Equivalently, finitely many exceptional scalar parameters with polynomial-size coefficients enter the same Taylor remainder by analytic continuation of (5). In (6) \(\phi\) and \(W\) are fixed, and the Hecke sum has no varying archimedean test. A pointwise proof now requires its main term \(2\pi\sum_{h\in I'}\sqrt h\) at accuracy \(O_\epsilon(R^{1+\epsilon})\); an upper bound of that size on the entire signed annulus would be false in general.
