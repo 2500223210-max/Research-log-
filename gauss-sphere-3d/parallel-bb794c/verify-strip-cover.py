@@ -71,3 +71,12 @@ if __name__=='__main__':
     uv=F(271,415),F(73,830)
     assert [i for i,f in enumerate(tests(U,V,target)) if f(uv)==0]==[5]
     print('covered',target,'X',(1+target)/2,'critical',*uv)
+    def ideal_rule(rho):
+        common,_,_,_,standing,_,_=upstream.build(U,V,rho)
+        return common+[standing[0]]
+    ideal=F(83,348)
+    assert upstream.covered(ideal,extra_rules=[ideal_rule(ideal)])[0]
+    below=ideal-F(1,10**10)
+    assert not upstream.covered(below,extra_rules=[ideal_rule(below)])[0]
+    print('ideal full-set spacing benchmark',ideal,(1+ideal)/2)
+
