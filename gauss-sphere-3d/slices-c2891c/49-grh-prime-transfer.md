@@ -24,7 +24,7 @@ Indeed the limiting logarithm is given by its real branch, the corresponding Eul
 \]
 At good odd primes the symbol equals the primitive quadratic character at \(p\) for discriminants attached to \(-(N+h)\); at \(p^2\mid N+h\) the distinction must be restored separately when using the actual primitive \(L\)-value. This finite prime component is well-defined for every \(h\). With \(\widehat W(\xi)=\int W(u)e(-u\xi)\,du\), choose \(\widehat W\in C_c^\infty((0.8,1.2))\), equal to one on \([1/1.1,1]\). In particular its physical weight has mean zero. Poisson in \(h\bmod p\) gives the identity
 \[
- \boxed{\
+ \boxed{
  T_{H,N}
    = H\sum_{\substack{p\equiv1\ (4)\\p\ {\rm prime}}}
                \frac{w(p/H)}{p^{3/2}} e(-N/p). }
