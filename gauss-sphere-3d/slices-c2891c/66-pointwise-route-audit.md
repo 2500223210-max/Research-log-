@@ -1,0 +1,11 @@
+# Degenerate tests and a shift-length obstruction
+
+For the conditional 629/1016 argument, the first two block tests are I=u/2−v and II=1−u+v/2. If both exceed ρ, substitution gives u<4/3−2ρ. Thus k=2+2v−2u>4ρ−2/3=109/381. Even at H=1 the original q-Poisson scale KH has a fixed power of R. In the putative degeneracy KH/Q=o(1) the derivative has magnitude comparable with KH/Q and a fixed sign on the smooth annulus. The zero Fourier mode is negligible by repeated integration by parts in q/Q at scale KH. Nonzero modes are uniformly separated at scale ≫Q|m| in q/Q. This checks that no unaccounted integer-frequency mode contributes in that range.
+
+In the last inverse spacing problem fix t=c=1 by taking singleton supports and let Δ=H⁻³. Then α=1 and the inverse curvature A vanishes identically. Every z₂ gives an exact diagonal solution and the Poisson modes m=k resonate for every k. The raw near-pair bound needs its TCK term to retain these. With P=1 and W comparable with 1/H the summed contribution is O(H), matching the actual order since distinct h change the normalized point by order 1/H.
+
+Independently of all terminal spacing inputs, take the single parameter point (u,v)=(10/17,1/17). Then k=16/17 and the three preliminary rules I, II and the principal periodic A exponent equal 4/17, 15/34 and 4/17, respectively. On the maximum original shift s=u−2ρ, every current merged-product branch requires 2g≤s where 2g=3s+k−2u. This is exactly ρ≥k/4=4/17. The unmerged two-component rule requires 2e≤m where e=4g and m=k+s−u. This gives ρ≥(4u+3k)/22=4/17. For smaller ρ the required shifts therefore already exceed the available intervals. Even exact terminal spacing on all existing signed branches would not prove a global squared-radius exponent below 21/34 within the unchanged certificate. A different input could bypass any of these individual conditions.
+
+These checks do not rederive the original sharp-ball reduction to smoothed periodic blocks and its GRH I and II estimates, in particular the 2-adic factors and sharp truncation convention. That front-end dependency remains outside this independent audit.
+
+See [the conditional analytic estimate](63-exact-curvature-bin.md) and its [exact coverage certificate](verify-629-1016.py).
