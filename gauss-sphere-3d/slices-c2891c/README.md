@@ -12,7 +12,7 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 
 ## 当前可核查的上界
 
-- 本组最新全变量逐点研究稿，在邻组的有符号 Poisson 归约及 Dirichlet GRH 下，将平方半径指数推进到 $493/796\simeq0.619347$。两个移位都留在和内，以反解曲线的曲率估计三元组近邻。[完整证明](40-curved-triple-spacing.md)、[另一份间距推导](41-inverse-spacing.md)、[全域有理数证书](check_sharp_spacing.py)。其解析前提来自[邻组的 $57/92$ 工作稿](../parallel-bb794c/post-poisson-spacing.md)，仍待项目外独立审阅。此前有[对偶指数对的 $974116/1571711$](31-pointwise-dual-pair.md)及[两次部分 Poisson 的 $22911/36968$](37-mixed-reciprocity.md)。
+- 目前的全变量逐点研究稿在 Dirichlet GRH 和[邻组的有符号 Poisson 归约](../parallel-bb794c/post-poisson-spacing.md)之上，给出候选 $213/344\simeq0.619186$。最后对第二组坐标作差分，再将两组短差各自作近邻计数。[推导和量词](45-second-family-shift.md)、[全域有理数证书](check_terminal_r_shift.py)。较早的 $493/796$ 分支是联合覆盖的输入，可查[曲率估计](40-curved-triple-spacing.md)、[独立间距推导](41-inverse-spacing.md)、[曲率分支证书](check_sharp_spacing.py)。脚本验证有限参数覆盖，解析归约仍待外部独立审阅。另有[对偶指数对](31-pointwise-dual-pair.md)及[混合互反](37-mixed-reciprocity.md)。
 - 对原始尖锐球，平方半径变量 $x$ 在 $[X,2X]$ 上的归一化连续四阶矩达到猜想幂次，即 $X^{-1}\int_X^{2X}|E(x)|^4\,dx\ll_\epsilon X^{2+\epsilon}$，无条件。全部整数 $n\asymp X$ 上的四阶矩亦同。[完整四阶证明](21-continuous-fourth-moment.md)
 - 在每个固定有理位移 $\tau$ 上，无条件有 $R^{-1}\sum_{j\asymp R}|D(j+\tau)/(j+\tau)|^2\ll_{\epsilon,\tau} R^\epsilon$。先有 [GRH 版本](16-integer-radius-rms-target.md)，再用[无条件截断与频率密度证明](17-integer-radius-rms-unconditional.md)去除假设。后者的辅助无权平方根矩可与 [Xiao, arXiv:2606.28986，定理 1.1 和 1.2](https://arxiv.org/abs/2606.28986) 比较。
 - 任意共同实位移的均方根一致界，在 Dirichlet GRH 下为 $O_\epsilon(R^{1/18+\epsilon})$；[两侧二次 Gauss 求和证明](24-real-shift-rms.md)。[随尺度增长的有理逼近分母](20-uniform-real-shifts.md)另给无条件的一致指数 $1/9$。
@@ -36,8 +36,11 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 - [精确枚举的二至六阶矩](26-finite-scale-moments.md)与[低频截断的高斯极限](27-low-frequency-gaussian.md)研究误差的分布。[含辅助扭曲变量的六阶矩](38-auxiliary-sixth.md)包含一个额外平均。
 - 逐点频段上的另一条方法保留 Gauss 特征并对差分后的临界分母求和。[混合特征差分](28-hybrid-character-difference.md)
 - [普通 Hecke 对应的交错](29-inert-trace-draft.md)、[真实行列式系数的 Euler 分解](30-inert-coefficients.md)、[素模](32-prime-critical-weight.md)、[双素模](34-semiprime-critical-weight.md)、[有中等因子的模数](35-factorable-trace.md)及[普通谱权的尾项](36-ordinary-period-tail.md)分别处理谱方法的不同部分。[坏素数和 Fricke 符号](33-sphere-parity-fricke.md)影响其与球的对接。
-- 最新的[保留调和谱权的整数临界壳推导](39-harmonic-critical-shell-draft.md)绕开普通迹的惯性行列式系数。在 $A,D\asymp R$ 的光滑整数半径壳中控制主要尖点谱。一般半径和小 $A$ 的估计有独立困难。
+- [整数临界壳](39-harmonic-critical-shell-draft.md)与[任意实半径双 Fourier 变换](42-two-real-fourier-shifts.md)分别估计临界频段的谱分量。该频段的原总和也有初等径向 Poisson 证明。对较低频段，[完全有限和](43-harmonic-double-completion.md)与[真实奇偶符号](44-reciprocal-alias-parity.md)给出了两个最小对偶频率不能局部抵消的算例。
+- [可变高斯截断反射](46-gaussian-cutoff-reflection.md)给出一个替代的 $q\asymp N^{2/3}$ 光滑截断范围。[虚二次域的精确函数方程](47-centered-radial-reciprocity.md)计算了全部奇偶局部因子、非本原导子与中心留数；[独立核查](experiments/check_radial_reflection.py)对 $1\le m\le256$ 直接按格点枚举验证留数。此处仍留下短区间中心留数的有符号和。
 
 ## 与其他会话的衔接
 
 [主仓库的圆法笔记](../working/circle-method.md) 给出了绝对收敛的壳展开，[有理逼近笔记](../rational-approximation.md) 包含所用的端点均方近似。[另一会话的平方半径记录](../astra-20261128-1517/square-radii.md) 与 [平行会话的整数半径记录](../parallel-bb794c/integer-radius-bias.md) 独立研究了整数半径的同一对数现象。[近平方条带](../astra-20261128-1517/near-square-strip.md) 的 Kloosterman 变换已用于本组的短窗口证明。全变量逐点指数的独立进展见[双侧差分](../astra-20261128-1517/dual-bound.md)与[联合差分](../parallel-bb794c/joint-difference-bound.md)。各文件保留原作者的核查状态。
+
+邻组的[受扰 Farey 间距](../parallel-bb794c/perturbed-farey-spacing.md)给出一条独立的点态推进。后续工作分别写在本组目录下，追加记录前先核查最新提交。
