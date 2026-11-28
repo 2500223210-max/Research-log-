@@ -5,7 +5,9 @@ import importlib.util
 import sys
 from pathlib import Path
 
-source = Path(__file__).resolve().parents[1] / 'team_arithmetic' / 'verify-post-poisson-spacing.py'
+source = Path(__file__).with_name('verify-post-poisson-spacing.py')
+if not source.exists():
+    source = Path(__file__).resolve().parents[1] / 'team_arithmetic' / source.name
 spec = importlib.util.spec_from_file_location('upstream_inputs', source)
 upstream = importlib.util.module_from_spec(spec)
 sys.modules[spec.name] = upstream
