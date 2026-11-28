@@ -65,21 +65,21 @@ The delta forces \(z=H(2s-H)\), so (2) says exactly that \(s\) is integral. At a
 
 ## Positive-index correction and its pointwise main term
 
-In the low-pass identity the positive-frequency rows omit the planar lattice origin at infinity and zero. Its kernel is the indicator of the propagation cone times a constant independent of height. Before the overall wave and spectral constants, but including the geometric denominator, at fixed (H=qg) the origin terms sum to (i B_d(H)/2), where for (d=2^v d_0) with (d_0) odd,
+In the low-pass identity the positive-frequency rows omit the planar lattice origin at infinity and zero. Its kernel is the indicator of the propagation cone times a constant independent of height. Before the overall wave and spectral constants, but including the geometric denominator, at fixed \(H=qg\) the origin terms sum to \(i B_d(H)/2\), where for \(d=2^v d_0\) with \(d_0\) odd,
 \[
  B_d(H)=(1-\chi_4(d_0)\mathbf1_{2^{v+1}\mid H})
  \sum_{\ell\mid H,\,2\nmid\ell}\frac{\chi_4(\ell)C_\ell(d)}{\ell}.
 \]
-Indeed the (q=\ell) odd zero cusp yields (i\chi_4(\ell)C_\ell(d)/(2\ell)). For (q=2^j\ell) with (j\ge1), infinity gives zero unless (j=v+1). In this case it gives the negative of that odd-cusp expression times (\chi_4(d_0)). This is the primitive Gauss sum at 4, lifted by (2^{j-1}), and the odd unit factor (\chi_4(\ell)) from CRT. The one-half cusp has no zero index.
+Indeed the \(q=\ell\) odd zero cusp yields \(i\chi_4(\ell)C_\ell(d)/(2\ell)\). For \(q=2^j\ell\) with \(j\ge1\), infinity gives zero unless \(j=v+1\). In this case it gives the negative of that odd-cusp expression times \(\chi_4(d_0)\). This is the primitive Gauss sum at 4, lifted by \(2^{j-1}\), and the odd unit factor \(\chi_4(\ell)\) from CRT. The one-half cusp has no zero index.
 
-For any (0\le U\le V\le2T) the elementary estimate is
+For any \(0\le U\le V\le2T\) the elementary estimate is
 \[
  \sum_{U<H\le V} B_d(H)=(V-U)\frac{1-2^{-v-1}\chi_4(d_0)}{L(2,\chi_4)}
  \sum_{a\mid d}\frac{\chi_4(a)}a+O(\tau(d)\log(2T)).
 \]
-Interchange the divisor sum and count multiples of (\ell) or (2^{v+1}\ell) with bounded endpoint error. The sum of these errors and the cost of extending the main term is bounded by
+Interchange the divisor sum and count multiples of \(\ell\) or \(2^{v+1}\ell\) with bounded endpoint error. The sum of these errors and the cost of extending the main term is bounded by
 \[
  \sum_{\ell\le2T}|C_\ell(d)|/\ell
  +2T\sum_{\ell>2T}|C_\ell(d)|/\ell^2 \ll \tau(d)\log(2T)
 \]
-by ( |C_\ell(d)|\le\sum_{a\mid(d,\ell)}a). The Euler factorization comes directly from (C_\ell(d)=\sum_{a\mid(d,\ell)}a\mu(\ell/a)). Taking (U,V=s\mp\sqrt{s^2-d}) and summing over (d\le D\ll T) thus costs (O_\epsilon(DT^\epsilon)) besides the explicit main term. An endpoint exactly on the cone makes only (O_\epsilon((dT)^\epsilon)) difference per (d) by the same divisor bound.
+by \( |C_\ell(d)|\le\sum_{a\mid(d,\ell)}a\). The Euler factorization comes directly from \(C_\ell(d)=\sum_{a\mid(d,\ell)}a\mu(\ell/a)\). Taking \(U,V=s\mp\sqrt{s^2-d}\) and summing over \(d\le D\ll T\) thus costs \(O_\epsilon(DT^\epsilon)\) besides the explicit main term. An endpoint exactly on the cone makes only \(O_\epsilon((dT)^\epsilon)\) difference per \(d\) by the same divisor bound.
