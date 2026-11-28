@@ -1,0 +1,2 @@
+Exact odd/even joint completion comparisons: 2970; maximum residual 2.525e-13
+Shared-prime progression checks: 456; maximum normalized complete sum 2.77408
