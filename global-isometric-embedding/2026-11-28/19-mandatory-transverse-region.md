@@ -1,0 +1,20 @@
+# A forced open region with no common stress for *any* critical competitor
+
+There is a second analytic family on RP^n (n≡4 mod 8) for which every hypothetical smooth isometric immersion G in R^N must have a region on which the joint stress kernel vanishes. More strongly, a specified negative discrepancy between its second form and that of its subcritical development must occur on every linearly embedded RP². These are constraints on arbitrary critical realizations; their occurrence has not been shown impossible.
+
+Take any n≡4 mod 8, d=N−1, and choose an odd analytic embedding f:S^n→R^d, arbitrarily C¹-close to the standard linear embedding with zero additional coordinates. Impose the high-jet genericity from notes 11 and 16 and surjectivity of B_f everywhere. These can all be achieved while retaining only the antipodal equivariance. On any single antipodal pair arbitrary finite jets at the first point can be extended by polynomials vanishing to sufficiently high order at its antipode, followed by odd symmetrization. A uniform finite degree works using sphere coordinates and powers of a separating affine linear form. The parameterized jet evaluation thus submerses at every point and the bad sets have codimension >n. The induced analytic metric descends to RP^n, and note 11 excludes all global subcritical immersions. Here no full coordinate sign symmetry is imposed; this family and the candidate in note 18 are distinct.
+
+On the base, f is a section of the flat Euclidean bundle dλ and B_f maps onto its rank d−n normal bundle. Put Q=Sym²TM and W=(ker B_f)^⊥⊂Q. Let B_f^dagger:ν_f→W be the smooth pointwise inverse to B_f|W. For any critical G put A=B_G* B_G−B_f* B_f, and consider the globally defined bundle map
+
+    dλ = TM ⊕ ν_f → TM ⊕ ν_G = trivial R^{d+1},
+    (X,y) ↦ (X,B_G B_f^dagger y).
+
+If this map were injective throughout a projective plane P, it would yield a line complement on that plane. But n≡4 mod 8 gives d≡1 mod 4, so w₂((dλ)^−1)=binom(d+1,2)a²=a² restricts nontrivially to every P. Thus on every such P there is x and a unit S∈W_x with B_G(S)=0. Compactness and full first normal rank give uniformly positive least singular value s₀ of B_f|W, whence
+
+    A_x(S,S)=−|B_f(S)|² ≤ −s₀².
+
+In fact the same argument holds on every base subset on which a² restricts nontrivially. The open set where A has a negative direction intersects every projective plane. On that open set the locus k=dim(ker B_f∩ker B_G)=0 is open dense: otherwise a smaller open subset with positive constant k exists; by note 16 its nonzero A would have to be a positive rank-one Gram difference. This contradicts negativity there. Consequently the everywhere-positive-common-kernel strategy for this family would contradict the existence of any critical competitor; characteristic classes themselves force a competitor, if one exists, into the surviving zero-common-kernel stratum.
+
+## The zero-Gram case in two different target dimensions
+
+For clarity there is also a pointwise-to-local supplement independent of the characteristic calculation. Suppose A=0 throughout a patch, B_f has full normal rank, and no scalar shape B_f*u is nonzero rank one. Identify ν_f with the first normal space of G using the common Gram, and choose a local unit normal η to that space in ν_G. In this splitting the old-normal part of the connection of G equals that of f: the difference is skew and the identical Codazzi equations give the five-slot symmetry of note 11. Denote its remaining mixed normal-connection form by β_i∈ν_f*. Since η has zero shape, the old-old normal Ricci equations for f and G have identical right sides. Comparing their curvatures gives β_i∧β_j=0 for every i,j. If β is nonzero at a point we have β_i=λ_i u* there for some nonzero u and covector λ. The η-Codazzi equation makes λ_i⟨u,B_jk⟩ totally symmetric, forcing B_f*u to be proportional to λ⊗λ; full normal rank makes the proportionality nonzero. This is excluded. Thus β=0, the first normal space is parallel, and the two maps differ locally by a fixed affine isometric inclusion. Dense validity of the no-rank-one condition suffices by continuity on a full-normal-rank patch.
