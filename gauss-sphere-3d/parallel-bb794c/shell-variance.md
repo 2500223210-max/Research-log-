@@ -92,3 +92,28 @@ $$
 - Choi, Kumchev and Osburn, *On sums of three squares*, 主定理，精确二阶矩常数。[原文](https://maths.ucd.ie/~osburn/threefinal.pdf)
 - Heath-Brown, *A new k-th derivative estimate for exponential sums via Vinogradov's mean value*, Theorem 1。[原文](https://arxiv.org/abs/1601.04493)
 - 有理频率近似所用的解析二阶矩输入为 Hulse, Kuan, Lowry-Duda and Walker, *Second moments in the generalized Gauss circle problem*, Theorem 1.5 and Remark 1.2。[原文](https://doi.org/10.1017/fms.2018.26)
+
+## 每个加法位移的二元相关及有限尺度误差
+
+对非负整数 $h$，
+$$
+ C(h)=\lim_{T\to\infty} T^{-1}\sum_{n\le T}f(n)f(n+h)
+ =\frac{32\pi^2}{7\zeta(3)}\sum_{d\mid h}\frac{b(d)}{d^2},
+ \tag{4}
+$$
+约定每个 $d\ge1$ 都整除 0。减去 $4\pi^2$ 即为中心化协方差。事实上完整频谱给出的未中心化相关为
+$4\pi^2\sum_q w(q)q^{-3}c_q(h)$，其中 Ramanujan 和为 $c_q(h)=\sum_{d\mid(q,h)} d\mu(q/d)$。按 $q=dk$ 重排即得 (4)，交换由 $\sum_{d,k}d^{-2}k^{-3}<\infty$ 保证。
+
+还有对 $0\le h\le T$ 一致的光滑估计
+$$
+ T^{-1}\sum_n W(n/T)f(n)f(n+h)=I_W C(h)+O_W(T^{-4/9}).
+ \tag{5}
+$$
+证明取 $U=\lfloor T^{4/9}\rfloor$ 并记 $f=P+E$，其中 $P$ 为含常数的 $q\le U$ 系数投影。用 [高阶矩笔记](shell-higher-moments.md) 的 (5) 及其最后一节扩展，有 $\|E\|_2^2\ll T^{-4/9}$，$E(n+h)$ 亦然。展开两因子，两个混合项均为任意次幂小：例如 $\langle f(n+h)\overline{P(n)}\rangle$ 的每项平移后是 $e(-h\alpha)$ 乘以对 $f$ 的频率测量，权函数改为 $W(\cdot-h/T)$。这些权的支集与光滑范数在固定紧集上统一有界，且离原点距离有统一正下界。用陪集 Poisson 求和，该量与 $\langle P(n+h)\overline{P(n)}\rangle$ 之差为 $O_{A,W}(T^{-A})$。另一个混合项同理。两残差的积由 Cauchy–Schwarz 控制在 $O(T^{-4/9})$。频谱对角线在 $q>U$ 的尾巴至多 $O(U^{-1})$，得 (5)。
+
+在长度为 $H$ 的壳中逐对应用 (5)，平移的光滑权同样一致，单点均值用 $q=1$ 的 Poisson 求和，便得
+$$
+ T^{-1}\sum_n W(n/T)|S_H(n)|^2
+ = I_W V(H)+O_W(H^2T^{-4/9}),\qquad 1\le H\le T.
+$$
+特别地 $H=o(T^{2/9})$ 时，这一有限方差以绝对 $o(1)$ 误差逼近完整的算术级数，无需先固定壳宽取极限。
