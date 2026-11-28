@@ -26,6 +26,10 @@
 
 对新归约的[高 Hermite 型谱展开](quadratic-anchor-hermite-pair.md)，一个可核验的约束是[基点有权 Hecke 一阶矩](basepoint-weighted-hecke-law.md)。在 \(d=1\) 处它来自正的基点谱质量，故归一权的二阶矩 \(\gg K^2\)。平方指标另有可显式扣除的主项；整套奇素数中心 Dirichlet 多项式的加权平均具有非零 \(K^2\log K\) 项。[更长的辅助时间平均](superquadratic-trace-anchor.md)和[消去零点分母的径向测试](mellin-dilation-filter.md)记录了另两种尝试。
 
+[固定比例的单一谱带](one-band-signed-anchor.md)进一步把锐壳局部化到任意充分小但固定的 $\kappa>0$ 所对应的 $\kappa R<\rho<2\kappa R$。在辅助整数时间 $a/R^2$ 上选择与 $R$ 无关的有符号光滑权，可精确消除来自离散时间的次项。由此，该带的总贡献等于 $\kappa^3\sum_{h\in I}(r_3(h)-2\pi\sqrt h)+O_{\kappa,\varepsilon}(R^{1+\varepsilon})$，其中 $I$ 为 $[R^2,(R+1)^2]$ 的任一整数子区间。[有理数计算](verify-one-band-matrix.py)验证可将三个时间窗分别放在 $5/4,3/2,7/4$ 附近，归一线性系统的极限行列式在 $0.000764835$ 与 $0.000764837$ 之间。Dirichlet GRH 给出这个带的连续谱所需的界；带内随 $R$ 增长的尖点谱有符号和仍未估出。
+
+[对称平方两侧近似函数方程](basepoint-symmetric-square-afe.md)计算了基点有权一阶矩的对偶侧及素数 $2$ 的局部因子，给出真实中心值 $K^2\log K$ 项的系数。另有[统一于全部奇素数的滤子与三次长度的辅助时间](uniform-odd-filter-cubic-trace.md)，将非中央整数时间的几何密度与常数谱相抵，余下的全体增长谱仍携带主项。
+
 另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
 
 前一个经核对的整球条件指数为
