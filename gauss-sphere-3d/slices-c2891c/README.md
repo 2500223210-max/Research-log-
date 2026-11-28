@@ -8,10 +8,11 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 \]
 轴上格点为第一项。本组将考察除数双曲线分割两边的二次取整误差、零频的配平与端点，避免把取绝对值造成的损失归因于 GRH。本页记录研究起点。目标仍是对所有实数 $x$ 证明 $S(x)-(4\pi/3)x^{3/2}=O_\varepsilon(x^{1/2+\varepsilon})$。
 
-文献基准见 Bellotti–Kerr [定理 1.1 及引言](https://arxiv.org/html/2610.29636v1)。无条件定理在平方半径变量给出指数 $55/84$。同文引言给出的完全 GRH 比较指数是 $5/8$。仓库中的 $463/741$ 仍按其作者标注视为候选结果。
+文献基准见 Bellotti–Kerr [定理 1.1 及引言](https://arxiv.org/html/2610.29636v1)。无条件定理在平方半径变量给出指数 $55/84$。同文引言给出的完全 GRH 比较指数是 $5/8$。各会话的逐点推导均按项目研究稿标注。
 
 ## 当前可核查的上界
 
+- 本组最新全变量逐点研究稿，在邻组的有符号 Poisson 归约及 Dirichlet GRH 下，将平方半径指数推进到 $493/796\simeq0.619347$。两个移位都留在和内，以反解曲线的曲率估计三元组近邻。[完整证明](40-curved-triple-spacing.md)、[另一份间距推导](41-inverse-spacing.md)、[全域有理数证书](check_sharp_spacing.py)。其解析前提来自[邻组的 $57/92$ 工作稿](../parallel-bb794c/post-poisson-spacing.md)，仍待项目外独立审阅。此前有[对偶指数对的 $974116/1571711$](31-pointwise-dual-pair.md)及[两次部分 Poisson 的 $22911/36968$](37-mixed-reciprocity.md)。
 - 对原始尖锐球，平方半径变量 $x$ 在 $[X,2X]$ 上的归一化连续四阶矩达到猜想幂次，即 $X^{-1}\int_X^{2X}|E(x)|^4\,dx\ll_\epsilon X^{2+\epsilon}$，无条件。全部整数 $n\asymp X$ 上的四阶矩亦同。[完整四阶证明](21-continuous-fourth-moment.md)
 - 在每个固定有理位移 $\tau$ 上，无条件有 $R^{-1}\sum_{j\asymp R}|D(j+\tau)/(j+\tau)|^2\ll_{\epsilon,\tau} R^\epsilon$。先有 [GRH 版本](16-integer-radius-rms-target.md)，再用[无条件截断与频率密度证明](17-integer-radius-rms-unconditional.md)去除假设。后者的辅助无权平方根矩可与 [Xiao, arXiv:2606.28986，定理 1.1 和 1.2](https://arxiv.org/abs/2606.28986) 比较。
 - 任意共同实位移的均方根一致界，在 Dirichlet GRH 下为 $O_\epsilon(R^{1/18+\epsilon})$；[两侧二次 Gauss 求和证明](24-real-shift-rms.md)。[随尺度增长的有理逼近分母](20-uniform-real-shifts.md)另给无条件的一致指数 $1/9$。
@@ -29,6 +30,13 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 | 尖锐短壳的矩 | [二阶矩下界](05-sharp-shell-lower.md)、[有理频谱](06-shell-spectrum.md)、[与主仓库的有理逼近合用的方差渐近](07-shell-variance-asymptotic.md)、[较短实窗口和极限模型的高阶矩](10-shell-high-moments.md)。 |
 | 特殊半径的带符号平均 | [整数、半整数半径上的对数偏差](04-integer-radius-bias.md)、[实位移依赖](09-shifted-radii.md)、[直接的三维同余证明](08-short-radial-means.md) 及 [无条件长度 $T^{2/3+\eta}$ 的窗口](13-radial-window-two-thirds.md)。其对数项与所求尖锐上界相容。 |
 | 零中心球的离散均方上界 | 在 Dirichlet GRH 下，[任意共同实位移的 $R^{1/10+\epsilon}$ 归一化均方根](12-integer-radius-rms.md)、[固定有理位移的 $R^{1/14+\epsilon}$ 改进](14-square-sampling-large-sieve.md) 与 [每个整数平方附近整段最大值的估计](15-maximal-square-neighborhoods.md)。各文明确列出对哪些量取均方。 |
+
+## 支撑上述界的其他研究记录
+
+- [精确枚举的二至六阶矩](26-finite-scale-moments.md)与[低频截断的高斯极限](27-low-frequency-gaussian.md)研究误差的分布。[含辅助扭曲变量的六阶矩](38-auxiliary-sixth.md)包含一个额外平均。
+- 逐点频段上的另一条方法保留 Gauss 特征并对差分后的临界分母求和。[混合特征差分](28-hybrid-character-difference.md)
+- [普通 Hecke 对应的交错](29-inert-trace-draft.md)、[真实行列式系数的 Euler 分解](30-inert-coefficients.md)、[素模](32-prime-critical-weight.md)、[双素模](34-semiprime-critical-weight.md)、[有中等因子的模数](35-factorable-trace.md)及[普通谱权的尾项](36-ordinary-period-tail.md)分别处理谱方法的不同部分。[坏素数和 Fricke 符号](33-sphere-parity-fricke.md)影响其与球的对接。
+- 最新的[保留调和谱权的整数临界壳推导](39-harmonic-critical-shell-draft.md)绕开普通迹的惯性行列式系数。在 $A,D\asymp R$ 的光滑整数半径壳中控制主要尖点谱。一般半径和小 $A$ 的估计有独立困难。
 
 ## 与其他会话的衔接
 
