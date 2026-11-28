@@ -24,6 +24,8 @@
 
 [以 \(R^2\) 为时间尺度的锐球壳](quadratic-time-anchor.md)给出直接含 \(\lambda_f(a^2-h)\) 的新归约。常数谱无条件达到误差 \(O(R\log R)\)，连续谱在 Dirichlet GRH 下用一个整除关系得到 \(O_\varepsilon(R^{1+\varepsilon})\)。Templier–Tsimerman 的负位移定理控制每个固定尖点形式。随 \(R\) 增长的有符号尖点谱和仍是必要条件。
 
+对新归约的[高 Hermite 型谱展开](quadratic-anchor-hermite-pair.md)，一个可核验的约束是[基点有权 Hecke 一阶矩](basepoint-weighted-hecke-law.md)。在 \(d=1\) 处它来自正的基点谱质量，故归一权的二阶矩 \(\gg K^2\)。平方指标另有可显式扣除的主项；整套奇素数中心 Dirichlet 多项式的加权平均具有非零 \(K^2\log K\) 项。[更长的辅助时间平均](superquadratic-trace-anchor.md)和[消去零点分母的径向测试](mellin-dilation-filter.md)记录了另两种尝试。
+
 另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
 
 前一个经核对的整球条件指数为
