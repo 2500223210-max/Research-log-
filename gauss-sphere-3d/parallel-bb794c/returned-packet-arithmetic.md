@@ -34,3 +34,18 @@ Summation using \(\sum_{q\ll C}q^{-1/2}(q,4n)^{1/2}\ll_\epsilon t^\epsilon\sqrt 
 The continuous subtraction fits in the first term even at \(C=1\). Optimizing gives (1) when the two terms cross at \(C\ge1\). If the crossing is below one even the arithmetic error at \(C=1\) is bounded by the first term, so (2) with \(C=1\) suffices. This minor endpoint does not affect the following consequence.
 
 For example, at the lower edge \(N_*=K^8D/t^4\ge1/4\) of the independently controlled short-window spectral range, \(K\ge P\) up to constants because \(K\sqrt D\ll t\). By monotonicity the first line of (1) controls every \(N\le N_*\); it is \(\ll t\) if \(K^{31}D^2\ll t^{15}\). The \(C=1\) endpoint first term \(KD^{1/4}N_*^{1/4}=K^3\sqrt D/t\) is also admissible throughout \(K\le\sqrt D\), \(D\ll t\). Thus the entire large-\(D\) subrange would permit \(K\le t^{13/31}\) when combined with that separate dual spectral estimate. The smaller original determinants have a different archimedean transition and this statement makes no corresponding claim about them.
+
+## Dirichlet GRH
+
+Under Dirichlet GRH the pointwise truncation error of \(b_3(j)\) is \(O_\epsilon(t^\epsilon/\sqrt{C_0})\), with \(C_0\) denoting the finite rational cutoff. Thus the pair of costs per dyad is now
+\[
+  KP\sqrt{C_0}+P A b M/\sqrt{C_0}.
+\]
+The second follows just by multiplying the bound for one real integral by \(O(t^{O(\eta)}NAb)\) integer pairs and its prefactor \(D^{1/4}N^{-3/4}\). In particular the balanced alternatives, up to \(t^{O(\eta)+\epsilon}\) and the harmless endpoint term \(KP\), are
+\[
+ \begin{cases}
+ t^{1/2} K N^{3/8}D^{-1/8},&K\ge P,\\
+ t^{1/2} K^{1/2}N^{1/2},&K\le P .
+ \end{cases}
+\]
+At \(N_*=K^8D/t^4\) the first expression is \(K^4D^{1/4}/t\). Thus conditional on Dirichlet GRH the independently covered large-dual range joins this positive-return argument for \(K\le t^{7/16}\) uniformly in the large original determinant range. For application on a single returned dyad, the positive-return arithmetic and pretrace proof only require \(ND\gg K^2t^{O(\eta)}\), not that \(D\) satisfy this condition alone: the latter was imposed initially just to put *every* \(n\ge1/4\) in this regime.
