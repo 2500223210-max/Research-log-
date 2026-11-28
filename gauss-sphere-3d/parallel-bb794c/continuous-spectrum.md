@@ -108,3 +108,11 @@ The natural resolution \(H=tn/U\) is at least \(n\). For \(n\le t^4\), every rel
 For the first upper bound on the \(\tau_4\) sum one can directly order the four factors so that the fourth is the largest. Then the product of the first three is \(\le (x+Y)^{3/4}\). Sum \(Y/q+1\) over those triple products \(q\), at a cost of at most 24 for reordering. This gives the stated bound by the elementary harmonic and counting estimates for \(\tau_3\). Dyadic shells in \(|k-4tn|/H\) now give the inner sum in (7) as \(O(H\log^C(2tX))\) for \(B\) large. Finally \(\sum_{n\le X}\tau(n)/n\ll \log^2(2X)\) and \(\log(2tX)\ll\log^4(2t)\). Thus (7) is \(O_\eta(J(T/U)t^\eta\log^C(2t))\). Choosing \(\eta,\delta\) sufficiently small in terms of \(\varepsilon\) and summing the dyads proves (3).
 
 The use of \(d>0\) throughout excludes the null cone; its omitted single determinant coefficient \(r_3(t^2)\ll_\varepsilon t^{1+\varepsilon}\) is already admissible. The constant eigenspace is treated in the accompanying note. Subtracting these contributions isolates the discrete nonconstant spectrum as the remaining part of the thin-determinant criterion.
+
+A residual eigenfunction with spectral parameter \(w\in(1,2)\) is a linear combination of residues of the cusp Eisenstein series. Both explicit values at \(o\) in (1) are holomorphic in that interval since \(L(w,\chi)\ne0\) for \(\Re w>1\). Hence every such residual term vanishes at this basepoint. The constant remains as calculated in `thin-determinant-criterion.md`.
+
+In fact the proof of (3) takes absolute values for each determinant immediately after the frequency integral in (6). It thus proves the stronger bound \(\sum_{d\le J}|\mathcal C_{t,d}|\ll_{W,\varepsilon}Jt^\varepsilon\), where \(\mathcal C_{t,d}\) denotes the individual convergent continuous spectral integral. The bounds on the integral remain valid for real \(t\ge10\). Integer \(t\) is needed for exact trace extraction. A second check on the mass formula is obtained by taking residues at \(w=2\) in (1). The Eisenstein residue is constant, so division by the \(d=1\) formula gives
+\[
+ \mathcal M(d)=\tfrac12 d\left(1-\chi(u)2^{-v-1}\right)\sum_{a\mid u}\chi(a)/a .
+\]
+This also simplifies the 2-adic factor in the four-variable density to \(\alpha_2(d)=1-\chi(u)2^{-v-1}\).
