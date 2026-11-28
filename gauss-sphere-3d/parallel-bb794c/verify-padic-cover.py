@@ -113,8 +113,8 @@ def piece(tests):
     return tuple(edges)
 
 
-def covered(rho,strict=F(0),cubic=False):
-    pieces = [edges for tests in rules(rho,strict,cubic)
+def covered(rho,strict=F(0),cubic=False,extra_rules=()):
+    pieces = [edges for tests in list(rules(rho,strict,cubic))+list(extra_rules)
               if (edges:=piece(tests))]
     edges = [edge for poly in pieces for edge in poly]
     cuts = {F(0),F(1),*(pt[0] for x,y,f in edges for pt in (x,y))}
