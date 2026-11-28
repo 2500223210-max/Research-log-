@@ -1,0 +1,41 @@
+# Total absolute contribution of all marked directions at one original dual vector
+
+Let \(t\) be a sufficiently large integer, \(0<U\le4t+1\), and \(\ell\in\mathbb Z^3\setminus\{0\}\). Write \(j=|\ell|^2\). For a primitive Gaussian line \(v\) in \(\mathbb Z[i]^2\) modulo units, put \(h=|v|^2\), and let \(s_v\) be its unit Hopf direction, with sign chosen so that \(m=h(t-rs_v\cdot\sigma)\) at \(x=r\sigma\). With the positive weight \(W\) of the [direction identity](gaussian-direction-partition.md), define
+\[
+ I_v(\ell)=\tfrac12\int_0^U r\int_{S^2} W\left(\frac{h(t-rs_v\cdot\sigma)}{\sqrt d}\right)
+       e(r\ell\cdot\sigma)\,d\sigma\,dd,\qquad r=\sqrt{t^2-d}.
+\]
+For every fixed \(C>0\), uniformly for \(1\le j\le t^C\) and all such \(U\),
+\[
+ \boxed{\sum_v|I_v(\ell)|\ll_{\varepsilon,C} t^{1+\varepsilon}/j.} \tag{1}
+\]
+This estimate precedes any change of lattice coordinates or folding of heights. One can also take absolute values after the smooth dyadic subdivisions below. If \(2V\le t^C\) and \(S\subseteq[V,2V]\) is an **arbitrary** set of integers, it follows that
+\[
+ \sum_{j\in S}\sum_{|\ell|^2=j}\sum_v|I_v(\ell)|
+ \ll_{\varepsilon,C}t^{1+\varepsilon}|S|/\sqrt V. \tag{2}
+\]
+Here \(r_3(j)\ll_\eta j^{1/2+\eta}\) by fixing one coordinate and applying the divisor bound for \(r_2\) to the positive remainders. Thus every sparse radial family of \(O(t^{o(1)}\sqrt V)\) integers per dyad is admissible across all primitive marks, heights, common factors, and angular frequencies, unconditionally. This includes \(j=z^2+b\) for subpower many small offsets \(b\). The full dyad still costs \(t^{1+\varepsilon}\sqrt V\). With signs restored at fixed \(\ell\), the sum over marks is exactly the unmarked radial integral by the Gaussian partition. Estimate (1) bounds the additional cost of taking absolute values inside that partition.
+
+## Uniform overlap
+
+For any determinant-one positive binary Hermitian form \(B\), the number of primitive Gaussian lines satisfying \(B[v]\le L\) is \(O(1+L^2)\), uniformly over the noncompact space of these forms. Indeed choose a primitive shortest vector and extend it to a Gaussian unimodular basis. The shortest value \(\mu\) is bounded above by an absolute constant by reduction. In this basis \(B=\mu|a+\beta b|^2+\mu^{-1}|b|^2\). If \(b=0\) there is one primitive line. If \(b\ne0\) then \(\mu L\ge1\), there are \(O(\mu L)\) choices of \(b\), and every corresponding disk contains \(O(1+L/\mu)\) choices of \(a\). This proves the bound.
+
+Localize \(d\asymp D,\ h\asymp A,\ m\asymp M\) dyadically with smooth cutoffs in \(d,m\), keeping the upper endpoint sharp. Choose a small fixed \(\eta>0\). It suffices to take \(D\gg t^{-C-3}\) and \(M\ll t^\eta\sqrt D\). For omitted tiny \(d\), positivity and \(\sum_vW=1\) bound the sum of the absolute integrals by \(O(t^{-C-2})\). For \(m/\sqrt d>t^\eta\), apply the primitive count at each real point to its determinant-normalized Hermitian form and use the exponential decay of \(W\), giving \(O_{B_0}(t^{-B_0})\) for arbitrary fixed \(B_0\). Positive dyadic cutoffs with bounded overlap give the same estimate. On the remaining nonempty support \(AD\ll tM\), so \(A,M,M^{-1},D^{-1}\) are polynomially bounded. The integrand for a mark is supported in a cap about \(s_v\) of radius \(O(\delta)\), with \(\delta^2=M/(At)\ll t^{-1/2+\eta}\).
+
+Every spherical disk of radius \(C_0\delta\) contains \(O_{C_0}(t^{2\eta})\) mark centers in the given height dyad whenever \(AD\ll tM\). Choose \(d_0\asymp D\) in the physical range, let \(r_0=\sqrt{t^2-d_0}\), and at the disk center \(\sigma_0\) use
+\[
+ h(t-r_0s_v\cdot\sigma_0)\ll AD/t+At\delta^2\ll M.
+\]
+Divide by \(\sqrt{d_0}\) and apply the primitive count. Every disk of radius \(L\gtrsim\delta\) consequently contains \(O(t^{2\eta}(1+(L/\delta)^2))\) centers. This counts actual Gaussian lines even when directions coincide. On the rescaled cap and in \(d/D\), the derivatives of the dyadic amplitude are bounded at each fixed order. In \(m=h(t-r)+hr(1-s_v\cdot\sigma)\), both terms are \(O(M)\) on the cap, also after scaled differentiation. All \((u\partial_u)^k W(u)\) are bounded by the theta formula in the direction identity.
+
+## Absolute estimate up to a sharp radial edge
+
+Put \(\lambda=t\sqrt j,\ \hat\ell=\ell/\sqrt j\). Separate smoothly a near-normal region \(|\hat\ell\cdot\sigma|\ge1/4\) and a far region \(|\hat\ell\cdot\sigma|\le1/2\). In the former, the joint integral permits either the \(d\)-length \(O(D)\) or one integration by parts in \(d\), giving \(O(t/\sqrt j)\). The cutoff at \(U\) contributes a single endpoint of the same size. After division by \(\hat\ell\cdot\sigma\) or scaled differentiation, the angular amplitudes retain their uniform bounds.
+
+At each such \(d\), endpoint included, consider cap centers within a sufficiently large fixed multiple of \(\delta\) of either pole \(\pm\hat\ell\). The area bound and definite two-dimensional Hessian give \(O(\min(\delta^2,\lambda^{-1}))\) per cap. At center distance \(\theta\gg\delta\) from both poles, integration by parts on the cap gives \(O_N(\delta^2(1+\lambda\delta\theta)^{-N})\). These estimates are uniform for all the differentiated symbols. A dyadic annulus of radius \(L\gg\delta\) contains \(O(t^{2\eta}(L/\delta)^2)\) centers. For \(\lambda\delta^2\ge1\), summing the annuli and the pole caps gives \(O(t^{2\eta}/\lambda)\). For \(\lambda\delta^2<1\), use area inside the disks of radius \((\lambda\delta)^{-1}\), then sum the decaying annuli. If this radius exceeds a hemisphere use an entire sphere covering. The common upper bound is
+\[
+ O\left(t^{2\eta}\big(\lambda^{-1}+(\lambda\delta)^{-2}\big)\right).
+\]
+Multiplying by \(O(t\min(D,t/\sqrt j))\) yields \(O(t^{1+2\eta}/j)\) since \(D\ll t^2\delta^2\). In the far region each cap costs \(O_N(\delta^2(1+\lambda\delta)^{-N})\). Covering the whole sphere bounds the number of centers by \(O(t^{2\eta}\delta^{-2})\). This gives \(O_N(t^{1+2\eta}D(1+\lambda\delta)^{-N})\ll t^{1+2\eta}/j\) by \(\lambda\delta\gg\sqrt{Dj}\). Sum all dyads and choose \(\eta\) small for the prescribed \(\varepsilon\), proving (1) and (2).
+
+An [independent angular audit](cap-overlap-audit.md) checks cap multiplicities, the small \(\lambda\delta^2\) case, the sharp edge and the axial tail. Under the norm-preserving rotations of the unrestricted-height expansion, the whole packet \(|\ell|^2=j\) can be relabeled without changing its radius. The fixed original vector in (1) uses unfolded marks. For an inclusive physical shell shift the integer endpoint by \(1/2\) before Poisson, as explained in the [fixed angular mode note](all-fixed-angular-frequencies.md). No absolute convergence is asserted over unrestricted \(j\).
