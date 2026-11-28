@@ -13,7 +13,18 @@
 
 ## 当前可复核的逐点结果与开放步骤
 
-目前两组共享规则给出的最强工作稿条件指数为
+本组最新的整球逐点候选为
+\[
+ E(X)\ll_\varepsilon X^{1227/1982+\varepsilon},\qquad
+ 1227/1982=0.619071644803229\ldots\quad(\text{Dirichlet GRH}).
+\]
+[直接按反函数首曲率系数分带](invariant-curvature-strip.md)利用该系数中两个短参数之间的消去。[局部独立推导](curved-strip-short-gap-audit.md)分别核查短间隙与长窗口，[标准库证书](verify-invariant-strip.py)核查 30 个六维顶点。此数是沿用相邻团队七条规则及本项目前序解析链的工作稿结论。完整论证尚待独立审阅，\(1/2\) 的逐点目标仍然开放。
+
+在单迹 \(t\) 的锐壳上，[两组不同顺序的模数变换与当前拼接](combined-return-ranges.md)将可按目标量级 \(t^{1+\varepsilon}\) 控制的平滑温和尖点谱范围推至 \(K\le t^{9/20}\)，不需 GRH。\(9/20\) 度量可处理的频率范围。原尖壳还要求直到 \(K\) 为 \(t\) 量级的贡献。
+
+另一条路线直接为整个球附加一个平滑平均的整数时间坐标。[整球恒等式](wide-anchor-sphere.md)中常数谱与连续谱各有一个半径一次的项，[Eisenstein 计算](wide-anchor-eisenstein.md)给出的两个系数恰好互抵。[带显式常数的低频范围](broad-anchor-linear-range.md)及[模数端点的逐项互反](broad-anchor-modulus-reciprocity.md)说明高谱何处重新出现普通球的平方根相位。
+
+前一个经核对的整球条件指数为
 \[
  E(X)\ll_\varepsilon X^{9517/15373+\varepsilon},\qquad
  9517/15373=0.6190723996617446\ldots \qquad(\text{Dirichlet GRH}).
