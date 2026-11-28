@@ -116,3 +116,69 @@ The Chebyshev bound on the logarithm of the least common multiple shows that thi
 - Bateman, [On the representations of a number as the sum of three squares](https://doi.org/10.1090/S0002-9947-1951-0042438-4), Trans. Amer. Math. Soc. 71 (1951), 70–101.
 - [Landsberg–Schaar convention](https://planetmath.org/landsbergschaarrelation).
 - The accompanying verification computes both sides of the single-numerator formula from direct and independent finite Gauss sums. It covers even, odd, square, and composite numerators. It checks the signs, phases and constants.
+
+## 5. A shorter finite sum from the fourth moment of quadratic characters
+
+There is an unconditional improvement for a smooth numerator cutoff. Let $V$ be smooth on $[0,\infty)$, identically one on $[0,1]$, and supported on $[0,2]$. Then the proposition holds with
+\[
+ \sum_{a\le A} B_a \quad\hbox{replaced by}\quad \sum_a V(a/A)B_a,
+ \qquad
+ T^{3/2+\epsilon}A^{-1/2+\epsilon}\quad\hbox{replaced by}\quad
+ T^{1+\epsilon}A^{-1/2+\epsilon}.
+\]
+Thus $A=T^2$ suffices with a compactly supported smooth cutoff. Every bound still holds at the prescribed endpoint $M$. The average used in the proof is over the independent dual-shell index $m$.
+
+For each positive $m$ put $F_m(s)=\sum_a P_a(m)a^{-s}$, initially on $\Re s>0$. Odd-prime multiplicativity and the denominator partition give
+\[
+ F_m(s)=\left(1+4^s\sum_{j\ge2}S_{2^j}(m)2^{-js}\right)
+ \prod_{p>2}\sum_{j\ge0}S_{p^j}(m)p^{-js}.
+\]
+For $\Re s\ge-1/2+\eta$ and any fixed $\eta>0$, away from the good primes' $L$-factor this is holomorphic. More explicitly
+\[
+ F_m(s)=E_m(s)\frac{L(1+s,\chi_{-4m})}{L(2+2s,\chi_{-4m}^2)},
+ \qquad E_m(s)\ll_{\epsilon,\eta}m^\epsilon
+ \quad(-1/2+\eta\le\Re s\le1).
+\]
+The factor $E_m$ collects the displayed 2-factor and the odd primes dividing $m$, bounded as in Section 3; the inverse of the denominator $L$ is bounded on this strip by absolute convergence. Also $F_m(0)=b(m)$ by Section 3.
+
+The Mellin transform of $V$ continues with a single simple pole at zero of residue one and decays rapidly on vertical strips away from that pole, as follows by integrating the compactly supported derivative by parts. Invert on $\Re s=1$ and shift to $\Re s=-1/2+\eta$. For every $B>1$,
+\[
+ \left|b(m)-\sum_a V(a/A)P_a(m)\right|
+ \ll_{B,\eta,\epsilon,V} A^{-1/2+\eta}m^\epsilon
+ \int_{\mathbb R}\frac{|L(1/2+\eta+it,\chi_{-4m})|}{(1+|t|)^B}\,dt .
+\]
+The standard polynomial growth of Dirichlet $L$-functions justifies the shift. The needed global mean estimate, for $0<\eta<1/2$ and $U\ge1$, is
+\[
+ \sum_{1\le m\le U}|L(1/2+\eta+it,\chi_{-4m})|
+ \ll_{\eta,\epsilon} U^{1+\epsilon}(1+|t|)^2 .
+\]
+To see this, write $m=k^2d$ with $d$ squarefree. The primitive character depends only on $d$ and has conductor at most $4d$. Each primitive character occurs for at most one such $d$ with fixed $k$. Removing the absent Euler factors costs $O_\epsilon(U^\epsilon)$. Hölder and Heath-Brown's fourth-moment theorem give a primitive first moment $O_\epsilon(Q^{1+\epsilon}(1+|t|)^2)$ up to conductor $Q$. Sum with $Q=4U/k^2$ over $k\le\sqrt U$. [Heath-Brown, *A mean value estimate for real character sums*, Theorem 2](https://doi.org/10.4064/aa-72-3-235-275).
+
+Finally take $U=4T^2$ and bound the cosine by one. The weight $1/\sqrt m$ is $O(1/T)$ on the support, and the integrable decay in $t$ absorbs the displayed polynomial. This gives $O_{\epsilon,W,V}(T^{1+\epsilon}A^{-1/2+\epsilon})$ for the complete replacement. The combined stationary-phase error from Section 2 is still $O_{W,V}(M^{-1/2}\log^2(2A))$.
+
+## 6. Square factors contract the remaining dual sum
+
+For every odd $d=v^2s$ with $s$ squarefree (common primes of $v$ and $s$ are allowed) one has the exact formula, writing $\chi_s(x)=(x/s)$ with $\chi_1=1$,
+\[
+ S_d(m)=\frac1{vs}
+ \sum_{\substack{h\mid\operatorname{rad}(v)\\(h,s)=1\\v^2/h\mid m}}
+       \frac{\mu(h)}h\chi_s(-hn),\qquad n=\frac{mh}{v^2}.
+\]
+Indeed the factor at $p^{2l}$ is
+$p^{-l}(1_{p^{2l}\mid m}-p^{-1}1_{p^{2l-1}\mid m})$.
+At $p^{2l+1}$ it is
+$p^{-l-1}1_{p^{2l}\mid m}\chi_p(-m/p^{2l})$.
+After choosing the second term at precisely the primes dividing $h$, for $p\mid s$ the residual factor $(v/p^l)^2/h$ is equivalent to $h$ modulo squares mod $p$. This proves the formula. In particular
+\[
+ \sum_{m\le U}|S_{v^2s}(m)|\le
+ \frac{U}{v^3s}\,2^{\omega(v)} \qquad(U\ge1).
+\]
+The bound counts multiples starting from 1, so no endpoint error per divisor is needed.
+
+To include all $a$, write $a=2^j d$ with $d$ odd. Then $P_a(m)=L_j(m)S_d(m)$, where $L_0=1+S_4$ and $L_j=S_{2^{j+2}}$ for $j\ge1$. Their sup norms satisfy $\sum_j\|L_j\|_\infty\ll1$. Hence for any bounded numerator multipliers supported on $a\le2A$, the total wave-side contribution from $a$ whose odd part has $v>V\ge1$ is
+\[
+ \ll_{\epsilon,W} T(2A)^\epsilon V^{-2}.
+\]
+Apply the preceding bound with $U=4T^2$, divide by $T$, sum $1/s$ for $s\le2A/v^2$, and sum $2^{\omega(v)}/v^3$ for $V<v\le\sqrt{2A}$ (absorbing an arbitrarily small power of $A$). By the combined kernel error of Section 2, the same bound for the numerator-side packets costs at most the extra $O_W(M^{-1/2}\log^2(2A))$. With the smooth cutoff $A=T^2$ one may therefore remove every numerator whose odd part contains a square $v^2>T$ with total cost $O_{\epsilon,W,V_0}(M^\epsilon)$, where $V_0$ denotes the fixed smooth cutoff function from Section 5.
+
+For the smaller square factors substitute $m=v^2n/h$ directly. Each remaining twist on the wave side has coefficient $\mu(h)/(v^2s\sqrt h)$, modulus $s$, phase $e(\pm\sqrt{(Mv^2/h)n})$, scale $T\sqrt h/v$, and the explicit bounded factor $L_j(v^2n/h)\chi_s(-hn)$. Thus larger $v$ shorten the dual oscillatory sum. The squarefree odd case $v=1$ retains its original length.
