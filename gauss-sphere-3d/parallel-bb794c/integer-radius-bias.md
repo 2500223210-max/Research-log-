@@ -116,3 +116,16 @@ The companion script `check-integer-radii.py` enumerates the two-dimensional dis
 | 2048 | 1.577370 |
 
 The primitive representation formula used in §1 appears in [Chamizo–Iwaniec, On the Sphere Problem, (1.1)–(1.2)](https://ems.press/content/serial-article-files/37876). [Tsang 2000](https://doi.org/10.1112/S0024609300007505) proves an unconditioned two-sided omega bound on the \(r\sqrt{\log r}\) scale using continuous second and third moments. [Heath-Brown 1999](https://ora.ox.ac.uk/objects/uuid%3A4b17126d-c3a0-4827-8fa2-0ad82872d17e/files/me7f34dbccd8f722360ff3e424379cec9) states the \(r^{1+\varepsilon}\) conjecture. These references do not by themselves identify the first appearance of (1).
+
+## A pointwise consequence for the finite wave sum
+
+For every \(R\ge2\) and \(1\le J\le R\), the entire band near all perfect squares obeys
+\[
+ \sum_{\substack{1\le n\le R^2\\ |n-k(n)^2|\le J}} \frac{r_3(n)}n
+ \ll J(1+\log R),\qquad k(n)=\operatorname{nint}(\sqrt n).
+\]
+Indeed, \(k(n)\le J\) contributes \(O(J)\) by annular summation of \(|v|^{-2}\) up to \(O(J)\). For \(k\asymp K\ge J\), (5) proves the sharper version of (4) with \((1+|j|)^3\) replaced by \(H(j)=\prod_{p\mid 2j}(1-1/p)^{-2}\) when \(0<|j|\le K\), apart from the \(u=0\) contribution. For the latter there are \(O(Kr_2(j))\) points, whose sum over \(1\le j\le J\) is \(O(KJ)\) by the elementary two-dimensional disk bound. The dyadic block is thus \(O(J)\), since
+\[
+ \sum_{1\le j\le J}H(j)\ll J\prod_p\big(1+((1-1/p)^{-2}-1)/p\big)\ll J .
+\]
+The \(j=0\) contribution follows from §1. Splitting at \(J\) before the dyadic partition avoids ambiguous blocks straddling the endpoint. In particular, any family \(|n-k(n)^2|\le R^{o(1)}\) is already negligible on the conjectured exponent scale, even after absolute values.
