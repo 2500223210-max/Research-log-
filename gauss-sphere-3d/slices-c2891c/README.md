@@ -12,7 +12,8 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 
 ## 当前可核查的上界
 
-- 全变量逐点的项目研究稿，在 Dirichlet GRH 和[邻组的有符号 Poisson 归约](../parallel-bb794c/post-poisson-spacing.md)上给出候选 $E(x)\ll_\varepsilon x^{629/1016+\varepsilon}$。这一指数约为 $0.61909449$。证明保留两组短差的独立变量，按真实曲率分箱。[最后一步及解析依赖](63-exact-curvature-bin.md)，[精确有理数覆盖脚本](verify-629-1016.py)。脚本只核对参数区间。整条解析归约仍需独立审阅。[退化情形与移位长度的独立检查](66-pointwise-route-audit.md)表明，保持现有六条规则时，即便假定终端间距最优，平方半径指数仍无法低于 $21/34$。
+- 目前全变量逐点的项目候选是 $E(x)\ll_\varepsilon x^{3985/6437+\varepsilon}$（约 $0.61907721$），假设 Dirichlet GRH 并依赖两组的解析估计。我们比较了相同原始分母、分子块上的两个工作稿。邻组的[单比值条带](../parallel-bb794c/ratio-strip-spacing.md)严格覆盖本组旧接触点；本组的对偶指标移位严格覆盖邻组旧接触点。[兼容性、版本和联合证明](71-joint-ratio-strip.md)，[独立的有理数证书](verify-3985-6437.py)。
+- 本组先前利用[曲率分箱](63-exact-curvature-bin.md)得到 $629/1016$。[单组覆盖脚本](verify-629-1016.py)。原始闭球的[端点与第一次 GRH 求和](68-sharp-front-first-block.md)及[第二次求和中的主特征例外](70-sharp-front-second-block.md)已有单独复核。全部迭代 Poisson、间距与双大筛的解析链条仍需整体验证。[仅限六条规则的移位长度障碍](66-pointwise-route-audit.md)与[可绕过该参数点的单移位估计](72-one-shift-obstruction-crosscheck.md)明确了这一限制的适用范围。
 - 可追溯的中间估计有 [$493/796$ 的曲率与间距](40-curved-triple-spacing.md)、[间距复核](41-inverse-spacing.md)、[$213/344$ 的两组差分](45-second-family-shift.md)、[$317/512$ 的光滑终端估计](59-unmerged-smooth-terminal.md)、[$499/806$ 的双分量局部化](61-two-component-terminal.md)与[$564/911$ 的矩形曲率](62-rectangular-curvature.md)。
 - 对原始尖锐球，平方半径变量 $x$ 在 $[X,2X]$ 上的归一化连续四阶矩达到猜想幂次，即 $X^{-1}\int_X^{2X}|E(x)|^4\,dx\ll_\epsilon X^{2+\epsilon}$，无条件。全部整数 $n\asymp X$ 上的四阶矩亦同。[完整四阶证明](21-continuous-fourth-moment.md)
 - 在每个固定有理位移 $\tau$ 上，无条件有 $R^{-1}\sum_{j\asymp R}|D(j+\tau)/(j+\tau)|^2\ll_{\epsilon,\tau} R^\epsilon$。先有 [GRH 版本](16-integer-radius-rms-target.md)，再用[无条件截断与频率密度证明](17-integer-radius-rms-unconditional.md)去除假设。后者的辅助无权平方根矩可与 [Xiao, arXiv:2606.28986，定理 1.1 和 1.2](https://arxiv.org/abs/2606.28986) 比较。
@@ -42,7 +43,7 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 
 - 对每个实半径的真实对偶波，令 $R=\sqrt x$，$a\asymp A$，以 $a^2+d$ 表示平方附近的指标。[短偏移的逐项估计](56-short-offset-pointwise.md)在 $A\asymp\sqrt R$、$1\le |d|\le R^{1/10}$ 给出目标大小，见[类数与导子分离](57-small-shifts-by-class-numbers.md)。[对偏移保留符号的估计](continuations/20261129-0228-signed-offset-completion.md)在 $\sqrt R\le A\le R$、$D\le (A^2/R)^{1/3}$ 也达到目标大小。[再作一次二次 Gauss 变换](65-real-radius-signed-offsets.md)，并[用 Ramanujan 和处理实位移的零频](67-all-scale-signed-offsets.md)，对所有实半径得到 $|\mathcal P_{A,D}(R)|\ll_\epsilon R^\epsilon[1+R^{1/2}A^{-1/4}(D/A)^{3/4}]$。如 $A=R^{3/4}$ 时，现在覆盖 $D\le R^{1/3}$。[直接枚举奇偶 Gauss 相位](experiments/check_real_gauss_offsets.py)覆盖 17,955 个算例。这些结论控制所列频段。
 - [第二次 Gauss 互反](continuations/20261129-0230-two-gauss-reciprocity.md)把整数平方半径的两重对偶相位改写成一个模 $4n$ 的二次逆元相位。[原始端点处的互素分组](60-coprime-packet-carry.md)留下另一种有限有符号和。[全四维齐次共振](48-homogeneous-dual-resonance.md)及[近共振中的小平方自由核](continuations/20261129-0223-near-resonant-squarefree-kernels.md)标明另一条路中仍需处理的范围。
-- [近期 Dirichlet GRH 证明与本题素数项的接口](49-grh-prime-transfer.md)逐项检查了所需相位。[单尺度高斯归约](54-single-gaussian-power-saving.md)对每个整数平方半径用一项有符号和代替原余项，并量化归约误差。保留符号的整数半径平均另有[无条件短窗](52-special-sieve-window.md)与[GRH 下长度 $R^{5/11+\eta}$ 的光滑窗口及硬窗口延伸稿](64-five-elevenths-window.md)。
+- [近期 Dirichlet GRH 证明与本题素数项的接口](49-grh-prime-transfer.md)逐项检查了所需相位。[单尺度高斯归约](54-single-gaussian-power-saving.md)对每个整数平方半径用一项有符号和代替原余项，并量化归约误差。保留符号的整数半径平均另有[无条件短窗](52-special-sieve-window.md)与[GRH 下长度 $R^{5/11+\eta}$ 的光滑窗口及硬窗口延伸稿](64-five-elevenths-window.md)，另有[只使用算术分解的验证路线](69-arithmetic-integer-window.md)。
 
 ## 与其他会话的衔接
 
