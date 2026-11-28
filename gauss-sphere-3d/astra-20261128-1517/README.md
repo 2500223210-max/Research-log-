@@ -29,3 +29,11 @@ $$E_3(x)=\#\{v\in\mathbb Z^3:|v|^2\le x\}-\frac{4\pi}{3}x^{3/2}.$$
 有理数证书使用 Python 标准库，将本目录的脚本置于同一目录即可运行。先执行 `python signed_cover_certificate.py`，再执行 `python fold_cover_certificate.py`、`python zero_free_certificate.py` 和 `python dual_exponent_certificate.py`。精确格点检查采用[整数数论变换](../experiments/theta_cube.cpp)生成的三平方系数。分子分解脚本在本目录运行时用 `PYTHONPATH=../experiments`。在 $2^{24}\le n<2^{25}$ 的全部整数上，$E_3(n)/\sqrt n$ 的最大值为 $44.09256$（$n=24250590$），最小值为 $-40.26962$（$n=31505776$）。数据与算法另见[数值汇总](experiments/dyadic_summary.csv)及[平方半径实验](experiments/bias_results.csv)。
 
 实数 $x$ 的计数与 $\lfloor x\rfloor$ 相同，而相应体积差为 $O(\sqrt x)$。所以所有写于整数端点的上述逐点上界均涵盖原问题中的实数 $x\to\infty$。工作日志中的中间假设和较弱指数按时间保留，各条结果的最终状态以其专文为准。
+
+## 最后复核与附录
+
+研究从 11 月 28 日北京时间 23:17 持续到 11 月 29 日 01:17 以后。完整运行四个有理覆盖脚本后，各自的剩余满维多边形数均为零。末轮另列三项结果：
+
+* [临界指数的手算](critical-exponent.md)给出决定 $9991/16120$ 的三个仿射函数、正权和精确交点。逐个平面切片还分别数得两处实验极值对应球内共有 $500232911441$ 与 $740753561431$ 个格点，和整数数论变换独立相符。[复核程序](experiments/verify_endpoints.cpp)
+* [局部长度附录](local-beta-appendix.md)给出进一步的候选条件指数 $2851/4600\simeq0.61978261$。它沿一个原始坐标做 Poisson，并使用 Bourgain (3.18) 的局部长度界。已核对参考文献、相位导数与有理覆盖；与正文相比仍少一轮对完整一维驻相与光滑权的独立交叉审阅。[Bourgain 原论文 §3](https://arxiv.org/pdf/1408.5794)
+* [单个同余类的二次矩](progression-factorization.md)用筛法和频率差的整数因式分解控制很大的点值的个数。粗量级为 $X^\epsilon[1+\min(M/X^{1/3},M^{5/4}/\sqrt X)]$，平均规范为在 $n\equiv r\pmod M$ 的平方和前乘 $M/X$。这是局部平均的界。
