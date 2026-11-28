@@ -39,3 +39,17 @@ At each such \(d\), endpoint included, consider cap centers within a sufficientl
 Multiplying by \(O(t\min(D,t/\sqrt j))\) yields \(O(t^{1+2\eta}/j)\) since \(D\ll t^2\delta^2\). In the far region each cap costs \(O_N(\delta^2(1+\lambda\delta)^{-N})\). Covering the whole sphere bounds the number of centers by \(O(t^{2\eta}\delta^{-2})\). This gives \(O_N(t^{1+2\eta}D(1+\lambda\delta)^{-N})\ll t^{1+2\eta}/j\) by \(\lambda\delta\gg\sqrt{Dj}\). Sum all dyads and choose \(\eta\) small for the prescribed \(\varepsilon\), proving (1) and (2).
 
 An [independent angular audit](cap-overlap-audit.md) checks cap multiplicities, the small \(\lambda\delta^2\) case, the sharp edge and the axial tail. Under the norm-preserving rotations of the unrestricted-height expansion, the whole packet \(|\ell|^2=j\) can be relabeled without changing its radius. The fixed original vector in (1) uses unfolded marks. For an inclusive physical shell shift the integer endpoint by \(1/2\) before Poisson, as explained in the [fixed angular mode note](all-fixed-angular-frequencies.md). No absolute convergence is asserted over unrestricted \(j\).
+
+## Uniformity at every frequency, with a logarithmic loss
+
+In fact (1) can be strengthened to an absolute-constant estimate for **every** nonzero \(\ell\), without a polynomial truncation:
+\[
+ \sum_v|I_v(\ell)|\ll \frac{t}{j}\bigl(1+\log(2+t j)\bigr)^2.  \tag{3}
+\]
+This asserts summability over all directions at one frequency; radial summation still requires signs. If \(U\le1/j\), positivity already proves (3). Otherwise omit \(0<d<1/j\) at the absolute cost \(O(t/j)\). There are \(O(1+\log(2+tj))\) dyadic \(D\)'s left.
+
+For \(d\asymp D\), use **one** smooth low block \(0\le m/\sqrt d\lesssim1\) of scale \(M=\sqrt D\) and higher dyads \(m/\sqrt d\asymp L\ge1\) of scale \(M=L\sqrt D\). No lower positive lower bound on \(m\) is needed in the low block: \(W\) is smooth up to zero with bounded derivatives there, and every occurrence of \(m\) after scaled differentiation is \(O(M)\). Cutoffs in the dimensionless ratio \(m/\sqrt d\) have the same scaled symbol bounds. In the high blocks each of the derivative estimates for the weight has an extra \(O_{N,k}((1+L)^{-N})\) by the theta formula. Keep this factor through integration by parts. The primitive cap-overlap bound is now \(O((1+L)^2)\), where \(L=1\) in the low block. Use \(\delta=\min(c_0,(M/(At))^{1/2})\) for fixed small \(c_0>0\). If it is capped because \(M/(At)\) is large, subdivide the sphere into a fixed atlas of sufficiently small caps, and observe that \(At\ll M\). In this case, at a fixed direction all the marks of the given height dyad have \(h(t-rs_v\cdot\sigma)\ll M\), and the primitive count bounds the number of all the marks by \(O((1+L)^2)\). All fixed chart derivative bounds follow from \(At\ll M\). For the radial arguments we still have \(\lambda\delta\gg\sqrt{Dj}\), since \(D\le4t+1\), and \(D\ll t^2\delta^2\). The near/far argument above now gives
+\[
+ \ll_N (t/j)(1+L)^{-N}
+\]
+for each \(D,A,L\), after absorbing the at-most-quadratic growth of overlaps. The number of dyadic \(A\)'s with \(AD\ll tM\) is \(O(1+\log_+(tL/\sqrt D))\). Summing the geometric \(L\)-blocks and then the remaining \(D\)-blocks gives (3). The smooth symbols and primitive count used in this argument have absolute constants independent of \(j\).
