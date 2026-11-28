@@ -83,3 +83,29 @@ Then for the same dyadic bump the signed moment is
  +O_{\varepsilon,W}(K^{3/2+\varepsilon}).
 \]
 Here \(\gamma_{\rm E}\) is Euler's constant. Indeed \(\sum_{l\le Z,\ l\ \mathrm{odd}}l^{-1}=\tfrac12\log Z+(\gamma_{\rm E}+\log2)/2+O(1/Z)\), and \(\sum_{n\le K}n^{-3/2}O(\sqrt{n/K})=O(K^{-1/2}\log K)\). The omitted tail of the main term is \(O(K^{-1/2})\) after combining the two logarithms. The nonzero logarithmic coefficient is another reason to retain the squared-index main terms. A complete symmetric-square central value has its own second approximate-functional-equation piece and local factor at two.
+
+## Exact diagonalization of the odd-index main terms
+
+There is a useful elementary identity for the matrix just found. Write odd \(m=q r^2,\ n=q's^2\) with \(q,q'\) squarefree. Different squareclasses have zero main term. For \(q=q'\), define
+\[
+  B(q)=\prod_{p\mid q}(1+\chi_{-4}(p)/p),\qquad
+  B_q(v)=\prod_{\substack{p\mid v\\p\nmid q}}(1+\chi_{-4}(p)/p).
+\]
+The matrix entry within this class is
+\[
+ M_{q r^2,q s^2}=\frac{B(q)}{rs}
+                      \sum_{v\mid(r,s)}v^2B_q(v).                       \tag{2}
+\]
+To verify it, let \(H_q(g)=(\chi_{-4}(q)/q)\sum_{l\mid qg^2}\chi_{-4}(l)l\). Its value at \(g=1\) is \(B(q)\). In the normalized factor \(H_q(p^e)/H_q(1)\) the difference from exponent \(e-1\) is \(p^{2e}(1+\chi_{-4}(p)/p)\) if \(p\nmid q\), and \(p^{2e}\) if \(p\mid q\). Multiplication over prime powers proves (2).
+
+For example the main quadratic form on arbitrary finite odd-index coefficients becomes the exact positive expression
+\[
+ \sum_q B(q)\sum_v B_q(v)
+       \left|\sum_{k\ge1}\frac{a_{q(vk)^2}}{k}\right|^2 .
+\]
+It exhibits the unique source of off-diagonal terms inside each squareclass. Möbius inversion now gives an explicit set of normalized variables:
+\[
+   L_{q,v}(f)=\sum_{k\mid v}\frac{\mu(k)}k\,
+                          \lambda_f(q(v/k)^2).
+\]
+Their limiting main Gram matrix, in the original \(b_f\)-weighted smooth average, vanishes off the exact pair \((q,v)=(q',v')\); its diagonal value is \(B(q)B_q(v)>0\). In particular the first moment vanishes unless \((q,v)=(1,1)\). This is an arithmetic subtraction on the actual Hecke coefficients. The quantitative errors are those of (1) summed over the finitely many divisors in the indicated variables. This calculation gives no saving from treating a variable of growing index as a fixed limit.
