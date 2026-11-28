@@ -1,0 +1,28 @@
+# Coordinate sign symmetries on real projective space: an exact equivariant obstruction and a smooth counterexample to symmetry inheritance
+
+Let m=n+1, N=m(m−1)/2, and H={±1}^m/{±I} act by coordinate sign changes on RP^{m−1}. For n≥3 the following give both sides of an important distinction.
+
+* Every H-equivariant smooth immersion of RP^n into a Euclidean space with an isometric H-action requires at least N+1 ambient coordinates. This applies to every H-invariant metric, including the round one, and already applies without an isometry condition on the immersion. An equivariant smooth (indeed analytic) embedding exists in R^{N+1} for the topology and an induced metric.
+* There is a smooth H-invariant metric on RP^n with a global smooth isometric embedding in R^{N−floor((n+1)/2)+2}. In particular its ambient dimension is at most N, and strictly smaller than N for n≥5. It gives an explicit counterexample to any unconditional assertion that global smooth realizations of H-invariant metrics can always be made H-equivariant in the same target.
+
+## Lower bound for all equivariant immersions
+
+Translate to an H-fixed origin in the target by averaging. The real characters χ_{ij}(s)=s_i s_j for 1≤i<j≤m are N distinct nontrivial characters. At the H-fixed projective coordinate point [e_i], the tangent directions toward e_j have these characters. Injectivity of the derivative forces every one of the N characters to occur in the ambient representation. If the target has dimension N it has each character exactly once and no trivial summand. The projective coordinate line L_{ij}=P(span(e_i,e_j)) is fixed pointwise by ker χ_{ij}. Its image would be contained in the fixed space of this subgroup, which is the single χ_{ij}-axis. No smooth immersion of the compact circle L_{ij} into a line exists. A smaller dimension already fails the tangent character count.
+
+Choose distinct real λ_i and a unit representative x on the sphere. All N pair products x_i x_j and the one extra scalar h=Σλ_i x_i² give the asserted H-equivariant analytic embedding into R^{N+1}. The proof of injectivity and immersion is also a special case of the reconstruction below with no deleted edges.
+
+## Reusing pair coordinates with disjoint supports
+
+Choose the matching P={(1,2),(3,4),…} of size r=floor(m/2), and take λ_i=i. Retain y_{ij}=x_i x_j for all pairs outside P. Retain h=Σ i x_i², and one more scalar
+
+    z=Σ_{(a,b)∈P} β(x_a²+x_b²) x_a x_b,
+
+where β is smooth, zero up to 2/3 and one near 1. The supports of the different summands, and of their derivatives, are disjoint on the sphere. Each individual summand changes by a single sign character. Consequently dz⊗dz is H-invariant, as are dh⊗dh and every dy_{ij}⊗dy_{ij}. The map (all retained y,h,z) descends to RP^n; its induced metric is H-invariant even though the z-coordinate need not change by one sign globally.
+
+We verify injectivity. With S the support of x, the nonzero observed edges are precisely the edges of the complete graph on S minus deleted matching edges. If there is any observed edge, all nonzero vertices are incident to observed edges: for |S|≥3 each vertex misses at most one neighbor, and the |S|=2 case is immediate. Thus S is determined by the data. The observed graph is connected. For two possible representatives their nonzero coordinate ratios a_i satisfy a_i a_j=1 on all edges. If the graph has an odd cycle all a_i are the same sign of unit magnitude. In the bipartite case the a_i have common sign, with magnitude u on one part and 1/u on the other. The λ intervals of the two parts are disjoint. Indeed the only connected bipartite graphs occurring are a single edge, a three-vertex path whose two endpoints form a deleted matched pair, or the four-cycle with two matched pairs as opposite parts. Each matched pair consists of consecutive integers and the pair intervals are disjoint. Holding both total squared mass and its h-weighted sum fixed forces each part's total mass to stay fixed, as their separate weighted averages differ and are invariant under within-part scaling. Hence u=1.
+
+If no edges are visible, x is on a matched coordinate line or at a coordinate point. A line's possible h-values form exactly its corresponding interval [a,b]; these intervals are mutually disjoint, and coordinates outside the matching give distinct additional singleton values. Within a line the norm and h determine both squared magnitudes, and z=x_a x_b determines their relative signs. This also distinguishes its two axes.
+
+For the derivative, at support size at least two with an observed edge, every outside coordinate variation is detected by an edge to an active vertex (each outside vertex misses at most one). On S put u_i=δx_i/x_i. The equations dy=0 give u_i+u_j=0 on all observed edges. An odd cycle forces zero. On the two bipartite parts u_i=±c. The norm and h derivatives then give zero variation in the parts' two masses by the same distinct-averages argument, hence c=0. Along a matched coordinate line the norm, h and z have injective derivative on its tangent (the latter two parametrize a nondegenerate ellipse in double-angle coordinates); derivatives normal to the line are seen by the retained edge products. At a coordinate axis e_i all tangents except the matched partner, if any, are seen by retained edges, and that last one by dz. Compactness proves the resulting injective immersion is an embedding.
+
+The smooth metric in the second statement is specifically constructed and need not be the round metric. Its embedding dimension is an upper bound; we do not establish its exact unrestricted minimum. No statement here transfers a merely intrinsic group action to the ambient space of an arbitrary realization.
