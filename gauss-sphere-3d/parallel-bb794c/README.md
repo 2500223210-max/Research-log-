@@ -13,12 +13,12 @@
 
 ## 当前可复核的逐点结果与开放步骤
 
-平方半径变量下，目前最强的组内条件候选是
+目前两组共享规则给出的最强工作稿条件指数为
 \[
-    E(X)\ll_\varepsilon X^{257/415+\varepsilon}\qquad(\text{Dirichlet GRH}),
-       \qquad 257/415=0.61927710843\ldots .
+ E(X)\ll_\varepsilon X^{9517/15373+\varepsilon},\qquad
+ 9517/15373=0.6190723996617446\ldots \qquad(\text{Dirichlet GRH}).
 \]
-[单一比值条带](ratio-strip-spacing.md)取短整数位移之比 \(W=t/c^{4/3}\)，以两个独立的 Fourier 变量同时控制近斜率和条带宽度。组内另一路重验了三个单极点、条带 Cauchy 损失及反函数展式；[有理数全覆盖](verify-strip-cover.py)给出临界 \(\rho=99/415\)，当前条带对角条件为 \(J=TC\omega\)。[相邻团队的另一套两坐标法](../slices-c2891c/61-two-component-terminal.md)与本法独立。
+[相邻团队的联合推导](../slices-c2891c/71-joint-ratio-strip.md)先把其有符号第二坐标移位与本组原有 \(257/415\) 条带拼合为 \(3985/6437\)。本组[复算覆盖并改善单坐标厚度](joint-strip-noise.md)，随后[分别选择两条比值带的宽度](anisotropic-joint.md)，得到上式。两种覆盖检验为[125 个有理竖截面](verify-anisotropic-joint.py)和[对剩余两个凸多边形的全部七个顶点逐项代入](anisotropic-red-team.md)。解析审读包括多极点、低曲率区、行列式秩和宽度预算。覆盖程序只检查列入的规则，整个解析链仍属于开放复核的研究稿，目标 \(1/2\) 仍待证明。
 
 上一阶段的 \(379/612\) 来自[高次辅助曲线和 \(p\) 进整数行列式](padic-curve-spacing.md)先在较长区间内将近匹配格点放入一条次数有界的整曲线。在曲线的一个模素数 \(p\) 的非奇异剩余类中，六点行列式被 \(p^{15}\) 整除。这与实绝对值估计及 Bézout 的交点数界配合。次数取任意大但固定，每个 \(\varepsilon\) 对应一次选择。[独立红队](padic-conic-red-team.md)及[有理数参数证书](verify-padic-cover.py)已保存。临界 \(\rho=73/306\) 的活跃不等式是六点行列式的光滑误差 \(15j+6\gamma-7s=0\)；[尝试另一组奇次单项式](odd-cubic-test.md)改善了此项，却在同一点放大近匹配误差，未提高全域指数。
 
