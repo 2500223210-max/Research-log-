@@ -50,3 +50,14 @@ The entire \(L(1+z,\chi_{-4})\) factor cancels before any line shift. At zero th
  =t+O_\epsilon\bigl(t^\epsilon d/t\bigr).
 \]
 Here \(1\le d\le4t\), so \(|s_d/2-t|\ll d/t\). Integrating and combining with (3) proves (1). The additional isolated determinant \(d=0\) in the sharp criterion costs \(O_\epsilon(t^{1+\epsilon})\). No averaging in \(t\) was used.
+
+### An exact independent check by spherical averaging
+
+In fact the continuous-in-\(m\) comparison underlying (3) admits an identity for every \(t>\sqrt d>0\). With \(r=\sqrt{t^2-d}\),
+\[
+ \sum_{h\ {\rm odd}}\rho(h)
+ \int_{h(t-r)}^{h(t+r)}\mathcal W(m/\sqrt d)\,dm=r . \tag{5}
+\]
+To prove it, take the positive partition over primitive Gaussian directions for any real positive Hermitian matrix with eigenvalues \(t-r,t+r\). Average the orientation of its eigenbasis over the unitary group. For a fixed marked column of Euclidean squared norm \(h\), its Hermitian value is uniformly distributed on \([h(t-r),h(t+r)]\): the squared absolute first coordinate of a uniform unit vector in \(\mathbb C^2\) is uniform on \([0,1]\). At odd height there are exactly \(2h\rho(h)\) primitive columns modulo common Gaussian units, by the conic parametrization and its eight determinant-one completions. At height \(2h\) for odd \(h\) there are \(4h\rho(h)\), and multiples of 4 are absent. Insert these counts and change variables in the even integral; (5) follows. Equivalently, for \(Y=(t+r)/\sqrt d\),
+\(\sqrt d\sum_{h\ {\rm odd}}\rho(h)[F(h/Y)-F(hY)]=r\).
+This proves the continuous main comparison directly up to an exponentially small lower-end tail in our thin shell. The Mellin identity (4) is an independent arithmetic verification.
