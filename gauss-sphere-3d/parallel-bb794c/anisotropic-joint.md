@@ -72,3 +72,5 @@ $$
  = (10430,1554,3108,1458,2916,1522,2660,8556,-3396,96,224,328)/15373 .
 $$
 此处邻组规则 $I$ 与首修正的对偶指标移位同时取等。新盒的总宽度预算 $a+d-j=\beta_t+\beta_c$，真实曲率由两项共同达到。代回得 $(1+\rho)/2=9517/15373$。
+
+An independent limiting check gives a benchmark for this fixed outer collection. Replacing the last spacing expression by the ideal density \(1/Z+1/(HTC)\) with cost-free perfect counting moves the joint threshold to \(\rho=5/21\), or \(X^{13/21+\epsilon}\), touching \((u,v)=(2/3,2/21)\). This calculation describes the assumed rules only. It does not bound other analytic methods.
