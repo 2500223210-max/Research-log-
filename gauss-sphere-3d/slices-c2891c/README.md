@@ -10,6 +10,15 @@ S(N)=2J+1+4\sum_{|z|\le J}\sum_{d\le N-z^2}\chi(d)\left\lfloor\frac{N-z^2}{d}\ri
 
 文献基准见 Bellotti–Kerr [定理 1.1 及引言](https://arxiv.org/html/2610.29636v1)。无条件定理在平方半径变量给出指数 $55/84$。同文引言给出的完全 GRH 比较指数是 $5/8$。仓库中的 $463/741$ 仍按其作者标注视为候选结果。
 
+## 当前可核查的上界
+
+- 对原始尖锐球，平方半径变量 $x$ 在 $[X,2X]$ 上的归一化连续四阶矩达到猜想幂次，即 $X^{-1}\int_X^{2X}|E(x)|^4\,dx\ll_\epsilon X^{2+\epsilon}$，无条件。全部整数 $n\asymp X$ 上的四阶矩亦同。[完整四阶证明](21-continuous-fourth-moment.md)
+- 在每个固定有理位移 $\tau$ 上，无条件有 $R^{-1}\sum_{j\asymp R}|D(j+\tau)/(j+\tau)|^2\ll_{\epsilon,\tau} R^\epsilon$。先有 [GRH 版本](16-integer-radius-rms-target.md)，再用[无条件截断与频率密度证明](17-integer-radius-rms-unconditional.md)去除假设。后者的辅助无权平方根矩可与 [Xiao, arXiv:2606.28986，定理 1.1 和 1.2](https://arxiv.org/abs/2606.28986) 比较。
+- 任意共同实位移的均方根一致界，在 Dirichlet GRH 下为 $O_\epsilon(R^{1/18+\epsilon})$；[两侧二次 Gauss 求和证明](24-real-shift-rms.md)。[随尺度增长的有理逼近分母](20-uniform-real-shifts.md)另给无条件的一致指数 $1/9$。
+- 允许平方半径有随 $R$ 增长的共同偏移 $b$ 时，Dirichlet GRH 下 $E(j^2+b)/\sqrt{j^2+b}$ 的均方根对 $|b|\le R^{1/3}$ 达到 $R^\epsilon$；[依赖偏移的估计](18-displaced-squared-endpoints.md)。先对每个 $j$ 取一小段端点的最大值，再对 $j$ 取均方的版本见[整段最大值](15-maximal-square-neighborhoods.md)。
+- [算术相位互反](22-arithmetic-block-reciprocity.md)给出各有理分母块的逐点估计，以及固定有理位移上的条件四阶界。此处和前述所有平均定理都允许例外端点；本目录尚无对所有 $x$ 的 $O_\epsilon(x^{1/2+\epsilon})$ 证明。
+- 关于有符号短窗，[整数样本的 $3/5$ 谱推导](19-integer-mean-three-fifths.md)、[Kuznetsov 前缀研究稿](23-spectral-prefix-draft.md)及[导子下降研究稿](25-spectral-conductor-drop-draft.md)涉及额外谱归一化与均方估计，后二者应连同依赖项独立审阅。另一个会话提出全变量的条件逐点上界 [129/208](../astra-20261128-1517/signed-two-dimensional.md)；其原文明确标注为项目工作稿。
+
 ## 本会话研究索引
 
 在以下各文中，$E(x)$ 使用平方半径变量，$D(r)=E(r^2)$。计数包括球面上的格点。所有指数带任意小幂时均允许常数依赖于该小幂。本目录记录工作推导；外部文献与仓库推导分别标注。
