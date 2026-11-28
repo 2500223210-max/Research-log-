@@ -75,3 +75,23 @@ $$
 由 (5) 及三角不等式，$S_H-F_{Q,H}$ 在 $[T,2T]$ 的归一化均方至多 $O(H^2(Q^{-1}+T^{-4/9}))$。以 $\lambda/2$ 分开两个偏大集合，分别用 $2k$ 阶和二阶 Markov 不等式，得到 (2)。取固定 $H$，再作二进覆盖即可得 (1)。
 
 **输入文献。** S. K. K. Choi, A. V. Kumchev and R. Osburn, [On sums of three squares](https://maths.ucd.ie/~osburn/threefinal.pdf)，第 2 页列出 Müller 的 $14/9$ 余项。其余只用二次 Gauss 和、大筛、Poisson 求和及 Mertens 的经典估计。
+
+## 在两个不同分母阈值处分开高矩和均方
+
+(2) 中的第二项还能加强。在 $H\le Q=\lfloor T^{1/(2k)}\rfloor$ 的范围，
+$$
+ \frac1T\#\{|S_H(n)|\ge\lambda:T\le n\le2T\}
+ \ll_k \frac{L^{s_k}}{\lambda^{2k}}
+    +\frac{H T^{-1/(2k)}+H^2T^{-4/9}}{\lambda^2}. \tag{6}
+$$
+这对 $k\ge3$、$H\le Q$ 给出余项 $O(H T^{-1/(2k)}/\lambda^2)$。证明只须在 (5) 中先取 $U=\lfloor T^{4/9}\rfloor$。其实 (5) 对任何固定 $\eta>0$ 及 $U\le T^{1/2-\eta}$ 成立，理由是 Poisson 中 $U/\sqrt T\le T^{-\eta}$，且一维非对角线的频率差至少 $U^{-2}\ge T^{-1+2\eta}$，所有多项式损失均由任意大的光滑次数吸收。因此 $S_H-F_{U,H}$ 均方为 $O(H^2T^{-4/9})$。对 $Q<q\le U$ 的中间块，直接对整块 $F_{U,H}-F_{Q,H}$ 作二阶大筛，其均方至多为相应 Haar 能量的常数倍。用 $q>Q\ge H$ 得后者 $\ll\sum_{q>Q} H/q^2\ll H/Q$。最后对低分母块仍用 $2k$ 阶估计。这样避免在所有模数上同时支付 $H^2$ 的三角不等式代价。
+
+## 固定壳宽时，普通高阶矩也达到 Haar 极限
+
+对每个固定 $H$ 和 $k\ge2$，进一步有
+$$
+ \lim_{T\to\infty}T^{-1}\sum_{n\le T}|S_H(n)|^{2k}
+ =\|F_{\infty,H}\|_{2k,\mathrm{Haar}}^{2k}
+ \ll_k(\log(2H))^{2k^2+k}. \tag{7}
+$$
+其证明需要消除稀疏大值对矩收敛的影响。先在 $[T,2T]$ 上讨论。由 $f(n)\ll_\epsilon n^\epsilon$，固定 $H$ 时实际壳和的上界为 $O_{H,\epsilon}(T^\epsilon)$。在 (2) 中用 $k'=k+1$，把例外密度乘以 $2k\lambda^{2k-1}$，从任意固定 $B>1$ 积分到这一实际最大值（并计入 $B^{2k}\Pr(|S_H|>B)$）。第一项所得 $O_{k,H}(B^{-2})$。第二项所得 $O_{k,H,\epsilon}(T^{-1/(2k')}T^{(2k-2)\epsilon})$，选够小的 $\epsilon$ 即趋于零。因此该平均下 $|S_H|^{2k}$ 一致可积。另一方面无限有理频谱的均方完备性使 $S_H$ 的自然分布收敛到 $F_{\infty,H}$ 的 Haar 分布：对有界 Lipschitz 测试函数，先逼近固定有限周期多项式，取 $T\to\infty$，再令截断趋于无穷。截断测试函数与上述大值控制即给出普通矩的收敛。由二进求和，结论同样对 $n\le T$ 成立；(4) 给出声称的 $H$ 一致常数。
