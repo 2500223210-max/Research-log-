@@ -146,3 +146,155 @@ weight raising/lowering norm \(\tau^2+(k-1)^2/4\) at \(k=1/2\).
 Its positive holomorphic constituent has no negative Fourier mode
 even after weight differentiation, leaving no discrete
 zero-exponent term in the specified output row.
+
+## Uniform extension to the full metaplectic cuspidal output
+
+Here the flexibility to choose \(M_0\) arbitrarily large is important.
+The following truncation and ODE argument supplies the uniform step
+referred to earlier for the polynomial-size range \(r_f\le R^b\),
+where \(b>0\) is any fixed exponent. It concerns the **metaplectic
+cuspidal output** of the scalar family. It makes no estimate for
+either continuous component from its absolute spectral mass.
+
+Use the theta product and Kirillov vector described above. Expand
+the latter twice in \(h/A^2\), using the finite Taylor terms as
+separate vectors independent of \(A\), with prefactors
+\((h/A^2)^j\). All orders of the compact-shape Kirillov norms of
+the remainder divided by \((h/A^2)^2\) are bounded in the same way
+as those of the original fixed shape. For a source representation
+of Casimir \(1/4+r_f^2\), the three Lie operators in its unitary
+Kirillov realization are, up to numerical constants, multiplication
+by the coordinate, its logarithmic derivative, and a second-order
+operator with coefficients combinations of the coordinate, its
+inverse and \((1/4+r_f^2)/x\). On a fixed compact subset of the
+positive axis one therefore has derivative bounds of order \(j\)
+of size \(O_j((1+|r_f|)^{2j+C_0})\). If converting from the
+isometric Kirillov normalization to Hecke eigenvalues a polynomial
+Rankin factor suffices, as in the project's initial adjunction.
+These estimates pass to the product with the fixed theta vector:
+every fixed Lie derivative of the ground theta has cusp growth at
+most height to the power \(1/4\), since its zero row is the value of
+a fixed Schwartz function at zero and its nonzero rows decay.
+The source vector and its Lie derivatives have zero constant term
+at each cusp. Horizontal Poincaré on each closed cusp horocycle
+therefore absorbs a factor of height using one more right Lie
+derivative; the unipotent derivative in these coordinates equals
+height times the coordinate \(x\)-derivative, up to bounded rotation
+of the Lie generator. Integrating proves the required ordinary
+inhomogeneous product Sobolev bounds
+\[
+   \|F\|_{H^j}\ll_j R^{b(2j+C_1)} .
+\]
+For a nonsingular source cusp use Poincaré with its fixed nontrivial
+translation phase. The same proof handles each of the Taylor
+vectors and its uniformly bounded rescaled remainder.
+
+On the fixed metaplectic quotient let \(\mathcal C\) be the
+Casimir and \(\partial_K\) its right rotation generator. A positive
+elliptic second-order operator may be chosen as
+\(c_0+c_1\mathcal C-c_2\partial_K^2\), with sufficiently large
+positive rotation coefficient and Casimir sign giving the
+positive horizontal symbol. Its eigenvalue on each unitary
+\((p,\tau)\)-line is comparable with
+\(1+p^2+|\tau|^2\), also on discrete-series constituents where
+\(|\operatorname{Im}\tau|\ll |p|+1\). These commuting spectral
+projectors preserve cuspidal and continuous Hilbert subspaces.
+At height \(y=A^{-2}\) a Sobolev point bound is
+\(|F(g)|\ll A^{C}\|F\|_{H^{j_0}}\) for fixed \(C,j_0\).
+For example the greatest cusp height of its reduction is
+\(O(1/y)\); local Sobolev on a fixed hyperbolic group ball incurs
+at most a fixed power of this height from its overlap with a
+fundamental domain. This bound also holds for the Fourier row and
+for a fixed right derivative. Thus with \(J>2b+2\), the
+projection to \(|p|+|\tau|>R^J\) of the cuspidal part is
+negligible to any prescribed power of \(R^{-1}\), even after
+multiplication by any fixed power of \(A\le R^{M_1}\). Increase
+the order of the Sobolev bound after fixing \(M_1\); every extra
+derivative saves \(R^J\) and costs at most \(R^{2b}\).
+For negligibility of the Taylor remainder on the *lower* part one
+uses its factor \((h/A^2)^2\) and the sharper uniform mode bounds
+in the following paragraphs, avoiding any need to make a crude
+Sobolev exponent smaller than its Taylor gain. Equivalently expand
+to a fixed order greater than \((C+3)/2\) in the crude point bound;
+all additional retained powers are easier than the leading one.
+
+It remains to work on modes \(|p|+|\tau|\le R^J\). At fixed
+level their number with multiplicities and weights is polynomial in
+\(R^J\). This follows from the fixed weight principal-series Weyl
+upper bound, the dimension bound in holomorphic weight, and the
+single K-type multiplicity in each representation. Evaluate a
+unit vector's \(-h\) Fourier row and its logarithmic derivative at
+\(x_0=R^{-2J-4}\), or height \(y_0=x_0/(4\pi h)\).
+By the same Sobolev bound for a joint eigenvector both values are
+\(O(R^{C_J})\) for some constant independent of the eventual
+choice of \(M_0,M_1\). The log derivative on this horocycle is a
+right diagonal derivative at angle zero. This point bound on the
+entire normalized row includes its unknown arithmetic Fourier
+coefficient.
+
+For the real principal series at \(x=4\pi h/A^2\) the Frobenius
+solutions of the signed Whittaker ODE are
+\[
+ x^{1/2\pm i\tau}e^{-x/2}\,
+ {}_1F_1(1/2\pm i\tau-p';1\pm2i\tau;x),
+\]
+where the Whittaker index \(p'\) contains the actual sign of the
+Fourier mode. On \(0<x\le x_0\) their analytic factors are
+\(1+O(R^{C'_J}x)\), with \(x\partial_x\) of the factors bounded
+likewise; directly from the power series one may take
+\(C'_J=J+O(1)\). Indeed the denominator in its \(n\)-th ratio is
+\((n+1)(n+1\pm 2i\tau)\), and the numerator has size
+\(O(n+1+R^J)\). Their log-derivative determinant after division by
+the powers at \(x_0\) equals \(-2i\tau(1+O(x_0))\), also directly
+from Abel's identity for the Whittaker ODE. Real cuspidal
+\(\tau\ne0\) have a positive distance from zero since there are
+finitely many principal-series representations at bounded Casimir.
+Thus their two power coefficients, determined from the two
+evaluations at \(x_0\), are \(O(R^{C''_J})\). The repeated root
+\(\tau=0\) has the standard logarithmic second solution, obtained
+by parameter differentiation, with the same conclusions up to
+logarithms. The finitely many complementary parameters have fixed
+exponent separation; outside the separately analyzed endpoint
+their exponents satisfy \(|\operatorname{Im}\tau|<1/4\) in this
+weight class. In all these cases after multiplication by
+\(A^{3/2}\) and by the polynomial number and norms of source and
+output coefficients, keeping just the two principal powers leaves
+\[
+    O(R^{C'''_J} A^{-1})
+\]
+for large enough \(M_0\). Fixed logarithmic factors are absorbed
+by increasing \(C'''_J\). The displayed bound also absorbs all
+\(j\ge1\) Taylor terms, because the real part of the largest
+unfiltered leading exponent is at most one and the factor
+\(h/A^2\) is gained. Any chosen target precision follows by a
+larger fixed \(M_0\).
+
+For a higher anti-holomorphic discrete series set
+\(\nu=(k_{\min}-1)/2\), so \(\nu\ge 5/4\) here. Its nonzero
+Fourier solution is the regular branch
+\(x^{1/2+\nu}e^{-x/2}{}_1F_1(1/2+\nu-p';1+2\nu;x)\).
+The same ratio estimate makes its analytic factor close to one
+at all \(x\le x_0\). Bounding its value by \(R^{C_J}\) at \(x_0\)
+therefore bounds it at \(x\) by
+\(O(R^{C_J}(x/x_0)^{1/2+\nu})\).
+Since \(x/x_0\ll R^{2J+6}/A^2\), one can replace this power by
+its value at \(\nu=5/4\), and the \(A^{3/2}\) prefactor is
+admissible. Positive holomorphic representations have no negative
+Fourier row at any of their weights.
+
+All power factors at the leading real and complementary cuspidal
+frequencies now have coefficients independent of \(A\) and
+bounded in total by a fixed \(R^{C^*_J}\); this includes the
+factors from \(h\) and the bounded-variation errors of the
+original arithmetic weights. Choose \(M_0\) after \(J\), then
+apply the filter with power saving greater than \(C^*_J\) plus
+the required final precision. Its ensuing choice of \(M_1\) only
+increases the number of derivatives in the high-tail argument.
+This proves arbitrary-power suppression of the whole metaplectic
+cuspidal Fourier contribution for the source family
+\(r_f\le R^b\) in the long-averaged chordal test. Low/very high
+source truncation in the original problem and the comparison of
+its constant term with noncentral times are the arithmetic
+group's independent input. The measure remains bounded in total
+variation throughout, so these estimates can be applied uniformly
+in the allowed range of \(A\).
