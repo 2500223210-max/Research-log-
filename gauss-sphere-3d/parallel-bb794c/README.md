@@ -38,6 +38,8 @@
 
 [理想末端间距的参数检验](ratio-strip-spacing.md)表明只把现有大筛的左近对换成最优时同套方法仍止于 \(431/696\)。[原始有理波的 Zagier 精确恒等式](zagier-short-wave.md)及[7,840 项完整 Gauss 系数复算](check-zagier-series.py)将保留符号的研究转为半整权 Eisenstein 系数的短和。针对固定迹，[紧 Fourier 支持的基数插值](cardinal-integer-trace.md)给出了精确抽取一个整数迹的测试，并逐个排除了正指数的零距离主驻点。[非紧平面的有限尖点截断](truncated-spacelike-offset.md)与[分母及分子平均](endpoint-level-and-averages.md)扩展了特殊半径的正负偏移。锐偏移公式另有[闭端点直接枚举](check-sharp-offset-traces.py)。
 
+[正行列式的奇素数 Hecke 对应](hecke-determinant-packets.md)在分裂素数精确分解，在惯性素数得到三种局部重数；[1,251 个有限域与质量核验](check-hecke-packets.py)。[固定迹的对偶球波](single-trace-dual-wave.md)、[硬偏移的双 Poisson 界](hard-offset-dual-wave.md)和[实余弦的两个符号](two-sign-real-wave.md)说明中间相位如何返回物理半径。[窄谱频段的移动有理时间](moving-rational-spectral-bands.md)扩张了靠近有理数时的有效范围。[Zagier 短谱和的极限均方](zagier-wave-variance.md)记录其显式常数并说明极限次序。
+
 ## 研究记录索引
 
 目前的一致逐点目标仍未证明。设 \(R=\sqrt X\)，表中的半径均指 \(R\)。
