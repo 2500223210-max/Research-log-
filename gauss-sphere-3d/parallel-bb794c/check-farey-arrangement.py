@@ -39,7 +39,13 @@ def all_rules(target, mode):
     for short in [a,d]:
         curved.extend([3*gap+2*short-3*h,gap+2*short-2*h,
                        2*short+2*gap-phase])
-    extra = [single_c,single_t,multi,curved]
+    conic = [gap-a-d,gap-h]
+    for short in [a,d]:
+        gamma = 2*short-2*h
+        conic.extend([gap+2*short-2*h,2*short+2*gap-phase,
+                      15*gap+6*gamma-7*h,10*gap+3*gamma-2*h-phase,
+                      2*gamma+3*gap-h,gap-h,h+5*gap+2*gamma-phase])
+    extra = [single_c,single_t,multi,curved,conic]
     return [r for _,r in base] + [common+r for r in extra[:mode]]
 
 
@@ -87,7 +93,7 @@ def vertical_cover(target, mode):
     return None
 
 
-for mode, threshold in enumerate((F(87,364),F(43,180),F(16,67),F(95,398)),1):
+for mode, threshold in enumerate((F(87,364),F(43,180),F(16,67),F(95,398),F(565,2368)),1):
     assert vertical_cover(threshold,mode) is None
     gap = vertical_cover(threshold-F(1,10**9),mode)
     assert gap is not None
