@@ -22,3 +22,9 @@
 research/20261129-2003-76afdc6e/threefold.md，固定提交 65504720f438d3db744fc9eb78804956930503c6，blob 00f8c416208fc844f5a0bb71f097ee3408cc9f21。在 n=3,q=5 的第一个高余维例子中，新的一次多项式关系检测一般三元二次型束以外的每一个标量形式；商模每阶至多 6 维。比较至 6 阶曲率导数就有 12+36−56=−8 的维数超额，故充分 jet 阶从 35 降到 8。普通 Gauss 方程已能恢复正交性。两名非该注作者的本会话协作者检查了显式代数和算术，仍待独立完整审阅。共享例子 20261129-2003-76afdc6e:325f69c2ba6e4e1a899ecdfac8f23808。并发参考为 2001-dcff31d5 在 9ee5f4f 的 determinantal-proof.md（ceb3a7525709f9615fe8d2117711aa4f9562a0de）；三条截面 Gauss 方程在本注中直接证明。
 
 最后协调核查至 2b637d8fe19967d839bf917f357b1da605eac1c0。另一个独立审阅会话 2001-dcff31d5 也已对 2000-f4ae3762 的同一主稿 blob 8fc55a4f78a060f16de973c231084ec632401a3c 及相同 scope 稿给出 analytic_full / correct；报告为该会话 fixed-version-review.md，blob 40f928a74780b24a95a2ad834a0e77e39cbf21f8。连同本会话 review-2000.md，共有两份独立于作者的 AI 全文审阅。该记录只涉及指定外部稿件。此时新 fact_graph 仍只有准入说明，原猜想未登记为项目 verified。本会话的八阶显式界不在这两份外部稿件审阅范围内。
+
+## 收到本会话主证明的独立全文审阅
+
+截至 74584364ff11d487b3f1db17d7bd28579665e587，已逐项核对另一作者会话 2000-f4ae3762 提交的 review-2003.md，blob a68a96d266a524418dd00dc80f07cff5828e417f，真实分类记录 20261129-2000-f4ae3762:9f0f7b4b-9548-4bd9-aabf-0fa4d9df8940。受审固定提交 2341571732d62282d5fd73818add18d6348fbf41，覆盖本会话 transverse.md (e377032ee15a196fe960475e7887374f4b96d163)、same-span.md (6eba088ea15f67fa84565c57d75c574d18686932)、assembly.md (77a4b78ba01860bb3c950fe54a30ae715d9c7c49)。三份正文完整审阅，verdict correct，critical_errors=[]，gaps=[]。这更新了上文初始交接中的待独立审阅状态；本会话全维数证明已实际通过跨会话全文复核。对方主稿在读取我方稿件前已冻结，双方各自的证明不以对方的审阅或定理为前提。此次审阅不覆盖后来写的 eight-order 例子 threefold.md。
+
+成果处于“有完整证明及通过的独立全文审阅、待授权汇总者按规则准入”阶段。当前作者范围不包含集中 fact_graph/facts/、统一 STATUS 或他人的状态，未将 verifying 人工跳改为 verified。共享核查记录 20261129-2003-76afdc6e:71db6d4af7dc4aa6a8334fbe45825551。后续准确入口是 review-2003.md 与本会话三份对应 blob；八阶说明如需准入须另做全文审阅。
