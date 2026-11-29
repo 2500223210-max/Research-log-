@@ -62,3 +62,9 @@ pointwise-full-symbol.md，blob 9ddb4e097183b7ba42a274c345f5a945feb48f92，只�
 固定的全维逐点证明已于 d24c665 和 1d564d2 分别获得两份外会话复核，范围见各自报告。新全域论证将普通 s 阶局部判据降为一个强 s+1 阶避开检验，见 first-prolongation-globalization.md；最高自由梯度取商后，全维统一可合为强 C^(n²)，见 ordinary-input-and-first-prolongation.md。新大域论证经过组内核查，等待新外审。
 
 从低维可以判断这种统一阶数究竟有多少余量。普通标点局部刚性阶在 (3,5) 为七，四维依次为二、三、四、七、十四。四维最大靶的实际十四阶来自 0026 的 2ba025e；其余本轮推导、解析下界及先行重叠见 ternary-seven-and-six.md、curvature-gauss-fiber-seed.md 及 defect-two-source-comparison.md。四维新两列有组内独立再算证书。原猜想的统一简化不依赖这张表。
+
+## 配对空间的一次满射
+
+paired-cauchy-dimension.md 是当前最短的全维候选。对非包含的等度量喷射配对，把新增 Hessian 作为可变系数的零阶列，用一个实非特征方向在整个有限级数上解出 q+1 组任意数据。真实伙伴的平移与最高法系数又使投影坏首端至少有 q 个余维。N=n²−1，因此全域首端可在强 C^N 拓扑选开稠密，且伙伴任意。局部普通阶、全域充分拓扑与固定域最优拓扑分开。jacobian-thin-pair-audit.md 与 globalalt-cauchy-image-audit.md 为组内复核；两份跨会话旧审阅对应的是 ade1c6c 的逐点全符号稿。最新外部复核邀请已置 COLLABORATE.md 开头。
+
+real-direction-count.md 给分离一个常二次型的最少方向 max(3,ceil((n+δ)/δ))，可预选共面或不共面的实方向。curvature-small-normal.md 给泛有限 Gauss 分支三阶分离和 (7,15) 的精确普通阶三；curvature-positive-dimensional-branches.md 在 (5,9),(6,12),(8,19) 对正维纤维同样取得三阶。正向和真实解析下界的机制各自写明。

@@ -7,21 +7,25 @@ The cubic coefficient and the sign in cubic-realization-of-gauss-pairs.md check 
 Let B be constant symmetric nondegenerate on a real ambient space. Suppose a polynomial germ Y* has B(dY*,dY*)=O(|x|^{d+1}), d≥2. Choose coordinates (x′,t) such that at 0 all Y*_i and all Y*_{ab} with a,b<n are independent (unordered pairs). There is a real analytic Y with B(dY,dY)=0 and j^dY=j^dY*. The coefficients of Y* through order d+1 matter in the hypothesis. More generally one may prescribe finitely many constant independent linear functions λ_j(Y)=λ_j(Y*) identically provided their rows together with B(Y*_i,·), B(Y*_{ab},·) remain independent at 0.
 
 Prove the strengthened version by induction on source dimension. In the initial hypersurface t=0 apply the lower-dimensional assertion to the restriction of Y*, inheriting the prescribed λ_j and adding the fixed linear function B(Y*_t(0),·). Independence follows by deleting rows of the given independent family. Call the resulting slice u. Dimension zero means taking the initial value as given. On this slice choose the analytic initial velocity v by the equations
-[
- B(v,v)=0,quad B(v,u_a)=0,quad B(v,u_{ab})=0,quad
- λ_j(v)=λ_j(Y^*_t|_{t=0}).
-]
+
+$$
+B(v,v)=0,\quad B(v,u_a)=0,\quad B(v,u_{ab})=0,\quad \lambda_j(v)=\lambda_j(Y^*_t|_{t=0}).
+$$
+
 The differential in v at 0 has independent rows by hypothesis. Fix its remaining ambient coordinates as for the original velocity (using complementary linear coordinates). The analytic implicit function theorem supplies v. Its Taylor coefficients through order d−1 are those of the old velocity v*. In detail the old initial metric conditions hold through this order by the assumed null metric jet and the differentiated identity
-[
- 2B(Y^*_t,Y^*_{ab})=partial_a m^*_{tb}+partial_b m^*_{ta}-partial_t m^*_{ab}.
-]
+
+$$
+2B(Y^*_t,Y^*_{ab})=\partial_a m^*_{tb}+\partial_b m^*_{ta}-\partial_t m^*_{ab}.
+$$
+
 Replacing the slice by u changes its first derivatives by O(|x′|^d), and its second derivatives by O(|x′|^{d−1}). In the last expression B(v*,u_ab−Y*_ab) the constant part v*(0) contributes identically zero by the extra fixed scalar function, and the remaining factor gains one order. All implicit-equation residuals at v* are therefore O(|x′|^d); the invertible fixed Jacobian gives the same order for v−v*.
 
 Evolve with Y=u, Y_t=v on the slice. Solve linearly for the selected components of Y_tt using
-[
- B(Y_i,Y_{tt})=0,qquad B(Y_{ab},Y_{tt})=B(Y_{at},Y_{bt}),qquad
- λ_j(Y_{tt})=λ_j(Y^*_{tt}).
-]
+
+$$
+B(Y_i,Y_{tt})=0,\quad B(Y_{ab},Y_{tt})=B(Y_{at},Y_{bt}),\quad \lambda_j(Y_{tt})=\lambda_j(Y^*_{tt}).
+$$
+
 Prescribe the other components of Y_tt as for Y* using fixed complementary linear coordinates. The independent rows persist near the base jet. This is in second-order Cauchy–Kowalevski normal form, including mixed derivatives with at most one time derivative on the right. It gives a real analytic germ. Initial data and two integrations preserve all λ_j. First m_tt stays zero, next m_ta stays zero since ∂t m_ta=∂a m_tt/2. Finally ∂tt m_ab=2B(Y_at,Y_bt)−2B(Y_ab,Y_tt)=0 by the first group of equations and its spatial derivatives. Its initial value and initial first derivative vanish by the four initial constraints and the null slice. Thus m=0 throughout the germ.
 
 For jet preservation, the original polynomial satisfies the evolution equations modulo O(|x|^{d−1}): the first group follows from first derivatives of m*, the second from the linear combination of second derivatives of m* giving twice the Gauss difference (all third derivatives cancel). The fixed linear equations and complementary components are exact. In the solved form this gives the same Taylor recursion for all total degrees ≤d, starting with u through d and v through d−1. Within each total degree recurse by increasing time multiplicity. This proves the asserted order. Distinguish the initial-velocity passage, which used the extra fixed linear function precisely to handle a highest spatial derivative.
@@ -45,15 +49,17 @@ At maximal q there is a sharp dimension boundary for the criterion based only on
 ## A further ordinary three-jet lower bound in (4,7)
 
 Here p=10, r=3. On a nonempty real Euclidean open every given ordinary three-jet has a noncongruent exact real analytic completion pair. Use the following three rows h on the lexicographic upper triangle 11,12,13,14,22,23,24,33,34,44 (actual entries of symmetric matrices):
-[
- (85,64,51,27,31,4,7,1,17,82),quad
- (65,92,50,61,98,73,63,54,56,94),quad
- (28,82,67,0,39,86,55,3,77,73).
-]
+
+$$
+\begin{pmatrix}85&64&51&27&31&4&7&1&17&82\\65&92&50&61&98&73&63&54&56&94\\28&82&67&0&39&86&55&3&77&73\end{pmatrix}.
+$$
+
 The quadratic and cubic homogeneous metric maps sym d + H P_m have respective ranks 100 and 200 over the rationals. The matrix of the linear Gauss map at h has rank 20, and its kernel contains k whose six rows together with h (three from each) restrict independently to x₄=0. For reproducibility here are exact modular verification instructions. Over F₁₀₁ take the m-row block for i≤j, |a|=m. In its gradient columns (j,a+e_i),(i,a+e_j) add a_i+1,a_j+1 respectively. In its normal column (s,a) insert h_s,ij. Gaussian elimination gives ranks 100 of 100×110 at m=2 and 200 of 200×200 at m=3. Form the Gauss matrix with columns Γ(h+E)−Γ(h)−Γ(E) for the 30 row-major elementary matrices E; Γ(h) has entries Σ(h_s,ik h_s,jl−h_s,il h_s,jk) on unordered pairs of ordered edges i<j,k<l. Leftmost pivots in this column order number 20. Assign the free columns successive values 1,...,10 and solve on pivots. The three resulting k rows modulo 101 are
-[
- (63,77,87,63,70,11,22,69,80,72), (29,23,45,83,18,77,30,45,1,2), (68,98,3,4,5,6,7,8,9,10).
-]
+
+$$
+\begin{pmatrix}63&77&87&63&70&11&22&69&80&72\\29&23&45&83&18&77&30&45&1&2\\68&98&3&4&5&6&7&8&9&10\end{pmatrix}.
+$$
+
 Restriction to the stated hyperplane gives rank six. Lift the free coordinates to those integers and solve exactly over Q at the same pivots; rank cannot exceed 20, the dimension of algebraic curvature in four variables, so this is a rational kernel element reducing as stated.
 
 Take h±εk with small real ε≠0. Their quadratic Gauss values agree exactly. Their restrictions to x₄=0 are jointly free and their individual homogeneous ranks persist by openness. Start with the earlier cubic realization. In normalized tangent coordinates, perturb the first ordinary three-jet arbitrarily near this example and choose its fourth layer continuously. Match its metric one-jet by choosing the second tangential Hessian using Christoffel symbols. Matching its next metric layer uses the second normal Hessians and tangential third derivatives. The m=2 surjectivity just checked is precisely the derivative in these unknowns, after absorbing sym d of normal-change times the linear slope into the tangential variable; the implicit function theorem applies. Matching the cubic metric layer next uses normal cubics and tangential quartics with the m=3 surjective linear part (the same product rule). The two-frame and partial-frame ranks remain open. We have finite compatible pairs through metric degree three, and the analytic extension lemma retains both ordinary three-jets. This is a source dimension four, nonmaximal target result; no claim of optimality at order four is needed.
