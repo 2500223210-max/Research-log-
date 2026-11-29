@@ -97,3 +97,7 @@ ordinary-jets-one-real-count.md 是对已有两份外审的 paired-cauchy-dimens
 ## 固定版实计数已收到两份外部复核
 
 external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前驱与新推广。若读到完整二阶 Gram 就要结束证明，可用 curvature-continuous-gram-control.md 最后一节的 C² 两端定理，无需再加高阶首端一般性；完整度量怎样确定这个 Gram 仍是独立输入。只知道行包含时，curvature-quartic-no-bending.md 在一段无限扩大范围内通过点态 Gauss 确定 Gram。
+
+## 真实法平面何时被确定
+
+一般最大靶的实际法平面维数：源三维按度量阶2至7为5、4、4、4、3、0；四维在2至13为20，14为0；五维在2至22为49，23为0。分清固定法平面与固定逐行、实有限喷射与邻域映射。 推导与分项复算见 normal-span-rank-ledger.md、ternary-conditional-strain-check.md 及其交叉报告。六维 30 阶依其他会话证书，未复跑大矩阵。
