@@ -11,7 +11,7 @@
 |10|4|本记录四阶 55 维余法的最高系数张满 10 槽|本记录三阶纤维及标记中性 CK|
 |11|5|quinary-eleven-sharp.md，五阶 24 维余法|0026/vandermonde-mates.md，四阶|
 |12|7|quinary-twelve-sharp.md，七阶 49 维余法|该文同点六阶纤维与中性 CK|
-|13|11|0026/probe/five-distributed-evaluation.md，一般 112 维子空间的分布评价|0026 五维亏二十阶伙伴|
+|13|11|0026/probe/five-distributed-evaluation.md 的分布评价；five-thirteen-sharp-dimension.md 又以整个一般核恰112维直接读行|0026/five-thirteen.md 的十阶真实伙伴|
 |14|23|2050/quinary-contact.md 加 0026/contact/terminal-tangent-gauge.md 去未定二十四阶水平层|0026/contact/quinary-22.md|
 
 **小余维共同算术。** 运行本目录 python quinary-middle-rank.py m r left。表内列秩上界统一为列数减 r(r−1)/2：一次导数已固定，仍有全部法旋转，且满法 Hessian 帧使其速度独立。在每个见证处秩达到此界，故该有理图内左核的固定消元可提升，相关顶系数满秩子式也提升。
@@ -28,3 +28,5 @@
 **九靶下侧的另一复核。** 二阶 225×235 秩 225；源图的 10 维实光滑纤维维数大于法旋转的 6。对固定法 Hessian，三次水平未知量到度二输出的 symgrad 单射（欧氏 Killing 场仅仿射），故纤维中存在法 Gram 不同的另一实点。应用 2052/two-jet-realization 或 2113/cubic-realization-of-gauss-pairs 即得实际解析补全。无需八个限制法形张满十个切片槽。
 
 **十靶的实际下侧。** python quinary-middle-rank.py 3 5 right 给 750×775、秩 750、右核 25；该脚本以自由坐标 1,…,25 选的一条有理可提升方向，与源 Hessian 在 x₅=0 的十行联合秩为 10。顺光滑纤维曲线至近点，合并两端的切片法形给全十槽，两端法形不同。2113 的标记中性 CK 保普通三阶 jet，两端全度量相等；光滑像参数图将结论推广至一个非空普通实 Zariski 开。此处三阶满行与四阶余法把首次有限关系锁定在四阶，而同度量局部芽的结论还用到了两端解析补全和任意伙伴余法约束。对八及以下靶的一阶、九靶的二阶同理，其首个关系阶分别为 2 或 3。十一、十二靶的首个关系与 A 相等已在各自记录证明。
+
+2050/nonmaximal-first-orders.md 已先给五维 q=9,10,11 的首次关系阶 3,4,5，以及小余维的二阶首次关系；真芽阈值的上下侧应按上表单列归属。
