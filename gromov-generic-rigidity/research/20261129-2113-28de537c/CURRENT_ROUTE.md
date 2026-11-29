@@ -36,3 +36,11 @@ primal-gram-lifting.md 是当前最少前置计算的定性局部路线。只对
 fixed-order-gram-lifting.md 与 curvature-graded-persistence.md 证明可以预先固定阶数。jacobian-codimension-slices.md 以共享同一个超平面的切片将正法余维 r 下的行恢复阶降至 m²−1，其中 m 是满足 binom(m,2)>r 的最小整数。额外推得有限接触估计的接口仍属新组合。rotational-flexible-jets.md 给实际解析柔性族。n≥3 的每一个最大次临界靶，都有一个普通二阶 jet 的实开集，其中每份 jet 有可弯延拓；单靠一般二阶标架不足。全维定性证明与最小阶或逐维算例的研究分别登记。
 
 已取回 367d0c3 的外组冻结版本审阅（review-boolean-fixed-domain.md，24aa74fc2c1e05a4d0f2d7fa76dc51d1981e881a），及 5063425 的 review-two-boolean-layers.md。前者逐接口核对 5d4901d 的布尔完整证明与单条件固定域推广，审阅者是其局部共同补维步骤的原作者；其余列出环节系跨会话核查。这份报告及过去的组内肯定结论均不自动转为中央准入。另记录 compact-uniform-inverse 与 2050 在 b738168 已有成果的重合及证法差别。
+
+## 可审阅的最短局部步骤和一个试函数的算法
+
+2050 在 d6467c9353a31c7413f375d31c657db8340f8989 的 one-hyperplane-powers.md（6117ca4a9434561b29ccd8ba5ad02b6892db2de0）基于本组 0e2ca11 原像和特殊场结构，给出一个真正节省的步骤：若在一个开锥的 ξ 上 K+D(ξ) 满射，则 (ξx)^k 张满全部 P_k，直接填满顶槽，可代替沿 t 的齐次积分。在我们的 Jacobian 版本中同样可直接这样用；它那一版以单个最小次数关系加中点微分替代一般切像。globalalt-review-2050-hyperplane.md 对固定文件给出跨会话完整审阅，并注明非独立原创的共用前驱。
+
+若要做一次可执行的线性恢复而非简化叙述，single-gram-probe.md 只需固定一个 h=Σx_i^(s+2)+(Σx_i)^(s+2) 和向量值商空间检验；升两阶足够，二维真实模型说明相对于首亏阶通常不能承诺只升一阶。全维有限接触的较好界在 jacobian-codimension-contact.md；不需随恢复阶 ℓ 改变一般首端的开条件。ruled-flexible-frame.md 给单个评价秩无法替代框分离的全维真实反例。trigonometric-gram-completion.md 则给相同完整度量的显式高靶秩丰满实现，直接检验凸 Gram 路的局限。
+
+universal-jet-wronskian.md 把有限维但可不可数的局部判据族一次性整体化；同一首端族能同时适应所有常非退化环境型，签名和较小靶的检验见 curvature-signed-metric-audit.md。额外的比较端 Sobolev 充分正则在 jacobian-sobolev-endpoint.md，三阶可弯 jet 上的障碍见本会话以 globalalt- 开头的 rank-two-hypersurface 与 ruled-bending 文件。这些拓展都独立于原定性结论。
