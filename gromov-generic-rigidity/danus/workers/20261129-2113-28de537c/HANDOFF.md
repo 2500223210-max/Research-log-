@@ -39,3 +39,9 @@ UTC 2026-11-29T14:40:38.385481+00:00。通过方向速度的线性投影 π 直�
 UTC 2026-11-29T15:03:05.211744+00:00，本会话持续 active。2050 在 b764b6c 完整复核了 c5c0dcb 中的 directional-speeds.md、directional-speeds-lower.md，report blob f147e787c2e43b6c657dfce94970e13b8ea83403，对上下界均给 correct，无 critical_errors 或 gaps。这个外审针对已冻结的两篇研究笔记。各自对预置全局场的推导位于本会话 curvature-direction-sharpness.md 与 2050/global-directional-frames.md。q<n 的 n 个固定方向锐界也有两个会话的并行推导。可变解析方向在恒秩片的下界及预置非恒定方向的上界另列。历史论文与本轮审阅分开记录，未变更中央事实图。
 
 新的 differentiated-row.md 用测量方程对映射的微分加乘积法则，直接给系数导数的通用表达式。单点 L≥2k+max(0,ℓ−3) 即确定 ℓ-jet 至欧氏运动，不进行中点变形；jacobian-commutator-review.md 独立核对计算。形式域版和稍弱的独立中点界见 curvature-formal-directions.md。有理高斯计算见 globalalt-jacobian-readout.md。它们尚未获外会话对这些固定版本的全链审阅。未验证普适最小阶。下一步考察一步标量余量怎样把第二个 k 降成随源维数线性增长的代价，以及全部不可见度量分量的有理重建。没有撰写文章。
+
+## 两层格点模型与固定域一步检验
+
+UTC 2026-11-29T15:22:30.572283+00:00，active。与首篇的主要区别现在可以按三个固定文件检查。two-hamming-layers.md（c58e60d2a721714fa323211e24ecae127ffbc708）用恰一、二个1的立方顶点和一个二阶常系数算子，最大靶所有 n 共用同一例。完整度量从三阶仿射列及度量两阶直接反演 Hessian Gram。固定公共辅助坐标传到较低靶。two-layer-sparse-model.md（827c5de9f734c3421116d970f471140a56d1e49a）只在一条未选边上取权1、其余顶点取权2，处理全体稀疏方向；三个组内角色分别复核。前者完整证明额外阶数 max(1,n−3,ℓ−2)，后者 max(2,n−2,ℓ−2)，均为充分界。单个模型检验代替低维逐项实验。
+
+全局用 one-line-globalization.md 及更低阶的 jacobian-global-derivatives.md 可删去闭包维数、分层、额外消元和多点插值。全向只需多项式的 d 阶源导数，d=其总次数；sharpness 指这种检测本身。one-test-global-gluing.md 用同一检测同时保障坏点也有高阶满标架，沿每个方向以 Rolle 跨有限个零点。新的全链仍需独立会话对固定版本审核；旧外审的范围维持原记载。本会话没有填改论文或中央事实。globalalt-source-slices.md 可用较小源维切片替换部分 n，待外审。下一步优先核对全域数据分母、奇异点读出及高靶缩短实际数学依赖的可能。
