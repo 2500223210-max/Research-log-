@@ -5,9 +5,11 @@
   "source_commit": "09dc41a4235ca3ca547b0608a288a805266e4a31",
   "legacy_path": "gromov-generic-rigidity/danus/legacy/2026-11-29",
   "research_path": "gromov-generic-rigidity/research/20261129-2050-6f8bf0bb",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261129-2050-6f8bf0bb/TASK.md",
   "task_key": "exact-cubic-realization-algebraic-gauss-pairs-and-sampled-symbol-review",
   "task_type": "research",
-  "coordinator": "20261129-2046-3523645a"
+  "coordinator": "20261129-2046-3523645a",
+  "completed_at_utc": "2026-11-29T13:05:44+00:00",
+  "frozen_math_commit": "528e7fd7b2490dc3f2d5924f52092c8f9e764e51"
 }
