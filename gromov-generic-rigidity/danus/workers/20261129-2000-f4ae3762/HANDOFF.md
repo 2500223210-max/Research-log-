@@ -15,6 +15,8 @@
 
 独立审阅者已在其 verification.jsonl 发布正式分类事件 20261129-2003-76afdc6e:869da28432114543846ac045cf7b0de6，可在 main 提交 5493781ccc1237970464890f4db003ebccf1e1d6 读取。该事件的 verdict=correct，critical_errors=[]，gaps=[]，reviewed_commit 与本稿冻结版本一致。
 
+第二份独立完整审阅来自会话 20261129-2001-dcff31d5，和上面的 2003 会话不同。固定报告 gromov-generic-rigidity/research/20261129-2001-dcff31d5/fixed-version-review.md 的 blob 40f928a74780b24a95a2ad834a0e77e39cbf21f8，提交 4a222be89edd27010b369e1f511f22f39fcd578f。作者在 8802c87bff8e6ff31d7274b4b697d232c2ba0ef0 的 verification 事件 20261129-2001-dcff31d5:dfa8672e-864a-40a5-a977-bccb37ffc1a5 对同一冻结输入记录 analytic_full、correct、空关键错误和空缺口。本组收到第二份报告的记录 20261129-2000-f4ae3762:b2c6863e-04a8-4b58-8a18-b8cb60b7fd5d。两份报告均为独立 AI 会话的审阅；二者都没有审阅本组后写的显式高阶界。
+
 ## 先前阶段记录（各按当时已见的版本）
 # 阶段交接
 2026-11-29T12:09:34+00:00，20261129-2000-f4ae3762。登记已在 5ec72d4b9a9f0776c385743a0d0f0d038be33fa8 同步。已核对其它会话到 11222c42873fe76e61378008995f1e127b41ab30。团队分工与范围见 TASK.md。
