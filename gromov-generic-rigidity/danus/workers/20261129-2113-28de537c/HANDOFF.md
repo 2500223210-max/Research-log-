@@ -122,3 +122,7 @@ one-horizontal-test.md 将系数恒定降为一个中心化水平乘积。first-
 ## 整叶、二阶标点障碍与强拓扑（active）
 
 完整度量普通主证 77638de 已有新一份组内固定版本审阅，先前两份跨会话报告覆盖前身 e8062578。coordinate-grid-gluing.md 将实际 d 维整叶数降至 ceil(n/d)，足量采样恢复仿射运动；globalalt-review-coordinate-grid.md 记录独立组内核查。图切片的不同论证在 jacobian-weak-codimension-topology.md，使主源维 n 不再控制强开和弱伙伴的充分阶数。单点 Gauss 欠定与零应变场仅有二阶行的反例表明两条直接捷径失败。下一步精算 Gauss 纤维可动维数，检验是否在真实全框 Gram 已知后能只用连续最高导数闭合；没有改变既有已准入材料或历史台账。
+
+## 两个外部固定版复核与连续完整 Gram 的恢复（active）
+
+审计范围见 external-reviews-ordinary-count.md。2050 的 7e17e08 核心普通计数通过，0026 的 c4adfaa 另追至固定域光滑单运动；两者都没有审阅本阶段的新弱端点。对完整高阶 Gram 先取球均值正交极因子，再用负范数和满框一次吸收，见 curvature-continuous-gram-control.md 末节和 jacobian-continuous-frame-closure.md。两端 C^k 已经够；若只有可测比较场则新次浸入法可在部分范围去掉小振荡。仅在已读出完整 Gram 的分支使用这些结论。开始检查固定真实普通二阶框时度量逐阶能约束多少，区分局部有限喷射和实际同度量邻域。
