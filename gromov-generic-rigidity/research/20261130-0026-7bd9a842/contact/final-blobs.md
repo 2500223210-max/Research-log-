@@ -1,6 +1,6 @@
 # contact 冻结清单
 
-路径均相对于 research/20261130-0026-7bd9a842/contact/。所列 44 件包括中间比较稿与可复算证书。三阶一般结果以 independent-pairs-three-jets 和 partial-free-three-jets 为准，四阶以 fourth-pure-cylinders 为准，三角层以 triangular-equality、triangular-second-band 和 triangular-third-branch 为准。
+路径均相对于 research/20261130-0026-7bd9a842/contact/。所列 45 件包括中间比较稿与可复算证书。三阶一般结果以 independent-pairs-three-jets 和 partial-free-three-jets 为准，四阶以 fourth-pure-cylinders 为准，三角层以 triangular-equality、triangular-second-band 和 triangular-third-branch 为准。
 
 | 文件 | Git blob |
 |---|---|
@@ -48,3 +48,4 @@
 | [triangular-equality.md](triangular-equality.md) | `3e5df7b607d9ed9e2f20a73fd3e297a92430d6a2` |
 | [triangular-second-band.md](triangular-second-band.md) | `e71623800bef7ca616fc3ac14090c365c60f5b6a` |
 | [triangular-third-branch.md](triangular-third-branch.md) | `3ee720db4739313a7c57cebdd1e55de6fd86df61` |
+| [strong-two-small-codimension.md](strong-two-small-codimension.md) | `3149b308c3e5d96a92404f066f141b36e073c1b4` |
