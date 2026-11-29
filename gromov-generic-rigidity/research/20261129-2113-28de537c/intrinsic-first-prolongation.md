@@ -3,18 +3,20 @@
 Session 20261129-2113-28de537c. Original marked smooth metric problem. Input: the chartwise metric-jet test of principal-relations.md, blob 076441eb22c521681d48cddfa77c5e3ed0729c55, or any other universal rank test that recovers the same normal span H on a generic first endpoint and contains the normal span of every comparison. Let K≥2 be its metric order. This note treats a range where all second variations and all prolongations beyond the first can be discarded; it also gives a short sharp rank count for that criterion. Boundary cases refer to this criterion. Author derivation; independent review pending.
 
 Write P=S²V for the tangent quadrics at the marked point, p=dim P, H⊂P* for the r-dimensional normal scalar-form span, J=H^perp. The cubic prolongation is the space of symmetric trilinear forms C whose every first contraction is in H. For a general H this space vanishes exactly when
-[
-     n(p-r)geinom{n+2}{3},qquad
-     rlelfloor(n^2-1)/3floor .
-]
+
+$$
+n(p-r)\ge\binom{n+2}{3},\qquad r\le\left\lfloor(n^2-1)/3\right\rfloor.
+$$
 Necessity follows by counting the map S³V*→Hom(V,P*/H). For sufficiency, let the gradient span of a nonzero cubic have dimension t. Its n−t zero derivative directions show that it is a cubic in t essential variables. Projective cubics of this type have dimension at most t(n−t)+binom(t+2,3)−1. For a fixed t-plane to lie in a varying r-plane H costs t(p−r) parameters and is impossible if t>r. For 1≤t≤n the projective parameter bound divided by t is strictly smaller than n+(t−1)(t−2)/6 ≤ (n+1)(n+2)/6 for n≥3. The assumed inequality thus excludes all these incidence projections on a nonempty Zariski open. Equivalently, the annihilator test is J·V=S³V; multiplying by V also gives J·S²V=S⁴V. The argument works over the complex numbers and for generic real forms by restriction to real points.
 
 **Local affine closure.** Once H is recovered from the metric on a good open patch, any scalar solution of Hess_m u∈H admits a unique smooth vector field a such that u_i=⟨a,f_i⟩ and u_ij=⟨a,f_ij⟩; resolve its tangent and normal parts independently in the spanning osculating frame. Then a_i is normal because ⟨a_i,f_j⟩=0. Differentiating the second identity and commuting i,j shows ⟨a_i,f_jk⟩ is symmetric in all three slots. For every i the last two slots form an element of H, because a_i is normal. This cubic therefore belongs to the prolongation just shown to vanish. The full span of f_j,f_jk makes a_i=0 for every i, hence u is affine in f. All components of a metric partner g satisfy this scalar equation by universality. Thus g=Bf+b. From the derivative of metric equality, 2⟨(BᵗB−I)f_ij,f_k⟩ is the sum and difference of first derivatives of ⟨(BᵗB−I)f_i,f_j⟩, and hence vanishes. Spanning gives (BᵗB−I)f_k=0 throughout. Differentiating once more gives the same for f_ik, so B is orthogonal. No differentiation of an equation in the space of maps enters after recovering H.
 
 **A flat connection read from the recovered bundle.** Use the induced Levi–Civita connection and any auxiliary smooth complement to H in symmetric 2-tensors. Scalar solutions correspond to parallel sections with fiber coordinates (v,h)=(du,Hess_m u) in T*⊕H. Its first equation is ∇v=h. Write ∇h=A+II(h), where II is the second fundamental form of H as a subbundle and A is the induced H-component. Define δ(A)_ijk=A_ijk−A_jik. The equation for A is
-[
-     delta(A)=R^{T^*}_{ij} v-delta(II(h)),
-]
+
+$$
+\delta(A)_{ijk}=(R^{T^*}_{ij}v)_k-\delta(II(h))_{ijk}.
+$$
+
 where the curvature sign is defined by commuting the covector derivatives. Its homogeneous kernel is precisely the cubic prolongation, so every consistent right side determines A by linear algebra. Every fiber vector is consistent on realizable metrics: the q pairs (df^a,Hess_m f^a) are a basis, by the independent tangent and normal osculating spans. Solving (using a full-column minor) therefore defines an intrinsic connection whose parallel frame consists of these q pairs; changing the auxiliary complement only changes the split expression for the same full derivative. In particular the connection is flat on the realizable patch and integrating the resulting closed tangent components recovers affine coordinates.
 
 **Marked finite contact with no extra order for the second frame.** More generally assume only J·S²V=S⁴V at the good point, in addition to the metric rank test. Then equality of metric K-jets already determines the marked map 2-jet up to a motion for any comparison. Indeed both endpoints have their scalar normal forms in H; the two normal Gram tensors belong to Sym²H. Their difference is fully symmetric by the common ordinary curvature and the Gauss equation. It annihilates J·S²V, hence is zero. The normal tuples therefore differ by O(r), and their tangential second derivatives correspond by their same Christoffel symbols and first derivatives. In particular the partner has full normal span.

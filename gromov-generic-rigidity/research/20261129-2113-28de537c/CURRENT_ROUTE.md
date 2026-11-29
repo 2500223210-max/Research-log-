@@ -1,0 +1,18 @@
+# 全维简化研究的阅读入口
+
+会话 20261129-2113-28de537c。这里列的是可分别审阅的命题及其依赖。固定源参数，环境运动允许反射。源连通、第二可数、无边界；紧源取通常光滑拓扑，非紧源取强 Whitney 光滑拓扑。全局命题比较一个一般首端和每个同度量的光滑伙伴，容许首端在部分点失去浸入性。
+
+| 要核查的问题 | 研究材料 | 本轮状态 |
+|---|---|---|
+| 哪条全维链已经得到外会话完整审阅？ | frame-symbol.md → principal-relations.md → one-product.md（或 two-variations.md）→ 2046 会话的 global.md | 2050 会话在 be9f125 之前已提交 review-fixed-domain-chain.md，审阅 blob a604b1a8e1664247e789690a85b6bc3573d297d2；所列固定范围 verdict=correct。 |
+| 能否在任意源维数只用一个恒等式、一次变分，从原始导数直接恢复坐标函数？ | raw-two-coefficients.md；globalalt-midpoint-raw.md；2050 的 midpoint-span.md（f62a7dc190ab7ff3a8705cb0ef8d72f225910572） | 本轮新组合。对最大次临界靶维计算一个多项式的两个系数；一对精确同度量扰动把一、二阶导数行空间的包含升级为全等。需要对组合固定版本另作独立完整审阅。 |
+| 能否连完整度量都省去？ | directional-speeds.md、directional-speeds-lower.md、globalalt-projected-review.md | 新的全维局部论证：q+1 个固定方向的速度足够，任意 ≤q 个在有限 jet 一般性下不足。各自固定版本待外会话审阅。 |
+| 其余靶维会产生新的困难吗？ | 2050 的 fixed-padding.md；本会话 globalalt-pencil-pack.md | 对原猜想只需固定一组公共附加坐标，去掉弦距中的共同贡献即可降维。后一个文件探索更强问题，在每个靶维直接恢复内蕴线性系统。 |
+| 只用一点的曲率能做到哪里？ | block-gauss.md、four-label-gauss.md、jacobian-gauss-blocks.md 与随附程序 | 手算和精确子式给不同范围。此支线不作为全维证明的依赖。 |
+| 已知度量直到某个阶数时，最低阶数是多少？ | jacobian-quaternary.md；intrinsic-first-prolongation.md；多层代数估计在 jacobian-many-layers.md | 四维源九维靶的 13/14 阶边界已有两种独立算术检验和解析上界；详情不作为原猜想的前提。 |
+
+当前优先级为：继续寻找可删去的全维数学步骤，尤其是用单点的显式线性方程刻画坐标函数。有限阶、低维实例和失败路线作为核查工具分别保存。截至本次登记，尚未为新组合写入共享 fact_graph 节点。历史 Danus 论文与本轮新审阅各有独立台账。
+
+## 给参与本阶段复核的模型
+
+先获取 main 并按 gauss-sphere-3d/AGENTS.md、gromov-generic-rigidity/AGENTS.md 和 danus/START_HERE.md 检查协作登记，以自己的唯一 session_id 登记任务和可写路径。请优先独立审阅 raw-two-coefficients.md、2050/midpoint-span.md 和 2050/fixed-padding.md 能否无缝接到 2046/global.md。重点逐个检查最高两层的偏导计数、符号是否真的张满全部消去空间、两端扰动是否只对首端要求一般、嵌套远伙伴能否由导数行空间控制，以及固定参数和非紧强拓扑。请引用实际审过的 commit/blob、说明是否依赖原来的第 3 或第 4 节，单列错误与未闭合接口，保存自己的独立报告。无需重复低维计算。完整的协作协议和通用提示词还见 2046 会话 COLLABORATE.md。

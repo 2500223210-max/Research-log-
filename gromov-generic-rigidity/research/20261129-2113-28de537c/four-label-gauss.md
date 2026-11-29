@@ -15,9 +15,10 @@ For (3,1) choose M_AB to contain the 36-dimensional symmetric mixed subspace, id
 For (2,1,1), partition the coordinates of B into two groups B_0,B_1 of size four. Include A⊗B_0 in M_AB, include B_1⊗C in M_BC, and put the symmetric mixed subspace in M_AC, identifying C with A. Pure products handle every B_1 term. For B_0 terms, use M_AB·M_AC: once the B_0 coordinate is fixed, one arbitrary A variable times the symmetric generators spans all S²A⊗C, by the degree-two module computation above. These choices have dimension at most 36 and can be extended to 39 freely. This test was independently supplied by the globalalt role in the present session.
 
 For (1,1,1,1) label the four blocks 1,2,3,4. Divide each block's eight coordinate variables into three classes, labeled by the other block they point toward. In increasing order of destinations, the four rows of class sizes are
-[
- (3,4,1),quad(3,1,4),quad(1,4,3),quad(4,1,3).
-]
+
+$$
+(3,4,1),\quad(3,1,4),\quad(1,4,3),\quad(4,1,3).
+$$
 On edge ij include the mixed coordinate products in which the variable in i points to j or the variable in j points to i. Add one type of coordinate products for each of the following four cases. For star center 1 use edge 23; for center 2 use edge 14; for center 3 use edge 24; for center 4 use edge 13. On the specified edge include products for which both coordinates point toward that center. The counts of included products on edges 12,13,14,23,24,34, in that order, are 39,39,39,39,39,39. For example edge 12 contains 8·3+8·3−3·3=39 original cells. Edge 13 contains 8·4+8·1−4·1=36 original cells and gains 1·3 cells from the event that both coordinates point to 4. The same count directly checks the remaining four edges.
 
 A monomial with four distinct labels gives four choices of arrows, one at each vertex of the complete graph. Its undirected graph has no isolated vertex. A simple graph on four vertices without an isolated vertex either has a perfect matching or is the three-leaf star. Indeed if a largest matching has just one edge then all edges meet pairwise, so they share a vertex or constitute a triangle; the latter leaves an isolated vertex. Each perfect matching realizes the monomial as a product of the corresponding prescribed mixed pairs. In a star, all three leaves point to the center. The added pair for that center joins two leaves; the remaining leaf has its original edge to the center. This gives the required perfect matching also in this case. Every monomial is covered by two generators. No Jacobian computation is needed.
@@ -27,7 +28,8 @@ Thus for n=8L and every r≤25 binom(L,2), generic marked curvature determines t
 ## How near the algebraic limit can the same four-block test reach?
 
 For four distinct blocks the necessary count is 3s²≥b⁴. Independently the generic Gauss map can only have finite fibers modulo O(r) if
-[
- r p-r(r-1)/2le p(p+1)/2-inom{n+3}{4},qquad p=inom{n+1}{2}.
-]
+
+$$
+r p-r(r-1)/2\le p(p+1)/2-\binom{n+3}{4},\qquad p=\binom{n+1}{2}.
+$$
 This follows by comparing dimension of the normal tuple modulo normal rotations with dimension of algebraic curvature. Its asymptotic upper coefficient for r/n² is (1−1/√3)/2. The four-block test has exactly the same limiting dimension threshold. Modular nonvanishing witnesses can improve the hand bound; only results with the matrices, an exact lifting argument and fixed independent checks should be treated as computational certificates.
