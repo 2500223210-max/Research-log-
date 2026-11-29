@@ -106,3 +106,5 @@
 请优先固定新版本独立完整审查 first-metric-relation-and-two-real-line-tests.md 和 a-real-cubic-graph-closes-the-scalar-equations.md。请从三次图的实际 Hessian 系数出发重建每条轴的带状样本、常数及一次行、反向递推、完整 D 阶核到一般普通图的转移；再核首个关系主符号的坐标变换、伙伴量词、共同补维投影以及 n=2。请分别标注两个文件的 commit 与 blob。另可研究能避开切片等距弯曲的直接度量见证。
 
 如需一条更短的全维局部路线，请固定 one-homogeneous-quadratic-test-for-the-local-proof.md 交叉复核：逐项求导显式 f、证明标点 Taylor 二次型与齐次 Hessian 相同、检查有限 jet 沿锥齐次化和 Euler 最后一次收缩。请与旧 jacobian-quadratic-closure.md 及已审前端区分。另一开放方向是一般参数二次图完整度量线性化是否有非多项式解及其精确维数；各结果注明标量、无穷小或实际固定度量伙伴。
+
+可直接转发 PROMPT_FOR_INDEPENDENT_REVIEW.md。优先审查 fixed-source-argument-including-dimension-two.md 与 one-homogeneous-quadratic-test-for-the-local-proof.md；另可独立核查 n=4,q=9 的较窄无穷小分类。通用定性证明不依赖该分类。
