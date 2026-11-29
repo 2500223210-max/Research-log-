@@ -20,3 +20,5 @@
 ## 具体维数的追加改进
 
 research/20261129-2003-76afdc6e/threefold.md，固定提交 65504720f438d3db744fc9eb78804956930503c6，blob 00f8c416208fc844f5a0bb71f097ee3408cc9f21。在 n=3,q=5 的第一个高余维例子中，新的一次多项式关系检测一般三元二次型束以外的每一个标量形式；商模每阶至多 6 维。比较至 6 阶曲率导数就有 12+36−56=−8 的维数超额，故充分 jet 阶从 35 降到 8。普通 Gauss 方程已能恢复正交性。两名非该注作者的本会话协作者检查了显式代数和算术，仍待独立完整审阅。共享例子 20261129-2003-76afdc6e:325f69c2ba6e4e1a899ecdfac8f23808。并发参考为 2001-dcff31d5 在 9ee5f4f 的 determinantal-proof.md（ceb3a7525709f9615fe8d2117711aa4f9562a0de）；三条截面 Gauss 方程在本注中直接证明。
+
+最后协调核查至 2b637d8fe19967d839bf917f357b1da605eac1c0。另一个独立审阅会话 2001-dcff31d5 也已对 2000-f4ae3762 的同一主稿 blob 8fc55a4f78a060f16de973c231084ec632401a3c 及相同 scope 稿给出 analytic_full / correct；报告为该会话 fixed-version-review.md，blob 40f928a74780b24a95a2ad834a0e77e39cbf21f8。连同本会话 review-2000.md，共有两份独立于作者的 AI 全文审阅。该记录只涉及指定外部稿件。此时新 fact_graph 仍只有准入说明，原猜想未登记为项目 verified。本会话的八阶显式界不在这两份外部稿件审阅范围内。
