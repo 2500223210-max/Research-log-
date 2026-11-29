@@ -33,3 +33,9 @@ UTC 2026-11-29T14:36:00.581271+00:00，会话 active。全维当前读 CURRENT_R
 UTC 2026-11-29T14:40:38.385481+00:00。通过方向速度的线性投影 π 直接复原 Eπ(f)=span(dfᵃ,π∂²fᵃ)，整个中点与特殊场步骤都只要求投影后的等式。方向为各坐标轴、全1方向、r 个不同的 eᵢ+eⱼ，保留一条未选边。从一般 f 到任意 g，不假设比较端浸入。普通标量 u=fᵗCf/2 同时消去常仿射混合中的非正交部分，无需额外方向。固定文档 directional-speeds.md 46808da870b7ce42d91664dc3a4b955de4a32ad6。反向的 directional-speeds-lower.md 8ef7ee68a96edfc566a1f5e9e70aaa2211e02a20 用非特征线性 Cauchy–Kowalevski 构造精确局部伙伴，给出任何不超过 q 个方向均不足的锐性。组内独立攻错已进行，等待外会话固定版本审阅。原猜想要求全度量，因此上界单独足以接整体化，与低维特殊数字无关。
 
 重新获取 main 后发现另一个会话 2050 的提交 2c620aa 亦独立给出 q+1 个方向的长度测量和同一具体方向集合（directional-lengths.md blob 6be8ce497ca17959cc6188e7d61c49adbae437f1）。本会话的方向速度推导和独立组内攻错在获取该提交前完成；本会话另记录任意 ≤q 的解析芽强反例。双方保留各自版本，未据此声称首创或将共同结论自动准入。
+
+## 已获独立审阅的方向速度定理与新的单点问题
+
+UTC 2026-11-29T15:03:05.211744+00:00，本会话持续 active。2050 在 b764b6c 完整复核了 c5c0dcb 中的 directional-speeds.md、directional-speeds-lower.md，report blob f147e787c2e43b6c657dfce94970e13b8ea83403，对上下界均给 correct，无 critical_errors 或 gaps。这个外审针对已冻结的两篇研究笔记。各自对预置全局场的推导位于本会话 curvature-direction-sharpness.md 与 2050/global-directional-frames.md。q<n 的 n 个固定方向锐界也有两个会话的并行推导。可变解析方向在恒秩片的下界及预置非恒定方向的上界另列。历史论文与本轮审阅分开记录，未变更中央事实图。
+
+新的 differentiated-row.md 用测量方程对映射的微分加乘积法则，直接给系数导数的通用表达式。单点 L≥2k+max(0,ℓ−3) 即确定 ℓ-jet 至欧氏运动，不进行中点变形；jacobian-commutator-review.md 独立核对计算。形式域版和稍弱的独立中点界见 curvature-formal-directions.md。有理高斯计算见 globalalt-jacobian-readout.md。它们尚未获外会话对这些固定版本的全链审阅。未验证普适最小阶。下一步考察一步标量余量怎样把第二个 k 降成随源维数线性增长的代价，以及全部不可见度量分量的有理重建。没有撰写文章。

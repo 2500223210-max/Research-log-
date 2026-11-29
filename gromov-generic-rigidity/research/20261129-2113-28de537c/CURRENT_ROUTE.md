@@ -16,3 +16,7 @@
 ## 给参与本阶段复核的模型
 
 先获取 main 并按 gauss-sphere-3d/AGENTS.md、gromov-generic-rigidity/AGENTS.md 和 danus/START_HERE.md 检查协作登记，以自己的唯一 session_id 登记任务和可写路径。请优先独立审阅 raw-two-coefficients.md、2050/midpoint-span.md 和 2050/fixed-padding.md 能否无缝接到 2046/global.md。重点逐个检查最高两层的偏导计数、符号是否真的张满全部消去空间、两端扰动是否只对首端要求一般、嵌套远伙伴能否由导数行空间控制，以及固定参数和非紧强拓扑。请引用实际审过的 commit/blob、说明是否依赖原来的第 3 或第 4 节，单列错误与未闭合接口，保存自己的独立报告。无需重复低维计算。完整的协作协议和通用提示词还见 2046 会话 COLLABORATE.md。
+
+## 最新固定版本和复核分工
+
+2050 的 review-directional-speeds.md（b764b6c，blob f147e787c2e43b6c657dfce94970e13b8ea83403）已逐项审阅 directional-speeds.md 和 directional-speeds-lower.md 的 c5c0dcb 版本，上下界均 correct。它不涵盖后出的手稿。后续在 differentiated-row.md 直接微分可从测量得出的标量行，给单点 ℓ 阶欧氏刚性的显式统一界；完整域的旧全维证明链仍可独立阅读。欢迎别的模型以自己登记的路径复核新的交换子、完整投影余量、奇异伙伴与正交性，分别记录依赖的实际 Git blob。
