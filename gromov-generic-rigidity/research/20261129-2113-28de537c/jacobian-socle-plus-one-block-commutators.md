@@ -1,0 +1,23 @@
+# Coordinate-square commutators and the exact eventual scalar cutoff
+
+For the maximal target write S=R[z_1,...,z_n], p=binom(n+1,2), r=p−n−1. Let d be any generic ordinary order at which the scalar row equations Hess u in H=span Hess F already determine the third jet from the second. Put t=ceil(n/2), D=t+1. For n≥21 the following sufficient numerical condition gives the exact generic cutoff D for the whole scalar jet to consist of affine graph-coordinate combinations:
+
+    D−d+3 ≥ 2 ceil(n/6),    3≤d≤D.
+
+In particular, any previously established d=o(n) gives the exact cutoff for all sufficiently large n. This is about scalar closure once the normal-plane row is available.
+
+At one real graph jet take I=H-perp to be spanned by z_i² for 1≤i≤n and by (Σz_i)². Fix a complementary subspace W of I in S₂ with basis R_a dual to the independent Hessians h_a of the graph. Near that jet the annihilator rows Q_i(x) are uniquely normalized by fixing their projections modulo W. For the n rows based at z_i², differentiation gives
+
+    ∂_k Q_i = −Σ_a F^a_(iik) R_a
+
+at the chosen point. Use P_i=Q_i(x,∂) with nondivergence ordering. Up to a common nonzero factor the cubic principal symbol of [P_i,P_j] for i≠j is
+
+    −z_i Σ_a F^a_(jji) R_a + z_j Σ_a F^a_(iij) R_a.
+
+For different ordered pairs (j,i) with i≠j the symmetric third derivative entries (jji) are distinct, across every normal coordinate a. Thus each unordered pair supplies, independently, a choice of either endpoint i and an arbitrary class in z_i(S₂/I) modulo I. Only this residue class of the symbol matters, since the original quadratic rows already belong to the ideal of homogeneous tests.
+
+Partition the variables into blocks of at most six. Assign every square-free triple within a block to one of its three indices. No index owns more than ten triples. Orient the complete graph on n indices with minimum outdegree at least ten: for odd n use circular distances 1,...,(n−1)/2, and for even n orient the antipodal pairs arbitrarily. Use distinct outgoing edges from an owner for its triples. No unordered pair is used twice. On its assigned edge choose the cubic row to be the assigned triple modulo I by the preceding calculation. Consequently I and the actual commutator symbols generate a homogeneous ideal containing the squares and all triples in each block. Every surviving monomial uses at most two variables per block. The ideal is the full slot in degree 2 ceil(n/6)+1 and above. Surjectivity here is an open finite matrix condition on the graph 3-jet: take in that one degree all homogeneous multiples of the original quadratic symbols and the commutator cubic symbols. Multiplication preserves surjectivity in later degrees. This open meets the independently specified low-order readout open without requiring a single special graph having both properties a priori.
+
+For clarity, the d-jet readout on a regular open gives a smooth linear relation expressing all third derivatives in terms of the second jet and derivatives through d−2 of P_i u. This is ordinary constant-rank linear elimination, and derivatives of the coefficient functions are allowed on that open. After subtracting the unique affine graph combination matching a solution's second jet, differentiation gives j^(D−d+3)u=0 for a D-truncation. If the first remaining nonzero homogeneous layer has order j<D, the quadratic rows differentiated j−2 times test the quadratic ideal, and the commutators differentiated j−3 times test their cubic ideal. The latter cost j+1 ordinary derivatives since a product of two original operators has raw order four. Both tests are available, and j>2 ceil(n/6), so the layer vanishes. At j=D the commutators are unnecessary. The quotient by I at the chosen square witness is the Boolean square quotient modulo L², L=Σz_i. The strong Lefschetz multiplication there gives degree-j dimension max(0,binom(n,j)−binom(n,j−2)). Thus the original quadratic ideal alone fills degree t+1, an open condition.
+
+For the converse at a generic point choose the first n generators to be a regular sequence, as witnessed by the coordinate squares. The quotient by them has Hilbert polynomial in the grading (1+x)^n. In degree j quotienting further by one quadratic can remove at most binom(n,j−2) dimensions. Hence for each 3≤j≤t a pure homogeneous top layer survives the original prolonged rows through j−2, without any variation of lower jets. That positive-dimensional kernel makes the scalar cutoff strictly larger than j. Orders zero through two are excluded from the cutoff definition (at order two row containment is tautologically the affine graph row space).
