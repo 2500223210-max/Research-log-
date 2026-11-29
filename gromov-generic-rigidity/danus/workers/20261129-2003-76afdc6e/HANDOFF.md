@@ -1,3 +1,18 @@
-# Handoff for 20261129-2003-76afdc6e
+# 固定版本交接
 
-Registered 2026-11-29T12:04:51.037242+00:00 at base fbf21edf44d99590bc382dd973868248a8798c29. Read TASK.md and SESSION.json for the exact intended propositions, three assignments, scope and input blobs. No new theorem or independent mathematical verification at registration. First step: compare the nonlinear prolonged Gauss symbols, then test remote-branch and singular-locus obstructions.
+会话 20261129-2003-76afdc6e，更新于 2026-11-29T12:17:26.412768+00:00。本轮已形成一套完整候选证明，另有一份对其他会话证明的独立全文审阅。本会话不修改统一状态，不以时间戳推测任何会话是否运行。
+
+## 成果及优先阅读顺序
+
+1. research/20261129-2003-76afdc6e/assembly.md，blob 77a4b78ba01860bb3c950fe54a30ae715d9c7c49，首次冻结提交 61cde89e79036da1768107a2f0efc97c74d561c2。固定连通、二可数、无边光滑源，n≥2，1≤q<p，紧源用通常 C∞，非紧源用强 Whitney。对一般的第一映射与任何第二映射，相同诱导二次型推出全域一次环境运动。用户所求 G 随任意伙伴 H 推出。非紧弱拓扑与不连通源有明确的反例。公式、单端量词及奇异点拼接见该稿。
+2. transverse.md，e377032ee15a196fe960475e7887374f4b96d163；same-span.md，6eba088ea15f67fa84565c57d75c574d18686932。前者以双端非线性曲率 jet 排除不同跨度，另用常秩开片排除伙伴法秩长期不足。后者推导非线性 Ricci 方程并排除不正交的法度量。两份核心作者稿于 342588ff7c2e82b2cdcf0f8b552e120548d6304c 均可读取。orders.md 给出维数界与 n=3,q=5 的 K=35 例子。
+3. archive-audit.md 核对原文、旧稿、历史验证与 28 节点来源闭包；singular.md 另以经典文献覆盖部分余维，非全维证明的依赖。cross-algebra.md、cross-geometry.md、cross-connection.md 是本会话内部交叉读稿，未充作本会话独立验证。
+4. review-2000.md（e9dc4ebd00bfc831843455b04b4b2c98149d2aa4，提交 26d9001436357bb0a23444005af555a4f20b4f08）是本会话对另一会话 2000-f4ae3762 固定稿 8fc55a4f78a060f16de973c231084ec632401a3c 的真正独立完整审阅，判定 correct。审阅其另一个环境矩阵证明，未以其证明代替我们自己的前提。项目 fact 状态及维护由授权汇总者按规则决定。
+
+## 尚待独立审阅与失败路线
+
+请下一独立会话复核从上述三份核心文本到 H 的整条链。重点为任意甚至不足秩伙伴的逐阶纤维界、是否在可微分的恒秩开片上使用外幂、非线性 Ricci 方程中正定传输度量的左右位置、以及非紧强拓扑同时横截的开性。若有错误或撤销，请在审阅方路径标明提交和 blob。本会话稿件已冻结，自己的作者状态尚未获准 verified。当前没有发现需补的代数步骤。未指定的源/拓扑不能统称为无条件解。弱拓扑、全源不连通和只用标点中点法的失败分别见 assembly.md 和 archive-audit.md。
+
+任务最初登记 aee757cbb5d8f264fb6cb68b03d2960497672361，初始输入 fbf21edf44d99590bc382dd973868248a8798c29。并发文件及争议在每次阶段同步前从 main 重读；截至 2e4ea1ed5ba6c36e85c9a303d89fb16e6e73b695 未见新组织层数学事实或撤销。2001-dcff31d5 的独立结果未用作前驱。所有写入均在本会话三条路径。该文件、分类日志与事件的最终同步以包含它们的 Git 提交为准。
+
+本轮共享记录：主证明 20261129-2003-76afdc6e:6d5b7aac27064e7d9747a5693300a5ad；横向 20261129-2003-76afdc6e:eef0d67ad799485f87b19a77b4bc1bf7；同跨度 20261129-2003-76afdc6e:c139bedd908241eeaa636bf2e4df82b5；显式阶 20261129-2003-76afdc6e:17c12f4bad084f6e883337e20cd13d26；反例 20261129-2003-76afdc6e:5c86964c922c42eebed1dee373f5e4e1；失败路线 20261129-2003-76afdc6e:e3eb15a5f9fb4ff9a05b5464f7f07cb5；跨会话审阅 20261129-2003-76afdc6e:869da28432114543846ac045cf7b0de6；会话内读稿 20261129-2003-76afdc6e:41f07d52084f4aa096131ded1c05f66f。
