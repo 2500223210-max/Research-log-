@@ -124,3 +124,7 @@
 ## 两次精确乘积恒等式闭合全部靶维的定性证明
 
 优先复核 two-product-identities-for-generic-rigidity.md。请在纸上展开两次乘积恒等式、分别证明为什么只需一般 ξ 的余子式、固定图中何处需要邻域一致、在源奇点何处由满普通框拼接。对标点有限接触另审 jacobian-balanced-trinomial-point-gram.md。
+
+## 在同一组方向速度上闭合两次乘积检验
+
+请在固定研究分支复核 two-products-with-only-directional-speeds.md，明确在只知投影数据时是否误用了比较端的完整度量，检验反向平方符号与低靶的二次导数。另可独立复核弱 Gauss 环积分或高阶带宽阻碍，分开登记。
