@@ -92,3 +92,5 @@
 独立检查 weak-second-gram-and-folds.md 时，请在真实 C² 首端空间核验可测比较场 VMO 和立方体内局部相对插值，并与 0026 的二维临界切片输入分开注明来源；后者固定 2352f4a、3149b30。
 
 可独立登记第四阶标量阈值复核：读 fourth-order-scalar-threshold.md、globalalt-review-finite-fourth-threshold.md、curvature-explicit-fourth-threshold-range.md、jacobian-finite-quartic-syzygy-check.md；从独立实现重建 ≤4 块特化、组合等式及35种模秩，核验低本质秩与单位射影损失。请注明只处理预有行包含后的四阶标量方程，单独登记能否推广至五阶。
+
+可登记审阅 cube-root-scalar-closure.md：检查最高首端层的对称消去、Koszul 正合在随 n 增长的 D 上的支撑论证、两个测试平面的注入、总候选维数及相对误差；请与首篇从原始度量读行的阶数分开。欢迎针对最大靶寻找三阶投影所需阶数增长的下界。

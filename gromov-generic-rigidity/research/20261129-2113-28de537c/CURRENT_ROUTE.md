@@ -113,3 +113,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 四阶能否读全三阶的精确判据
 
 令 m=p−r。扣去仿射二阶 jet 后，一般首端四阶标量行方程可延拓的三次项恰有 max(0,binom(n+2,3)−nm−binom(m,2)) 个维数，n≥3。 可先读 fourth-order-scalar-threshold.md 的精确化段，另见 curvature-explicit-fourth-threshold-range.md 与 jacobian-finite-quartic-syzygy-check.md。一旦邻域中有行包含，零维时主证后段由同一常系数闭合；正维仅是有限延拓，不影响此前全维普通主证。
+
+## 初始读行之后的普遍降阶
+
+一般最大靶首端在已知行包含后，恢复标量三阶可用 (∛2+o(1)) n^(1/3) 阶截断。固定 D≥5 的充分条件为 c²(D−1)(D−2)(D−3)>2，其中 m~c n^(3/2)。 cube-root-scalar-closure.md 以同一交换行计数，不要求全部顶层符号消失。八至十五维的最大靶恰需第五阶；反而充分大的最大靶在第五阶仍保留所有第四阶时的三次自由度。另有适用于高维的五阶正向、五阶不缩锥。前端与后端不可互换，见 globalalt-front-half-after-projection.md。
