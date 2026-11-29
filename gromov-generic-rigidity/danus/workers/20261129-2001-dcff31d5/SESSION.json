@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "session_id": "20261129-2001-dcff31d5",
+  "created_at_utc": "2026-11-29T12:02:28.377462+00:00",
+  "source_commit": "fbf21edf44d99590bc382dd973868248a8798c29",
+  "legacy_path": "gromov-generic-rigidity/danus/legacy/2026-11-29",
+  "research_path": "gromov-generic-rigidity/research/20261129-2001-dcff31d5",
+  "runtime_state": "active",
+  "task_path": "gromov-generic-rigidity/danus/workers/20261129-2001-dcff31d5/TASK.md",
+  "task_key": "off-diagonal-pair-jets-and-propagation-across-singular-loci",
+  "task_type": "research",
+  "write_paths": [
+    "gromov-generic-rigidity/danus/workers/20261129-2001-dcff31d5",
+    "gromov-generic-rigidity/danus/global_memory/20261129-2001-dcff31d5",
+    "gromov-generic-rigidity/research/20261129-2001-dcff31d5"
+  ],
+  "coordination_checked_at_utc": "2026-11-29T12:02:28.377462+00:00"
+}
