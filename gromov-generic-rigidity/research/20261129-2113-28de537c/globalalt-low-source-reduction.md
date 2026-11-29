@@ -1,0 +1,17 @@
+# The regular q≤n branch from one fixed rigid graph, and its sharp metric jet order
+
+In 2000/proof.md, the regular q≤n paragraph at the end of its local argument factors through a submersion and applies preservation of the Euclidean flat connection. It uses rank of the first derivative to mark the good endpoint. The metric itself is known on a whole neighborhood; equality of its value at the mark alone is not asserted to determine a germ.
+
+A single fixed higher-dimensional rigid graph gives the same germ reduction for every q≤n without separately proving flat local isometry. Put d=max(n,3), extend by d−n product source coordinates, and pull back f and g independently of these new coordinates. By the submersion theorem choose d−q common functions y so v=(f,y) is a chart on the enlarged domain. Choose one known arbitrary-partner rigid graph v↦(v,P(v)) in dimension d→d+1, for example an ordinary marked-good graph from the existing subcritical theorem after common source normalization and a rigid target motion. A quadratic paraboloid with nonsingular shape operator also works by classical hypersurface Gauss rigidity in d≥3. On the common source form the two maps
+
+$$
+ (f,y,P(f,y)),\qquad(g,y,P(f,y)).
+$$
+
+They have the same metric. The first map, written in v coordinates, is precisely the fixed known example, so the other map is locally congruent to it. Equality of their squared chord lengths for each pair of points cancels the common y and P coordinates. Restricting to the original parameter slice gives equality of all original chords on a neighborhood, hence congruence by polarization around a base point and extension of the resulting linear isometry. The isometry of the lifted targets need not preserve the coordinate blocks. In the case n=q=2 only one new source variable and two common target coordinates are needed. The construction treats arbitrary smooth partners. It applies at every full-rank point, with the original full-second-frame dense-open patching still needed if the fixed domain has singular points separating its regular components. At the level of proof dependencies this uses a single marked rigid higher-dimensional example; for standalone exposition the original flat-connection argument is shorter.
+
+Independently the finite comparison budget on this regular branch is exact. For any ℓ≥1, at a marked full-rank point, equality of the ordinary metric jets through ℓ−1 implies orthogonal congruence of the positive ordinary map jets through ℓ (and translation matches the values). Align the gradients by their common Gram. If columns agree through order j−1, j≥2, differentiate the identity
+$$
+ 2\langle f_{ab},f_c\rangle=\partial_a m_{bc}+\partial_b m_{ac}-\partial_c m_{ab}
+$$
+j−2 times. All terms except the one with an order-j derivative in the first factor are already matched. The differences of those derivatives are thus orthogonal to the first derivative columns, which span the target. This completes the induction for C^ℓ maps without any hypothesis on an initially supplied partner. For ℓ≥2 the order is sharp: compare the linear submersion (x₁,…,x_q) with its perturbation by x₁^ℓ in one target component. All metric jets through ℓ−2 agree but the order-ℓ derivative changes and the aligned full-rank first derivative fixes the orthogonal map. This quantitative statement distinguishes the rank-one-order assumption on the first endpoint from the amount of two-sided *finite* metric data needed for a requested jet.
