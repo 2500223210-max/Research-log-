@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "session_id": "20261129-2052-1f1fdee7",
+  "created_at_utc": "2026-11-29T12:54:10.274315+00:00",
+  "source_commit": "3e7e76c4553d98a2d566e8adccddcee18103d4a5",
+  "legacy_path": null,
+  "research_path": "gromov-generic-rigidity/research/20261129-2052-1f1fdee7",
+  "runtime_state": "active",
+  "task_path": "gromov-generic-rigidity/danus/workers/20261129-2052-1f1fdee7/TASK.md",
+  "task_key": "integrable-quartic-kernel-and-midpoint-hessian-comparison",
+  "task_type": "research",
+  "coordinator": "20261129-2046-3523645a"
+}
