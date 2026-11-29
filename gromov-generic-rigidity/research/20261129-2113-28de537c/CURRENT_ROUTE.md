@@ -133,3 +133,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 从有限二阶 Gram 直接推出局部刚性
 
 在一般严格次临界浸入上，如 s 阶真实度量纤维只有有限个完整二阶 Gram，s+1 阶即唯一确定任意真实候选的二阶 Gram。 一次 Codazzi 与 Gauss 对首端原始喷射的纯幂变分逐层排除所有可持续错误分支，详见 one-codazzi-test-removes-every-finite-wrong-frame.md。在 n≤q<p 的一般满普通二阶框上，若 s 阶度量只有有限个完整二阶 Gram，则首个普适度量关系 K≤s+1；三维超曲面达到等号。 此为另一命题，见 one-derivative-from-finite-frame-to-metric-relation.md。有限法平面早于首关系的必要界与真实三阶标量投影的密度剖面另外记录。
+
+## 用实多项式完成局部核心
+
+一般严格次临界图已有 Hessian 行包含时，只用平方自由二、三次图的实单变量矩阵便可验证完整标量核等于1、水平坐标和所有法坐标张成。可取完整普通截断 D=max(n,r+1)，r≤n−1 时三阶即足。 将首个普适度量关系的非零最高符号、满秩铅笔及三次图标量核相接，可直接处理任意真实伙伴并拼接全域。后段不需对所有无穷小弯曲证明行包含。 组合接口在 first-metric-relation-and-two-real-line-tests.md，同一三次图类可同时见证两项代数一般性。完整度量通用前端仍取原始一般喷射；特殊图本身可能有连续真实伙伴。
