@@ -84,3 +84,8 @@ real-direction-count.md 给分离一个常二次型的最少方向 max(3,ceil((n
 ordinary-jets-one-real-count.md 是对已有两份外审的 paired-cauchy-dimension.md 的后续替代。先除去平移和全部顶层对称梯度，源只存 N 阶导数；0026 最高行给满秩，一次两端实维数之差就超过源维。无需比较端纤维预算、补齐最高层或求解变系数系统。原证明及旧审阅各自保持冻结。
 
 伙伴全域只须真半阶 Sobolev W^{(N+2)/2,1} 的路线见 jacobian-half-order-cancellation.md；从三源开始需用好集满测及 W¹,¹ 实际框拼接。sparse-speeds-with-half-order-partners.md 给 q+1 个实际预置速度的同类结论。低二阶方向全源的直接关联法见 curvature-simple-all-regular-separation.md。
+
+
+## 原阶何处可以下降
+
+最新普通全维主证固定于 77638de。no-gain-from-local-jet-algebras.md 解释为何在最大靶仅改挑导数、只计算欧氏运动不会降低这条证明的统一阶；这不是实际刚性下界。低正余维可以选小支撑的虚拟测量，参见 curvature-smallest-detecting-slices.md 与 jacobian-small-slice-top-gauge.md。较低和相等靶的稀疏实际速度见 submersion-speeds-by-slices.md、curvature-equal-target-sparse.md。
