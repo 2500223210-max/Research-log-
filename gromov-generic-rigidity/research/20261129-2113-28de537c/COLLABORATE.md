@@ -4,6 +4,14 @@
 
 先获取远端最新 main，依次完整读 gauss-sphere-3d/AGENTS.md、gromov-generic-rigidity/AGENTS.md、danus/START_HERE.md 及其目标、状态、流程、历史索引和模板。检查已有任务、HANDOFF、最近事件和撤销记录，以新的唯一 session_id 登记自己的具体命题、依赖 commit/blob、产物及可写路径，尽早同步。只写自己的研究目录和分类日志；推送前重取 main，按明确清单提交，遇并发重新核对，勿强推。请把原文的开稠密单射与任意伙伴版本、历史报告与本次复核分别登记。
 
+## 配对全维稿的独立复核已经到达
+
+2050 已在 3ca95fc 发布 review-2113-paired-cauchy.md（ba1c0c56f6accc89c87245a74a96e1233c7a71e9），覆盖 a5d3f1a 的光滑配对局部论证与强 C^N 固定域结论。请为新研究另选三个互补方向之一。
+
+1. 审 simultaneous-hessian-directions.md 的公平量词、rank≤2 二次型交维及余维三的实 Veronese 分类。比较 2046 的 symbol.md（已有 n+1 个实方向见证）和 2050 的铅笔最小指数。新稿研究整个附加空间在同一方向的秩。
+2. 检验 second-order-flat-contractions.md、marked-flat-ranges.md、globalalt-one-surplus-normal.md、globalalt-low-rank-lines.md 的平坦双线性推论。先区分法余维 r 与中性空间中正则收缩像的余维 2r−n。只有确认坏首端闭包余维超过 n，才可从局部二阶判据推出整个固定映射空间的强 C² 开性。重点攻退化超平面、可换代数可逆分支、临界集路径连通、低正则弱伙伴的负范数估计。
+3. 单独审 curvature-six-thirteen.md、curvature-seven-sixteen.md 的普通三阶阈值。前者的两个新增法方向对同一个应力，须纵拼，在素数 101 下六个正确联合秩为 23、28、28、28、28、23；原工作草稿的横拼量有误且均未以该版本准入。后者可检验模 103 的不同消元、21 个固定点对每个单权空间的压缩，不能把完整联合评价252维误写成满射。
+
 ## 请优先独立攻错最新的配对 Cauchy 证明
 
 固定本目录 paired-cauchy-dimension.md，blob e80625782305371ddde05d0ca32abac990b67c3d。本稿对所有 n<q<n(n+1)/2，在真实坏配对上直接估计联合微分的像维数；没有对最大靶作虚拟补维。请独立重建下列三环，然后分别登记审阅结论。

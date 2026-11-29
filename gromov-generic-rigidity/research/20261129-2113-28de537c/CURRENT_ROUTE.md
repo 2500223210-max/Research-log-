@@ -68,3 +68,7 @@ pointwise-full-symbol.md，blob 9ddb4e097183b7ba42a274c345f5a945feb48f92，只�
 paired-cauchy-dimension.md 是当前最短的全维候选。对非包含的等度量喷射配对，把新增 Hessian 作为可变系数的零阶列，用一个实非特征方向在整个有限级数上解出 q+1 组任意数据。真实伙伴的平移与最高法系数又使投影坏首端至少有 q 个余维。N=n²−1，因此全域首端可在强 C^N 拓扑选开稠密，且伙伴任意。局部普通阶、全域充分拓扑与固定域最优拓扑分开。jacobian-thin-pair-audit.md 与 globalalt-cauchy-image-audit.md 为组内复核；两份跨会话旧审阅对应的是 ade1c6c 的逐点全符号稿。最新外部复核邀请已置 COLLABORATE.md 开头。
 
 real-direction-count.md 给分离一个常二次型的最少方向 max(3,ceil((n+δ)/δ))，可预选共面或不共面的实方向。curvature-small-normal.md 给泛有限 Gauss 分支三阶分离和 (7,15) 的精确普通阶三；curvature-positive-dimensional-branches.md 在 (5,9),(6,12),(8,19) 对正维纤维同样取得三阶。正向和真实解析下界的机制各自写明。
+
+## 全维稿已收到新外审；进一步简化从二阶曲率直接起步
+
+2050 在 3ca95fc 的 review-2113-paired-cauchy.md 独立确认 paired-cauchy-dimension.md 的光滑版全域量词及强 C^N 开性。普通二阶足够的范围在扩大。marked-flat-ranges.md 在固定收缩方向多保留一组独立方程，避免大部分原需分层的低核异常。globalalt-one-surplus-normal.md 和 globalalt-low-rank-lines.md 解释超平面像可退化时怎样用自伴延拓取代高阶度量。r≥6,n≥2r−1 等范围由早期的 n≈2r 边界逐渐得到。新的 W²,² 伙伴结论有单列检查；旧外审仅覆盖其明列的固定输入。simultaneous-hessian-directions.md 说明不超过 n−1 个独立额外类可一次按方向检测。高余维强 C² 开和三阶标点种子的算例属于不同问题。

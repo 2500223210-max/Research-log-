@@ -1,0 +1,25 @@
+# Separating the second-jet stratum from the relative Cauchy image
+
+Write $r=q-n$, $p=n(n+1)/2$, $m=p-r$, $B_s=\binom{n+s}{n}$, and $a_j=B_j-B_{j-1}$. Use nondegenerate complex tangent frames and full first-end normal Hessian rank. At a pair with equal metric one-jets write $H,H_g$ for the spaces of normal Hessians and $d=\dim(H+H_g)-r>0$. Let $k$ denote any verified number of separated extra columns: for some single covector, $k$ columns of $H_g$ are independent modulo $H+\xi\odot V$, and the latter sum is direct. The formulas below are conditional solely on this actual pointwise separation, and do not require the proposed uniform rank-two incidence theorem.
+
+**Exact two-jet cost.** Inside the unrestricted pair of source two-jets, equality of the two metric one-jets has codimension $p B_1$. Matching the positive definite first forms costs $p$. For fixed first derivatives the tangential parts of the second derivatives determine the first metric derivatives bijectively by the Christoffel formula, and the normal Hessians are arbitrary. With the first endpoint fixed, the $r$ freely variable normal Hessian rows of the second endpoint map to a free $m$-by-$r$ matrix modulo $H$. Rank exactly $d$ therefore costs an additional $(m-d)(r-d)$, whether or not the second endpoint itself has full normal rank. This applies over the complex nondegenerate chart as well.
+
+**Rank on the fiber with both two-jets fixed.** The following lower bounds add to that exact cost without overlap. In metric degree two, third derivatives of one endpoint produce $n a_3$ independent pure symmetric gradients, since symmetric gradient on homogeneous cubic covectors is injective. For metric degrees three through $s$ we can produce $(q+k)(B_s-B_2)$ more independent projected outputs with all lower outputs zero. Indeed use the augmented Cauchy normal form on right-hand sides of order at least three, with zero initial data. The tangential velocity then starts in degree four and every scalar multiplying a selected normal Hessian starts in degree three. A comparison multiplier $\phi\,\mathrm{Hess}\,u$ is realized by the original endpoint variations via the product identity; those variations vanish through order two because $\phi$ does. The same holds for the first-end normal multipliers. Each constructed variation fixes both endpoint two-jets exactly. Thus in pair space the bad stratum has codimension at least
+$$
+D_{s,d}=p B_1+(m-d)(r-d)+n a_3+(q+k)(B_s-B_2).
+$$
+The full unstratified Cauchy estimate $(q+k)B_s$ simultaneously applies, so take the maximum. Merely adding the determinantal codimension to this unstratified estimate would count some variations twice.
+
+**A finer computable bound.** Let $E=H+H_g$, $e=r+d$, and let $h_j(E)$ denote the dimension of homogeneous degree $j+1$ covector polynomials with symmetric gradient taking values in $E$. A block of order $j\ge3$ in the fixed-two-jet differential supplies at least
+$$
+n a_{j+1}+e a_j-h_j(E)
+$$
+independent leading outputs: independent order-$j$ scalar multipliers realize all $E$ terms, and covector inputs of degree $j+1$ supply the symmetric gradients. All variations still vanish through order two. Independence across distinct lowest degrees gives the sum of these bounds, as a replacement for $(q+k)(B_s-B_2)$. One may also take the larger of the two bounds in *each* degree, since homogeneous Cauchy right-hand sides of that degree have zero lower output. This reduces any concrete further improvement to a uniform bound for the homogeneous prolongations of $H+H_g$, possibly stratified by their jumping loci.
+
+**Projection to first endpoints.** The explicit free partner parameters (translations, rotations modulo the pointwise tangent stabilizer, free normal top shell) preserve $d$, so at $s\ge2$ the projected codimension is at least
+$$
+D_{s,d}-qB_{s+1}+q+\frac{n(n-1)}2+nr+r a_{s+1}.
+$$
+There is a useful caution concerning the sharper fiber-dimension subtraction: rank exactly $d$ need not be open in an arbitrary partner fiber. To use $R_s=\dim\overline{\operatorname{im}\Phi_s}$ as the subtraction instead of the explicit parameter count, partition first endpoints by the *maximum* $d$ over all their complex partners on the nondegenerate chart. Partners achieving that maximum form a fiber-open set and retain local dimension at least $q B_{s+1}-R_s$. The projected codimension on that partition is at least $D_{s,d}-R_s$. The same statement uses the stronger relative bound when available. A maximum over real partners alone does not justify the complex fiber argument.
+
+For fixed $n,q,d$, the extra low-order contribution changes the original rank estimate by the constant $pB_1+(m-d)(r-d)+n a_3-(q+k)B_2$. It is not multiplied by $B_s$. Consequently the second-order Schubert cost alone gives no asymptotic replacement for the single-extra-column estimate on $d=1$ at orders comparable to $n^2$. Higher homogeneous relative ranks or additional Gauss equations on the two-jet stratum can add information independently.
