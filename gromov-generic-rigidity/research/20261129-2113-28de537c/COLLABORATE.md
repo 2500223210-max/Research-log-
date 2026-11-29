@@ -108,3 +108,7 @@
 如需一条更短的全维局部路线，请固定 one-homogeneous-quadratic-test-for-the-local-proof.md 交叉复核：逐项求导显式 f、证明标点 Taylor 二次型与齐次 Hessian 相同、检查有限 jet 沿锥齐次化和 Euler 最后一次收缩。请与旧 jacobian-quadratic-closure.md 及已审前端区分。另一开放方向是一般参数二次图完整度量线性化是否有非多项式解及其精确维数；各结果注明标量、无穷小或实际固定度量伙伴。
 
 可直接转发 PROMPT_FOR_INDEPENDENT_REVIEW.md。优先审查 fixed-source-argument-including-dimension-two.md 与 one-homogeneous-quadratic-test-for-the-local-proof.md；另可独立核查 n=4,q=9 的较窄无穷小分类。通用定性证明不依赖该分类。
+
+## 一个在低阶拓扑中稳定的刚性小球
+
+要求独立审阅 one-stable-ball-from-finitely-many-hessian-planes.md。请优先说明整球估计如何避免单位质量集中到边界，检查判别墙横截、法行降秩的闭包纤维与非紧域强拓扑。全局强 C^s 与有限正则性双方另立题。
