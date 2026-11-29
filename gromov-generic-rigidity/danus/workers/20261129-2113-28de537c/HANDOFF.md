@@ -53,3 +53,9 @@ UTC 2026-11-29T15:42:27.008613+00:00，active。当前最直接的全维局部�
 前置度量行可保留最小多项式证明，也可读 curvature-veronese-readout.md，用可预定的单项式表及普通有理矩阵，无须先找隐式方程。替代的 Haar 中点路线因正余维不存在联合调和的充分检测而失败，见两份 harmonic-obstruction 文件。globalalt-source-slices.md 早先提交 c580abe 的首段写 L≤上界可能误读，已改为显式 L₀ 足够；更正版本 5954a7ce9e5e3322f2cf5b8d07e168a224026f2b 同时应用固定 padding。未宣称任一更低阶已足。
 
 新的 COLLABORATE.md 冻结了 5d4901d 的完整外部审阅任务；这些新模型仍在研究，本会话未改旧文章与中央事实图。下一步继续围绕第一阶段的标架读出、整个固定域的局部有限阶反演和显式模型的独立攻错。
+
+## 当前固定版本（继续研究）
+
+15:58 UTC 已核对远端 367d0c3。新的齐次原像论证见 primal-gram-lifting.md 与 fixed-order-gram-lifting.md，核心是固定阶 Jacobian 的纯顶层真，加入一个多余二阶型将迫使它全满。一般比较端的切像包含与无穷小弯曲的切像包含分别证明。已获组内逐行审阅，等待真正跨会话的固定版本复核。一般二阶判据的障碍见 rotational-flexible-jets.md，切片带来的只依法余维的阶数见 jacobian-codimension-slices.md。当前继续检验有限阶合同、三阶延拓的障碍和定性构造能否再去除条件。
+
+外组 5063425、367d0c3 已核查旧布尔路线及其固定域接口。固定补维是该审阅会话自己的早先引理，报告已说明这一作者重合。紧源连续逆的新结果和 2050 的已有资料重合，globalalt-compact-uniform-inverse.md 标有优先记录和两种正则墙方法。非紧解析但非内点的完整刚性例、无横截的高频构造分别记在 globalalt-analytic-density-limit.md 与 curvature-global-oscillation.md。项目准入和旧论文记录未作变更。

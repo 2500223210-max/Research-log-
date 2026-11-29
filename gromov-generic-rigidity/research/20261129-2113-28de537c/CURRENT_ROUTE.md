@@ -28,3 +28,11 @@
 ## 最新的多项式替代和协作入口
 
 原完整度量问题另有 cubic-full-frame.md，仅一个三次模型和初等齐次项，给全部源维的充分阶。若要核对从测量至行空间的可计算性，参看 curvature-veronese-readout.md。给其他 LLM 的可复制固定版本任务在 COLLABORATE.md，优先验证已经冻结的全链；本阶段的新文件也可以独立登记攻错。
+
+## 齐次线性方程与一般二阶数据的柔性
+
+primal-gram-lifting.md 是当前最少前置计算的定性局部路线。只对一个有限阶完整度量映射取普通 Jacobian 的像，检查其纯顶层。假如一个额外 Hessian 型被允许，某个源方向给出满射，逐项积分便会填满整个顶层，与秩不足矛盾。任意同数据伙伴由一般切片引理进入同一线性测试；无穷小弯曲由极大秩矩阵的一阶子式进入测试。于是可用同一个乘积场得到系数常数性，删去了显式标量解模型和两个主符号计算。一般二阶图仍用于检验有限个子空间的位置。组内固定版本审阅 4c904e5a771625464d83f3b917dded9befe4bf71；新路线尚待外会话完整复核。
+
+fixed-order-gram-lifting.md 与 curvature-graded-persistence.md 证明可以预先固定阶数。jacobian-codimension-slices.md 以共享同一个超平面的切片将正法余维 r 下的行恢复阶降至 m²−1，其中 m 是满足 binom(m,2)>r 的最小整数。额外推得有限接触估计的接口仍属新组合。rotational-flexible-jets.md 给实际解析柔性族。n≥3 的每一个最大次临界靶，都有一个普通二阶 jet 的实开集，其中每份 jet 有可弯延拓；单靠一般二阶标架不足。全维定性证明与最小阶或逐维算例的研究分别登记。
+
+已取回 367d0c3 的外组冻结版本审阅（review-boolean-fixed-domain.md，24aa74fc2c1e05a4d0f2d7fa76dc51d1981e881a），及 5063425 的 review-two-boolean-layers.md。前者逐接口核对 5d4901d 的布尔完整证明与单条件固定域推广，审阅者是其局部共同补维步骤的原作者；其余列出环节系跨会话核查。这份报告及过去的组内肯定结论均不自动转为中央准入。另记录 compact-uniform-inverse 与 2050 在 b738168 已有成果的重合及证法差别。
