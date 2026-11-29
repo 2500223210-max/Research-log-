@@ -1,0 +1,5 @@
+# Six extra quadrics in fourteen variables
+
+Run python codazzi_quotient_gradient.py 14,20. The genuine quadric tuple from the fixed mod-101 seed has quotient dimensions (1,14,85,280,470) and gradient row/column/rank triples (196,20,20), (1190,280,280), (3920,1700,1700), (6580,5600,5600). The quotient dimensions attain the degree-four Koszul lower bound. Thus the characteristic-zero generic gradient is injective through coefficient degree three, by the pivot-minor transfer in codazzi-quotient-gradient-certificate.md.
+
+By the deletion argument in codazzi-extra-target-bands.md this block accepts any c=0,...,6. Together with the complete-intersection blocks in k≥8 variables, this gives all c≤6 floor((n−8)/14) for n≥22, or stronger capacities by mixing fourteen-variable blocks with the eleven- and thirteen-variable ones. In particular the certified extra-quadric density reaches 6/14=3/7 asymptotically. In this entire band the general dual D₃ is onto, the quartic Hilbert dimension is determined by the independent Koszul relations, and each positive g(n,c) in the cited band formula is a valid Gram discrepancy lower bound. No claim of optimal density is made.
