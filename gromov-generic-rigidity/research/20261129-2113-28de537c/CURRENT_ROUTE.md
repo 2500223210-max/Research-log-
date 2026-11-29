@@ -72,3 +72,8 @@ real-direction-count.md 给分离一个常二次型的最少方向 max(3,ceil((n
 ## 全维稿已收到新外审；进一步简化从二阶曲率直接起步
 
 2050 在 3ca95fc 的 review-2113-paired-cauchy.md 独立确认 paired-cauchy-dimension.md 的光滑版全域量词及强 C^N 开性。普通二阶足够的范围在扩大。marked-flat-ranges.md 在固定收缩方向多保留一组独立方程，避免大部分原需分层的低核异常。globalalt-one-surplus-normal.md 和 globalalt-low-rank-lines.md 解释超平面像可退化时怎样用自伴延拓取代高阶度量。r≥6,n≥2r−1 等范围由早期的 n≈2r 边界逐渐得到。新的 W²,² 伙伴结论有单列检查；旧外审仅覆盖其明列的固定输入。simultaneous-hessian-directions.md 说明不超过 n−1 个独立额外类可一次按方向检测。高余维强 C² 开和三阶标点种子的算例属于不同问题。
+
+
+## 任意余量与半阶伙伴
+
+光滑完整短证的固定 blob e8062578 已分别通过 2050、0026 两份跨会话复核，后者见 174ca24。平坦分支的通用数学入口为 flat-rank-in-arbitrary-surplus.md → globalalt-surplus-flags.md。多个额外方向的精确二次式阈值见 dense-quadratic-linear-systems.md；必要的两个临界模型及实结构见 jacobian-critical-quadrics.md、curvature-quadratic-projection-boundary.md。弱伙伴的最短数值消元见 curvature-lusin-completion.md；临界 Hilbert 分数阶见 curvature-fractional-half-order.md。9bf0cc0 的另一会话在不同积分指数已独立使用两个固定弯曲场。

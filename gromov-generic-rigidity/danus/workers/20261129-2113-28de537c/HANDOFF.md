@@ -97,3 +97,10 @@ one-horizontal-test.md 将系数恒定降为一个中心化水平乘积。first-
 阅读远端 3ca95fc 中 2050 对 a5d3f1a 全维配对稿的全文审阅，光滑任意伙伴和强 C^N 固定域结论均获独立通过。这份外审与 ade1c6c 的两份历史外审逐条分列；外会话还另行提出半阶伙伴和实终端叶，不将其作者推导当成本会话已独立审阅的定理。0026 的 fcdbcec 在最大六维靶给经真正解析提升的一般二十八阶首端多个伙伴；其量词不含任意指定的整首端。
 
 二阶结果目前见 marked-flat-ranges.md、globalalt-low-rank-lines.md、jacobian-seven-four-radical.md 及先前 second-order-flat-contractions.md。研究已覆盖 r≥6,n≥2r−1，(n,r)=(9,5),(8,4),(7,4),(6,3) 等边界；2050 已先行证明其他范围及 C¹ 障碍。弱二阶伙伴需要自己的闭合。六源十三靶与七源十六靶的确定标点阶均为三，纠正了一次数值矩阵拼接，独立重算保留结论。新增同时 Hessian 分离、多余法向高维平坦问题分开。正在研究像余维为二与任意 c 的统一小秩收缩、结构稳定性和对已有文稿的同范围反例。任何新低阶一般性都未改写原猜想的强拓扑含义。
+
+
+## 统一余量、充分多二次式、弱伙伴（active）
+
+全维首选 paired-cauchy-dimension.md 已有第二个外部审阅 174ca24，与 3ca95fc 分列。组内完成 flat-rank-in-arbitrary-surplus.md 及共享三平面的 globalalt-surplus-flags.md，给 c=2r−n、r≥c²+2c+7 的强 C² 区域；c=2 还包含 n=20,r=11。dense-quadratic-linear-systems.md 给 h 秩二次系统的锐变量阈值和临界类型。globalalt-apolar-surplus.md 给截面同构但延拓性相反的一对模型。
+
+正则性分开登记：外部 2050 的 C^R 半阶定理已由本会话独立通过。curvature-lusin-completion.md 的一次加权主元及 curvature-fractional-half-order.md 把伙伴扩到 H^{(N+2)/2}。新取 9bf0cc0 发现 2050 同时公布整数 W^{R,p}、p≥n/(1+σ)，其中也以两个固定场处理移动中心；不主张这一步优先。下一步检验以 Taylor 冻结二次度量代替高阶弱乘积，目标指数一，不预先作为外审结果。未全审的外部 (6,20) 下界已移至29层且尚有30至33之间的差距。
