@@ -38,7 +38,7 @@ $$
  \lambda(s,d)\ge -u/2+f(s,d)/2
  \ge \big(1-2u+f(d-1,d)\big)/2 .
 $$
-对于 $Y_{d-1}$ 的概率 $p_j$，$(j-d)p_j=2[jp_j-(j+1)p_{j+1}]$；从 $j=d$ 向上求和得到 $f(d-1,d)=2dp_d=d\binom{2d}{d}/4^d$。此表达随 $d$ 严增，$d=4$ 时已大于一，覆盖 $u=1,d\ge4$，表中另处理 $d=2,3$。特别，对每个 $c<1/(2\sqrt{\pi})$ 与全部充分大的固定 $d$，可取 $u=\lfloor c\sqrt d\rfloor$。这些是先固定 $d$ 后让 $n$ 充分大的结论，没有给出依 $d$ 一致的起点。$d=2$ 的精确起点、首关系与普通刚性阶的区别见 [second-diagonal.md](second-diagonal.md)。
+对于 $Y_{d-1}$ 的概率 $p_j$，$(j-d)p_j=2[jp_j-(j+1)p_{j+1}]$；从 $j=d$ 向上求和得到 $f(d-1,d)=2dp_d=d\binom{2d}{d}/4^d$。此表达随 $d$ 严增，$d=4$ 时已大于一，覆盖 $u=1,d\ge4$，表中另处理 $d=2,3$。特别，对每个 $0<c<1/(2\sqrt{\pi})$ 与全部充分大的固定 $d$，可取 $u=\lfloor c\sqrt d\rfloor$。这些是先固定 $d$ 后让 $n$ 充分大的结论，没有给出依 $d$ 一致的起点。$d=2$ 的精确起点、首关系与普通刚性阶的区别见 [second-diagonal.md](second-diagonal.md)。
 
 **全距离的普通刚性推论。** 对每个充分大的固定 $d$，一旦 $n$ 充分大就有
 $$

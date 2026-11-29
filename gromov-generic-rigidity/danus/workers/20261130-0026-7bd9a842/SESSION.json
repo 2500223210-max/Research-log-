@@ -5,8 +5,11 @@
   "source_commit": "7e44cc4247a126d33fe4452138e926faaf7c7e0d",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/research/20261130-0026-7bd9a842",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261130-0026-7bd9a842/TASK.md",
   "task_key": "universal-single-probe-at-all-targets-finite-contact-audit-and-diagonal-gram-obstructions",
-  "task_type": "research"
+  "task_type": "research",
+  "completed_at_utc": "2026-11-29T19:29:19.401822+00:00",
+  "registered_duration_seconds": 10842,
+  "work_started_at_utc": "2026-11-29T16:25:48+00:00"
 }
