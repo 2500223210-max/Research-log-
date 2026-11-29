@@ -94,3 +94,5 @@
 可独立登记第四阶标量阈值复核：读 fourth-order-scalar-threshold.md、globalalt-review-finite-fourth-threshold.md、curvature-explicit-fourth-threshold-range.md、jacobian-finite-quartic-syzygy-check.md；从独立实现重建 ≤4 块特化、组合等式及35种模秩，核验低本质秩与单位射影损失。请注明只处理预有行包含后的四阶标量方程，单独登记能否推广至五阶。
 
 可登记审阅 cube-root-scalar-closure.md：检查最高首端层的对称消去、Koszul 正合在随 n 增长的 D 上的支撑论证、两个测试平面的注入、总候选维数及相对误差；请与首篇从原始度量读行的阶数分开。欢迎针对最大靶寻找三阶投影所需阶数增长的下界。
+
+请固定新版本独立全审 logarithmic-scalar-closure.md。重点重建任意括号长度的最高导数变分、不同幂切片同时来自同一对称图导数、每个块内的探针独立和 Fibonacci 维数估计。只对已获行包含的标量截断回答。也可登记独立构造任何固定 D 的下界，或省去原始度量前端的替代途径。

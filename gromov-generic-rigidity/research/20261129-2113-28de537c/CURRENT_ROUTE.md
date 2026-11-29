@@ -117,3 +117,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 初始读行之后的普遍降阶
 
 一般最大靶首端在已知行包含后，恢复标量三阶可用 (∛2+o(1)) n^(1/3) 阶截断。固定 D≥5 的充分条件为 c²(D−1)(D−2)(D−3)>2，其中 m~c n^(3/2)。 cube-root-scalar-closure.md 以同一交换行计数，不要求全部顶层符号消失。八至十五维的最大靶恰需第五阶；反而充分大的最大靶在第五阶仍保留所有第四阶时的三次自由度。另有适用于高维的五阶正向、五阶不缩锥。前端与后端不可互换，见 globalalt-front-half-after-projection.md。
+
+## 已知行包含后的统一对数阶
+
+一般的 n<q<p 首端，在已获普通行包含后，取 D=ceil(log_phi n) 阶标量截断可排除所有归零二阶的非零三次项（充分大 n）；可再减 (3/2)log_phi(log n) 并加绝对常数。 在 logarithmic-scalar-closure.md 由嵌套交换的真实阶数和截断 Koszul 直和导出。实际最低阶与原始度量的前端仍开；curvature-weighted-log-order.md 推广到密度 m/n 和固定幂次 m。
