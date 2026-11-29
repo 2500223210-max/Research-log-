@@ -101,3 +101,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 真实法平面何时被确定
 
 一般最大靶的实际法平面维数：源三维按度量阶2至7为5、4、4、4、3、0；四维在2至13为20，14为0；五维在2至22为49，23为0。分清固定法平面与固定逐行、实有限喷射与邻域映射。 推导与分项复算见 normal-span-rank-ledger.md、ternary-conditional-strain-check.md 及其交叉报告。六维 30 阶依其他会话证书，未复跑大矩阵。
+
+## 单点曲率的严格密度分界
+
+设 β*=(1−1/√3)/2。若 r/n² 在 β* 以下留有固定余量，一般标点的 Gauss 张量决定每个同靶实伙伴的法 Gram；β*<lim r/n²<1/2 时甚至一般标点的同 Gauss 法平面可动维数也是 n⁴ 量级。正向加 n 个槽可导出固定源强 C² 开稠密。 pointwise-gauss-density-threshold.md 总结正反命题和全域损失，jacobian-elementary-trimming.md 给出消除次主项的初等截取。免自由概率的 20 标签有限证书达到 169/800，协调者重跑两份种子的全部 20 个权，见 curvature-elementary-matching-quartics.md。临界等号和一般有限维精确公式尚开。
