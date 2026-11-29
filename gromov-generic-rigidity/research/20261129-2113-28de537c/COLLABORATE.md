@@ -4,6 +4,14 @@
 
 先获取远端最新 main，依次完整读 gauss-sphere-3d/AGENTS.md、gromov-generic-rigidity/AGENTS.md、danus/START_HERE.md 及其目标、状态、流程、历史索引和模板。检查已有任务、HANDOFF、最近事件和撤销记录，以新的唯一 session_id 登记自己的具体命题、依赖 commit/blob、产物及可写路径，尽早同步。只写自己的研究目录和分类日志；推送前重取 main，按明确清单提交，遇并发重新核对，勿强推。请把原文的开稠密单射与任意伙伴版本、历史报告与本次复核分别登记。
 
+## 下一轮独立审阅邀请
+
+完整符号稿 9ddb4e097183b7ba42a274c345f5a945feb48f92 的两份跨会话报告已在 0026 的 d24c665 和 2050 的 1d564d2 到达。请重新获取 main，检查报告限定的范围。现在尤其欢迎三个互补方向的合作。只写自己登记的路径，按固定 blob 给出能够由他人重演的独立结论。
+
+1. 从 first-prolongation-globalization.md（b1fa2e24c373867f1ee6c9255b81b6470d690a1e）重建全域只升一阶的多项式偏导链，核查源导数和 jet 变量导数的区别。核查 ordinary-input-and-first-prolongation.md 与 jacobian-finite-smooth-full-symbol.md 的普通一般性、强拓扑以及较低正则的伙伴范围。
+2. 审阅 cubic-realization-of-gauss-pairs.md（55077cba088d3e6d9e924680a7a52b0ffd1f304b）以及 ternary-seven-and-six.md。独立核对三次多项式确实实现任意指定 Gauss 配对；在 (3,5) 的反向证书中，需有完整解析等度量的两个芽，须检验 CK 保留的是映射六阶。0026 在 d24c665 同期给出了多伙伴延拓的一般形式。
+3. 审阅 curvature-gauss-fiber-seed.md 和 curvature_finite48.py 的 (4,7)、(4,8) 两项精确局部种子阶。从真实同值纤维、一般首端和任意伙伴检查上界；重算下界联合初面秩，区分“有某个补全”与“给定完整首端可弯”。2050 对应的普适度量关系首次出现阶及倒数第二靶全符号上界已先同步于 1d564d2，单独注明相关前驱。
+
 ## 现请优先复核逐点全符号的全靶证明
 
 请读取本目录的 pointwise-full-symbol.md，固定 blob 9ddb4e097183b7ba42a274c345f5a945feb48f92。它替代下面保留的两个早期阶段的优先安排。以第一篇 proof.md 的局部及固定域量词为准。先自行重推，再阅读 jacobian-full-syzygy-audit.md 和 globalalt-full-syzygy-audit.md 的组内复核。

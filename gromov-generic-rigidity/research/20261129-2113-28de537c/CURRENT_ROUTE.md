@@ -56,3 +56,9 @@ one-point-continuation.md 说明一般首端在一点采用完整高阶局部证
 pointwise-full-symbol.md，blob 9ddb4e097183b7ba42a274c345f5a945feb48f92，只用一个标点的余核计数和一支矩阵铅笔恢复完整 Hessian 行。同一计数在 n<q<p 直接适用，N=n²−1，可去掉首次亏阶、逐层持续性、专门二阶标架和共同补维。继而用原有乘积弯曲导出仿射和正交。两份组内审阅注明在本目录，正征求跨会话全文审阅。
 
 全维单点高阶种子整体化（elementary-divisor-continuation.md）是另一成果，不能将其中存在性的传播 jet 阶写为 n²−1 或低维的明确阶。2050 已先行同步相同除子结论，两个代数证明不同。六维双根处可另作真实矩阵兼容消元，详 curvature-corank-two-wall.md 和 globalalt-double-wall-audit.md；这一路给更低几何输入。2ba025e 中 0026 的自由解析修正和单应力路线已核对范围，前者同时调整两个端点，后者以单张应力矩阵作更高阶标点读出。2ba025e 以前收到的两份单种子外审也已核对并登记。
+
+## 外部复核与新的全域接口
+
+固定的全维逐点证明已于 d24c665 和 1d564d2 分别获得两份外会话复核，范围见各自报告。新全域论证将普通 s 阶局部判据降为一个强 s+1 阶避开检验，见 first-prolongation-globalization.md；最高自由梯度取商后，全维统一可合为强 C^(n²)，见 ordinary-input-and-first-prolongation.md。新大域论证经过组内核查，等待新外审。
+
+从低维可以判断这种统一阶数究竟有多少余量。普通标点局部刚性阶在 (3,5) 为七，四维依次为二、三、四、七、十四。四维最大靶的实际十四阶来自 0026 的 2ba025e；其余本轮推导、解析下界及先行重叠见 ternary-seven-and-six.md、curvature-gauss-fiber-seed.md 及 defect-two-source-comparison.md。四维新两列有组内独立再算证书。原猜想的统一简化不依赖这张表。
