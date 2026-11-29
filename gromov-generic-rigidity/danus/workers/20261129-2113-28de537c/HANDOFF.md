@@ -104,3 +104,10 @@ one-horizontal-test.md 将系数恒定降为一个中心化水平乘积。first-
 全维首选 paired-cauchy-dimension.md 已有第二个外部审阅 174ca24，与 3ca95fc 分列。组内完成 flat-rank-in-arbitrary-surplus.md 及共享三平面的 globalalt-surplus-flags.md，给 c=2r−n、r≥c²+2c+7 的强 C² 区域；c=2 还包含 n=20,r=11。dense-quadratic-linear-systems.md 给 h 秩二次系统的锐变量阈值和临界类型。globalalt-apolar-surplus.md 给截面同构但延拓性相反的一对模型。
 
 正则性分开登记：外部 2050 的 C^R 半阶定理已由本会话独立通过。curvature-lusin-completion.md 的一次加权主元及 curvature-fractional-half-order.md 把伙伴扩到 H^{(N+2)/2}。新取 9bf0cc0 发现 2050 同时公布整数 W^{R,p}、p≥n/(1+σ)，其中也以两个固定场处理移动中心；不主张这一步优先。下一步检验以 Taylor 冻结二次度量代替高阶弱乘积，目标指数一，不预先作为外审结果。未全审的外部 (6,20) 下界已移至29层且尚有30至33之间的差距。
+
+
+## 普通喷射短证与真半阶伙伴（active）
+
+目前最简统一实计数在 ordinary-jets-one-real-count.md。节点为固定普通 N 阶 jet、多项式输出最高层商、最高符号行、一次实隐函数维数、两固定场闭合。源 C^N、任一光滑伙伴均可；仅 C^N 的端点由商微分与局部光滑化控制。在本版作过组内审查，已外审的旧版仍为 e8062578。外部 94a75a1 给最高行及方向判据的外审；9bf0cc0 给全正则方向在先证明及与本组并行的固定两场。
+
+弱伴侣进一步取得真半阶 W^{(N+2)/2,1}。逐项相乘的径向障碍在冻结整个梯度平方差后消失，此阶必要性未定。稀疏 q+1 速度同样成立；比较端不必浸入。二阶行包含本身的多项式反例和一次 Codazzi 的形式障碍见 globalalt-affine-closure-every-dimension.md。继续攻 q=n 的旋转纤维、q<n 的固定切片阶界和非分离主分支余维。全程仅本会话目录，未写入事实中央图。

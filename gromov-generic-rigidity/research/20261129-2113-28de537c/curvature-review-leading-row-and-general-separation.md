@@ -1,0 +1,29 @@
+# Review of the leading-row replacement and the uniform separation codimension
+
+## The finite leading-row argument
+
+I checked 0026/leading-row-replacement.md at 94a75a17e993. The local surjectivity lemma and its use for the full paired Jacobian hold in every stated target dimension. Here are the truncation and dimension details.
+
+For \(L(v,c)=\sum_i A_i(x)\partial_i v+A_0(x)v+B(x)c\), write a nonzero putative annihilator of the order-s output by its highest nonzero homogeneous differential row \(\lambda_j(\partial)\), \(0\le j\le s\). Test with independent homogeneous inputs \(v_{j+1}\) and \(c_j\). All output terms of order below j vanish. Its order-j term is \(\sum A_i(0)\partial_i v_{j+1}+B(0)c_j\); in particular neither \(A_0v\) nor a coefficient derivative enters. Higher output orders are immaterial. Factorial dual pairing with arbitrary homogeneous inputs gives the polynomial identities \(\lambda_j(\xi)\sum_i\xi_iA_i(0)=0\) and \(\lambda_j(\xi)B(0)=0\). One nonzero full output minor of the joint symbol at one covector persists on an open of covectors, forcing every coefficient of \(\lambda_j\) to be zero. This includes j=0 and uses the true ordinary truncated left kernel.
+
+At a bad pair use the same frozen source chart on both maps, making the first map a graph. In this chart its ordinary two-frame row space is \(V^*\oplus H\), so failure of row containment supplies an actual comparison scalar u with Hessian outside H. First-end horizontal variations give every symmetrized gradient. For any chosen scalar F on either end, vary its coordinate by a scalar multiplier \(\phi\). Up to harmless signs and constants the resulting \(d\phi\odot dF\), combined with the independently realizable symmetrized gradient of \(\phi\,dF\), supplies \(\phi\,\operatorname{Hess}F\). This works simultaneously by linearity and independence of the chosen coordinate variations. It supplies all the indicated Hessian variables even if the comparator has deficient second frame. To write the auxiliary variable-coefficient operator through order s its coefficients may use arbitrary smooth extensions of the supplied order-\((s+1)\) map jets. The resulting ordinary map variations are simply truncated to order \(s+1\); the original metric Jacobian has that domain and is independent of any extension. The projection onto \(q+1\) outputs is fixed at this pair, not varied during differentiation. The proof needs existence of that projection separately at each bad point to give its ordinary rank lower bound.
+
+For the codimension interface, write \(B_s=\binom{n+s}{n}\) and \(d_{s+1}=\binom{n+s}{n-1}\). Subtracting the bad-pair dimension from the full first-jet-space dimension and adding the fiber lower bound gives
+$$
+ (q+1)B_s-q B_{s+1}+q+r d_{s+1}
+ =B_s-n d_{s+1}+q=q\qquad(s=n^2-1).
+$$
+The two free partner directions used here are arbitrary translations and normal highest homogeneous increments; they have independent coordinate slots. Both members of a common-metric pair are immersed at a regular first point. Any alteration of the highest first-end map layer changes the metric data only by a top pure symmetrized gradient; the immersed comparator can supply that change through its own highest tangential increment. Thus the bad projection is saturated over first-end top-layer extensions before descent to ordinary order s. The remaining centered-bending and gluing paragraphs reuse the prior paired argument. No effective construction of an actual single fixed projection for every partner follows merely from this proof.
+
+## All positive target deficits in one tuple estimate
+
+Let \(S=\operatorname{Sym}^2V\), \(p=\dim S\), \(\dim V=n\ge3\), \(n<q<p\), \(r=q-n\), \(\delta=p-q\ge1\), and \(m=p-r=n+\delta\). The argument of curvature-simple-all-regular-separation.md gives the uniform bound
+$$
+ \operatorname{codim}_{\mathrm{Gr}(r,S)}\{H:\exists L\supset H,\ \dim L=r+1,\ L\cap xV\ne0\ \forall x\ne0\}
+ \ \ge\ \min\{(n-1)(m-2),\,\delta(n+1)\}.
+$$
+For fixed defective L choose a component of the factor-pair incidence dominating x; finite multiplication gives a projective irreducible image Y of dimension at least \(n-1\). The vector span U of Y has dimension at least n. If its dimension is n, linear rank-two classification gives \(U=eV\). Containment of fixed \(eV\) in L costs \(n(m-1)\), and [e] has \(n-1\) parameters. The flag of hyperplanes H in L costs at most \(m-1\) in codimension when forgetting L relative to the H Grassmannian. The resulting bound is \((n-1)(m-2)\).
+
+For \(n\ge4\) span dimension \(n+1\) is impossible by the single-kernel differential argument, which uses only n and the dimension of U and does not depend on \(\delta\). For \(n=3\) one has \(\dim L=4-\delta\le3\) so this span never occurs. In the remaining branch the span has dimension at least \(n+2\); a general hyperplane H in L contains \(t=n+1\) independent products from the section, each moving in dimension at least \(n-2\). The single incidence of H with t ordered independent factor pairs now costs \(tm\) for containing their span, allows \(2t(n-1)\) factor-pair parameters and has fiber dimension at least \(t(n-2)\) at those H. The net is \(t(m-n)=\delta(n+1)\). Its high-fiber image closure is independent of L, so specialization includes every hyperplane H in each such L. No Bertini or degree bound is introduced by this generalization.
+
+If \(t>r\) the independent-tuple incidence is empty; equivalently \(k\ge n+2\) cannot fit in L. If \(\dim L<n\) even the common-factor branch cannot occur. In particular at \(n=3,\delta=1\) only the common-factor branch can occur and has lower bound four. At \(n=3,\delta=2\) both branches are empty. In all allowed dimensions each finite bound in the minimum is at least \(n+1\), as required for strong two-jet avoidance at all regular points.

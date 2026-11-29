@@ -77,3 +77,10 @@ real-direction-count.md 给分离一个常二次型的最少方向 max(3,ceil((n
 ## 任意余量与半阶伙伴
 
 光滑完整短证的固定 blob e8062578 已分别通过 2050、0026 两份跨会话复核，后者见 174ca24。平坦分支的通用数学入口为 flat-rank-in-arbitrary-surplus.md → globalalt-surplus-flags.md。多个额外方向的精确二次式阈值见 dense-quadratic-linear-systems.md；必要的两个临界模型及实结构见 jacobian-critical-quadrics.md、curvature-quadratic-projection-boundary.md。弱伙伴的最短数值消元见 curvature-lusin-completion.md；临界 Hilbert 分数阶见 curvature-fractional-half-order.md。9bf0cc0 的另一会话在不同积分指数已独立使用两个固定弯曲场。
+
+
+## 优先阅读：普通喷射的一次实计数
+
+ordinary-jets-one-real-count.md 是对已有两份外审的 paired-cauchy-dimension.md 的后续替代。先除去平移和全部顶层对称梯度，源只存 N 阶导数；0026 最高行给满秩，一次两端实维数之差就超过源维。无需比较端纤维预算、补齐最高层或求解变系数系统。原证明及旧审阅各自保持冻结。
+
+伙伴全域只须真半阶 Sobolev W^{(N+2)/2,1} 的路线见 jacobian-half-order-cancellation.md；从三源开始需用好集满测及 W¹,¹ 实际框拼接。sparse-speeds-with-half-order-partners.md 给 q+1 个实际预置速度的同类结论。低二阶方向全源的直接关联法见 curvature-simple-all-regular-separation.md。
