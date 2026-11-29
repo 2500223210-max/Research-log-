@@ -1,0 +1,22 @@
+# Difference ranks ten and eleven in eleven source variables
+
+For n=11 and r=18 or 19 the fixed-domain strong C² generic exclusions in fixed-gram-secant-small-ranks.md extend to both t=10 and t=11. Below t is the rank of the nonzero middle catalecticant D of the quartic F of a Gram difference, with no sign assumption on D beyond the two-end real incidence count of that note.
+
+The triangular-diagram enumeration in that note, retaining the largest and second largest bounds over the diagrams, gives
+
+| t | single-row bound | maximum over all other diagrams |
+|---|---:|---:|
+| 10 | 230 | 195 |
+| 11 | 286 | 241 |
+
+Indeed the maximizing nonsingle rows are (9,1) and (10,1), respectively. These numbers follow from the same loop by skipping partitions of length one. It suffices to consider a single row. In the coordinate system attaining the generic initial ideal, the standard quadratic monomials are t products by one variable v. Thus multiplication v: A₁→A₂ is surjective in the graded apolar ring A of F. This needs no generic Lefschetz property. The apolar pairings Aᵢ×A₄₋ᵢ→R are perfect by quotienting differential operators by those killing F. If vw=0, then wA₂=w(vA₁)=0, so wA₃=0 since A₃=A₁A₂. Perfect pairing makes w=0. Consequently the number of essential variables is exactly t. Their plane costs t(11−t) parameters, after which V=A₁ has dimension t.
+
+Use the symmetric four-linear polarization of F, and define the cubic C(x,y,z)=F(v,x,y,z) and nondegenerate G(x,y)=C(v,x,y), the pullback of the nondegenerate pairing on A₂ by multiplication by v. The map v²: A₁→A₃ is also an isomorphism by this pairing. On V define x*y by xy=v(x*y) in A₂. This bilinear commutative product has unit v and is associative: in A₃, v²((x*y)*z)=xyz=v²(x*(y*z)). It preserves G, and G(x*y,z)=C(x,y,z). Thus G and C recover the product and then F(x,y,z,u)=G(x*y,z*u). Fixing v does not cost a parameter: finitely many v suffice to cover all the models on a coordinate chart, by nonvanishing of a determinant polynomial of bounded degree evaluated on a fixed interpolation grid. All of this works over the reals; generic initial diagrams of a real ideal can likewise be realized by a real generic coordinate change.
+
+There exists w with v,w,w*w independent. Otherwise split V=Rv⊕U and project x*x to U for x∈U. The resulting quadratic map is pointwise proportional to x; the polynomial identities x_i Q_j=x_j Q_i imply Q(x)=L(x)x for a linear form L. Replace U by the complement consisting of x−L(x)v/2. Squares, then all products on this complement, are scalar multiples of v. If y,z are independent in the complement, associativity (x*y)*z=x*(y*z) gives scalar(x*y) z=scalar(y*z) x whenever x,z are independent, hence all products vanish (choose z independent of the given x). A square-zero complement of dimension t−1 is totally isotropic for G since G(x,y)=G(x*y,v). This contradicts nondegeneracy for t>2. A finite grid also supplies admissible w because nonvanishing of a three-vector minor has bounded degree in w.
+
+For fixed v,w first record all cubic entries having index v or w. There are dim Sym³(V*)−binom(t,3) of these, because their joint kernel is the cubics on a quotient of dimension t−2. These data include G and the multiplication matrix M_w through G(M_w x,y)=C(w,x,y). For two completions, their remaining cubic difference K represents differences of the multiplication operators via G. Associativity gives [M_x,M_w]=0 in each completion, and their difference kills w because the products x*w coincide. It therefore kills M_w w as well. Along with vanishing whenever one index is v or w, this forces K to descend to the quotient by the three independent vectors v,w,M_w w. The completion fiber thus has dimension at most binom(t−1,3), even though it need not be linear. This saves binom(t−1,2) parameters from the unrestricted cubic. Including the essential-plane choice the bound is
+
+    t(11−t) + binom(t+2,3) − binom(t−1,2).
+
+For t=10 and 11 these are 194 and 241. Combining both diagram cases bounds the full rank-t quartic locus by 195 and 241 respectively. At r=19 the fixed-D costs C(t,floor(t/2)) are 225 and 267, so the actual bad first-end codimensions are at least 30 and 26. At r=18 these bounds improve to 35 and 32. Semialgebraic closure and the ordinary jet avoidance from the preceding note apply. This argument by itself does not handle t=12: a single variable cannot surject from the eleven-dimensional degree-one space to a twelve-dimensional middle graded part.
