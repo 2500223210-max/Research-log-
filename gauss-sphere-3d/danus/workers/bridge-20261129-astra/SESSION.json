@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "session_id": "bridge-20261129-astra",
+  "source_commit": "47c801fc9c9c00fc26ed2bc307a327747c6325e5",
+  "created_at_utc": "2026-11-29T06:23:14Z",
+  "model": "gpt-6.1-sol",
+  "legacy_path": "gauss-sphere-3d/astra-20261128-1517",
+  "research_path": "gauss-sphere-3d/danus/bridges/20261129/astra",
+  "runtime_state": "completed",
+  "scope": "documentary_handoff_only",
+  "task_path": "gauss-sphere-3d/danus/workers/bridge-20261129-astra/TASK.md"
+}

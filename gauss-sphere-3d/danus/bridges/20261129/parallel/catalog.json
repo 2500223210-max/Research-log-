@@ -1,0 +1,2068 @@
+{
+  "source_commit": "47c801fc9c9c00fc26ed2bc307a327747c6325e5",
+  "scope": "gauss-sphere-3d/parallel-bb794c",
+  "coverage_kind": "documentary_inventory",
+  "files": [
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/README.md",
+      "blob_sha": "972e78348d29af1cfc0e5209a014920997a9152f",
+      "kind": "research_note",
+      "read_level": "full",
+      "topic": "目录总览",
+      "declared_status": "reported: 工作稿候选；目标仍开放",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/all-fixed-angular-frequencies.md",
+      "blob_sha": "fed6489a50aca2f522f99710584f6ba3feb8ca36",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "固定变换角频率的全高度估计",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/all-height-fourier.md",
+      "blob_sha": "e4fbfc055f53ef9f8a1e4c61fef3f1af75a05ddd",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "全部高度的有限 Fourier 界",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/all-near-square-angular-modes.md",
+      "blob_sha": "96fc28f6871ab22790ef410a6efb6961257a91d7",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "平方附近径向区域的独立 Pell 推导",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/angular-absolute-radial-bound.md",
+      "blob_sha": "6c0d6d9c54fb3436fa3b637b630472b5bb2a6564",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "原始三维对偶向量的全部方向标记",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/anisotropic-joint.md",
+      "blob_sha": "7229fe4f13cfdfb1b5c99fa7bb9d2f6b97018952",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "分别选择两条比值带的宽度",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/anisotropic-red-team.md",
+      "blob_sha": "c2dce4a4e5723ba4871869691c5e0b2d5d1924d6",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "对剩余两个凸多边形的全部七个顶点逐项代入",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/baseline-and-assumptions.md",
+      "blob_sha": "8dd935b0e9b6ba5cace2a4aa30093cadfa724f39",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "原始来源与假设核查",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/basepoint-symmetric-square-afe.md",
+      "blob_sha": "7fae803feef44e334a3ccefbe10da110ee6449c3",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "对称平方两侧近似函数方程",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/basepoint-theta-unfolding.md",
+      "blob_sha": "d283b418dbba8ca3e1edc0aa215d1ca96602448b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "基点 theta 核在三个尖点的完全展开",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/basepoint-weighted-hecke-law.md",
+      "blob_sha": "2a73e6418ec72d75a2e19ac80a6f744ed6b99ccb",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "基点有权 Hecke 一阶矩",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/bilateral-red-team.md",
+      "blob_sha": "3d6af410eb6803c19025d005f6c52c1367403615",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：bilateral-red-team.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/bilateral-shift-spacing.md",
+      "blob_sha": "491804de0e23030a96457561cea0ad7ab3b0fc05",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "保留双边短位移",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/broad-anchor-linear-range.md",
+      "blob_sha": "6b3886132d4c91394c135259f8bd0f6bd8207e39",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "带显式常数的低频范围",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/broad-anchor-modulus-reciprocity.md",
+      "blob_sha": "1e867fa20721f5f3feffadd2309acb63c85e03a0",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "模数端点的逐项互反",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/broad-anchor-single-alias.md",
+      "blob_sha": "6e84f2ab12071d40932ab5c6e07cda45d1405e76",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：broad-anchor-single-alias.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/cap-overlap-audit.md",
+      "blob_sha": "5e827a25b5ab5641f13cba5b50e29055836accf2",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "独立复核",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/cardinal-band-frequency.md",
+      "blob_sha": "9273712c9935a55834e727cb2952fc40cdb52b1e",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：cardinal-band-frequency.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/cardinal-integer-trace.md",
+      "blob_sha": "53192a52ad5123e9fd35711b5eb3d159c1455608",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "紧 Fourier 支持的基数插值",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-basepoint-unfolding.py",
+      "blob_sha": "9cbc078323daa52f5afdf8878829f252d42252ff",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-basepoint-unfolding.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-bilateral-regions.py",
+      "blob_sha": "20445723a28472ac653068cc3dd1006e9250ec8a",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-bilateral-regions.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-character-differences.py",
+      "blob_sha": "d9c5f4ea1a2269ada68f07ca11c6fdf80ba79534",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-character-differences.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-double-poisson.py",
+      "blob_sha": "92fa72d35de1113c1bdc4358c1abecee3efffbad",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-double-poisson.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-eisenstein-packet.py",
+      "blob_sha": "48574cd7c5242b5a4ab08fd29dc2035b273eb511",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-eisenstein-packet.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-farey-arrangement.py",
+      "blob_sha": "3c641d17a48560f89422afd162bb507d0610b70d",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "另一套竖切复算",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-gcd-factors.py",
+      "blob_sha": "152e5d508226c4f99584c1c1213e4aa854522e3e",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-gcd-factors.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-geometric-reciprocity.py",
+      "blob_sha": "d7dd94561a6c3f94dd35b9ebcf61e6e2a91fce42",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-geometric-reciprocity.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-hecke-packets.py",
+      "blob_sha": "b209dd2a11411283bbd1a5842a06b3bb03ee7e9d",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "1,251 个有限域与质量核验",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-height-square.py",
+      "blob_sha": "9af6ad6786c635fe93697567fed386dea446245d",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-height-square.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-hermitian-cusp.py",
+      "blob_sha": "2ceb7f1a818c2c90be4e1b07ee012d4eb1faaa1c",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "计数核对",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-integer-radii.py",
+      "blob_sha": "4ed0d8cd7e56a26cc7f17c3fd1151fc3bf12ae4e",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "精确枚举",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-kl-propagation.py",
+      "blob_sha": "414251a9b8f59dc8f4f448be5bdec8174a6c0ed1",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "独立数值脚本",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-multiple-time-density.py",
+      "blob_sha": "ff6aeece893e0959036fbe659045615db508bb18",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-multiple-time-density.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-rational-short-densities.py",
+      "blob_sha": "bc9556e202bd3d92012cf542bac8585a3a79ec00",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "局部密度检查",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-second-kuznetsov.py",
+      "blob_sha": "6818739799e45a47f6034170cdf7249c1824e60d",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-second-kuznetsov.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-separated-theta.py",
+      "blob_sha": "608804638d860da9de01ff516f53cfbac04d1916",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-separated-theta.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-sharp-offset-traces.py",
+      "blob_sha": "e5b13536bfefa48725273073a8ee12fd339edbe8",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "闭端点直接枚举",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-single-numerator.py",
+      "blob_sha": "104b2cac5e89e633928b05fd26edfeda53ceb495",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-single-numerator.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-spatial-square-secondary.py",
+      "blob_sha": "d4281657362a86371c2a13906a815858947eb164",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-spatial-square-secondary.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-spherical-mean.py",
+      "blob_sha": "92f2d21a2ce1f80d024a06a01ff08d14922b6fc8",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-spherical-mean.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-transverse-completions.py",
+      "blob_sha": "7f32a55ed6114f576b60833d2827e86299c29e6d",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：check-transverse-completions.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/check-zagier-series.py",
+      "blob_sha": "9ffe7a331296defaa75b531ce0a829e66703fab6",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "7,840 项完整 Gauss 系数复算",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/chordal-zero-volume-audit.md",
+      "blob_sha": "6c8991b8ba54c3d215cb131da71e867779e991f5",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "弦长测试的独立复算",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/combined-return-ranges.md",
+      "blob_sha": "93848b5c12da56a367d33f9a326ce20a329735dd",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "谱范围的拼接",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/compact-spacelike-offset.md",
+      "blob_sha": "0979bdf1a4142694b13c92328986441471793265",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "紧双曲平面的正偏移",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/conic-cover-audit.md",
+      "blob_sha": "b04f368c04b2569db8b53dd2aa921ea63e65645a",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "全参数、严格余量独立审计",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/conic-gap-spacing.md",
+      "blob_sha": "ba2507e509b4d87afce98fc31209038e351d7bac",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "六点整数行列式与双曲线拟合",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/conic-red-team.md",
+      "blob_sha": "006647ec8fc88128091086148fccd4bca183536c",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "解析独立审读",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/continuous-spectrum.md",
+      "blob_sha": "eed77f8f415d115c75cbd56b97dea28f5f2a30e5",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "整个连续谱",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/cross-determinant-short-mean.md",
+      "blob_sha": "1cfd7129c65aa70be740c77ab3eea539dfd6c2b1",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "整数半径的短区间对数主项",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/curved-farey-spacing.md",
+      "blob_sha": "36387d89e195b57aae8112dfc34c8879e818c315",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "反函数曲率，\\(493/796\\)",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/curved-spacing-red-team.md",
+      "blob_sha": "09e07279c6226ad1884fd5933ac78cff1f15fa67",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：curved-spacing-red-team.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/curved-strip-short-gap-audit.md",
+      "blob_sha": "44729dc80307d6f3c02f0fd2ecd971df1fe7bafa",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "局部独立推导",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/diophantine-time-offsets.md",
+      "blob_sha": "909a9b7e9f087e44df99c2fe4555b3e9ecf4b35c",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "丢番图位移推论",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/discrete-packet.md",
+      "blob_sha": "33b32db7bfebd65e36bb5f0260d3e689c3be643a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "离散谱",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/dual-square-offsets.md",
+      "blob_sha": "528a8ab6ecd4b7a974ee0e82968e35c62e352f79",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：dual-square-offsets.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/dyadic-trace-projector.md",
+      "blob_sha": "ca5857b308a2891639ab6e2880606534243176b5",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：dyadic-trace-projector.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/edge-return-research.md",
+      "blob_sha": "5738004df785b23f231c5432ec6fd1b4b8f089f3",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：edge-return-research.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/edge-returned-packets.md",
+      "blob_sha": "0ff20ac4066b972ba6bfc867641d0735de62e711",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：edge-returned-packets.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/endpoint-level-and-averages.md",
+      "blob_sha": "db9f595539bc6c88695d18b8d5606b9a767d678e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "分母及分子平均",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/exact-cubic-log-annulus.md",
+      "blob_sha": "d504337e25e6d2a31c2b2c607ee7fd63f40b0edc",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "对数平方到对数立方的谱环带",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/exact-trace-propagation.md",
+      "blob_sha": "8aa9ad08ba3ea26c88c632bbf4b9ebf1433eb886",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "Liouville 波传播",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/farey-angular-sector.md",
+      "blob_sha": "d5cc691c5f4948b2dd1a2b62ccb32bdf385e8e44",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：farey-angular-sector.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/farey-determinant.md",
+      "blob_sha": "03c394f2a898edd658a548e706ad0972957d64af",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：farey-determinant.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/farey-wave-bound.md",
+      "blob_sha": "2a355c5d7c6476461415c49d9176fdaa7d71cbd3",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "另一套 \\(5/8\\) 条件全局推导",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/folded-dual-spectral-bound.md",
+      "blob_sha": "5c4d50e72f6841a9b6ac7b2dd12dfe3366a419ad",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：folded-dual-spectral-bound.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/four-squares.md",
+      "blob_sha": "6185cdab41ff717a0d893bcdcf90f7440e17c6c3",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "四平方卷积",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/fricke-return-and-overlap.md",
+      "blob_sha": "acae119521ec15d9f9a92f5eb49d2f4d5da2b928",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "两种范围的交叠",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/full-spatial-mean.md",
+      "blob_sha": "bd2df636f0184b71759a859294e11512c367af82",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "全高度空间零频",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/full-transverse-poisson.md",
+      "blob_sha": "c3e42ff636c3b28bb1a9b2a9add7f74186b5a6e1",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：full-transverse-poisson.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/gaussian-direction-partition.md",
+      "blob_sha": "0e30de2ff22b5406f8c4b979b0729d70be9c0fe4",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "正权方向恒等式",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/gcd-euler-factors.md",
+      "blob_sha": "86d67cc0c5493e58c6b35ac0f1a23f792a41bc55",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "所有局部公因子",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/geometric-reciprocity.md",
+      "blob_sha": "64e229825e13a7e0b2b285658f83e1c4db6ec5ba",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：geometric-reciprocity.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/growing-angular-sectors.md",
+      "blob_sha": "7d2d38c9cd50436ef3a7b7eb42b1937048dcd46a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "增长的角频率范围",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/half-weight-continuous-cusp-rows.md",
+      "blob_sha": "20c916589498d4d5af13866b77e1834d00812ee0",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：half-weight-continuous-cusp-rows.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/hard-offset-dual-wave.md",
+      "blob_sha": "b6be61e6a8e7bb0f6ad57848cba6902535faa15a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "硬偏移的双 Poisson 界",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/hecke-centers.md",
+      "blob_sha": "2c8b1e8d52ad92a8184d760e9f7db3940e7a7c6d",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "Hecke 邻格",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/hecke-determinant-packets.md",
+      "blob_sha": "a41570de470f18e3fdc48691d84987a0a99eacfa",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "正行列式的奇素数 Hecke 对应",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/heegner-pell-coset.md",
+      "blob_sha": "ac58993c943c6a659671cf51421af4e33c47bc4c",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：heegner-pell-coset.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/height-one-endpoint-mean.md",
+      "blob_sha": "9827928a601f67380e59a5d54d3045bd4e81af2a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "锐端点均方",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/height-one-main-term.md",
+      "blob_sha": "d6e456496853d108764f89ae5f6e6c8230cba862",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：height-one-main-term.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/height-one-sharp.md",
+      "blob_sha": "5b37747a3d65960e19ccd3a22f9d2bf13ba22637",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "高度一的完整尖锐估计",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/height-square-modulus.md",
+      "blob_sha": "d34c4cb6daf382b5ec017cbccc212b97d849b45b",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：height-square-modulus.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/height_one_audit_checks.txt",
+      "blob_sha": "28a7bb97dc0c3cc8ed2867ca0e9ea065354ba276",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：height_one_audit_checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/hermitian-cones.md",
+      "blob_sha": "15b0d4b6901fca7422475038d6e4d0bc98554b3e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "幺模锥分解",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/integer-discriminant-boundary.md",
+      "blob_sha": "9889a52cd45fe81dfc0e252089d1d90934aca3f4",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：integer-discriminant-boundary.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/integer-radius-bias.md",
+      "blob_sha": "3bd4be94d46b4bbaaa84166fca3260a9cd302ac5",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "整数半径一阶矩",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/integer-trace-major-arcs.md",
+      "blob_sha": "f39e8612f5d5f3b579aa96af083760cf4fc6b3ac",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：integer-trace-major-arcs.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/invariant-curvature-strip.md",
+      "blob_sha": "cc50d104c8c69a4f88fee65ecaa6a0a923afb3d6",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "直接按反函数首曲率系数分带",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/joint-difference-bound.md",
+      "blob_sha": "5976ac3c85673d1e6bad3cff316fc8f6ceef7bf3",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "临界块联合差分",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/joint-fold-return.md",
+      "blob_sha": "9652618787608f7b23c6f907ba6541245af75719",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：joint-fold-return.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/joint-strip-noise.md",
+      "blob_sha": "72ef044b463ddb8ee9f1544db02a4f8a3758bf3b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "复算覆盖并改善单坐标厚度",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/kl-ramanujan-propagation.md",
+      "blob_sha": "67df9333f0601f784923695e16faac2789dbafd0",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "全部 cusp 的 Ramanujan 求和",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/large-gaussian-multiples.md",
+      "blob_sha": "fae4af3848a7a2b6646f3809744883e21f04110f",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "几何侧的大高斯倍数",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/large-top-numerators.md",
+      "blob_sha": "dae1179fa5208137984944495b631829fd653247",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：large-top-numerators.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/log-cubed-trace-cutoff.md",
+      "blob_sha": "f3b470d44bfde4e3d684d1c0e337fd79eb8cc054",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "独立上截核对",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/log-squared-lower-trace-cutoff.md",
+      "blob_sha": "5b4316150b94689f34494c2110ce4981d991177f",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "独立下截核对",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/long-anchor-mellin-filter.md",
+      "blob_sha": "fd4f446b17c42ee8f9a061e5309663bce6090662",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "辅助时间尺度的 Mellin 平均",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/low-cuspidal-spectrum.md",
+      "blob_sha": "9ee095d88ac69a48b3d073e2d135479e7a1a1276",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "尖截止下的低谱范围",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/low-edge-denominator-kuznetsov.md",
+      "blob_sha": "4bb4d0e2a8719cf62c91d41ce79ceb6a9197ad8b",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：low-edge-denominator-kuznetsov.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/low-time-frequency.md",
+      "blob_sha": "c80b23daf2fbadc5b4d42fd7b09bc6ebca8940bc",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "低时间频率界",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/mellin-dilation-filter.md",
+      "blob_sha": "d34098a50245a28594b4d78bc923570ee8f61eb9",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "消去零点分母的径向测试",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/merged-product-bound.md",
+      "blob_sha": "a7e95d0769d45775fac92b6f0db14f5efe0d8c0a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "合并乘积后消去约数权",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/metaplectic-eisenstein-local-densities.md",
+      "blob_sha": "84dff67ee3a328c8d0e8bedc3158ff7fd660ef4f",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：metaplectic-eisenstein-local-densities.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/metaplectic-matching.md",
+      "blob_sha": "dbb973130c30caa0d32c5317c6dfac50255769b9",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：metaplectic-matching.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/metaplectic-quarter-resonance.md",
+      "blob_sha": "98707ad132acfff97091daf50ea3455ae6a4f6a4",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "四分之一参数留数",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/metaplectic_checks.txt",
+      "blob_sha": "580389287e0879088c9e816c4794594f222f1453",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：metaplectic_checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/mirrored-density-audit.md",
+      "blob_sha": "375a87304fa74e988e8bb432dd6f5ea2bdf442c1",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "两侧返回密度的独立审读",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/mirrored-density-low-edge.md",
+      "blob_sha": "3c54440f69a61914fc4296bea5bab77b315b41ae",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：mirrored-density-low-edge.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/mirrored-density-return.md",
+      "blob_sha": "c375c35274cd4612e63ec24b4f8be13414aa6e71",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：mirrored-density-return.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/moving-rational-spectral-bands.md",
+      "blob_sha": "e6f1cc160937a50557a5c44caa14216ab978ebb3",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "窄谱频段的移动有理时间",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/moving-trace-grh.md",
+      "blob_sha": "35b757492e61ebc59ae87c0a51721777e13d8633",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：moving-trace-grh.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/multiple-time-dilation-filter.md",
+      "blob_sha": "2064c10c1636412864ac0dcd3ad727625aaa9ae5",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：multiple-time-dilation-filter.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/near-resonance.md",
+      "blob_sha": "861cbdfa41c9bb7d2ab5866604859ada62c3267d",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "高模数四根近共振",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/numerator-cross-correlations.md",
+      "blob_sha": "4ec969556c62826fed3fabd890af0a2cb48bd0b2",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：numerator-cross-correlations.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/numerator-reciprocity.md",
+      "blob_sha": "05faa4b6f434dd8a55386b0d759e4e31fd2a6af6",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "分子互易变换",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/odd-cubic-test.md",
+      "blob_sha": "ad267a4507536466a16a6725f635c09d090534f7",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "尝试另一组奇次单项式",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/one-band-signed-anchor.md",
+      "blob_sha": "e903168b805d850c87b14152ec4499b9038dea1b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "固定比例的单一谱带",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/packet_checks.txt",
+      "blob_sha": "4a330b3674d8200bc06cd3582873b2c7fd96cd05",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：packet_checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/padic-conic-red-team.md",
+      "blob_sha": "9d7e39809709c4d20525e3696bf5187641cea1af",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "独立红队",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/padic-curve-spacing.md",
+      "blob_sha": "765d0a15836e0fe4533eb966d199bb33808aa15f",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "高次辅助曲线和 \\(p\\) 进整数行列式",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/pell-frequency-spacing.md",
+      "blob_sha": "380a08dd45738c9f9b3257f1cdc77d9cff05a125",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "负 Pell 的局部均方",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/perturbed-farey-spacing.md",
+      "blob_sha": "b54e85222d6de629b2609cefcd7d7fa60435d211",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "三比值 Farey 间距，\\(83/134\\)",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/plane-wave-checks.txt",
+      "blob_sha": "db7ef02b9deb42326e6f7f2ba29bb218ad02566a",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：plane-wave-checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/polar-cap-bound.md",
+      "blob_sha": "cf7b8fd360d1276933e0770ae49f82c007d62f7a",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "两极球冠",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/polylogarithmic-spectral-annulus.md",
+      "blob_sha": "e01b34cfb797f4f70fae1e3e4d1b55364360f791",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：polylogarithmic-spectral-annulus.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/polylogarithmic-trace-audit.md",
+      "blob_sha": "43b369972be7fcd9804d9819bed182818af58f0e",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：polylogarithmic-trace-audit.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/polylogarithmic-trace-spectrum.md",
+      "blob_sha": "112e29a7fa29e98fb1df9b62b4943850bfd47f60",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "极长辅助时间下的对数谱截断",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/post-poisson-spacing.md",
+      "blob_sha": "85b426f807498c87507e51063a8ba8aac7f8f31e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "第三次移位与单轴 Poisson，\\(57/92\\)",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/product-reciprocity.md",
+      "blob_sha": "cb317550c378c9d948c4d55f88232140df8b110e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "双指标的局部互易",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/product_checks.txt",
+      "blob_sha": "89b89b837fee7ff0d09a76ea4351af1b8406c8e0",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：product_checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/pruning-and-cotangent.md",
+      "blob_sha": "5b723de9c59a9f42b0e9bdf6f8f7d7d04793429d",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "平方因子与尖峰",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/pure-twists.md",
+      "blob_sha": "3ae5e87abd978dc745c28ea3f71de139c9f550c9",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "单个二次扭曲的检验",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quadratic-anchor-cardinal-projection.md",
+      "blob_sha": "ef46c8f1180da153a08c8304bc46e43722190611",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：quadratic-anchor-cardinal-projection.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quadratic-anchor-divisor-audit.md",
+      "blob_sha": "f1b72d689b2ed8123ea5e27ee3ce0de283d51c0d",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：quadratic-anchor-divisor-audit.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quadratic-anchor-hermite-pair.md",
+      "blob_sha": "8d148c2488661c6849747fead12855b278e137c1",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "高 Hermite 型谱展开",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quadratic-anchor-time-lattice.md",
+      "blob_sha": "92ee1c8fd38748502645577d4cd2ec016aaf84b4",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：quadratic-anchor-time-lattice.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quadratic-time-anchor.md",
+      "blob_sha": "de9b31af5481fa5780349516fc82bfbd31941cbc",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "以 \\(R^2\\) 为时间尺度的锐球壳",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/quarter-resonance-weight-range.md",
+      "blob_sha": "197f1e6610fb53fa9499d897a1a9c7ef0b170e02",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "源权的转向区间",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/radial-shift.md",
+      "blob_sha": "fd2f7f3234fbacdc4ab347e0db9778ac331a4dcb",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "径向移位的精确变换",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/radial-square-class.md",
+      "blob_sha": "43838fa968538d04cb012ee13732b6abd7db1a5f",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：radial-square-class.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/radial-square-offset-band.md",
+      "blob_sha": "a6c16e516c90529cbc79144b7038123ceb5808ce",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "平方附近的带符号频率和",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/radial-wide-band.md",
+      "blob_sha": "21823d2cff4b2c902619c3a0492e3f3780d71c97",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "全宽频带及公因子估计",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/ramified-basepoint-measure.md",
+      "blob_sha": "b510c80cf70290fcdeb7b8fc5938d9589d63c5b0",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：ramified-basepoint-measure.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/ratio-strip-spacing.md",
+      "blob_sha": "2ca745eeebf53bb3cf40b91d5d7f9a193f6986ce",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "理想末端间距的参数检验",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/rational-shifts.md",
+      "blob_sha": "7c3a86f115b3772ba4ddd2b713df7045527e360e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "有理平移的系数",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/rational-short-window.md",
+      "blob_sha": "b118543876fa36cf8c45f289e0f8ffa93a88b86f",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "固定有理平移的锐短区间主项",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/rationally-separated-theta.md",
+      "blob_sha": "aba2fe5e5cd46e5d89862d83b063e9d22b023c05",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：rationally-separated-theta.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/refined-low-spectrum.md",
+      "blob_sha": "5afa5a3661fa1429f2b9fb26815a475b4966c919",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "双侧大筛",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/resonance-checks.txt",
+      "blob_sha": "e65143708e3801c15fc71f794dcdc7296e9ac4c2",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：resonance-checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/resonant-prefix.md",
+      "blob_sha": "68652feb6a3bdf7cca11bb3ffc96a8641af7feee",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：resonant-prefix.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-cross-completion.md",
+      "blob_sha": "3dc943c8a65e5174073f949d164afba78fd7be91",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-cross-completion.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-denominator-kuznetsov.md",
+      "blob_sha": "dad8c31ea5d1d07977c9b1f3f44ec57884c91ce1",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-denominator-kuznetsov.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-determinant-differencing.md",
+      "blob_sha": "a7603c5d8f5678649a0644bff5df61acdb698749",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-determinant-differencing.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-kuznetsov-red-team.md",
+      "blob_sha": "540e77e58e79bc69f692e9381937e3acc9d0633a",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-kuznetsov-red-team.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-mixed-differences.md",
+      "blob_sha": "38c3ce13d25839e4e43b471486020b4136b85407",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-mixed-differences.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-packet-arithmetic.md",
+      "blob_sha": "b23ec8926efa2d0ff2b237a97d360a9556790014",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "返回正定包的第二次算术完成",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-positive-pretrace.md",
+      "blob_sha": "7ece087d9c92e87e5ec1f03371524ca4caf106c0",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "同号小对偶参数的预迹",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-second-determinant-difference.md",
+      "blob_sha": "6cbd4ded85035b7b8cfc74949482ab36106d0d0b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "二次差分稿",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/returned-square-label-differencing.md",
+      "blob_sha": "fd41ca5c1fcba928613c2aee9910d0aa276a3b5a",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：returned-square-label-differencing.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/salie-genus.md",
+      "blob_sha": "ca6b557ba82ddb0af111d44ed746076e1aa09a2f",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：salie-genus.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/sample-zagier-wave.py",
+      "blob_sha": "ed4a2cbd798f01586780040ccd2c86f816c58a67",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：sample-zagier-wave.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/sharp-offset-trace-distribution.md",
+      "blob_sha": "35c461a2c30b60c3ad4bd25d0f0a46929d95324d",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "锐偏移的逐壳分布",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/shell-higher-moments.md",
+      "blob_sha": "a8f3cf2f41b8f2d6dd3b7b1c13071c7b7cf6c165",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "固定长度的高阶矩",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/shell-variance.md",
+      "blob_sha": "40a4bee610893819997a590b1b987d3b4260d72d",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "方差与两点相关",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/shifted-radial-checks.txt",
+      "blob_sha": "c5b9817e07e417f62b76ec5a3e99f1d604ac2f10",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：shifted-radial-checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/short-hermitian-vector.md",
+      "blob_sha": "ed9ff583ecc8e01bb4f074d591bb28c0943015c3",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "Gaussian 短向量",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/short-integer-radius-mean.md",
+      "blob_sha": "ad9f3a223932341354fdfe8e1c56d150cab0b264",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：short-integer-radius-mean.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/short-mean-character-wave.md",
+      "blob_sha": "31cdaa427a4e969d7a487e6e941d1ed32daf8e0e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "三平方特征波估计",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/short-spectral-window.md",
+      "blob_sha": "7cbdb9901a1854759165f3f4f833ef250a80a7d5",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "短谱窗",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/short-window-exceptional-centers.md",
+      "blob_sha": "edfddbca84912cb821c90087ac728b0e489d238b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "局部中心的均方与例外集",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/signed-small-dual-spectrum.md",
+      "blob_sha": "e91476c7b824cf324fd505e31564fd397886af05",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "另一路有符号推导",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/single-numerator-reciprocity.md",
+      "blob_sha": "84507e4267eed8aab287b8d374d7bcb32852759f",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：single-numerator-reciprocity.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/single-trace-dual-wave.md",
+      "blob_sha": "6b817debdfd1664ca17d10fff4cba39c7bb3d094",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "固定迹的对偶球波",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/spacelike-eisenstein-regularization.md",
+      "blob_sha": "bc127995a5e34604f358d7b24a37d7cb52c77c42",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：spacelike-eisenstein-regularization.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/spatial-square-secondary.md",
+      "blob_sha": "68290b628015af40ba143cb82dab72ecf19f457e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "显式平方频率二级项",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/spectral-audit.md",
+      "blob_sha": "9ccd5cb117e4fd7bba02788de7dd4e39aeaf9c82",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "谱反演及零横向频率",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/spectral-blocks.md",
+      "blob_sha": "72db4544d308eee65c6641691cd4963585d6a380",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：spectral-blocks.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/spectral-second-index.md",
+      "blob_sha": "05b0742376b38746ee189e7a4d6f9d7e186ce07d",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：spectral-second-index.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/superquadratic-trace-anchor.md",
+      "blob_sha": "33091e33ff8cdf1ecf10a688f337eaef890fc51e",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "更长的辅助时间平均",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/theta-dispersion-propagation.md",
+      "blob_sha": "5f515eb2dd0393737b5443a22f53750e71da7466",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：theta-dispersion-propagation.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/theta-projection-and-half-cusp.md",
+      "blob_sha": "b33b4be606da2a8d96c204c20d0adeffa447a179",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "正反提升的伴随恒等式",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/thin-determinant-criterion.md",
+      "blob_sha": "9c0b7f5a59f4f32876c0006a6f6019a0ffd333c3",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "等价地归结到单个整数迹的锐壳",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/third-completion-at-the-return.md",
+      "blob_sha": "f5e531fcdc7b192677e10c88aa5bab5ea2994a2e",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：third-completion-at-the-return.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/timelike-radial-offset.md",
+      "blob_sha": "0b81943539bbef3c0c83d4341306f1503b5d9c97",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "负平方偏移谱变换",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/trace-scale-mellin-obstruction.md",
+      "blob_sha": "63982fbff17b42e4058f7d0c6a53f52a6d8d93cf",
+      "kind": "research_note",
+      "read_level": "excerpt",
+      "topic": "时标 Mellin 乘子的下界",
+      "declared_status": "reported: 见摘录，数学声明未核验",
+      "notes": "读取开头、末尾与状态/障碍关键词段；非证明审阅。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/transition-kloosterman-checks.txt",
+      "blob_sha": "772e33d011a8ebdfd478dafb213695a91afaa79f",
+      "kind": "saved_output",
+      "read_level": "filename-only",
+      "topic": "仅文件名：transition-kloosterman-checks.txt",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/transition-kloosterman.md",
+      "blob_sha": "0ad792ddda09916363dd4cced1ef15d7d564e9db",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "直接对移动模数作 Kloosterman 完成",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/translated-short-wave-means.md",
+      "blob_sha": "c968fe83a3f3a6350a7a5abe0866d20bf9657e46",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "一致实平移的短区间有符号均值",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/truncated-spacelike-offset.md",
+      "blob_sha": "4edfef1cf38aefd2c6dbc3b874d87d54ed0cc016",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "非紧平面的有限尖点截断",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/two-coordinate-bound.md",
+      "blob_sha": "cd5c60bf91784cf4e29ee1472dffa8abcd8a94ec",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "保留两个相位坐标的后续稿",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/two-dimensional-terminal.md",
+      "blob_sha": "548d06096414c50ea894912cf35ce58df7855a5b",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "二维驻相",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/two-seed-hecke-packets.md",
+      "blob_sha": "e318b98dd1c8008d5e90c39a710e8aa7afc83341",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：two-seed-hecke-packets.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/two-sign-packet-functional-equation.md",
+      "blob_sha": "f6791b5579fc9f84ceac686c4c85c102b5f74cad",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "正、负行列式的双通道函数方程",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/two-sign-real-wave.md",
+      "blob_sha": "f4d08d1bd09d571fa594ccd7bbccb352899453f8",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "实余弦的两个符号",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/uniform-odd-filter-cubic-trace.md",
+      "blob_sha": "91802040f66bd68b598715c115248b2f78bd5940",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "统一于全部奇素数的滤子与三次长度的辅助时间",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/uniform-radius-profile.md",
+      "blob_sha": "84ea0399ce30acbfd890f3b63160ca9313083bcc",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "一致实平移剖面",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/unreduced-height.md",
+      "blob_sha": "23800020709bd809b51fa8f9f48309ce2930550f",
+      "kind": "research_note",
+      "read_level": "filename-only",
+      "topic": "仅文件名：unreduced-height.md",
+      "declared_status": "unknown: 未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/unrestricted-character-shifts.md",
+      "blob_sha": "2b46400bc6cf0686df6cda2ee82d134fc9ca1542",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "普通整数位移的特征相关",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-anisotropic-joint.py",
+      "blob_sha": "7b0586e2ea6ed8272fc2c5bf8ee3342bc1232073",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "125 个有理竖截面",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-conic-cover.py",
+      "blob_sha": "5d9d0d3c3b2af123255822db0cce25f9bb675daa",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "竖切并集及单调性",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-conic-spacing.py",
+      "blob_sha": "211bff096a37ce7a1a96b2560177bf1101734a78",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "多边形裁剪",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-curved-spacing.py",
+      "blob_sha": "9878a56ad1524813a1ca6397f55dcb5d4b3660e5",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-curved-spacing.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-dual-multiplicity.py",
+      "blob_sha": "a1f3bd89a385904cfa8586b22fcaf104e6a60965",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-dual-multiplicity.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-farey-spacing.py",
+      "blob_sha": "b8238070389306c30fb4e9f5db4301af2ec3267c",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-farey-spacing.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-invariant-strip-endpoint.py",
+      "blob_sha": "79465c9cd3080f612ca74737ef7f60f6091548e6",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "端点证书",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-invariant-strip.py",
+      "blob_sha": "47202665eeb167da87ae3169b1fead9f7bfce2c4",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "标准库证书",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-joint-bound.py",
+      "blob_sha": "70dde65bdfb939611bf5c0e972543a813a92d5ec",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "有理数验证脚本",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-joint-noise-strip.py",
+      "blob_sha": "36bea3916fbe1964a40c09a0080cd4ee8eda674e",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-joint-noise-strip.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-joint-strip-cover.py",
+      "blob_sha": "ebcab169fe9564c196cf85dd97d6b32381797a67",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-joint-strip-cover.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-mirrored-inverse.py",
+      "blob_sha": "4d3c94a394c5a9907a2c8a7a26e281dd579f5f80",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-mirrored-inverse.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-one-band-matrix.py",
+      "blob_sha": "bce23e4613e23b0d485261cc62c9e154abc5fa6d",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "有理数计算",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-padic-cover.py",
+      "blob_sha": "9accbf5940151dc4e83907d9327b96f3cc45850a",
+      "kind": "script",
+      "read_level": "index-only",
+      "topic": "有理数参数证书",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "只识别用途；未执行。用途据 README 链接文字。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-plane-wave.py",
+      "blob_sha": "f37425ef7da06badd9f8e67919da79429943dd2b",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-plane-wave.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-post-poisson-spacing.py",
+      "blob_sha": "ca739c2449f51acefaacff340bd9dd3220832019",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-post-poisson-spacing.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-resonant-prefix.py",
+      "blob_sha": "b59bf02a8136507a222ef38e4f489c74091d75c3",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-resonant-prefix.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-returned-moduli.py",
+      "blob_sha": "d4cf07944fe0130c46bdb62d92da0ae448c63ccc",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-returned-moduli.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-shifted-radial.py",
+      "blob_sha": "50a9a2d5b39a9f181edd7215843b298aee266f15",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-shifted-radial.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-strip-cover.py",
+      "blob_sha": "368d8b4152e45a06643ff55e3bb4e71ff16a399f",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-strip-cover.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify-transition-kloosterman.py",
+      "blob_sha": "f5e4a22f4ace7bf496938cead3b4f6599a24cffc",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify-transition-kloosterman.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify_height_one_audit.py",
+      "blob_sha": "8fcd49a002782cd945d239baf0bbd01ee86299ba",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify_height_one_audit.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify_metaplectic.py",
+      "blob_sha": "29f8c986b97da3dbe24e218e8459b658f47a14a0",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify_metaplectic.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify_packet.py",
+      "blob_sha": "a45d540120ee72687624605a1b24481d6f6b262f",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify_packet.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/verify_product.py",
+      "blob_sha": "fe0ed37f96ce524a53703ff65bb9a4c0a62cd069",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "仅文件名：verify_product.py",
+      "declared_status": "unknown: 未读正文",
+      "notes": "只识别用途；未执行。用途仅据文件名推测，未读取代码。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/weight-one-bessel.md",
+      "blob_sha": "cb9ba731cf3c5a8918022b55baa83b0ebdacff96",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "整数迹的 Bessel 变换",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/wide-anchor-eisenstein.md",
+      "blob_sha": "496b409a3e2ce2cfc11d7a53402108eb992d2bf6",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "Eisenstein 计算",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/wide-anchor-sphere.md",
+      "blob_sha": "9f834e3497e10cfdc238b892f1ef6a43cbcf3699",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "整球恒等式",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/zagier-short-wave.md",
+      "blob_sha": "317363c4cd6c03d6f2aa0b25400b3961980baba6",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "原始有理波的 Zagier 精确恒等式",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    },
+    {
+      "path": "gauss-sphere-3d/parallel-bb794c/zagier-wave-variance.md",
+      "blob_sha": "d9b3e7b172b6cf557ef489e7392ce1f2a174d6ac",
+      "kind": "research_note",
+      "read_level": "index-only",
+      "topic": "Zagier 短谱和的极限均方",
+      "declared_status": "reported: 仅 README 导航说明，未读正文",
+      "notes": "未进行证明审计。"
+    }
+  ]
+}

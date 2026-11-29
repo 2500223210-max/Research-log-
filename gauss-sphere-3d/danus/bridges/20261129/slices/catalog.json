@@ -1,0 +1,898 @@
+{
+  "source_commit": "47c801fc9c9c00fc26ed2bc307a327747c6325e5",
+  "scope": "gauss-sphere-3d/slices-c2891c",
+  "coverage_kind": "documentary_inventory",
+  "files": [
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/01-hyperbola.md",
+      "blob_sha": "c74164eee6f50216cfbe63d2f552370012127386",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "二平方切片中的两项周期误差",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/02-isotropic-translates.md",
+      "blob_sha": "245dd08703fba9859e6d85c075d48d1a8525fb1c",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Rational translated spheres on the isotropic cone",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/03-farey-cells.md",
+      "blob_sha": "2ee50cdce5bf379f28bd382e23edcea273aad9ee",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Fixed-numerator Farey cells on the critical denominator scale",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/04-integer-radius-bias.md",
+      "blob_sha": "50275c54c2640cc6869b19d16fdcb1ab8ddc9b5e",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A sharp-ball signed mean at integer and half-integer radii",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/05-sharp-shell-lower.md",
+      "blob_sha": "22533c1e10957ef1102ab6c5c0d713e6e619fbdc",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A finite-scale lower bound for normalized spherical shells",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/06-shell-spectrum.md",
+      "blob_sha": "0ac13b783b08a7b4216ee18fc3c3965419eeefdf",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The rational spectrum and a matching short-shell upper bound",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/07-shell-variance-asymptotic.md",
+      "blob_sha": "c07a3e3a0b2eac1afc256838a05021bc9e96ac58",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "变动宽度的球壳二阶矩",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/08-short-radial-means.md",
+      "blob_sha": "923720e1fa5220307eee1305f67325a891c0dde5",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Signed logarithmic means in shorter intervals of radii",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/09-shifted-radii.md",
+      "blob_sha": "9cea4dcbb3bdb28b10aceec5e8656339674bcf07",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Uniform logarithmic profile of the discrete signed mean",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/10-shell-high-moments.md",
+      "blob_sha": "176474d0ea9c9ddae7289782f29ee8a2fdd11302",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Higher moments of the stationary rational spectrum",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/11-square-numerators.md",
+      "blob_sha": "73e489361585a94a3726519a53dc408ab3e61044",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Pointwise cancellation for numerators of small squarefree part",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/12-integer-radius-rms.md",
+      "blob_sha": "211e7af104b19535ab59194ad8f1aa0b5913c154",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Discrete radius mean squares by square sampling of the singular series",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/13-radial-window-two-thirds.md",
+      "blob_sha": "aa0992118355c5e8d33893baac16a7a9742b145e",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "整数与半整数半径的对数偏差可在更短区间检测",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/14-square-sampling-large-sieve.md",
+      "blob_sha": "e3e405f2af74e0e3045beb9ad47d6a1b20f95fc9",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Linearizing the quadratic samples improves the discrete RMS exponent to 1/14",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/15-maximal-square-neighborhoods.md",
+      "blob_sha": "764415c0c2634e443bc9b24f1dbafd2b344a2729",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "GRH 下每个整数平方附近一段端点的最大余项之均方",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/16-integer-radius-rms-target.md",
+      "blob_sha": "2778bb2c3e729353833656fd2649d70ee4c06e93",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Conjectural-order discrete RMS at integer and fixed rational radii under GRH",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/17-integer-radius-rms-unconditional.md",
+      "blob_sha": "9814239bdf2e4bcb43b0e10f80aee1581b515116",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Removing GRH from the integer-radius discrete mean square",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/18-displaced-squared-endpoints.md",
+      "blob_sha": "3dee35083513ab0905f8a174774f19c19fd59b90",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "GRH 下整数平方加同一个实偏移时的均方，偏移可随尺度增长",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/19-integer-mean-three-fifths.md",
+      "blob_sha": "83278886d464841a440aa5e17e5ab0c4527ed68d",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Integer-radius means on intervals of length R^{3/5+η}",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/20-uniform-real-shifts.md",
+      "blob_sha": "fd3c1e45c21293dd0772291a780067a71215920e",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "可变有理位移的二次抽样大筛与任意共同实位移",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/21-continuous-fourth-moment.md",
+      "blob_sha": "00e56b95343f7de33185d16d0cd9de757676a65f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "三维尖锐球余项的无条件四阶平均界",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/22-arithmetic-block-reciprocity.md",
+      "blob_sha": "30b40544974f78a19368be485f7a1a7d99f799d6",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Arithmetic reciprocity of a stationary denominator block and a fourth-moment consequence",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/23-spectral-prefix-draft.md",
+      "blob_sha": "e3cdfd06afb3ecffe831b8be08e71395ebcdd114",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Research draft. The independent checks of the Kuznetsov normalizations and of the symmetric-square mean-square tail are ongoing; consult the linked parallel packet calculations. The starting point is [the three-fifths integer-window calculation](https://github.com/2500223210-max/Research-log-/blob/47c801fc9c9c00fc26ed2bc307a327747c6325e5/gauss-sphere-3d/slices-c2891c/19-integer-mean-three-fifths.md).",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/24-real-shift-rms.md",
+      "blob_sha": "1bb961089d3462006302cfcf772f1fc5aaa003a7",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A uniform real-shift conditional exponent of 1/18",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/25-spectral-conductor-drop-draft.md",
+      "blob_sha": "076ddb1bb914d9d7949605e930770fc4d1499981",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Research draft using [the Kuznetsov prefix calculation](https://github.com/2500223210-max/Research-log-/blob/47c801fc9c9c00fc26ed2bc307a327747c6325e5/gauss-sphere-3d/slices-c2891c/23-spectral-prefix-draft.md), whose normalization and mean-square hypotheses should be checked jointly with the derivation below.",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/26-finite-scale-moments.md",
+      "blob_sha": "99be0cf32f998fd4bc290ae1213db3190ed6484f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "尖锐球归一化余项的有限尺度矩",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/27-low-frequency-gaussian.md",
+      "blob_sha": "6bf8c30628c9d906d53c69a40651b273be92bcac",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "低频截断的高斯极限、任意阶矩及整数半径的确定性漂移",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/28-hybrid-character-difference.md",
+      "blob_sha": "4041f604722e982d4f95a57c25f46d219b1b99ae",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A hybrid A-process and complete arithmetic traces at its equality line",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/29-inert-trace-draft.md",
+      "blob_sha": "5b60bf1ed6fff2e5591c71f8c47edc6b4c495c52",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Conditional cancellation in odd-determinant Hecke trace packets",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/30-inert-coefficients.md",
+      "blob_sha": "3eb92bc0b4d1b7aea22907f75f771c61b462fd30",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The inert determinant coefficient as a quotient of Dirichlet L-functions",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/31-pointwise-dual-pair.md",
+      "blob_sha": "b4a18716050d75fc9a4e916f1d03a93ed579c9a3",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "已有二维逐点归约中增加一个对偶指数对",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/32-prime-critical-weight.md",
+      "blob_sha": "4924e75da12bb39b2e0de5cc63cf111d1c8c19c3",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Genuine inert coefficient on the prime-modulus critical block",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/33-sphere-parity-fricke.md",
+      "blob_sha": "bdd679114bab62d65248d07f55ef6e2e069e6588",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Signed sphere residues, Fricke scalar, and functional equation",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/34-semiprime-critical-weight.md",
+      "blob_sha": "f75a36746462435d0303f077a41cc81982a3014b",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Extending the FKMS shift argument to a balanced semiprime",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/35-factorable-trace.md",
+      "blob_sha": "b1cacba1ca09712b8a7aca62f325eb6b55a431b8",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The genuine inert weight for a factorable squarefree trace modulus",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/36-ordinary-period-tail.md",
+      "blob_sha": "b60a09e4c808b48741765c4a1a72f978442d6786",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A small power tail for the ordinary Euler quotient",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/37-mixed-reciprocity.md",
+      "blob_sha": "66cec20158beddc7c51c70f651dc010cd8541b8e",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "两次部分 Poisson 与其间的两次整数移位",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/38-auxiliary-sixth.md",
+      "blob_sha": "0b77ae356357ea97e915df1e142cd62dbec5bfa3",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Sixth moment with an auxiliary linear twist",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/39-harmonic-critical-shell-draft.md",
+      "blob_sha": "1887824601f4c48673a7661a9a31d0884c47535f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Harmonic square-prefix completion for the integer critical shell",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/40-curved-triple-spacing.md",
+      "blob_sha": "39b481b05016960d95a0424c0933c61464ccf83b",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A curvature saving for the three-variable terminal spacing count",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/41-inverse-spacing.md",
+      "blob_sha": "730b5ad2ab5aece6bd9af24d5453ed17fb258106",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Exact near-pair bound for the final double difference",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/42-two-real-fourier-shifts.md",
+      "blob_sha": "7b0e6b1bd63af27bda685861ac53637eb9089abc",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Two real Fourier transforms for arbitrary shifts of the radius",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/43-harmonic-double-completion.md",
+      "blob_sha": "9b9c9fb4b2495a65317f3163ec60577908b428d4",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Exact joint completion of the square index and the ordinary index",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/44-reciprocal-alias-parity.md",
+      "blob_sha": "4be0e4c77dc96e309ba5399a28d3d40482fd46fe",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Signed Tate and Kuznetsov factors at the first reciprocal aliases",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/45-second-family-shift.md",
+      "blob_sha": "50c1060c48a1213855d7ebf1ba43f165ac5332ad",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Shifting the second family after one-axis Poisson",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/46-gaussian-cutoff-reflection.md",
+      "blob_sha": "64d2dfa0cc0b77b4aeda12d33673ebbd80890728",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Reflecting the Gaussian cutoff across the critical denominator",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/47-centered-radial-reciprocity.md",
+      "blob_sha": "2cd315544e6e181eea4c5e89227cb52d9f9d2bea",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Exact radial reflection and its central residue",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/48-homogeneous-dual-resonance.md",
+      "blob_sha": "8e66b4da3f7ddc48d6f085f135a36ccc390e412f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The degree-one four-variable phase and its exact integer dual resonances",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/49-grh-prime-transfer.md",
+      "blob_sha": "d9464feccdd5e8b2db7ac133540987fcaf691bb4",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "What the prime-sum reduction in the recent Dirichlet GRH proof contributes here",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/50-six-elevenths-window.md",
+      "blob_sha": "3db05f007e0b07d072d5f3c752d8548feaf9b4d3",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Unconditional integer windows of length R^{6/11+η}",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/51-square-root-window.md",
+      "blob_sha": "e0fc8f79aec188a92cad91b5618dffa2b68d4051",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Dirichlet-GRH integer windows of length R^{1/2+η}",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/52-special-sieve-window.md",
+      "blob_sha": "82e0fbb2901548dca2464263e782ada7aa869b43",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A weight-one special-point sieve and unconditional square-root smooth integer windows",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/53-terminal-radial-layer.md",
+      "blob_sha": "10e4eee998da88f5ff8e1521f259fbd1ca1f238a",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The radial thickness after angular stationary phase",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/54-single-gaussian-power-saving.md",
+      "blob_sha": "9a6b38ffb2a4baddcbe6eea9047f26923b5fb200",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A single Gaussian cutoff for the sharp endpoint with a power-saving normalized error",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/55-primitive-rational-centers.md",
+      "blob_sha": "bacabc7c44c23e24be3b0bf2c471ad898ce597bd",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Direct centered subfamilies of a primitive rational packet",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/56-short-offset-pointwise.md",
+      "blob_sha": "81794689d356d7c96b02c84439cc0576e2b16287",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Direct pointwise control of a near-square packet, using only elementary finite Fourier bounds and Dirichlet GRH",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/57-small-shifts-by-class-numbers.md",
+      "blob_sha": "52ac3a2bd523367bc4fcf4445ab054f63342c6bf",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "An absolutely summable part of the pointwise near-square expansion under Dirichlet GRH",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/58-two-axis-residue.md",
+      "blob_sha": "4823893f78d9829451a8d84e2fe4ec8dfc90c32f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Completing the offset variable at arbitrary real radii",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/59-unmerged-smooth-terminal.md",
+      "blob_sha": "f5083d71b9d5a7bf7a95b9fd8ab9fdbc881d765e",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Keeping the two smooth factors and lengthening one of two differences",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/60-coprime-packet-carry.md",
+      "blob_sha": "5d113c18104a0733a2414daf2bce100c4f35f7c1",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A carry decomposition of the original positive-frequency quadratic correlation",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/61-two-component-terminal.md",
+      "blob_sha": "12fa552f1679433cdb59fc7c927e605af1c77b7b",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Retaining the second component of the centered short difference",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/62-rectangular-curvature.md",
+      "blob_sha": "876f47d5d71e51db4b3995cca5f3de75c5793ece",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Partitioning both short shifts in the exact terminal spacing",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/63-exact-curvature-bin.md",
+      "blob_sha": "4410c6c5c548c61bad7f3379a128dd41550132bb",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "One curvature coordinate after inversion",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/64-five-elevenths-window.md",
+      "blob_sha": "e8d83548fd4e94083ddbcf3806be8aac3c074a67",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A Dirichlet-GRH signed mean for smooth and hard integer windows at exponent 5/11",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/65-real-radius-signed-offsets.md",
+      "blob_sha": "3b168458f34f75e9fe326097226089758372e6b5",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Signed square-offset packets at a prescribed radius",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/66-pointwise-route-audit.md",
+      "blob_sha": "c32473d3c236e60140c3982fb095717cd631789f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Degenerate tests and a shift-length obstruction",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/67-all-scale-signed-offsets.md",
+      "blob_sha": "0529e625dca25072e14c76aefd7b97e8d99985bc",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "All-scale signed offset estimate at real radii",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/68-sharp-front-first-block.md",
+      "blob_sha": "352c790e7812d025355985b5b41d6a059618a828",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Independent audit of the sharp front end and GRH block I",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/69-arithmetic-integer-window.md",
+      "blob_sha": "a6ec9c55c0e6fe40cd019f09189e02caa40bf22b",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Arithmetic integer-window estimate from two pointwise signed shell bounds",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/70-sharp-front-second-block.md",
+      "blob_sha": "c12c005b08537f28c7bd2a7485f3abf2038aa8f5",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Audit of block II at the actual parity branches and square frequencies",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/71-joint-ratio-strip.md",
+      "blob_sha": "7091967fbec86cbb9076374fe5b4b0661dbe90e4",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Combining the ratio strip and the dual-index shift",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/72-one-shift-obstruction-crosscheck.md",
+      "blob_sha": "4de00bcad132944ea93558abe75841203596d950",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "What happens to the six-rule obstruction under the older one-shift bound?",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/73-real-radius-divisor-estimate.md",
+      "blob_sha": "d8c1be39cf543bc5f09203436f8737d19352ba76",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Ordinary Poisson in the Wiener frequency and a divisor estimate at real radius",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/README.md",
+      "blob_sha": "59a9ad0146b7c315902a05cf52111d6021c1de32",
+      "kind": "document",
+      "read_level": "full",
+      "topic": "三维球问题：按二平方除数公式切片",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/check_mixed_terminal.py",
+      "blob_sha": "faef4c75a7eb85bc18a1d985f535d899f795f5ff",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_mixed_terminal.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/check_pointwise_pair.py",
+      "blob_sha": "3d9add72196b05b4e7ac9579ecd7260918dbf03b",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_pointwise_pair.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/check_sharp_spacing.py",
+      "blob_sha": "ce8ff4b50f24b981c179d854f776ceba3cffcdbe",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_sharp_spacing.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/check_terminal_r_shift.py",
+      "blob_sha": "1b68e241939a01f3c9c29ecbf249e8e9a4570056",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_terminal_r_shift.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0221-near-square-all-interior-dyads.md",
+      "blob_sha": "38e64e78562e8226d6d4d1389006e74105be497c",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A positive-power near-square band in each interior dual dyad",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0223-near-resonant-squarefree-kernels.md",
+      "blob_sha": "e6af9c570b27fef623888b145b5edfcaacbf2d71",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Small squarefree products throughout the near-resonant layer",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0226-rational-high-offsets.md",
+      "blob_sha": "a7ac86ae5a20488110a5108403093c27b6918c08",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "No stationary rational alias for high frequencies of a rationally shifted radius",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0228-signed-offset-completion.md",
+      "blob_sha": "181b662c3ed318775a7bb8c2a6adb985f58c46cf",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Signed offset summation after the exact archimedean Legendre transform",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0230-two-gauss-reciprocity.md",
+      "blob_sha": "0de49ed302a070dd7710caa67752e72a6d966085",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The exact reciprocal phase after both Gaussian transformations (odd moduli)",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0250-dual-squarefree-kernel.md",
+      "blob_sha": "4a42e416f872f53bd529aabca97e51f04b1a0851",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A pointwise band of quadratic kernels in the actual direct Poisson dual",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0254-zagier-vertical-signed-kernel.md",
+      "blob_sha": "12a877ef9744663b5c101ff145a5ac6780f0620f",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "Exact signed Zagier kernel on the whole vertical line; the square poles",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0300-true-conductor-fricke-row.md",
+      "blob_sha": "8e2130e1ed707e2a53ba256a317cc367bf4af2d0",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The physical conductor dyad is a Fricke eigenrow",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0310-reciprocal-packet-divisor-implication.md",
+      "blob_sha": "a78af5a3cdba94aa4596534482458c15e1d0b573",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "A genuine two-sign endpoint packet with constant dual coefficient",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/continuations/20261129-0317-rational-square-zagier-mean.md",
+      "blob_sha": "a76ca862a8a47c28344f758a967a548fd509271b",
+      "kind": "document",
+      "read_level": "excerpt",
+      "topic": "The deterministic signed Zagier wave on every rational square-radius orbit",
+      "declared_status": "reported research manuscript; mathematical claims unverified",
+      "notes": "只读开头第 1–22 行的标题、声明、范围；重点文件另读结论/限制。未检查推导。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/check_continuous_moments.py",
+      "blob_sha": "c3b06facddae4369887a3886265adecf1d5e630e",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_continuous_moments.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/check_radial_reflection.py",
+      "blob_sha": "e60cd45c2467d5bf6510a752a2ce1893bfbc3c49",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_radial_reflection.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/check_real_gauss_offsets.py",
+      "blob_sha": "b01222d3a8e0db1540416cd98918886e9f62f6c3",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_real_gauss_offsets.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/check_single_cutoff.py",
+      "blob_sha": "7bb37c81120b69e2d3753fd734dcb33f45f0aaf7",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "check_single_cutoff.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/verify_front_local.py",
+      "blob_sha": "008e0ec20c1d522a578f4c7dd5bcbd5f5dc3e96d",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify_front_local.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/experiments/verify_second_block_local.py",
+      "blob_sha": "7798844fb9496bab2662b9c4499021f5ed4372fe",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify_second_block_local.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/verify-317-512.py",
+      "blob_sha": "e6d188a483c9a11e3089d73f07487db02c5e9f7e",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify-317-512.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/verify-3985-6437.py",
+      "blob_sha": "e8653f58c5eab35024b3ec12fcc075858e5ec090",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify-3985-6437.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/verify-499-806.py",
+      "blob_sha": "32e043a779050981a6be20ad7de7448b74593115",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify-499-806.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/verify-564-911.py",
+      "blob_sha": "994fda1d56287389343cdf0f2e8824d50950e93c",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify-564-911.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    },
+    {
+      "path": "gauss-sphere-3d/slices-c2891c/verify-629-1016.py",
+      "blob_sha": "acbcef55bd369019ea70dcb1c5c8198222bab198",
+      "kind": "script",
+      "read_level": "filename-only",
+      "topic": "verify-629-1016.py",
+      "declared_status": "not inspected; not executed",
+      "notes": "仅文件名/树索引识别为核查或实验脚本；未读代码、未运行。"
+    }
+  ]
+}

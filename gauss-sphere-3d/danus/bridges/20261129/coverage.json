@@ -1,0 +1,60 @@
+{
+  "source_commit": "47c801fc9c9c00fc26ed2bc307a327747c6325e5",
+  "scope": "gauss-sphere-3d historical records only",
+  "total_files": 382,
+  "read_levels": {
+    "full": 8,
+    "filename-only": 115,
+    "excerpt": 146,
+    "index-only": 113
+  },
+  "groups": [
+    {
+      "group": "common",
+      "count": 14,
+      "read_levels": {
+        "full": 5,
+        "filename-only": 5,
+        "excerpt": 4
+      }
+    },
+    {
+      "group": "astra",
+      "count": 40,
+      "read_levels": {
+        "full": 1,
+        "excerpt": 39
+      }
+    },
+    {
+      "group": "parallel",
+      "count": 229,
+      "read_levels": {
+        "full": 1,
+        "index-only": 113,
+        "excerpt": 20,
+        "filename-only": 95
+      }
+    },
+    {
+      "group": "slices",
+      "count": 99,
+      "read_levels": {
+        "excerpt": 83,
+        "full": 1,
+        "filename-only": 15
+      }
+    }
+  ],
+  "historical_records": 33,
+  "proof_review_performed": false,
+  "mathematical_scripts_executed": false,
+  "new_mathematical_inferences": false,
+  "metadata_checks": {
+    "source_path_and_blob_match": true,
+    "inventory_complete_for_scope": true,
+    "record_sources_exist": true,
+    "only_unverified_or_open": true,
+    "meaning": "file metadata and organization checks only"
+  }
+}

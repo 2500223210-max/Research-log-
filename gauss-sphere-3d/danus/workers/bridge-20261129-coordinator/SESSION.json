@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "session_id": "bridge-20261129-coordinator",
+  "created_at_utc": "2026-11-29T06:23:14Z",
+  "source_commit": "47c801fc9c9c00fc26ed2bc307a327747c6325e5",
+  "research_path": "gauss-sphere-3d/danus/bridges/20261129",
+  "legacy_path": null,
+  "runtime_state": "completed",
+  "task_path": "gauss-sphere-3d/danus/workers/bridge-20261129-coordinator/TASK.md",
+  "scope": "documentary_handoff_only",
+  "delegates": [
+    {
+      "session_id": "bridge-20261129-astra",
+      "model": "gpt-6.1-sol",
+      "source_directory": "gauss-sphere-3d/astra-20261128-1517"
+    },
+    {
+      "session_id": "bridge-20261129-parallel",
+      "model": "gpt-6.1-sol",
+      "source_directory": "gauss-sphere-3d/parallel-bb794c"
+    },
+    {
+      "session_id": "bridge-20261129-slices",
+      "model": "gpt-6.1-sol",
+      "source_directory": "gauss-sphere-3d/slices-c2891c"
+    }
+  ]
+}
