@@ -5,7 +5,7 @@
   "source_commit": "fbf21edf44d99590bc382dd973868248a8798c29",
   "legacy_path": "gromov-generic-rigidity/danus/legacy/2026-11-29",
   "research_path": "gromov-generic-rigidity/research/20261129-2003-76afdc6e",
-  "runtime_state": "registered",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261129-2003-76afdc6e/TASK.md",
   "task_key": "nonlinear-pair-prolongation-and-compact-all-map-transfer",
   "task_type": "research",
@@ -14,5 +14,7 @@
     "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/main.tex": "3bcf79bdb8ec69223084eaab46f719dbcd16265e",
     "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/revocation_log.jsonl": "edde8c7449b8fda4a435b1e8c5949a96c6808b19",
     "gromov-generic-rigidity/danus/inventory.json": "493297febcb964484d5e02572c010705658e0567"
-  }
+  },
+  "completed_scope": "阶段完成：提交全维数候选证明与独立审阅他队稿件；自身独立审阅及项目准入待定",
+  "phase_at_utc": "2026-11-29T12:17:26.412768+00:00"
 }
