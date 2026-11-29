@@ -50,3 +50,9 @@ universal-jet-wronskian.md 把有限维但可不可数的局部判据族一次�
 one-point-continuation.md 说明一般首端在一点采用完整高阶局部证明后，r<binom(n−1,2) 时其余源点只用一般二阶横截。临界 r=binom(n−1,2) 时普通判别墙的单极恒等式及组内复核在 globalalt-simple-characteristic-wall.md 和 jacobian-review-wall.md。更高余维上的第三、四阶传播与六维最大子式障碍在 continuation-by-brackets.md。尚缺高余秩根的简洁统一矩阵延拓。所有这些都是加强“一个种子足够”的替代方案。原定性证明已覆盖全部严格次临界靶，不以这些替代方案全部成立为前提。
 
 0e2fe9b 新取回实际跨会话固定文本核验：2050 的 review-2113-primal-fixed-order.md 复核原像与固定阶两个文本，并指出有限接触中的左逆作用于堆叠的映射；0026 的 probe/audit.md 与 contact/audit.md 分别复核单试函数和正法余维的定量接触，后者特别核对二阶度量极化以及比较端的正则含义。均非旧文或中央准入。另一会话的同阶单探针界已有更好推导，详见其 0e2fe9b 中 probe-count.md 所列先前工作和假设。当前重点继续寻找能够替代原局部有限阶消元的一般几何机制。
+
+## 当前直接全靶证明
+
+pointwise-full-symbol.md，blob 9ddb4e097183b7ba42a274c345f5a945feb48f92，只用一个标点的余核计数和一支矩阵铅笔恢复完整 Hessian 行。同一计数在 n<q<p 直接适用，N=n²−1，可去掉首次亏阶、逐层持续性、专门二阶标架和共同补维。继而用原有乘积弯曲导出仿射和正交。两份组内审阅注明在本目录，正征求跨会话全文审阅。
+
+全维单点高阶种子整体化（elementary-divisor-continuation.md）是另一成果，不能将其中存在性的传播 jet 阶写为 n²−1 或低维的明确阶。2050 已先行同步相同除子结论，两个代数证明不同。六维双根处可另作真实矩阵兼容消元，详 curvature-corank-two-wall.md 和 globalalt-double-wall-audit.md；这一路给更低几何输入。2ba025e 中 0026 的自由解析修正和单应力路线已核对范围，前者同时调整两个端点，后者以单张应力矩阵作更高阶标点读出。2ba025e 以前收到的两份单种子外审也已核对并登记。
