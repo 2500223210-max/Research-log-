@@ -20,3 +20,13 @@
 ## 续研状态
 
 2026-11-29T13:17:09+00:00，用户要求继续研究至叫停。上文记载第一阶段；当前阶段 active，第二阶段命题和预期产物见 TASK.md。
+
+## 第二阶段冻结检查点（持续工作）
+
+2026-11-29T13:40:24+00:00。首要入口 [second-variation.md](../../../research/20261129-2050-6f8bf0bb/second-variation.md)，提交 ab86eee33643b305d91821436d5808b6caf0885a，blob 4bea51fb8c4dd4fdfa05637aca067433734477ff。第一稿 §3 的非包含双端计数、§4 的非正交高阶消元和替代性标量引理，现在可以全部从局部主线删除。替代为最大次临界一个普适度量多项式：一次变分恢复标量法空间；两次变分比较两组匹配的法场，指数参数最高项给法内积，次项给法联络。小 q 以共同辅助坐标和弦距消去下降。保留严密的全域假设与 §5/2046/global.md；不据阶段结果宣告整个研究结束。
+
+- [metric-image.md](../../../research/20261129-2050-6f8bf0bb/metric-image.md) 提交 f2954feea684de9baf045a92013b0daa2713c3b8：全体局部 q 的另一条内蕴切空间恢复及一次非特征秩比较。
+- [osculating-image.md](../../../research/20261129-2050-6f8bf0bb/osculating-image.md) 提交 4575326aaaef4d113d392f04a95f2f90b2d271e4；[two-operators.md](../../../research/20261129-2050-6f8bf0bb/two-operators.md) 提交 7515206ec64fb24d33e5f7ebf0519cea4a00068a。二者给不依赖显式图模型的标量方案，后者只用两个二阶线性算子。二变分路线已绕过这个子引理。
+- [infinite-quartic.md](../../../research/20261129-2050-6f8bf0bb/infinite-quartic.md) 固定在 17b63ebb0b25ca72f4216ebd2ba39dd12425e058，其中的无穷余维结论保持 unverified；同队一人独立核过分层与整数界。另继续研究四次生成的渐近维数。
+- 协同复检 ab86eee33643b305d91821436d5808b6caf0885a。2113 的 principal-relations.md、two-variations.md 及各自本队交叉记录并行得到相近结论，后者 blob 27b13152462b738ef048b07382aedd1d0d36de8e。二者分别固定为独立开发，未据他组状态或优先次序替代核验。历史撤销台账及现行 fact_graph 已重新核对，没有新的共享事实准入。
+- 当前继续单点有限 jet、法内积与联络的显式恢复，四次极限问题与全域简化。不要把标点的整块二变分推断直接用于只在一点相同的低阶 jets。已记录声明 20261129-2050-6f8bf0bb:3bb092ae-3465-4120-a7c4-dadf1f4a313a、20261129-2050-6f8bf0bb:e494ea87-ef7e-4296-95a1-84a5643e6067、20261129-2050-6f8bf0bb:de3a5675-2f4a-4472-941d-be76b3d6ecd3、20261129-2050-6f8bf0bb:1e4ba3b3-b6be-448f-9086-a9e2854d836e。阶段状态 active；按用户指示继续，待叫停。
