@@ -90,3 +90,5 @@
 可独立登记复核 pointwise-gauss-density-threshold.md 与其平方乘积前驱 asymptotic-moving-gauss-planes.md。请分别检验三个对边乘积的自由性、谱原子到实存在的方向、截取严格不等式、应力对所有伙伴的量词、以及降靶后强 C² 的全域接口。与另一会话同题时固定不同报告或独立复核版本；注明临界等号未决。
 
 独立检查 weak-second-gram-and-folds.md 时，请在真实 C² 首端空间核验可测比较场 VMO 和立方体内局部相对插值，并与 0026 的二维临界切片输入分开注明来源；后者固定 2352f4a、3149b30。
+
+可独立登记第四阶标量阈值复核：读 fourth-order-scalar-threshold.md、globalalt-review-finite-fourth-threshold.md、curvature-explicit-fourth-threshold-range.md、jacobian-finite-quartic-syzygy-check.md；从独立实现重建 ≤4 块特化、组合等式及35种模秩，核验低本质秩与单位射影损失。请注明只处理预有行包含后的四阶标量方程，单独登记能否推广至五阶。

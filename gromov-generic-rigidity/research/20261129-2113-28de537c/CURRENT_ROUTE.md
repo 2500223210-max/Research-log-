@@ -109,3 +109,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 真实二阶首端和只有一阶可积 Hessian 的伙伴
 
 在已得的 Gauss 强二阶渐近锥上，真实 C² 首端对所有 W²,¹_loc 伙伴刚性。输入是二维切片弱 Gauss、有界全部二阶导数、无实平方的冻结符号和可测正交比较场的 VMO 吸收。 见 weak-second-gram-and-folds.md。若 Dg 只知有界变差，靶超平面反射可出现跳跃；这区分了 Hessian 绝对连续密度与全弱导数。另见 globalalt-low-source-reduction.md 的满秩低维分支和锐度量阶数。
+
+## 四阶能否读全三阶的精确判据
+
+令 m=p−r。扣去仿射二阶 jet 后，一般首端四阶标量行方程可延拓的三次项恰有 max(0,binom(n+2,3)−nm−binom(m,2)) 个维数，n≥3。 可先读 fourth-order-scalar-threshold.md 的精确化段，另见 curvature-explicit-fourth-threshold-range.md 与 jacobian-finite-quartic-syzygy-check.md。一旦邻域中有行包含，零维时主证后段由同一常系数闭合；正维仅是有限延拓，不影响此前全维普通主证。
