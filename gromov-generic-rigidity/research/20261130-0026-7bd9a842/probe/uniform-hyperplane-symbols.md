@@ -42,3 +42,18 @@ $$
  \le\frac{x}{j+1}.
 $$
 从 $j=\lceil(e+x)/2\rceil$ 到 $e$ 所有商均小于某个只依 $\delta$ 的常数 $\rho<1$，故 $p_e\le\rho^{\Omega_\delta(e)}$。右侧尾再以几何级数求一阶矩，$\mathbb E(X-e+1)_+\le p_e/(1-\rho)^2\to0$。因此在所有这些序列上 $\limsup eA(n,p-e)/n^2\le1$。同样 $\theta_K>0$ 给 $K_0\le(1+o(1))n^2/e$；此句也可直接用参数维数。特别 $e/n\to1$ 且 $e\le n-1$ 时，由 vandermonde-mates.md 的普通 $n-1$ 阶真实伙伴、该框真实度量满秩，同时得到 $A(n,p-e)\sim K_0(n,p-e)\sim n$。
+
+**离对角固定格数。** 取 $e=n-d$，固定正整数 $d$，令 $K=n+s$。上式 $Y=n-X$ 是第 $n$ 个白球之后余下的黑球数。对每个固定 $j$，
+$$
+ \Pr(Y=j)=\frac{\binom{2n-j-1}{n-j}\binom{s+j}{j}}{\binom{2n+s}{n}}
+ \ \longrightarrow\ 2^{-s-1-j}\binom{s+j}{j}.
+$$
+因此只要
+$$
+ \sum_{j=0}^{d}(d+1-j)2^{-s-1-j}\binom{s+j}{j}<1 ,
+$$
+充分大 $n$ 的普通刚性阶即至多 $n+s$，下侧由 $n-1$ 阶 Vandermonde 多伙伴得至少 $n$。对 $d=1,2,3,4,5,6$，可分别取 $s=1,2,4,5,6,8$。特别 $d=2,s=2$ 时有限总体的 $1-\mathbb E(X-e+1)_+$ 精确化简为
+$$
+ \frac{n^2-27n+2}{4(2n-1)(2n+1)} ,
+$$
+故所有 $n\ge27$ 在 $q=p-n+2$ 已有 $n\le A\le n+2$。这些是对所有伙伴的普通阶上界，并未通过小维实验内插。
