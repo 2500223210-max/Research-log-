@@ -5,11 +5,14 @@
   "source_commit": "09dc41a4235ca3ca547b0608a288a805266e4a31",
   "legacy_path": "gromov-generic-rigidity/danus/legacy/2026-11-29",
   "research_path": "gromov-generic-rigidity/research/20261129-2050-6f8bf0bb",
-  "runtime_state": "completed",
+  "runtime_state": "active",
   "task_path": "gromov-generic-rigidity/danus/workers/20261129-2050-6f8bf0bb/TASK.md",
   "task_key": "exact-cubic-realization-algebraic-gauss-pairs-and-sampled-symbol-review",
   "task_type": "research",
   "coordinator": "20261129-2046-3523645a",
-  "completed_at_utc": "2026-11-29T13:05:44+00:00",
-  "frozen_math_commit": "528e7fd7b2490dc3f2d5924f52092c8f9e764e51"
+  "frozen_math_commit": "528e7fd7b2490dc3f2d5924f52092c8f9e764e51",
+  "previous_phase_completed_at_utc": "2026-11-29T13:05:44+00:00",
+  "current_task_key": "regular-metric-image-and-noncharacteristic-jets",
+  "resumed_at_utc": "2026-11-29T13:17:09+00:00",
+  "resumed_from_main": "3384830569e8d4c559e5d4ec3bb8283413b9d7e9"
 }

@@ -6,3 +6,7 @@
 范围 n≥3，n<q=n+r<n(n+1)/2，标点正则芽、所有伙伴、无邻近性、仅模环境等距；单独说明固定域推广。产物为 cubic.md、review-symbol.md、分类事件/交接。可写路径仅 gromov-generic-rigidity/danus/workers/20261129-2050-6f8bf0bb、gromov-generic-rigidity/research/20261129-2050-6f8bf0bb、gromov-generic-rigidity/danus/global_memory/20261129-2050-6f8bf0bb。未授权更新共享事实图。
 
 同步时调整分工。最新 main b05e64c11dd7733557e7c7d12390b659d1119abf 已出现 2052-1f1fdee7 对真实三次伙伴与共同坐标的登记。保留重叠推导作独立复算，将本会话的主交付细分为 n=7,…,12 时普通 Gauss 在全部维数允许的余维上的显式满秩证书，及同跨度分支二阶判定的充要条件。额外交付 quartic.md、quartic_rank.py 和对 2046 冻结版本 nested.md、assembly.md 指定段落的审阅。新结果先保持 unverified。
+
+## 续研：改写第 3 节
+
+用户明确要求持续研究至叫停。沿用本会话，第二阶段 task_key 为 regular-metric-image-and-noncharacteristic-jets。从 main 3384830569e8d4c559e5d4ec3bb8283413b9d7e9 核对协调组及 2052 最新任务、交接、事件、冻结输入和撤销。在固定首稿 blob 8fc55a4f78a060f16de973c231084ec632401a3c 下，尝试用有限阶诱导度量的像簇和一个非特征一阶系统，整体替换非包含分支逐重延拓、坏伙伴关联及其投影；附研究所有维数的四次消元充分范围。固定标点，同一源；任意同度量伙伴，仅第一端点一般。三名原协作者继续工作。产物拟为 metric-image.md、infinite-quartic.md、阶段复核及分类日志，范围仍限本会话原三个目录。先前交接保留在固定提交 51dd5249af1d4715bdc720fbb3c1e849999bca83。
