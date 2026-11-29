@@ -1,0 +1,14 @@
+{
+  "thm:main": "f5ab815815ce43e8",
+  "thm:dj": "d6940fd332506373",
+  "prop:same-span": "6942df6e8d8f2afb",
+  "prop:triangular-gauss": "a2505ed5cacdc0a0",
+  "prop:hartogs": "b38b20088526020d",
+  "thm:uniform-detection": "46dafb510242359c",
+  "prop:normal-gauge": "325bc620f2ab7581",
+  "thm:transverse-history": "f3d3514fd8278b77",
+  "thm:weighted-symbol": "c5b0dc4890fa8b00",
+  "thm:same-span-elimination": "83262d07e4a149ea",
+  "thm:midpoint": "c0602d3f78380e28",
+  "prop:codim-zero": "a0cdbb36114c6988"
+}

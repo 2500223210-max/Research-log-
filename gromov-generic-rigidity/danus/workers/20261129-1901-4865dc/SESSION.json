@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "session_id": "20261129-1901-4865dc",
+  "created_at_utc": "2026-11-29T11:01:24.769759+00:00",
+  "source_commit": "a36990be7630a2ad35a4485414843962dc01f352",
+  "legacy_path": "gromov-generic-rigidity/danus/legacy/2026-11-29",
+  "research_path": "gromov-generic-rigidity/danus/workers/20261129-1901-4865dc",
+  "runtime_state": "completed",
+  "task_path": "gromov-generic-rigidity/danus/workers/20261129-1901-4865dc/TASK.md",
+  "completed_scope": "资料导入、组织规则与提示词准备及完整性检查，数学目标仍开放",
+  "task_key": "gromov-rigidity-import-and-research-handoff",
+  "task_type": "preparation"
+}

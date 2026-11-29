@@ -1,0 +1,810 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+model: gpt-5.6-sol
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1baca-04aa-7110-8063-f15ddda70dbf
+--------
+user
+You are worker 'high3' on project 'gromov_generic_local_rigidity'. Continue solving the problem (this is a continuation round, not a fresh start).
+1. Read TASK.md — your current assignment (which direction/subgoal is yours).
+2. Follow AGENTS.md (worker.md) exactly — your standing contract (the adaptive control loop, memory discipline, the fact_submit gate). Drive toward a full verified result.
+3. Resume from state: gm_search relevant findings + dead ends, read the fact graph and the latest master_guidance — DO NOT restart from zero; build on what is already there.
+4. Keep going: assess -> pick skills adaptively -> act -> persist, repeatedly. An open problem is not a reason to stop. Do NOT finalize prematurely.
+5. Persist as you go: rough progress to local memory; shareable findings via gm_add; any verified result via fact_submit.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Under-development features enabled: current_time_reminder. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /workspace/danus/runtime/codex-home/config.toml.
+codex
+I’m resuming `high3` from its current assignment and shared state. I’ll use the query-memory workflow first to avoid duplicating prior branches, then select the next proof skill based on the verified facts and recorded failures. All mathematics will remain text-only.
+exec
+/bin/bash -lc "sed -n '1,240p' /workspace/danus/agents/skills/worker/query-memory/SKILL.md && pwd && rg --files . | sort && sed -n '1,240p' TASK.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+---
+name: query-memory
+description: Recall what is already known — your own prior reasoning, the swarm's shared findings (including dead ends and verifier feedback), and the verified facts — before doing new work. Use when prior conclusions, examples, dead branches, verification outcomes, or verified results may inform the current question, claim, subgoal, or branch decision.
+---
+
+# Query Memory
+
+Before spending effort, check what already exists. There are three places to
+look, in the three-memory model:
+
+1. **Your own local memory** (private): read/grep `local_memory/notes.jsonl` and
+   `events.jsonl` for your prior reasoning and what you already tried.
+2. **Global memory** (shared findings): `gm_search(query, kinds=...)` over the
+   swarm's findings. Especially useful kinds:
+   - `dead_end` / `obstacle` — paths that already died (skip them);
+   - `verification` — outcomes of others' `fact_submit` (learn from rejections);
+   - `conclusion` / `example` / `counterexample` / `plan` — others' results to build on.
+   You can also read the `global_memory/<kind>.jsonl` files directly.
+3. **Fact graph** (verified truth): `fact_search(query)` (BM25 over the verified
+   facts) to find results you can cite or that show your subgoal is already
+   proved — it returns `{fact_id, statement}`; read the full proof from
+   `fact_graph/facts/<fact_id>.md` on a relevant hit, and `fact_graph/glossary.json`
+   to reuse the project's symbol definitions. A proof may build **only** on facts
+   (cite a `fact_id`).
+
+## Procedure
+
+1. Obey the current prompt's restrictions first. If it forbids a direction, file,
+   or search, that overrides default recall. If it recommends specific results or
+   directions, raise their priority.
+2. Start with the cheapest relevant source: your own local memory for your
+   context; `gm_search` for the swarm's findings; the fact graph for verified
+   building blocks.
+3. Prefer a narrow, targeted query (specific `kinds`, a sharp query string) over
+   reading everything.
+4. **Workspace boundary:** stay inside your own working directory and the shared
+   project stores. Do not scan parent directories, other workers' private
+   `local_memory/`, or other projects.
+
+## Retrieval priority
+
+- A relevant **verified fact** (fact graph) is the strongest hit — you can build
+  on it directly by citing its `fact_id`.
+- A sibling's **`dead_end`/`obstacle`** saves you from re-walking a dead path.
+- A sibling's **`verification`** rejection tells you why a similar claim failed.
+- A `conclusion`/`example`/`counterexample` is awareness — useful, but **never a
+  brick** (only facts are). Re-verify anything you intend to build on.
+
+## Output
+
+Note what you recalled and how you used it in your local memory (`events`). Do not
+re-publish others' findings; just use them.
+
+## Tools
+
+- `gm_search` (recall shared findings; BM25 over global memory)
+- `fact_search` (recall verified facts; BM25 over the fact graph — novelty + citation lookup)
+- local memory is read directly (no tool — read/grep the files); read a fact's full
+  proof from its `fact_graph/facts/<fact_id>.md` once `fact_search` surfaces it
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+./TASK.md
+./downloads/1911.01863-source.tar
+./downloads/BBG1983_gauss_equations_rigidity.pdf
+./downloads/isometricinfnew.tex
+./local_memory/events.jsonl
+./local_memory/notes.jsonl
+Prove and submit through fact_submit a verifier-accepted replacement for the manuscript's uniform BBG Hilbert-family step. Text-only mathematics: do not run Python, symbolic algebra, numerical tests, proof assistants, or any executable mathematical experiment.
+
+Required short route:
+1. Let A0 be the coordinate domain of H in W tensor Sym^2(T^*), R=A0 tensor Sym(T), F the universal graded BBG map, and Q=coker F.
+2. Apply the already confirmed generic-freeness theorem once to the entire finite graded R-module Q. After degree-zero localization A, Q_A is A-flat. Each graded piece (Q_A)_q is a direct summand, finite flat, hence finite locally free; irreducibility makes its rank h(q) constant.
+3. For every parameter H, right exactness after tensoring the degree-q presentation gives (Q_A)_q tensor k(H) = coker Phi_H^(q). Thus the full Hilbert function h(q), not only the eventual polynomial, is common. Do NOT invoke relative Serre, projective flat families, cohomology-and-base-change, or global-section identification.
+4. Apply ordinary Hilbert-Serre to one fiber to obtain common P and q1; derive uniform O((q+1)^d), cumulative growth, and uniform high-degree vanishing when projective support is empty. Expand any non-undergraduate step enough for the fact verifier.
+5. Avoid the hypothesis mismatch that rejected verify run 20261108T104619Z_60a082b78c50. Intersect the localization with its conjugate and the BBG-general open, choose a real point H0 (real affine space is Zariski dense), realize H0 as the second fundamental form at 0 of the normalized Monge graph F(x)=H0(x,x)/2, apply the existing immersion-stated BBG support/dimension facts only at H0, then propagate the polynomial degree/eventual zero to every parameter via the common Hilbert function. State real-point existence, realization, and propagation fully.
+6. Specialize r=n(n-1)/2-C and obtain d=max(-1,n-C-2).
+
+Search the fact graph first and cite the exact predecessor fact IDs. Do not merely rename the unproved relative-geometry package. Keep the statement narrowly tailored to close Theorem 3.1's paper-level gap.
+
+exec
+/bin/bash -lc "sed -n '1,260p' local_memory/notes.jsonl; sed -n '1,260p' local_memory/events.jsonl" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+{"timestamp_utc":"2026-11-07T16:14:00Z","branch":"BBG1983_audit","note":"Let r=N-n and p=n(n+1)/2. Then r<=(n-1)(n-2)/2 iff N<=n+(n-1)(n-2)/2=(n^2-n+2)/2=p-n+1. BBG's exact rigidity table translates to: n=4, N<=7; n=5, N<=9; n=6, N<=10; n=7, N<=13; n>=8, N<=2n (for n=8 the separate r<=6 clause is subsumed by r<=n). Constants-only is not the definition of rigidity: it excludes arbitrary-function moduli but allows finite-dimensional constants; rigidity is a single congruence class modulo Euclidean motion. BBG does not assert non-rigidity throughout the gap, only that its constants result is weaker and its exact theorem covers smaller ranges."}
+{"timestamp_utc":"2026-11-07T16:15:00Z","branch":"BBG1983_audit","note":"Primary-paper warnings: p.805 says generic M^3 subset E^5 rigidity seemed plausible but was not proved. Main low-dimensional theorem says local embeddings of a special analytic quasi-hyperbolic 3-metric into E^5 can depend on six functions of one variable, so nongeneric functional moduli really occur. pp.809-810 say a general M^4 subset E^6 is rigid although for general H the Gauss-map fiber has dimension 2 while O(2) accounts for only dimension 1; therefore ordinary Gauss equations alone do not imply rigidity and prolonged Gauss equations are essential."}
+{"timestamp_utc":"2026-11-07T16:28:00Z","branch":"BBG1983_audit","note":"Primary Main Theorem clause (iii) is exhaustive and begins at n=4; it contains no n=2 or n=3 case. This is silence, not a non-rigidity assertion. The distinct n=3,N=5 discussion says plausible but unproved. Verified as fact a752597c087ad6b9, building on 4a1240f534823a89 and aad248a15daa4089."}
+{"timestamp_utc":"2026-11-07T16:35:00Z","branch":"same_span_GL_to_O","note":"Verified exact pointwise obstruction 00dab675b3b63aaf: if dim Sym(W)>dim K, every surjective h has a nonorthogonal same-GL-orbit one-parameter family A_t h with identical Gauss tensor. At r=p-n-C the excess is binom(n,4)-C(n(n-1)+1)/2+C^2/2, positive for fixed C and large n. This is not an integrable deformation."}
+{"timestamp_utc":"2026-11-07T16:43:00Z","branch":"same_span_linearized_GCR","note":"Verified fc8b97e91e549f87: under beta=S alpha, linearized Codazzi is P_X alpha(Y,Z)=P_Y alpha(X,Z), P_X=nabla_X S+E_X. Its scalar symbol kernel is U^(1)=(T^* tensor U) intersect S^3T^*, with lower bound n((n-1)(n-2)-6C)/6 at r=p-n-C. Codazzi alone leaves a large kernel, but this does not include prolonged Gauss or Ricci constraints."}
+{"timestamp_utc":"2026-11-07T16:52:00Z","branch":"same_span_gram_spencer","note":"Verified 3919c879a677ea93: fixed-span Gauss kernel equals quartics F in S^4T^* whose middle catalecticant radical contains ker h. Verified f3a3598e33c87423: unprolonged Ricci has surjective alternation symbol in nabla E, so only Bianchi prolongation/coupling can constrain lower-order same-span data. Selected Gram/Spencer and Ricci-Bianchi as structural continuations; explicit joint maximal-rank jet remains missing."}
+{"timestamp_utc":"2026-11-07T17:05:00Z","branch":"DJ_gauge_reconstruction","note":"New TASK audited exact source arXiv:1911.01863v4. Proposition 5: T ambient-Killing trivial iff associated pair is (C alpha,-nabla^perp C) for skew normal C; verified fd71907f579dea4c. Theorem 6 is under a standing quotient convention: its proof reconstructs a bending whose pair is (beta+D^N alpha,E-nabla^perp D^N), so natural statement is a bijection Bending/Killing -> Pair/Gauge; verified 215c457fd18882f5. Simply connected is used to integrate the flat Dbar system and then the closed L one-form. Do not write trivial iff beta=E=0 for a chosen representative."}
+{"timestamp_utc":"2026-11-07T17:10:00Z","branch":"DJ_gauge_reconstruction","note":"Verified conditional route closure 11943bf5c6b79d58: on a convex immersion neighborhood, if every bending is same-span and every compatible same-span state has gauge invariant s=a+a*=0, then fd71907f579dea4c/215c457fd18882f5 and the same-span vanishing facts imply infinitesimal rigidity, while midpoint/Cayley fact c0602d3f78380e28 upgrades this to exact local congruence. This isolates the genuinely open work as same-span capture plus vanishing of the finite-dimensional same-span kernel."}
+{"timestamp_utc":"2026-11-07T17:20:00Z","branch":"same_span_ricci_bianchi_rank","note":"Verified 3312d5d3728fd1de: for every h and every q with q_X h(Y,Z)=q_Y h(X,Z), the cyclic map B_h(q)=sum_cyc(q_X R_h(Y,Z)+R_h(Y,Z)q_X^*) vanishes identically. Proof: K(X,Y,Z)=q_Xh(Y,Z) is fully symmetric; after pairing with eta,xi, B is a sum of cyclic commutators [A_eta,K_X^xi] and [K_X^eta,A_xi], each cancelling in six terms. Hence ker C_h is contained in ker B_h. Combined with fc8b97e91e549f87, the first rank hypothesis of 0681a843a3485e24 is impossible at r=p-n-C whenever (n-1)(n-2)>6C. The conditional fact remains correct but its intended pointwise route is vacuous; must use genuinely higher prolongations with h-derivatives."}
+{"timestamp_utc":"2026-11-07T17:35:00Z","branch":"A_lin_actual_to_formal","note":"New TASK completed and verified as a2505ed5cacdc0a0. With H=h_x and J_j=total Sym(D,nabla)^j h, the base Gauss equation is R=gamma(H,H), and for j>=1 Sym nabla^j R=2 gamma_H^(j)J_j+Phi_j(H,J_<j). Differentiated Codazzi and Ricci commutation show every nonsymmetric ordering differs from J_j by a universal lower-jet polynomial; normal curvature and tangent curvature are quadratic in H by Ricci/Gauss, so no fresh J_j hides in commutators. For an actual infinitesimal bending f_t=f+t v, dot g=dot nabla=dot R=0, so after any base-point orthogonal normal identification the variations D_j satisfy the linearized triangular equations. Normal-connection variation is inside D_j; changing normal identification sends D_j to D_j+A J_j. Fixed lower history gives an empty fiber or a translate of ker gamma_H^(j). Monge graphs give J_j=D^{j+2}u plus lower terms, hence fresh J_j is freely realizable."}
+{"timestamp_utc":"2026-11-07T17:45:00Z","branch":"A_lin_to_B_span_interface","note":"Verified 325bc620f2ab7581: in the horizontal orthogonal identification of normal bundles along f_t=f+tT, the transported geometric variations are dot h=beta and dot D^perp=E, where (beta,E) is the Dajczer--Jimenez associated pair. Under an arbitrary orthogonal gauge Q_t with A=dot Q_0 skew, they become (beta+A h,E-D^perp A). Hence the BBG base variation D_0 equals beta+A h, so D_0 is same-span iff beta is, and the symmetric state a+a* is gauge invariant. This closes the exact A_lin-to-B_span bridge."}
+{"timestamp_utc":"2026-11-07T18:00:00Z","branch":"A_lin_history_incidence","note":"Verified 612669a43fded6ef: for every C>=1 with r=p-n-C>=1, there is a finite q and a nonempty real Zariski-open Monge (q+2)-jet locus such that every triangular BBG history has D_0 in End(W)H. Proof projectivizes the locally closed transverse lower-history family; its dimension is at most h_{q-1}-1 with h=O(q^{n-C-1}) (bounded for C>=n-1), while pairing the order-q equation with P_H^(q) makes every transverse D_0 impose codimension at least c_q=binom(n+q-e-1,n-1). For q large c_q>h-1, so the bad incidence projection has proper Zariski closure. The triangular Monge coordinate map pulls the good open set back to raw immersion jets; 325bc620f2ab7581 turns D_0 same-span into beta same-span."}
+{"timestamp_utc":"2026-11-07T17:30:00Z","branch":"final_pointed_germ_theorem","note":"Verified final fact a29013690addb881: for every n>=2 and n<=N<p=n(n+1)/2, generic exact pointed-germ local rigidity holds. For r=N-n>=1, 612669a43fded6ef plus invariant saturation 5ed40ac76a7a6fd9 satisfies conditional theorem 39058bbf91cf1fc7, which incorporates verified B_span and midpoint/topology. For r=0, every immersion is locally a coordinate map; the Euclidean Killing equation gives infinitesimal rigidity and equal-metric nearby embeddings differ by a Euclidean local isometry, hence a rigid motion on one fixed connected ball. Scope: open-dense pointed local rigidity, not global quotient-wide injectivity."}
+{"event_type":"memory_recall","timestamp_utc":"2026-11-07T16:03:00Z","summary":"TASK assigns independent audit of the 1983 BBG threshold, ambient-dimension translation, constants-only versus rigidity, exact uniqueness ranges, and low-dimensional/counterexample passages. Shared memory had only initial master_guidance and no verified facts or prior findings on this branch; fact graph searches were empty."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:10:00Z","query":"Berger Bryant Griffiths 1983 Gauss equations rigidity exact thresholds and counterexamples","program_stage":"active_program","active_program":"primary-source audit of BBG's constants-only and exact rigidity clauses","missing_mechanism":"precise theorem wording, dimension table, definitions, and passages showing Gauss-equation insufficiency","search_mode":"repair","blocker_search_allowed":true,"usefulness_tier":"direct","analogy_depth":"theorem","new_direction_requires_exact_paper":true,"literature_depth_reached":"downloaded_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"results_summary":["Matlas did not surface the 1983 non-arXiv paper.","Web search located the primary PDF: E. Berger, R. Bryant, P. Griffiths, The Gauss equations and rigidity of isometric embeddings, Duke Math. J. 50 (1983), 803-892, DOI 10.1215/S0012-7094-83-05039-1.","Primary theorem: constants-only for r <= (n-1)(n-2)/2; exact rigidity under r<=n for n>=8, r<=3 for n=4, r<=4 for n=5,6, r<=6 for n=7,8.","Primary paper explicitly says generic M^3 in E^5 rigidity was plausible but unproved, and shows ordinary Gauss equations alone do not account for generic M^4 in E^6 rigidity."],"useful_references":[{"title":"The Gauss equations and rigidity of isometric embeddings","complete_statement":"For a general local isometric embedding M^n into E^{n+r}: (i) if r <= (n-1)(n-2)/2 the embedding depends only on constants; (ii) above that threshold by s it depends formally on functions of at most s variables; (iii) it is unique up to rigid motion if r<=n and n>=8, or r<=3 and n=4, or r<=4 and n=5,6, or r<=6 and n=7,8.","url_or_id":"https://doi.org/10.1215/S0012-7094-83-05039-1","paper_id":"DOI:10.1215/S0012-7094-83-05039-1","arxiv_id":"","theorem_id":"Main Theorem, p.804","local_pdf_path":"downloads/BBG1983_gauss_equations_rigidity.pdf","expanded_definitions":["general means the second fundamental form at the point lies in a specified dense Zariski-open subset","rigid means unique up to an ambient Euclidean rigid motion","constants-only is the empty-characteristic/finite-dimensional-moduli conclusion, not uniqueness"],"applicability_check":["The project uses N=n+r, so the constants threshold translates algebraically to N<=n(n-1)/2+1=n(n+1)/2-n+1.","The theorem concerns local embeddings and genericity of the second fundamental form, matching the local generic setting but not automatically the project's desired C-infinity open-dense formulation."],"partial_result_analysis":["The constants threshold loses n-1 ambient dimensions from p=n(n+1)/2, not an absolute constant.","Exact rigidity is proved only in much smaller codimensions, asymptotically N<=2n."],"proof_insights":["Constants-only follows from the dimension of the complex characteristic variety.","Exact rigidity additionally uses the full curvature sequence/prolonged Gauss equations to force the GL(W) ambiguity of the second fundamental form to be orthogonal."],"why_useful":"It precisely audits the historical benchmark and prevents conflating finite-dimensional moduli with uniqueness."}]}
+{"event_type":"verification_round","timestamp_utc":"2026-11-07T16:25:00Z","accepted_facts":["02eab6f60c66ffea","4a1240f534823a89","5ef9b2a95b37245d","aad248a15daa4089","22a2444d51ae1542"],"repair_history":"The first submission of the fixed-deficit comparison was rejected because it allowed C values with N<n and misattributed the BBG constants theorem to the algebraic conversion fact. Resubmission restricted n>=8 and 0<=C<=p-n, cited 4a1240f534823a89 for BBG and 02eab6f60c66ffea only for conversion, and was accepted as 22a2444d51ae1542."}
+{"event_type":"memory_recall_and_verification","timestamp_utc":"2026-11-07T16:28:00Z","summary":"Queried local/global/fact memories for low-dimensional BBG cases, checked the primary Main Theorem, and verified that clause (iii) has no n<=3 case; accepted fact a752597c087ad6b9. This closes the exact per-n scope audit without treating omission as a counterexample."}
+{"event_type":"branch_extension","timestamp_utc":"2026-11-07T16:35:00Z","summary":"After closing TASK.md, pursued the adjacent BBG GL-to-O obstruction. Used counterexample construction and verified 00dab675b3b63aaf; published dead end 51124f5fe915866a against ordinary-Gauss-only upgrade."}
+{"event_type":"decomposition_screen","timestamp_utc":"2026-11-07T16:50:00Z","plans":["JR","GS","RB"],"summary":"Screened joint finite-jet rank, Gram/Spencer, and Ricci/Bianchi plans. JR remains blocked on an explicit admissible maximal-rank jet. GS solved the zero-order apolar identification and uses fc8b97e91e549f87 at first prolongation but lacks a generic higher-syzygy theorem. RB showed pointwise Ricci is absorbable by nabla E, so Bianchi prolongation is required. Matlas search for generic prolongations of codimension n+C spaces of quadrics found no directly applicable theorem."}
+{"event_type":"verification_round","timestamp_utc":"2026-11-07T16:53:00Z","accepted_facts":["a752597c087ad6b9","00dab675b3b63aaf","fc8b97e91e549f87","3919c879a677ea93","f3a3598e33c87423"],"summary":"All five continuation-round submissions accepted. Scope cautions preserved: pointwise/fixed-span and first-Codazzi results do not assert actual bending; Ricci result only concerns the unprolonged pointwise symbol."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T17:00:00Z","query":"Dajczer--Jimenez compatible-pair reconstruction and exact normal gauge for trivial bendings","program_stage":"active_program","active_program":"import the complete infinitesimal-bending reconstruction modulo ambient Killing and normal gauge","missing_mechanism":"exact signs in (beta,E) gauge, scope of uniqueness, and uses of simple connectivity","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","new_direction_requires_exact_paper":true,"literature_depth_reached":"downloaded_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"results_summary":["Matlas returned Theorem 6 of arXiv:1911.01863.","Exact source audit found Proposition 5: trivial iff (beta,E)=(C alpha,-nabla^perp C).","Theorem 6 proof constructs a representative shifted by the same gauge, hence is naturally a quotient-class theorem.","Simply connected is used in two integrations: the flat auxiliary endomorphism system and the closed ambient-valued one-form."],"useful_references":[{"title":"Infinitesimal variations of submanifolds","complete_statement":"On a simply connected source, compatible pairs satisfying equations (9)-(11), modulo (C alpha,-nabla^perp C), correspond bijectively to infinitesimal bendings modulo ambient Killing fields; Proposition 5 characterizes the trivial class and Theorem 6 reconstructs the bending class.","url_or_id":"arXiv:1911.01863","paper_id":"arXiv:1911.01863","arxiv_id":"1911.01863","theorem_id":"Proposition 5 and Theorem 6","local_text_path":"downloads/isometricinfnew.tex","expanded_definitions":["trivial bending means Df+w with constant ambient skew D and translation w","associated pair is defined from L=tilde nabla T, beta=(tilde nabla L)^perp, and the normal-skew tensor E","pair equivalence is additive by a skew normal endomorphism C"],"applicability_check":["exactly matches the project's required infinitesimal-data reconstruction interface","global statement requires simply connected source; germs can be shrunk to simply connected neighborhoods"],"partial_result_analysis":[],"proof_insights":["integrate a flat End(f^*TR^m)-valued equation for Dbar, normalize to skew, then integrate the closed one-form L","Proposition 5 assembles a parallel ambient skew field from a pure-gauge pair"],"why_useful":"It proves the precise quotient reconstruction needed to turn compatible-pair vanishing modulo gauge into infinitesimal rigidity modulo ambient Killing."}],"branch_id":"DJ_gauge_reconstruction"}
+{"event_type":"verification_round","timestamp_utc":"2026-11-07T17:08:00Z","accepted_facts":["f76c5548d5c05e2e","fd71907f579dea4c","215c457fd18882f5"],"summary":"Bianchi interface and the newly assigned Dajczer--Jimenez gauge/reconstruction task are verifier-closed. The latter two facts give the exact trivial-pair criterion and quotient bijection."}
+{"event_type":"assignment_closure","timestamp_utc":"2026-11-07T17:10:00Z","accepted_facts":["fd71907f579dea4c","215c457fd18882f5","11943bf5c6b79d58"],"summary":"Completed the Dajczer--Jimenez assignment: exact trivial-gauge criterion, quotient reconstruction theorem with simple-connectivity uses, correction of the misleading literal uniqueness reading, and a verified conditional composition to exact local rigidity."}
+{"event_type":"toy_example_and_route_refutation","timestamp_utc":"2026-11-07T17:20:00Z","accepted_facts":["3312d5d3728fd1de"],"summary":"The off-diagonal edge model suggested, and a universal symbolic proof established, that the first cyclic Ricci--Bianchi map is identically zero on the Codazzi kernel. Published example 41d4805e0aee7de8 and dead end 6cf29d28949b23b7; the pointwise rank-witness route based on 0681a843a3485e24 is vacuous in the fixed-deficit asymptotic range."}
+{"event_type":"assignment_closure","timestamp_utc":"2026-11-07T17:35:00Z","accepted_facts":["a2505ed5cacdc0a0"],"summary":"Completed the reassigned A_lin actual-to-formal interface: verifier accepted the full triangular curvature-jet identity, linearized bending equations, normal-fiber gauge bookkeeping, affine prolonged-kernel fibers, and Monge highest-jet freedom. Published conclusion 2615d4b667768df5."}
+{"event_type":"interface_closure","timestamp_utc":"2026-11-07T17:45:00Z","accepted_facts":["325bc620f2ab7581"],"summary":"Verified the missing identification between the BBG D_0 history and the Dajczer--Jimenez associated pair: the transported variations of second fundamental form and normal connection are (beta+A h,E-D^perp A). Published conclusion 3b427ee0ee037719."}
+{"event_type":"branch_closure","timestamp_utc":"2026-11-07T18:00:00Z","accepted_facts":["612669a43fded6ef"],"summary":"Closed A_lin by a relative constructible incidence: transverse rank growth q^(n-1) beats total lower-history dimension q^(n-C-1), yielding a nonempty real finite Monge-jet open locus forcing D_0 and hence beta to be same-span. Published conclusion 5cb02d5e43edd08d."}
+{"event_type":"verification_repair","timestamp_utc":"2026-11-07T17:26:00Z","rejected_claim":"Combined all-codimension theorem with raw Zariski jet locus and finite-jet infinitesimal rigidity","summary":"Verifier accepted the positive-codimension ingredients but rejected the composition because 5ed40ac only gives Euclidean open-dense invariant saturation, not a principal raw Zariski-open certificate; the statement also incorrectly used codimension-zero exact germ rigidity to infer infinitesimal rigidity and did not prove a uniform fixed-domain neighborhood. Repair: apply conditional theorem 39058bbf91cf1fc7 directly to the open-dense invariant A_lin saturation for r>=1, and prove the r=0 Killing equation plus uniform local-diffeomorphism argument separately."}
+{"event_type":"target_verification","timestamp_utc":"2026-11-07T17:30:00Z","accepted_facts":["a29013690addb881"],"summary":"Verifier accepted the repaired final theorem: generic exact pointed-germ local rigidity for every n<=N<n(n+1)/2, with codimension zero unconditional. Published global conclusion d05b61cac5720f88. Explicitly excludes the stronger quotient-wide global injectivity claim."}
+
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+exec
+/bin/bash -lc 'rg -n -i "generic[ -]freeness|freeness theorem|Grothendieck.*free|degree-zero localization" ../../fact_graph ../../global_memory | head -n 240' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+../../global_memory/direction.jsonl:4:{"id": "87547f472d197fc9", "timestamp_utc": "2026-11-08T10:51:01.051033+00:00", "author": "main_agent", "kind": "direction", "claim": "Repair direction after the first uniform-Hilbert candidate was rejected: do not apply immersion-stated BBG facts to every arbitrary complex parameter H. After the degree-zero generic-freeness localization, intersect with its complex conjugate and the BBG-general open, obtaining a nonempty real-defined open. Real affine space is Zariski dense, so choose one real H0 there. Realize H0 as the second fundamental form at the origin of the normalized Monge graph F(x)=H0(x,x)/2. Apply the existing immersion-stated BBG support/dimension facts only to H0. The already established equality of every fiber Hilbert function then propagates the Hilbert polynomial and its degree (or eventual zero) from H0 to all parameters in the localized open. This avoids the rejected hypothesis mismatch.", "evidence": "The fact verifier rejected the first candidate solely because its Step 5 applied facts 05c8cf7de3038a1d and cc43163824c377fb to arbitrary universal fibers. Its repair hint explicitly permits one realizable real point followed by propagation through the common Hilbert polynomial.", "verifiable": false, "status": "open", "fact_id": null, "links": {"rejected_verify_run": "20261108T104619Z_60a082b78c50", "related_fact": "7f6a211d3315ae3b"}, "glossary": {}}
+../../global_memory/conclusion.jsonl:44:{"id": "49a76c4f3381211e", "timestamp_utc": "2026-11-07T16:53:57.559807+00:00", "author": "high2", "kind": "conclusion", "claim": "The BBG kernel invariant is now verified to be uniformly finite-degree faithful on a dense open throughout the strict range r<n(n-1)/2.", "evidence": "Fact d1d61629401804e1 proves that equality of embedded BBG kernel sheaves implies GL(W)-equivalence whenever both characteristic cokernels are supported in codimension at least two; this holds on the BBG-general locus for every strict r<n(n-1)/2. Fact 442fb933624bd538 adds generic freeness and finite homogeneous generation: after shrinking to a nonempty dense open there is one q_0 depending only on n,r such that equality of the single degree-q_0 kernel spaces P_H^(q_0)=P_G^(q_0) is equivalent to G=A H for some A in GL(W). The first attempted submission was rejected only for a non-self-contained statement and was repaired without changing the proof.", "verifiable": true, "status": "unverified", "fact_id": null, "links": {"fact_ids": ["d1d61629401804e1", "442fb933624bd538", "978faa72037df509", "cc43163824c377fb"], "proof_attempt": "db8e67e92e5955e0", "rejected_statement_only": "verification trace immediately preceding accepted repair"}, "glossary": {"r": "the normal dimension", "n": "the tangent dimension", "W": "the complex normal vector space", "H": "a W-valued quadratic form", "G": "a second W-valued quadratic form", "q_0": "the uniform prolonged degree", "P_H^(q_0)": "the degree-q_0 kernel of the BBG dual prolonged-Gauss map for H"}}
+../../global_memory/verification.jsonl:84:{"id": "e523cafda5a0ad13", "timestamp_utc": "2026-11-07T16:50:09.662435+00:00", "author": "high2", "kind": "verification", "claim": "Assume the notation of fact d1d61629401804e1, and suppose 1<=r<n(n-1)/2. For q>=0 let P_H^(q) be the kernel of the degree-q BBG dual prolonged-Gauss map K^* tensor Sym^q(T) -> W tensor Sym^(q+2)(T). There exist an integer q_0>=0 and a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) such that, for every H,G in U, the following are equivalent: (i) P_H^(q_0)=P_G^(q_0) as subspaces of K^* tensor Sym^(q_0)(T); (ii) G=A composed with H for some A in GL(W). Thus on U one fixed finite prolonged degree, depending only on n and r and not on H or G, detects the GL(W)-orbit of a BBG-general second fundamental form.", "evidence": "Rewrite the statement so it explicitly gives the ambient setup: T is a complex n-dimensional vector space, W is a complex r-dimensional vector space with the required nondegenerate symmetric bilinear form, K is the space of algebraic curvature tensors, and BBG-general means lying outside the exceptional algebraic locus used in the cited facts. The signed fact IDs may still be cited in the proof, but the statement itself must list its objects and hypotheses rather than merely importing their notation.", "verifiable": false, "status": "open", "fact_id": null, "links": {"source_id": null, "predecessors": ["d1d61629401804e1", "cc43163824c377fb"]}, "glossary": {}, "verdict": "wrong", "write_error": null, "verification_report": {"summary": "The proof's algebraic argument is logically sound: after generic freeness, kernel formation commutes with specialization on a dense open; a uniform bound on homogeneous generator degrees lets one fixed graded kernel piece generate the kernel sheaf; and the cited signed facts correctly provide the BBG-general codimension-two condition and recovery of the GL(W)-orbit. The internal fact citations have no prohibited conditional premise, and the proof contains no external-paper citation requiring a new literature check. Nevertheless, the candidate statement is not self-contained, because its ambient objects and hypotheses are imported only through the phrase 'Assume the notation of fact d1d61629401804e1.' Under the strict verification contract this gap forces rejection.", "critical_errors": [], "gaps": [{"location": "statement, opening clause", "issue": "Hard Prohibition P6: statement is not self-contained; the reader cannot determine the hypotheses from the statement alone. In particular, the statement does not itself define T, W, K, their dimensions/base field, the bilinear form on W, or the meaning of BBG-generality, but instead imports them through fact d1d61629401804e1."}]}}
+../../global_memory/verification.jsonl:88:{"id": "a17e64473d501b38", "timestamp_utc": "2026-11-07T16:53:43.346525+00:00", "author": "high2", "kind": "verification", "claim": "Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2 and a fixed nondegenerate symmetric bilinear form, and let K be the space of algebraic curvature tensors on T. For h,b in Sym^2(T^*), define Gamma_h(b)(x,y,z,t)=h(x,z)b(y,t)+b(x,z)h(y,t)-h(x,t)b(y,z)-b(x,t)h(y,z), and let tau_h:K^*->Sym^2(T) be the dual of b->Gamma_h(b). If H=sum_mu e_mu tensor h_mu in an orthonormal basis of W, define the degree-q BBG dual prolonged-Gauss map Phi_H^(q):K^* tensor Sym^q(T)->W tensor Sym^(q+2)(T) by multiplying the degree-zero map lambda->sum_mu e_mu tensor tau_{h_mu}(lambda) by homogeneous polynomials of degree q, and put P_H^(q)=ker(Phi_H^(q)). Then there exist an integer q_0>=0 and a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) such that every H in U has BBG characteristic-cokernel support of codimension at least two and, for every H,G in U, the following are equivalent: (i) P_H^(q_0)=P_G^(q_0) as subspaces of K^* tensor Sym^(q_0)(T); (ii) G=A composed with H for some A in GL(W). Thus one fixed finite prolonged degree, depending only on n and r and not on H or G, detects the GL(W)-orbit on U.", "evidence": "verdict: correct", "verifiable": false, "status": "open", "fact_id": "442fb933624bd538", "links": {"source_id": null, "predecessors": ["d1d61629401804e1", "cc43163824c377fb"]}, "glossary": {}, "verdict": "correct", "write_error": null, "verification_report": {"summary": "The proof is correct. Generic freeness for the universal image and cokernel gives exact base change for the universal kernel on a nonempty principal open. A finite homogeneous generating set then supplies a single degree q_0 whose fiberwise degree-q_0 kernel generates every associated kernel sheaf. Equality in that degree therefore forces equality of the embedded kernel sheaves. On the intersection with the BBG-general locus, fact cc43163824c377fb gives characteristic-cokernel support of codimension at least two under r<n(n-1)/2, and fact d1d61629401804e1 then yields GL(W)-equivalence. The converse follows from the natural identity Phi_{AH}^{(q)}=A Phi_H^{(q)}. The cited internal facts match these uses and their statements contain no unproven conditional premise.", "critical_errors": [], "gaps": []}}
+../../global_memory/verification.jsonl:104:{"id": "ab170104f0c0c196", "timestamp_utc": "2026-11-07T17:04:52.568064+00:00", "author": "high2", "kind": "verification", "claim": "Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2 and a fixed nondegenerate symmetric bilinear form, and let K be the space of algebraic curvature tensors on T. For H in W tensor Sym^2(T^*) and q>=0, let Phi_H^(q):K^* tensor Sym^q(T)->W^* tensor Sym^(q+2)(T) be the degree-q BBG dual prolonged-Gauss map, using the fixed bilinear form to put the normal coefficient in W^*, and put P_H^(q)=ker(Phi_H^(q)). Let flat:W->W^* be the bilinear-form isomorphism and, for A in End(W^*), define A^*=flat^{-1} A flat in End(W). Then there exist an integer q_0>=0 and a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) such that, for every H in U and every B in W tensor Sym^2(T^*), the following are equivalent: (i) P_H^(q_0) is contained in P_B^(q_0); (ii) B=A^*H for a unique A in End(W^*). Equivalently, every direction B transverse to the End(W)-orbit of H is detected by failure of this one-sided kernel inclusion at the single uniform degree q_0.", "evidence": "verdict: correct", "verifiable": false, "status": "open", "fact_id": "46dafb510242359c", "links": {"source_id": null, "predecessors": ["b38b20088526020d", "cc43163824c377fb"]}, "glossary": {}, "verdict": "correct", "write_error": null, "verification_report": {"summary": "The proof is correct. Generic freeness is applied to the universal image and cokernel modules so that both exact sequences remain exact after every specialization on one principal open, which identifies the specialized universal kernel with the actual graded kernel. A finite homogeneous generating set then yields a uniform degree q_0 whose degree-q_0 elements generate each reference kernel sheaf on standard projective opens. The assumed degree-q_0 inclusion therefore implies the sheaf-kernel inclusion needed by fact b38b20088526020d. On the BBG-general locus, fact cc43163824c377fb and r<n(n-1)/2 give codimension at least two for the reference cokernel support, so b38b20088526020d applies with arbitrary B and produces the unique constant A with B=A^*H. Equivariance proves the converse. The cited fact statements match these uses, and the P3 chain check reveals no prohibited conditional premise.", "critical_errors": [], "gaps": []}}
+../../global_memory/verification.jsonl:105:{"id": "6efefe4951d3ff08", "timestamp_utc": "2026-11-07T17:05:06.417010+00:00", "author": "xhigh", "kind": "verification", "claim": "Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2, let K be the space of algebraic curvature tensors on T, and let Phi_H^(q):K^* tensor Sym^q(T)->W tensor Sym^(q+2)(T) be the degree-q BBG dual prolonged-Gauss map of fact 442fb933624bd538. There is a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) and constants q_1 and A, depending only on n and r, such that the cokernel dimensions dim_C coker(Phi_H^(q)) have one common Hilbert polynomial for all H in U and q>=q_1. If the common projective characteristic-cokernel support dimension is d>=0, then dim_C coker(Phi_H^(q))<=A(q+1)^d uniformly for H in U and q>=0, and the cumulative sum from q=0 through Q is O((Q+1)^(d+1)) uniformly in H. If the characteristic support is empty, the cokernels vanish for all sufficiently large q, uniformly in H. In particular, at r=n(n-1)/2-C>=1 with C>=1, one may take d=n-C-2 when 1<=C<=n-2, giving per-degree O(q^(n-C-2)) and cumulative O(q^(n-C-1)); when C>=n-1 the high-degree cokernels vanish uniformly.", "evidence": "verdict: correct", "verifiable": false, "status": "open", "fact_id": "7f6a211d3315ae3b", "links": {"source_id": null, "predecessors": ["442fb933624bd538", "cc43163824c377fb"]}, "glossary": {}, "verdict": "correct", "write_error": null, "verification_report": {"summary": "The proof is correct. The universal cokernel is a finitely generated graded module, and generic freeness yields a nonempty parameter open on which it, hence its associated coherent sheaf, is flat. After intersecting with the nonempty BBG-general locus and choosing a connected principal open, flatness gives a common fiber Hilbert polynomial; relative Serre vanishing together with cohomology and base change gives a uniform degree from which the graded cokernel dimensions equal that polynomial. Its degree is the projective support dimension, which gives the stated uniform per-degree and cumulative bounds, while zero Hilbert polynomial in the empty-support case gives uniform eventual vanishing. The specialization r=n(n-1)/2-C and the dimension formula from fact cc43163824c377fb correctly yield max{-1,n-C-2}. The cited internal facts 442fb933624bd538 and cc43163824c377fb apply with matching hypotheses, and their statements contain no prohibited unproved conditional premise.", "critical_errors": [], "gaps": []}}
+../../global_memory/proof_attempt.jsonl:25:{"id": "db8e67e92e5955e0", "timestamp_utc": "2026-11-07T16:46:48.544074+00:00", "author": "high2", "kind": "proof_attempt", "claim": "Direct proof plan solved: on a nonempty dense parameter open, one fixed graded degree q0 detects equality of BBG kernel sheaves and therefore detects GL(W)-equivalence.", "evidence": "Let A be the coordinate ring of the affine parameter space of H and R=A tensor Sym(T). For the universal graded dual-Gauss map, let P,I,Q be kernel,image,cokernel. Generic freeness applied simultaneously to I and Q gives a nonzero parameter function f such that both are A_f-flat. Hence after every specialization in D(f), the specialized P is exactly the kernel module. Choose finitely many homogeneous generators of P_f and let q0 dominate their degrees. On every fiber, the degree-q0 elements generate the associated kernel sheaf: on a standard projective open where a linear form ell is nonzero, a generator p of degree d is represented by the degree-q0 element ell^(q0-d)p. Therefore equality of the degree-q0 kernel subspaces gives equality of the embedded kernel sheaves. Intersect D(f) with the BBG-general locus; for r<n(n-1)/2 fact d1d61629401804e1 turns sheaf equality into GL(W)-equivalence. The reverse follows from Phi_{A H}=A Phi_H in every degree.", "verifiable": true, "status": "unverified", "fact_id": null, "links": {"plan_id": "uniform_bbg_kernel_detection", "attempt_type": "direct", "subgoal": "uniform finite-degree generation of the universal kernel family", "attempt_summary": "Combined generic freeness with finite homogeneous generation and the verified kernel-sheaf faithfulness theorem.", "status": "solved", "used_examples": [], "used_counterexamples": ["abb1e275f85bcab1"], "counterexample_search_for_stuck_subgoal": {"performed": false, "summary": "", "result": "not_needed"}, "key_stuck_points": [], "used_results": ["d1d61629401804e1", "generic freeness lemma arXiv:2302.08196"], "adapted_from": ["Berger-Bryant-Griffiths Proposition 3.39 and its graded-module/sheaf dictionary"], "migration_failures": ["Without restricting to a generic-freeness open, specialization need not commute with taking kernels, so a universal finite generating set cannot be used fiberwise."], "branch_id": "bbg_kernel_faithfulness"}, "glossary": {"A": "the coordinate ring of the parameter space of W-valued quadratic forms", "R": "the universal parameter-polynomial ring A tensor Sym(T)", "P": "the universal graded kernel module", "I": "the universal graded image module", "Q": "the universal graded cokernel module", "f": "a nonzero parameter function supplied by generic freeness", "q0": "a uniform degree at least the degrees of homogeneous generators of P_f", "ell": "a linear homogeneous coordinate nonzero on a standard projective open"}}
+../../global_memory/proof_attempt.jsonl:56:{"id": "dbd93a73590ad3b9", "timestamp_utc": "2026-11-07T17:01:35.184722+00:00", "author": "high2", "kind": "proof_attempt", "claim": "Direct proof solved: on a dense open there is one q_0 such that P_H^(q_0)⊂P_B^(q_0) for arbitrary B is equivalent to B=A^*H for a unique normal endomorphism A.", "evidence": "Use the universal graded BBG kernel and generic freeness exactly as in fact 442fb933624bd538 to obtain a dense open and q_0 for which P_H^(q_0) generates the sheaf ker(phi_H). No generation hypothesis is needed for B: every element of P_B^(q_0) is a section of ker(phi_B)(q_0). Hence degree-q_0 inclusion implies sheaf inclusion ker(phi_H)⊂ker(phi_B). Fact b38b20088526020d gives B=A^*H uniquely. Conversely B=A^*H gives phi_B=A phi_H and therefore kernel inclusion in every degree.", "verifiable": true, "status": "unverified", "fact_id": null, "links": {"plan_id": "finite_one_sided_bbg_separation", "attempt_type": "direct", "subgoal": "uniform finite-degree one-sided kernel separation", "attempt_summary": "Combined generic fiberwise generation with verified one-sided sheaf factorization.", "status": "solved", "used_examples": [], "used_counterexamples": ["9f15bc9d4490f5c8", "abb1e275f85bcab1"], "counterexample_search_for_stuck_subgoal": {"performed": false, "summary": "", "result": "not_needed"}, "key_stuck_points": [], "used_results": ["b38b20088526020d", "442fb933624bd538", "generic freeness arXiv:2302.08196"], "adapted_from": ["universal-kernel argument of fact 442fb933624bd538"], "migration_failures": [], "branch_id": "one_sided_bbg_factorization"}, "glossary": {"H": "the reference W-valued quadratic form", "B": "an arbitrary second W-valued quadratic form", "P_H^(q_0)": "the reference degree-q_0 BBG kernel", "P_B^(q_0)": "the second degree-q_0 BBG kernel", "A": "the unique normal-space endomorphism"}}
+../../global_memory/proof_attempt.jsonl:76:{"id": "a62ec47d93178c2c", "timestamp_utc": "2026-11-08T10:44:32.730986+00:00", "author": "main_agent", "kind": "proof_attempt", "claim": "Exploratory uniform-Hilbert bridge: for the universal graded cokernel Q=coker(F) over A0⊗Sym(T), generic-freeness localization applied to Q alone makes Q A-flat. Since the localization has degree zero, each graded piece Q_q is an A-direct summand, hence finite locally free; irreducibility of Spec A makes its rank h(q) constant. Tensoring the degree-q presentation with any residue field is right exact and identifies Q_q⊗k(H) with coker Phi_H^(q), so all fiber Hilbert functions agree in every degree. Hilbert–Serre on one fiber then supplies a common eventual polynomial and a common q1; fixed finitely many low degrees give a uniform polynomial bound, while empty projective support gives eventual zero and hence uniform vanishing.", "evidence": "Pure graded-algebra derivation: direct-sum grading preserves the degree pieces under degree-zero localization; finite flat A-modules are locally free; cokernels commute with tensor by right exactness; Hilbert–Serre and S_+-power torsion are then applied to one fiber whose degree dimensions equal all other fibers. This is an exploratory proof route awaiting worker/verifier acceptance.", "verifiable": true, "status": "unverified", "fact_id": null, "links": {"related_existing_fact": "7f6a211d3315ae3b", "paper_must_fix": "Theorem 3.1 uniform Hilbert assertion"}, "glossary": {"A0": "coordinate domain of the universal quadratic-form parameter space", "Q_q": "degree-q piece of the universal graded cokernel", "h(q)": "the common rank/dimension of Q_q on the localized parameter open"}}
+../../global_memory/master_guidance.jsonl:11:{"id": "7c9a03378364d5ce", "timestamp_utc": "2026-11-07T17:53:22.361596+00:00", "author": "main_agent", "kind": "master_guidance", "claim": "Paper-authoring update after independent support-layer audit (2026-11-07 17:53 UTC). Use this curated set, superseding the earlier provisional list: cc43163824c377fb, b38b20088526020d, 46dafb510242359c, 7f6a211d3315ae3b, a2505ed5cacdc0a0, 325bc620f2ab7581, f3d3514fd8278b77, d6940fd332506373, 6942df6e8d8f2afb, c5b0dc4890fa8b00, a19882bd1d131162, 83262d07e4a149ea, 6d53803e8bff0b1c, 5ed40ac76a7a6fd9, c0602d3f78380e28, fbe96eb7e9126753, 14032ef8276c013d, a0cdbb36114c6988, 39058bbf91cf1fc7, 20ca82e001031705; add 19a9a66f6c67867a outside the headline closure solely for the exact historical Gromov formulation. Include cc431... because BBG's characteristic dimension supports the generic locus and Hilbert exponent; include d694... because the actual-bending associated-pair equations are a necessary interface. Omit 490d61... and 8eb8d9... as independent full proofs because f3d... and 832... re-prove their needed rank/fresh-jet arguments; omit 978faa... as a separate result but give its reflexive-Hartogs lemma inside the one-sided factorization proof; omit c017... as a formal result and state only the logical limitation. Keep 39058... to make the final assembly self-contained even though it should be integrated, not numbered separately. Shape the 20 selected facts into six proof blocks and about 10–15 labeled results, not a fact-by-fact stack. Reference corrections: canonical keys BBG83, Gro85, DJ21, CS24; BBG pages 803–892; Gro85 has no DOI and conjecture is p.132; DJ formal year is 2021 and relevant arXiv-v4 pins are Prop.2 p.6, Prop.5 p.10, Thm.6 p.11; CS24 is JLMS 110(4), Paper e12995, and the used generic-freeness statement is Cor.2.6, arXiv-v4 p.7. Avoid unsupported priority claims.", "evidence": "Verifier-accepted fact statements/proofs; two independent speculative proof-architecture audits; primary-source metadata checked at Duke/IAS, NUMDAM, Springer/arXiv, and Wiley/author sources. This entry is editorial guidance, not a new mathematical fact.", "verifiable": false, "status": "open", "fact_id": null, "links": {}, "glossary": {}}
+../../global_memory/master_guidance.jsonl:23:{"id": "d36de90a911e1be0", "timestamp_utc": "2026-11-08T10:42:20.408582+00:00", "author": "main_agent", "kind": "master_guidance", "claim": "PAPER-REPAIR CONTROL BEAT — 2026-11-08 10:42 UTC. Verified theorem state remains closed at headline fact f5ab815815ce43e8; the mathematical architecture and dimension range are unchanged. The authorized whole-paper verifier has now judged the assembled manuscript wrong as written, with six must-fix exposition/proof-interface findings. Four are located repairs supported by existing verified facts: the triangular prolonged-Gauss bookkeeping (a2505ed5cacdc0a0, 8eb8d93b9c43bcb9), the codimension-two Hartogs/reflexive extension (978faa72037df509), the uniform transverse-kernel detector (46dafb510242359c), and the variable-kernel incidence dimension argument (ed5631bed4ae435c together with f3d3514fd8278b77 and 490d61d9329ff7c7). Two interfaces are not yet explicitly verified in the fact graph: (i) a self-contained universal graded-cokernel/generic-freeness lemma giving uniform Hilbert functions/growth without merely invoking relative Serre and base change; (ii) an explicit graded transpose-cokernel module identifying the actual prolonged weighted (M),(C),(R) top-symbol kernels with its graded duals. Workers high and high2 are assigned exactly these two bridges and are running; continue them unchanged until fact_submit returns. The other five Danus workers remain stopped because no additional evidentiary subgoal is presently useful. Speculative Codex audits independently pressure-test the two bridges; their reports are advice only. Once both new facts are accepted, perform one localized gap-fill paper_revise carrying the verifier feedback, precise main-agent notes, and only the load-bearing facts; preserve theorem statements, labels, section order, references, and proof architecture. Then rerun whole-paper verification. Do not chase ignorable findings, broaden the theorem, run reference_verify, push, or publish. Quota guard is OK at 56% remaining with 5% reserve. PID-based CLI liveness labels are unreliable in this sandbox; the shared .status.json files and retained exec sessions show both assigned workers running.", "evidence": "Control beat reread OPERATOR.md, ARCHITECTURE.md, PROBLEM.md, the latest global guidance, the verified-fact search results, VERIFY_LEDGER.md, the six affected proof passages, fresh quota, and every worker status. Whole-paper verifier row at 2026-11-08T10:30:38Z records six must-fix findings. Worker assignments were sharpened to the two absent fact-graph interfaces; their .status.json files report state=running, round=1.", "verifiable": false, "status": "open", "fact_id": null, "links": {"headline": "f5ab815815ce43e8", "existing_repairs": ["a2505ed5cacdc0a0", "8eb8d93b9c43bcb9", "978faa72037df509", "46dafb510242359c", "ed5631bed4ae435c", "f3d3514fd8278b77", "490d61d9329ff7c7", "45ea3b0d271f8fd2"], "next_control_deadline_utc": "2026-11-08T11:12:00Z", "next_macro_audit_utc": "2026-11-08T12:56:00Z", "quota_remaining_percent": 56}, "glossary": {"paper-level seam": "a logical interface omitted or compressed in main.tex even though neighboring source facts are individually verifier-accepted", "weighted transpose-cokernel module": "the finitely generated graded Sym(V)-module whose degree-q piece is dual to the kernel of the actual full prolonged weighted top-symbol map"}}
+../../fact_graph/facts/7f6a211d3315ae3b.md:31:Let S_0=W tensor Sym^2(T^*) be the affine parameter space, let A_0 be its coordinate ring, and put R=A_0 tensor Sym(T) with its standard grading in the Sym(T) variables. The universal W-valued quadratic form defines a homogeneous R-linear map F:K^* tensor R -> W tensor R(2). Let Q=coker(F), a finitely generated graded R-module. By generic freeness, after localizing A_0 at a nonzero element f, Q_f is flat over A_0,f. Let B=Spec(A_0,f), and let mathcal Q be the coherent sheaf on X times B, where X=P(T^*)=P^{n-1}, obtained by sheafifying Q_f.
+../../fact_graph/facts/442fb933624bd538.md:23:  f: a nonzero parameter function supplied by generic freeness
+../../fact_graph/facts/442fb933624bd538.md:28:external_refs: [{"key": "CS24", "authors": ["Yairon Cid-Ruiz", "Ilya Smirnov"], "title": "Effective generic freeness and applications to local cohomology", "arxiv": "2302.08196", "year": 2024, "cited_for": "Generic Freeness Lemma: for a Noetherian domain A, a finite-type A-algebra B, and a finite B-module M, some nonzero localization of M is free over the corresponding localization of A."}]
+../../fact_graph/facts/442fb933624bd538.md:39:We use the generic freeness lemma in the following precise form: if A is a Noetherian domain, B is a finitely generated A-algebra, and M is a finitely generated B-module, then there is a nonzero a in A such that M localized at a is free, hence flat, over A localized at a. Apply it to I and Q and replace the two resulting elements by their product. Thus there is a nonzero f in A_0 such that I_f and Q_f are A_0,f-flat.
+../../fact_graph/facts/44de0acdf3d78179.md:25:Let X=P(T^*)=P^{n-1}. Over the dense open U, generic freeness as in fact 46dafb510242359c gives a universal BBG kernel sheaf P inside the common source bundle on X times U, with fiber P_H=ker(phi_H). Let V=W tensor Sym^2(T^*) and let E be the quotient vector bundle over U whose fiber is E_H=V/(End(W) composed with H). The map End(W)->V is injective for surjective H, so after shrinking U this quotient is indeed locally free. Let Z=P(E) be the projective bundle of nonzero transverse classes, and write (H,[B]) for its points.
+../../fact_graph/facts/44de0acdf3d78179.md:29:The parameter space Z is Noetherian and quasi-compact. Apply a finite flattening stratification, together with generic freeness for the relevant kernels and images, so that on each of finitely many locally closed strata the fiber of J is the image of the specialized morphism and has one Hilbert polynomial. Every such polynomial has degree n-1 and leading coefficient rho/(n-1)!, where the generic rank rho is at least one. Relative Serre vanishing and regularity on the finitely many strata give one integer q_2 such that, for q>=q_2, the degree-q image Phi_B^(q)(P_H^(q)) has dimension equal to the corresponding Hilbert polynomial. Since there are only finitely many polynomials and each has leading coefficient at least 1/(n-1)!, one may choose a_0>0 so that dim Phi_B^(q)(P_H^(q))>=a_0 q^(n-1) on every stratum and for every q>=q_2.
+../../fact_graph/facts/46dafb510242359c.md:24:  f: the nonzero parameter function used for generic freeness
+../../fact_graph/facts/46dafb510242359c.md:29:external_refs: [{"key": "CS24", "authors": ["Yairon Cid-Ruiz", "Ilya Smirnov"], "title": "Effective generic freeness and applications to local cohomology", "arxiv": "2302.08196", "year": 2024, "cited_for": "Generic Freeness Lemma for finite modules over finite-type algebras over a Noetherian domain."}]
+../../fact_graph/facts/46dafb510242359c.md:38:Let P,I,Q be its kernel, image, and cokernel. By the generic freeness lemma, after localizing A_0 at one nonzero element f, the finite R-modules I and Q are flat over A_0,f. The two exact sequences involving P,I,Q then remain exact after specialization, so for every H in the principal open S_f the specialized module P tensor k(H) is exactly the graded kernel module of Phi_H, not merely a submodule of it.
+../../fact_graph/facts/d2ccc85433cc0cb1.md:31:To make the orders and the open condition uniform in H, work at the generic point of the irreducible parameter open U. The quotient spaces E_H form a vector bundle after shrinking U: H is surjective there, so the map End(W)->V, A maps to A composed with H, is injective and has constant rank. For each fixed j, generic freeness makes P_H^(j) a vector bundle after a further shrink. Apply the preceding argument over the function field C(U). It selects finitely many orders j_1<...<j_m and function-field values of the fresh parameters such that one dim(E_H)-by-dim(E_H) minor of the stacked matrix is nonzero. Clearing denominators shows that this minor is a nonzero regular polynomial on a finite fresh-jet bundle over a smaller nonempty open subset of U. Its nonvanishing locus O is therefore nonempty and Zariski open, and the same fixed orders work throughout O.
+
+exec
+/bin/bash -lc 'rg -n -C 2 "20261108T104619Z_60a082b78c50|hypothesis mismatch|real affine space is Zariski dense" ../../global_memory/verification.jsonl ../../global_memory/*.jsonl' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+../../global_memory/direction.jsonl-2-{"id": "d69433e6b8b28a52", "timestamp_utc": "2026-11-07T17:00:00.505722+00:00", "author": "main_agent", "kind": "direction", "claim": "文献地图（探索性，非事实图定理）：Gromov《Partial Differential Relations》§2.3.8(E) 的 generic overdetermined linear PDO 机制，以及 De Leo, arXiv:1711.01709 的代数左/右逆构造，说明“方程数多于未知数”时可望通过有限阶 compatibility 得到微分左逆；但等距弯曲算子 \\(L_f\\) 对每个 \\(f\\) 都含环境欧氏 Killing 场，故任意系数 generic 定理不能直接应用。正确对象应是局部复形\n\\[\n\\mathfrak{iso}(N)\\xrightarrow{\\rho_f}\\Gamma(f^*T\\mathbb R^N)\\xrightarrow{L_f}\\Gamma(S^2T^*M)\n\\]\n在中间的 generic 正合，现有检索没有找到可直接引用的多变量 \\(C^\\infty\\) 定理。Eastwood–Gover arXiv:0910.5519 的有限型 prolongation-to-connection、Ozeki 的曲率导数/holonomy、Kruglikov–Matveev arXiv:1510.01493 的有限型连接 generic 无积分机制，都只支援已经有限型的分支；verified fact 6794adc3748a7380 表明完整 bending 系统在 \\(N=p-C\\) 仍有正维特征，因而不能直接覆盖。Kruglikov 的伪全纯子流形工作提供“无限型系统被逐次 compatibility 杀死”的类比先例。Lehmann arXiv:2502.06641 的 ordinary/calibrated differential operators 仍以最终 injective symbol 为核心，也不解决完整临界 bending 的正特征历史。\n\n一个可研究的备用精确化是构造依赖有限 \\(f\\)-jet 的有限阶算子 \\(Q_f\\)，使 \\(\\ker Q_f\\) 恰为 ambient Killing restrictions，并寻求微分算子恒等 \\(M_fL_f=Q_f\\)。若 \\(\\{df,d^2f\\}\\) 逐点张成 \\(\\mathbb R^N\\)，环境 Killing 场的二阶 jet evaluation 单射，可用 jet-image 子丛、投影和其天然平坦连接构造阶数至多三的 annihilator \\(Q_f\\)。真正缺口不是 \\(Q_f\\)，而是在 immersion-induced、满足既定对称核的受限系数族中证明 \\(M_fL_f=Q_f\\) 可解且 generic；多变量 annihilator 理想通常非主。Kasman arXiv:1511.08142 与 Kasman–Previato arXiv:1509.05105 的 Wronskian factorization 仅适用于单 derivation/ODE，不能直接移植。该路线保留为 A_lin 若失败时的互补方案，而不是当前已验证桥。\n\n一个说明“非有限型 symbol 与 differential left inverse 可共存”的模型是：在 \\(\\mathbb R^2\\) 上取 \\(Lu=(\\partial_xu,x\\partial_xu+u)\\)。沿 \\(\\xi_x=0\\) 的主符号持续有核，但 \\(M(f,g)=g-xf\\) 满足 \\(MLu=u\\)；真正杀死 characteristic history 的是低阶项/系数，而不是空特征。", "evidence": "", "verifiable": false, "status": "open", "fact_id": null, "links": {}, "glossary": {"L_f": "等距浸入 f 的线性化度量算子", "rho_f": "环境欧氏 Killing 代数到沿 f 向量场的限制映射", "Q_f": "设想中恰好消灭环境 Killing restrictions 的有限阶算子", "M_f": "设想中的 differential left-division/compatibility 算子"}}
+../../global_memory/direction.jsonl-3-{"id": "f1f6775bd1909526", "timestamp_utc": "2026-11-07T17:12:14.859581+00:00", "author": "main_agent", "kind": "direction", "claim": "备用 relative-left-inverse 路线的结构性缩减（探索性）：若 immersion 为 full-2-rank，即 \\(h:S^2T\\to\\nu\\) 满射，则任意沿 \\(f\\) 场写成 \\(u=df(X)+\\eta\\)，而\n\\[\nL_fu=\\mathcal L_Xg-2h^*(\\eta).\n\\]\n由于 \\(h^*:\\nu\\hookrightarrow S^2T^*\\) 单射，令 \\(C_h=S^2T^*/\\operatorname{im}h^*\\)（在 \\(N=p-C\\) 时秩为 \\(n+C\\)），可把 bending 方程等价降为\n\\[\nD_fX:=\\pi_h(\\mathcal L_Xg)=0,\\qquad\nD_f:\\Gamma(TM)\\to\\Gamma(C_h),\n\\]\n且 \\(\\eta\\) 由 \\(j^1X\\) 代数唯一恢复。这把原来的 \\(N\\) 个未知量、\\(p\\) 个方程改写为 \\(n\\) 个未知量、\\(n+C\\) 个方程；其主符号为\n\\[\n\\sigma_\\xi(D_f)(X)=[\\xi\\odot X^\\flat]\\pmod{\\operatorname{im}h^*},\n\\]\n正好暴露 BBG 特征。ordinary generic left inverse 仍不能直接使用，因为 ambient Killing restrictions 永久在核中；所需的是模此有限维局部系统的 relative determinant。\n\n一个自然有限阶 Killing 检测器是：令 \\(\\rho^3_{f,x}:\\mathfrak e(N)\\to J_x^3(f^*T\\mathbb R^N)\\) 送环境 Killing 场到其三阶 restriction jet，取 \\(Q_fu=[j^3u]\\) 模 \\(\\operatorname{im}\\rho^3_f\\)。full-2-rank 使 \\(\\rho^3_f\\) 单射且像为定秩子丛；若 \\(Q_fu=0\\)，逐阶比较得到 \\(dA\\) 同时杀死 \\(df\\) 与 \\(d^2f\\)，故 \\(A\\) 常值，继而平移项常值，所以 \\(\\ker Q_f\\) 正是 ambient Killing restrictions。寻找 \\(M_fL_f=Q_f\\) 等价于某有限 prolongation 的形式核低阶投影包含关系，是 smooth rigidity 的强充分条件，但一般不是必要条件。备用路线的最小新引理因此是：对 immersion-realizable generic jets，某有限阶 reduced prolongation 的核在低阶只剩 ambient Killing jets。若 A_lin 或 B_span 的主架构失败，应把此 relative generic-rank minor 提升为主路线。De Leo arXiv:1711.01709/Gromov §2.3.8(E) 只提供普通 generic inverse 的模板，不能自动完成 prescribed symmetry kernel 的相对版本。", "evidence": "", "verifiable": false, "status": "open", "fact_id": null, "links": {}, "glossary": {"D_f": "消去法向未知量后的 reduced bending operator", "C_h": "S^2T* 对 im(h*) 的商丛，秩 n+C", "Q_f": "以三阶 jet 检测是否来自环境 Killing 场的商值算子", "full-2-rank": "df(T) 与二阶导数共同张成环境空间，等价于 h 满射"}}
+../../global_memory/direction.jsonl:4:{"id": "87547f472d197fc9", "timestamp_utc": "2026-11-08T10:51:01.051033+00:00", "author": "main_agent", "kind": "direction", "claim": "Repair direction after the first uniform-Hilbert candidate was rejected: do not apply immersion-stated BBG facts to every arbitrary complex parameter H. After the degree-zero generic-freeness localization, intersect with its complex conjugate and the BBG-general open, obtaining a nonempty real-defined open. Real affine space is Zariski dense, so choose one real H0 there. Realize H0 as the second fundamental form at the origin of the normalized Monge graph F(x)=H0(x,x)/2. Apply the existing immersion-stated BBG support/dimension facts only to H0. The already established equality of every fiber Hilbert function then propagates the Hilbert polynomial and its degree (or eventual zero) from H0 to all parameters in the localized open. This avoids the rejected hypothesis mismatch.", "evidence": "The fact verifier rejected the first candidate solely because its Step 5 applied facts 05c8cf7de3038a1d and cc43163824c377fb to arbitrary universal fibers. Its repair hint explicitly permits one realizable real point followed by propagation through the common Hilbert polynomial.", "verifiable": false, "status": "open", "fact_id": null, "links": {"rejected_verify_run": "20261108T104619Z_60a082b78c50", "related_fact": "7f6a211d3315ae3b"}, "glossary": {}}
+
+exec
+/bin/bash -lc 'rg -n -i "104619|uniform Hilbert|universal graded cokernel|Q_A" ../../global_memory/verification.jsonl | tail -n 40' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+codex
+The memory audit isolates the prior rejection precisely: the graded-algebra argument was sound, but the BBG support theorem was applied to arbitrary universal parameters although its verified statement assumes an actual immersion. I’m repairing only that interface by using one real Monge-realizable point, then propagating its Hilbert function across the flat family.
+exec
+/bin/bash -lc "for f in 442fb933624bd538 cc43163824c377fb 05c8cf7de3038a1d 45ea3b0d271f8fd2 7f6a211d3315ae3b; do sed -n '1,260p' ../../fact_graph/facts/"'$f.md; done' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+---
+fact_id: 442fb933624bd538
+problem_id: gromov_generic_local_rigidity
+author: high2
+predecessors: [d1d61629401804e1, cc43163824c377fb]
+glossary_introduces:
+  A_0: the coordinate ring of S_0
+  F: the universal graded BBG map
+  Gamma_h: the scalar polarized Gauss map determined by h
+  I: the universal graded image of F
+  K: the vector space of algebraic curvature tensors on T
+  P: the universal graded kernel of F
+  P_H^(q): the kernel of Phi_H^(q)
+  Phi_H^(q): the degree-q BBG dual prolonged-Gauss map determined by H
+  Q: the universal graded cokernel of F
+  R: the standard graded algebra A_0 tensor Sym(T)
+  S_0: the affine parameter space W tensor Sym^2(T^*)
+  S_f: the principal open subset Spec(A_0 localized at f)
+  T: a complex n-dimensional tangent vector space
+  U: the nonempty dense parameter open on which the theorem holds
+  W: a complex r-dimensional normal vector space with a fixed nondegenerate symmetric bilinear form
+  ell: a degree-one homogeneous coordinate nonvanishing on a standard projective open
+  f: a nonzero parameter function supplied by generic freeness
+  n: the dimension of T
+  q_0: the uniform finite degree detecting the GL(W)-orbit
+  r: the dimension of W
+  tau_h: the dual of b->Gamma_h(b)
+external_refs: [{"key": "CS24", "authors": ["Yairon Cid-Ruiz", "Ilya Smirnov"], "title": "Effective generic freeness and applications to local cohomology", "arxiv": "2302.08196", "year": 2024, "cited_for": "Generic Freeness Lemma: for a Noetherian domain A, a finite-type A-algebra B, and a finite B-module M, some nonzero localization of M is free over the corresponding localization of A."}]
+---
+
+## statement
+Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2 and a fixed nondegenerate symmetric bilinear form, and let K be the space of algebraic curvature tensors on T. For h,b in Sym^2(T^*), define Gamma_h(b)(x,y,z,t)=h(x,z)b(y,t)+b(x,z)h(y,t)-h(x,t)b(y,z)-b(x,t)h(y,z), and let tau_h:K^*->Sym^2(T) be the dual of b->Gamma_h(b). If H=sum_mu e_mu tensor h_mu in an orthonormal basis of W, define the degree-q BBG dual prolonged-Gauss map Phi_H^(q):K^* tensor Sym^q(T)->W tensor Sym^(q+2)(T) by multiplying the degree-zero map lambda->sum_mu e_mu tensor tau_{h_mu}(lambda) by homogeneous polynomials of degree q, and put P_H^(q)=ker(Phi_H^(q)). Then there exist an integer q_0>=0 and a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) such that every H in U has BBG characteristic-cokernel support of codimension at least two and, for every H,G in U, the following are equivalent: (i) P_H^(q_0)=P_G^(q_0) as subspaces of K^* tensor Sym^(q_0)(T); (ii) G=A composed with H for some A in GL(W). Thus one fixed finite prolonged degree, depending only on n and r and not on H or G, detects the GL(W)-orbit on U.
+
+## proof
+Let S_0=W tensor Sym^2(T^*) be the affine parameter space and let A_0 be its coordinate ring, an integral Noetherian complex algebra. Put R=A_0 tensor Sym(T), graded by the Sym(T)-degree. The universal W-valued quadratic form gives a homogeneous R-linear map
+F:K^* tensor R -> W tensor R(2)
+whose specialization at H has degree-q part equal to the BBG map defining P_H^(q). Let P=ker(F), I=im(F), and Q=coker(F). These are finitely generated graded R-modules.
+
+We use the generic freeness lemma in the following precise form: if A is a Noetherian domain, B is a finitely generated A-algebra, and M is a finitely generated B-module, then there is a nonzero a in A such that M localized at a is free, hence flat, over A localized at a. Apply it to I and Q and replace the two resulting elements by their product. Thus there is a nonzero f in A_0 such that I_f and Q_f are A_0,f-flat.
+
+For a point H of the principal open S_f=Spec(A_0,f), tensor the exact sequences
+0 -> P_f -> K^* tensor R_f -> I_f -> 0
+and
+0 -> I_f -> W tensor R_f(2) -> Q_f -> 0
+with the residue field at H. Flatness of I_f and Q_f preserves the required injections. It follows that the specialized module P_f tensor k(H) is exactly the graded kernel of the specialized map F_H, not merely a submodule of that kernel.
+
+Because R_f is Noetherian, choose finitely many homogeneous generators p_1,...,p_m of P_f, of degrees d_1,...,d_m. Choose q_0 at least max_i d_i. Their specializations generate every fiber kernel module P_H. We claim that the degree-q_0 piece P_H^(q_0) generates the associated kernel sheaf on X=Proj(Sym T). Indeed, on a standard open subset where a linear homogeneous coordinate ell is nonzero, the localization of a specialized generator p_i is also represented, after twisting, by the degree-q_0 element ell^(q_0-d_i)p_i. Hence the evaluation image of P_H^(q_0) inside the sheaf K^* tensor O_X is the whole kernel sheaf ker(Phi_H).
+
+Consequently, for H,G in S_f, equality P_H^(q_0)=P_G^(q_0) inside the common vector space K^* tensor Sym^(q_0)(T) implies equality ker(Phi_H)=ker(Phi_G) as embedded subsheaves of K^* tensor O_X: both are the image of the evaluation morphism from that same degree-q_0 subspace. The converse implication from sheaf equality to equality of degree-q_0 kernels is immediate by taking global sections after twisting, because the degree-q kernel is exactly H^0(X,ker(Phi_H)(q)).
+
+Now intersect S_f with the BBG-general locus of fact cc43163824c377fb. The parameter space S_0 is irreducible, S_f is nonempty open, and the BBG-general locus is nonempty open, so their intersection U is nonempty Zariski-open dense. The dimension formula in fact cc43163824c377fb and the strict inequality r<n(n-1)/2 show that the characteristic-cokernel support of every H in U has codimension at least two. Fact d1d61629401804e1 therefore applies to every H,G in U. Hence equality of P_H^(q_0) and P_G^(q_0) implies G=A H for a constant A in GL(W).
+
+Conversely, if G=A H, then the component formula for the prolonged dual Gauss maps gives Phi_G^(q)=A composed with Phi_H^(q) for every q. Since A is invertible, their kernels agree in every degree, in particular P_H^(q_0)=P_G^(q_0). This proves the equivalence and the asserted uniformity.
+
+## intuition
+A universal kernel module has finitely many homogeneous generators after passing to a dense open where taking kernels commutes with specialization. A single degree above all generator degrees globally generates every fiber kernel sheaf. The verified codimension-two theorem then turns equality in that one degree into equality of second fundamental forms up to a constant normal linear change.
+---
+fact_id: cc43163824c377fb
+problem_id: gromov_generic_local_rigidity
+author: high2
+predecessors: []
+glossary_introduces:
+  H: the second fundamental form at x, regarded as a linear map S^2T→W
+  H_C: the complexification of H
+  M: the n-dimensional source Riemannian manifold
+  P(T_C^*): the complex projective space of lines in the complexified cotangent space
+  S^2: the second symmetric tensor power
+  Sigma_C: the proper complex algebraic exceptional locus where the characteristic variety has larger than expected dimension
+  T: the tangent space T_xM
+  T_C: the complexification of T
+  W: the normal space N_xM, of dimension r
+  W_C: the complexification of W
+  Xi_{H,C}: the complex characteristic variety of the isometric-embedding symbol at H
+  f: the smooth local isometric embedding under discussion
+  g: the Riemannian metric on M
+  s: the excess codimension r−t, an integer between 1 and n−1 in the stated range
+  t: the threshold (n−1)(n−2)/2
+  x: the base point in M
+  xi: a nonzero complex covector, used projectively
+external_refs: [{"key": "BBG83", "authors": ["Eric Berger", "Robert Bryant", "Phillip Griffiths"], "title": "The Gauss equations and rigidity of isometric embeddings", "year": 1983, "doi": "10.1215/S0012-7094-83-05039-1", "cited_for": "Main Theorem (i)–(ii), Theorem A, Corollary (3.13), and definition (3.24), pp. 804 and 835–842", "url": "https://publications.ias.edu/sites/default/files/gausseq.pdf"}]
+---
+
+## statement
+Let f:(M,g)→R^{n+r} be a smooth local isometric embedding, let x∈M, let T=T_xM, let W=N_xM, and let H:S^2T→W be its second fundamental form. Put t=(n−1)(n−2)/2 and assume r≤n(n−1)/2. After complexification, define the complex characteristic variety
+Xi_{H,C}={ [xi]∈P(T_C^*): H_C|_{S^2(ker xi)}:S^2(ker xi)→W_C is not surjective }.
+There is a proper complex algebraic subset Sigma_C⊂Hom(S^2T_C,W_C) such that, for H_C∉Sigma_C,
+dim_C Xi_{H,C}=max{−1,r−1−t},
+where dimension −1 means that the variety is empty. Hence Xi_{H,C} is empty when r≤t, while for r=t+s with 1≤s≤n−1 it has dimension s−1. For the isometric-embedding exterior differential system, these statements imply respectively that the embedding problem is of finite type (the formal solution germs have only finite-dimensional, constant freedom) when r≤t, and that its formal solution germs depend on functions of at most s variables when r=t+s. These are formal upper bounds and do not assert exact uniqueness of smooth embedding germs.
+
+## proof
+Primary source: E. Berger, R. Bryant, P. Griffiths, “The Gauss equations and rigidity of isometric embeddings,” Duke Math. J. 50 (1983), 803–892, DOI 10.1215/S0012-7094-83-05039-1, primary PDF https://publications.ias.edu/sites/default/files/gausseq.pdf.
+
+On pp. 836–837 the authors complexify the tangent and normal spaces and define the characteristic variety of the isometric-embedding system at H. Their Corollary (3.13), p. 840, identifies it with the projective covectors [xi] for which the restriction H_C:S^2(ker xi)→W_C fails to be surjective. This is exactly the displayed definition of Xi_{H,C} in the statement.
+
+For a fixed [xi], dim_C S^2(ker xi)=n(n−1)/2. The locus of linear maps S^2(ker xi)→W_C of rank at most r−1 has codimension n(n−1)/2−r+1. Varying [xi] through P(T_C^*), which has dimension n−1, gives an incidence variety whose general fiber over Hom(S^2T_C,W_C) has dimension
+(n−1)−(n(n−1)/2−r+1)=r−1−(n−1)(n−2)/2.
+When this number is negative, the general fiber is empty and its dimension is recorded as −1. On p. 842, equation (3.24), the authors define Sigma_C to be the proper subvariety where the fiber dimension is larger than this expected value. Consequently, outside Sigma_C,
+dim_C Xi_{H,C}=max{−1,r−1−(n−1)(n−2)/2}; this is Theorem A on p. 837 and its completed proof on p. 842.
+
+Set t=(n−1)(n−2)/2. If r≤t, then r−1−t≤−1, so Xi_{H,C} is empty. If r=t+s with s≥1, then its dimension is s−1. The Main Theorem (i)–(ii), p. 804, applies the characteristic-variety theorem for exterior differential systems cited there as Theorem IV of reference [4]: empty characteristic variety is the finite-type case, so sufficiently high symbols vanish and a formal germ is determined by a finite jet (only constant, finite-dimensional freedom); a projective characteristic variety of dimension s−1 yields formal functional dimension at most s. BBG deliberately says “depends formally” in (ii), and the proof of (i)–(ii) on pp. 835–842 is a symbol/characteristic-variety argument rather than the exact congruence argument of pp. 842–855. Thus neither conclusion alone asserts uniqueness up to a Euclidean rigid motion.
+
+## intuition
+The localized linearized Gauss equations reduce to a determinantal rank condition. The projective dimension of its general incidence fiber controls only the formal number of independent variables; an empty characteristic variety means finite type, not zero moduli.
+---
+fact_id: 05c8cf7de3038a1d
+problem_id: gromov_generic_local_rigidity
+author: high
+predecessors: [cc43163824c377fb, 25bf2b5f917995c9]
+glossary_introduces:
+  C: the deficit p−N
+  N: the ambient Euclidean dimension
+  Qtilde_H: the coherent sheaf associated to the graded BBG cokernel Q_H
+  Sigma_C: the BBG exceptional algebraic locus from Fact cc43163824c377fb
+  Xi_H: the BBG characteristic variety of H
+  h_w: the scalar second fundamental form obtained by pairing H with w
+  xi^2: the rank-one symmetric form (X,Y)↦xi(X)xi(Y)
+external_refs: []
+---
+
+## statement
+Let f:(M,g)→R^{n+r} be a smooth local isometric embedding, fix x∈M, and let T and W be the complexified tangent and normal spaces at x. Let H:Sym^2(T)→W be the complexified second fundamental form, let K be the space of algebraic curvature tensors on T, let S=Sym(T), and let Q_H be the graded cokernel of the BBG dual map F_H:K^*⊗S→W⊗S(2). Then the support of the associated coherent sheaf Qtilde_H on X=Proj(S)=P(T^*) is exactly the BBG characteristic variety Xi_H={ [xi]∈P(T^*):H|_{Sym^2(ker xi)} is not surjective }. Assume H lies outside the BBG exceptional algebraic locus Sigma_C from Fact cc43163824c377fb. Put p=n(n+1)/2 and suppose the ambient dimension is N=p−C with 0≤C≤n−2, so r=N−n=n(n−1)/2−C. Then dim Xi_H=n−C−2 and dim_C(Q_H)_j=O(j^{n−C−2}). Under the affine-history hypotheses of Fact 25bf2b5f917995c9 for this fixed H, the compatible extrinsic histories through order m have dimension O(m^{n−C−1}).
+
+## proof
+For w∈W define the scalar symmetric form h_w(X,Y)=<H(X,Y),w>. At a projective covector [xi]∈P(T^*), the fiber of the sheafified map Phi_H:K^*⊗O_X→W⊗O_X(2) sends lambda to the W-valued scalar obtained by evaluating each quadratic form tau_{h_w}(lambda) at (xi,xi). Its transpose is therefore the map W→K given by w↦Gamma_{h_w}(xi^2), where xi^2(X,Y)=xi(X)xi(Y) and Gamma is the polarized Gauss product.
+
+We claim Gamma_h(xi^2)=0 exactly when h vanishes on Sym^2(ker xi). If Gamma_h(xi^2)=0, choose E∈T with xi(E)=1. For U,V∈ker xi, the defining formula gives Gamma_h(xi^2)(U,E,V,E)=h(U,V), so h(U,V)=0. Conversely, if h|_{Sym^2(ker xi)}=0, then h has the form xi⊙ell for some ell∈T^*. Substitution in the polarized Gauss formula shows Gamma_{xi⊙ell}(xi^2)=0, since every term contains the same two xi factors with opposite signs. This proves the claim.
+
+The fiber map Phi_H([xi]) is surjective if and only if its transpose is injective. By the claim, the transpose has nonzero kernel exactly when there is 0≠w∈W for which h_w annihilates Sym^2(ker xi), equivalently when the image of H|_{Sym^2(ker xi)} has a nonzero annihilator in W^*. Since W is finite-dimensional and its form is nondegenerate, this is equivalent to failure of surjectivity of H|_{Sym^2(ker xi)}. Right exactness of taking a fiber and Nakayama's lemma now show that [xi] belongs to Supp(Qtilde_H) exactly when the fiber cokernel is nonzero. Hence Supp(Qtilde_H)=Xi_H.
+
+Fact cc43163824c377fb applies because H is the complexified second fundamental form of the stated local isometric embedding and is assumed outside its explicit exceptional locus Sigma_C. It gives dim Xi_H=max{−1,r−1−(n−1)(n−2)/2}. With r=n(n−1)/2−C and 0≤C≤n−2, direct simplification gives r−1−(n−1)(n−2)/2=n−C−2≥0. Thus Qtilde_H has support dimension d=n−C−2. Applying Fact 25bf2b5f917995c9 gives dim(Q_H)_j=O(j^{n−C−2}) and, under its explicitly stated affine-history hypotheses, cumulative history dimension O(m^{n−C−1}).
+---
+fact_id: 45ea3b0d271f8fd2
+problem_id: gromov_generic_local_rigidity
+author: xhigh
+predecessors: []
+glossary_introduces:
+  Ann(M): The annihilator ideal of M.
+  M: A finitely generated graded S-module.
+  M_P: The localization of M at P.
+  M_q: The homogeneous degree-q component of M.
+  N: A positive integer such that S_+^N annihilates M in the converse implication.
+  P: A homogeneous prime ideal representing a point of Proj(S).
+  S: The standard graded polynomial ring C[x_1,...,x_n].
+  S_+: The irrelevant homogeneous ideal (x_1,...,x_n).
+  S_P: The localization of S at P.
+  d: The maximum degree of a chosen finite homogeneous generating set of M.
+  k: A positive integer such that S_+^k annihilates M in the forward implication.
+  q_0: A degree from which all homogeneous pieces of M vanish.
+external_refs: []
+---
+
+## statement
+Let S=C[x_1,...,x_n] with its standard grading, let S_+=(x_1,...,x_n), and let M be a finitely generated graded S-module. The projective support of M is empty if and only if M_q=0 for every sufficiently large degree q. In particular, an empty complex projective characteristic variety for a finitely generated graded symbol module implies finite type at the symbolic level: all sufficiently high homogeneous symbol spaces vanish.
+
+## proof
+First assume that the projective support of M is empty. Equivalently, every homogeneous prime ideal containing Ann(M) also contains S_+, so the radical of Ann(M) contains S_+. Since S_+ is finitely generated, there is an integer k>=1 such that S_+^k is contained in Ann(M). Choose homogeneous generators m_1,...,m_l of M and let d be the maximum of their degrees. If q>=d+k, every homogeneous element of M_q is a sum of terms f_i m_i with f_i homogeneous of degree q-deg(m_i)>=k. Every such f_i lies in S_+^k and therefore annihilates M. Hence M_q=0.
+
+Conversely, assume M_q=0 for q>=q_0. Because M is finitely generated by homogeneous elements, there is an integer N such that S_+^N M=0: choose N so large that multiplying any chosen homogeneous generator by a homogeneous polynomial of degree N lands in degree at least q_0. Let P be a homogeneous prime representing a point of Proj(S). By definition P does not contain S_+, so some variable x_i is not in P. The element x_i^N belongs to S_+^N and annihilates M, while it becomes a unit in the localization S_P. Therefore M_P=0. This holds at every point of Proj(S), so the projective support is empty.
+
+## intuition
+With no nonzero characteristic covector, the symbol module is supported only at the irrelevant origin. A finitely generated graded module supported there is killed by a power of the irrelevant ideal, so prolongations eventually vanish.
+---
+fact_id: 7f6a211d3315ae3b
+problem_id: gromov_generic_local_rigidity
+author: xhigh
+predecessors: [442fb933624bd538, cc43163824c377fb]
+glossary_introduces:
+  A: A uniform positive bound constant.
+  A_0: The coordinate ring of S_0.
+  C: The positive deficit from the ambient threshold.
+  F: The universal graded BBG map.
+  H: A W-valued quadratic form.
+  K: The space of algebraic curvature tensors on T.
+  Phi_H^(q): The degree-q BBG dual prolonged-Gauss map associated with H.
+  Q: An upper limit in the cumulative degree sum.
+  R: The universal graded polynomial algebra A_0 tensor Sym(T).
+  S_0: The affine parameter space of W-valued quadratic forms.
+  T: The complex n-dimensional tangent vector space.
+  U: A nonempty dense parameter open set.
+  W: The complex r-dimensional normal vector space.
+  d: The projective dimension of the characteristic-cokernel support.
+  mathcal Q: The sheafified universal cokernel family on projective space times the parameter base.
+  q: A graded prolongation degree.
+  q_1: A uniform degree beyond which the common Hilbert polynomial equals the cokernel dimension.
+external_refs: []
+---
+
+## statement
+Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2, let K be the space of algebraic curvature tensors on T, and let Phi_H^(q):K^* tensor Sym^q(T)->W tensor Sym^(q+2)(T) be the degree-q BBG dual prolonged-Gauss map of fact 442fb933624bd538. There is a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) and constants q_1 and A, depending only on n and r, such that the cokernel dimensions dim_C coker(Phi_H^(q)) have one common Hilbert polynomial for all H in U and q>=q_1. If the common projective characteristic-cokernel support dimension is d>=0, then dim_C coker(Phi_H^(q))<=A(q+1)^d uniformly for H in U and q>=0, and the cumulative sum from q=0 through Q is O((Q+1)^(d+1)) uniformly in H. If the characteristic support is empty, the cokernels vanish for all sufficiently large q, uniformly in H. In particular, at r=n(n-1)/2-C>=1 with C>=1, one may take d=n-C-2 when 1<=C<=n-2, giving per-degree O(q^(n-C-2)) and cumulative O(q^(n-C-1)); when C>=n-1 the high-degree cokernels vanish uniformly.
+
+## proof
+Let S_0=W tensor Sym^2(T^*) be the affine parameter space, let A_0 be its coordinate ring, and put R=A_0 tensor Sym(T) with its standard grading in the Sym(T) variables. The universal W-valued quadratic form defines a homogeneous R-linear map F:K^* tensor R -> W tensor R(2). Let Q=coker(F), a finitely generated graded R-module. By generic freeness, after localizing A_0 at a nonzero element f, Q_f is flat over A_0,f. Let B=Spec(A_0,f), and let mathcal Q be the coherent sheaf on X times B, where X=P(T^*)=P^{n-1}, obtained by sheafifying Q_f.
+
+Intersect B with the BBG-general open set from fact cc43163824c377fb and, if necessary, with one connected nonempty principal open subset; call the result U. The sheaf mathcal Q is flat over U. For a projective flat family, the Hilbert polynomial of the fibers is locally constant, hence constant on this connected U. Relative Serre vanishing and cohomology-and-base-change give an integer q_1, independent of H in U, such that for q>=q_1 the degree-q cokernel dimension equals this common Hilbert polynomial. Equivalently, after increasing q_1 if necessary, sheafification introduces no degree-q discrepancy and higher cohomology vanishes uniformly. The degree of the common Hilbert polynomial is the dimension d of the projective support of a fiber, and its leading coefficient is nonnegative. Hence there is A_1 such that dim coker(Phi_H^(q))<=A_1(q+1)^d for all H in U and q>=q_1. For the finitely many degrees below q_1, the cokernel is a quotient of W tensor Sym^(q+2)(T), so enlarging the constant to A gives the same bound for every q>=0. Summing the polynomial bound through Q gives O((Q+1)^(d+1)), with a constant independent of H.
+
+If the fiber support is empty, its Hilbert polynomial is zero. The same uniform q_1 therefore makes every degree-q cokernel zero for q>=q_1.
+
+Finally set r=n(n-1)/2-C>=1. Fact cc43163824c377fb gives projective characteristic dimension max{-1,n-C-2}. For 1<=C<=n-2 this is d=n-C-2, and for C>=n-1 the support is empty. Substitution yields the stated exponents and uniform vanishing case.
+
+## intuition
+The BBG symbol matrices have fixed size and degree and vary algebraically with H. After one generic localization their cokernels form a flat projective family, so neither the Hilbert polynomial nor the onset of polynomial behavior can drift with H. The characteristic codimension C+1 then gives the exact exponent saving C below the full-dimensional separation term.
+
+codex
+For the only external ingredient—generic freeness—I’m checking the exact published statement and applicability before submission, as required by the worker protocol. The remaining argument will use the verified BBG support facts only at the single Monge-realizable point.
+exec
+/bin/bash -lc "sed -n '1,320p' /workspace/danus/agents/skills/worker/search-math-results/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+---
+name: search-math-results
+description: Find program-conditioned math results, constructions, examples, counterexamples, analogies, and background references. Use when the current active program needs repair, mutation, analogy, a program shift, or carefully gated obstruction search.
+---
+
+# Search Math Results
+
+Use this skill as the default retrieval workflow for mathematical background and related results, conditioned on the live research program currently being pursued.
+
+## Input Contract
+
+Read:
+
+- the current target statement, subgoal, lemma, or claim
+- the `program_stage`, chosen from:
+  - `fresh_orientation`
+  - `active_program`
+  - `mature_subproblem`
+- the current `active_program`, meaning the live research program currently being pursued, such as a construction route, globalization route, mutation route, or other proof strategy
+- the current `missing_mechanism`, meaning the specific mechanism, construction, lemma, bridge, or proof move that is missing
+- the `search_mode`, chosen from:
+  - `repair`
+  - `mutation`
+  - `analogy`
+  - `program_shift`
+  - `theorem_level_blocker`
+- the search intent:
+  - `theorem`
+  - `construction`
+  - `example`
+  - `counterexample`
+  - `background`
+- relevant branch/subgoal context from memory
+
+If the prompt explicitly declares the `program_stage`, `active_program`, `missing_mechanism`, or blocker policy, obey those declarations. If the prompt does not declare the stage, default to `fresh_orientation` for a new problem, first-pass search, or no mature program yet; use `active_program` when the run already has a live named program, branch, or missing mechanism; and use `mature_subproblem` only when the run is already narrowed to a repeatedly failed mature subproblem or mature active program.
+
+## Search Modes
+
+- `repair`: search for results or constructions that directly repair a specific missing step in the current active program.
+- `mutation`: search for nearby constructions or variants that modify the current active program while preserving continuity with it.
+- `analogy`: search broadly, including in apparently unrelated areas, for mechanisms, lemmas, constructions, examples, or proof ideas that might transfer to the current missing mechanism after translation or modest modification.
+- `program_shift`: search for a genuinely new program after repeated failure of the current one, while explaining the possible splice point or bridge back to the current problem.
+- `theorem_level_blocker`: search for obstruction or impossibility results only under the activation rule below.
+
+`theorem_level_blocker` is not a default mode. It is disallowed by default in `fresh_orientation`. It is allowed in `mature_subproblem` when the blocker search targets that narrowed mature subproblem or mature active program rather than the whole original goal. It is also allowed whenever the prompt explicitly asks for obstructions, impossibility results, blocker theorems, or negative evidence. If blocker mode is not allowed, downgrade to `repair`, `mutation`, `analogy`, or `program_shift`.
+
+Broad and creative search is allowed. Do not restrict yourself to the surface vocabulary of the current problem or only the literal keywords in the prompt. Cross-field and apparently unrelated analogy search is acceptable when it targets the same missing mechanism. Theorem-level, proof-level, theory-level, and more abstract analogy search are all allowed when tied to a plausible transfer idea.
+
+## Procedure
+
+1. Identify the current `program_stage`, `active_program`, `missing_mechanism`, and `search_mode` before searching.
+2. For non-blocker modes, usually generate searches in multiple layers. In `fresh_orientation`, allow broad object-level, theorem-level, proof-pattern, and theory-pattern queries. In `active_program` and `mature_subproblem`, still allow broad queries, but tie them to the active program or a plausible program shift.
+3. Start with `search_arxiv_theorems`.
+4. When using `search_arxiv_theorems`, phrase the query as a complete mathematical statement whenever possible, but also issue mechanism- and analogy-driven queries when they better target the missing mechanism. Each hit carries `title`, the full verbatim `theorem` text, `arxiv_id`, and the in-paper `theorem_id`; use `arxiv_id` to pull the exact paper.
+5. Inspect the returned items and decide whether they are useful for the current active program.
+6. Do not use broad recursive scans of `downloads/` as a theorem-search engine. If an exact local paper/file is already known or prompt-recommended, read that exact path. Otherwise search externally first. If relevant long-term papers already exist in `downloads/common`, prefer those exact files before re-downloading.
+7. If a genuinely new technical branch is opened (a new class of objects, a new construction regime, or a new body of machinery), then before killing that branch normally do at least one of the following: download and read at least one exact paper about that direction; read an exact local paper already present in `downloads/common` or another exact prompt-recommended path; or explicitly justify why no extra literature layer is needed because the branch has already reduced to a previously audited regime.
+8. External search first is still the default, but once a genuinely new direction is chosen, exact paper download/read is expected before final branch rejection. This rule is about depth of engagement with a new direction: use a small number of exact relevant papers, not no papers and not many-paper rummaging.
+9. Keep all downloaded PDFs and extracted text files organized inside `downloads/` in the current working directory.
+10. If a useful theorem/example/counterexample is found and it comes from a paper, download that paper into the workspace, extract its text, and read the extracted text before relying on the result.
+11. If a useful theorem is found, do not stop at the statement alone. Read the proof of that theorem as well and extract any techniques, constructions, reductions, or proof patterns that may help with the current target statement.
+12. Expand the definitions and concepts appearing in that theorem using the surrounding context of the paper, and check carefully whether the theorem is actually applicable to the current situation. Be explicit about terminology that may shift across contexts. If the theorem is only a partial result for the current target, also analyze why its method does not prove the full statement — which extra hypotheses it needs, where the proof breaks without them, and what obstruction this reveals (do not merely force the current object to satisfy the extra hypotheses).
+13. Record not only what the theorem says, but also what its proof suggests for the current active program and missing mechanism.
+14. If the theorem search returns no useful information, switch to Codex's built-in web search.
+15. Use the built-in web search either to look for specific math results or to gather background information, terminology, standard references, canonical constructions/examples/counterexamples, or remote analogies.
+16. If the built-in web search reveals a useful paper, again download it, extract its text, and read the relevant extracted text before using it in reasoning.
+17. If the built-in web search reveals a useful theorem, also read its proof, expand its local definitions from the paper context, and extract the techniques that look adaptable to the current active program. Apply the same partial-result analysis if the web result is only a partial result.
+18. Summarize the most useful findings and explain why they matter for the current proof state.
+19. If a result may later be used in a proof, preserve its full statement and source identifiers (`title`, `authors`, `arxiv_id`, `theorem_id`, year) so downstream proof steps can cite it explicitly — and so it can be passed as a structured `external_refs` entry when the proof that uses it is submitted via `fact_submit`.
+
+## Usefulness Test
+
+For `fresh_orientation`, treat search results as useful if they do at least one of the following:
+
+- provide a theorem/lemma/definition close to the target statement
+- provide a construction/example/counterexample that can be adapted
+- suggest a standard technique or reformulation relevant to the current branch or problem
+- provide a proof-level analogy
+- provide a theory-level analogy
+- provide a remote analogy together with a plausible transfer idea
+
+For `active_program`, treat search results as useful if they do at least one of the following:
+
+- repair a concrete missing mechanism in the active program
+- provide a mutation of the current program
+- provide a remote analogy that can plausibly transfer
+- provide a new program together with a plausible splice point or bridge to the current problem
+- provide a proof-pattern or theory-pattern transfer hypothesis that could plausibly be migrated into the active program
+
+For `mature_subproblem`, use the `active_program` criteria and additionally allow gated blocker search.
+
+A result can be strategically useful even if it does not yet directly repair the missing mechanism, provided it includes a plausible transfer hypothesis explaining how its construction, proof, or theory might transfer.
+
+Treat results as not useful if they are vague, merely generic survey material, or a whole-goal obstruction search when blocker mode is not allowed. If the results are too weak to guide the next step, fall back to the built-in web search.
+
+## Output Contract
+
+Note a summary of the search in your local memory (`events`) — search is process,
+not a shared finding. (A *useful reference you actually use* is recorded inside the
+proof step that cites it, with its complete statement + `paper_id`/`theorem_id`/
+`arXiv id`.) Summary record:
+
+```json
+{
+  "event_type": "search_math_results",
+  "query": "...",
+  "program_stage": "fresh_orientation|active_program|mature_subproblem",
+  "active_program": "...",
+  "missing_mechanism": "...",
+  "search_mode": "repair|mutation|analogy|program_shift|theorem_level_blocker",
+  "blocker_search_allowed": false,
+  "usefulness_tier": "direct|strategic|discard",
+  "analogy_depth": "theorem|proof|theory|meta",
+  "transfer_hypothesis": "optional plausible transfer idea; analogy_depth is descriptive bookkeeping, not a ranking of importance",
+  "new_direction_requires_exact_paper": false,
+  "literature_depth_reached": "none|local_exact|downloaded_exact",
+  "search_intent": "theorem|construction|example|counterexample|background",
+  "primary_tool": "search_arxiv_theorems",
+  "fallback_used": false,
+  "splice_point": "optional bridge back to the current problem",
+  "results_summary": ["..."],
+  "useful_references": [
+    {
+      "title": "...",
+      "complete_statement": "...",
+      "url_or_id": "...",
+      "paper_id": "...",
+      "arxiv_id": "...",
+      "theorem_id": "...",
+      "local_pdf_path": "optional",
+      "local_text_path": "optional",
+      "expanded_definitions": ["paper-context expansions of terms/concepts used in the statement"],
+      "applicability_check": ["why the statement does or does not apply in the current setting"],
+      "partial_result_analysis": ["if only a partial result: extra hypotheses, where the method fails for the full problem, and what difficulty this reveals"],
+      "proof_insights": ["optional extracted techniques or ideas from the proof"],
+      "why_useful": "..."
+    }
+  ],
+  "branch_id": "optional",
+  "subgoal_id": "optional"
+}
+```
+
+## Tools
+
+- `search_arxiv_theorems` (Matlas arXiv theorem search — verbatim statements)
+- `gm_search` (check whether a sibling already found/used this result)
+- Codex built-in web search (fallback when the theorem search is too weak)
+- local memory (`events`) for the search log — direct file write
+
+## Failure Logging
+
+If neither theorem search nor web search yields useful information, note in local memory (`events`):
+
+- `event_type="search_math_results_stalled"`
+- the attempted queries
+- the reason the results were not useful
+
+mcp: danus/search_arxiv_theorems started
+mcp: danus/search_arxiv_theorems (completed)
+exec
+/bin/bash -lc "sed -n '1,360p' /workspace/danus/agents/skills/worker/direct-proving/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+---
+name: direct-proving
+description: Screen a decomposition plan by first trying to prove all of its subgoals directly, then identifying the key stuck points if the plan does not fully go through. Use when a decomposition plan is created.
+---
+
+# Direct Proving
+
+Use this skill to screen decomposition plans by first trying to carry the whole plan through, and if it does not fully go through, then identify the key stuck points.
+
+
+## Input Contract
+
+Read:
+
+- one decomposition plan from `subgoals`
+- relevant `immediate_conclusions`, `toy_examples`, `counterexamples`, and `failed_paths`
+- relevant search results and references
+- any previously identified external statements whose proofs may be adaptable
+
+## Procedure
+
+1. Take one decomposition plan at a time.
+2. For each subgoal, actively use the searched results, toy examples, and counterexamples that are most relevant to that subgoal.
+3. When a similar theorem has been found, try to adapt its proof idea, construction, or reduction to the current subgoal instead of treating it as a black-box citation.
+4. If the adapted theorem is only a partial result with extra hypotheses, first analyze why its method needs those hypotheses and where it fails for the current subgoal — do not skip this by merely trying to show the current object satisfies the extra hypotheses and applying the partial result directly.
+5. First attempt to prove all subgoals in that plan directly.
+6. Try to carry the whole plan through before switching into failure diagnosis mode.
+7. For each subgoal, record whether it is:
+   - already solved directly
+   - partially advanced
+   - blocked
+8. If a subgoal is blocked or you get stuck on it, FIRST invoke `$construct-counterexamples` for that subgoal — test whether it is false, too strong, or missing hypotheses (not merely hard). If no counterexample emerges and the subgoal still resists after at least two genuine direct attempts, do not grind indefinitely: record the stuck point as an `obstacle`/`dead_end` finding (`gm_add`) so siblings skip it and the next round's `master_guidance` can bring fresh direction.
+9. If a proof adaptation attempt fails, identify why the migration fails. Be concrete: for example, note which hypothesis is missing, which construction does not transfer, which step breaks, which counterexample blocks the migration, or which part of the searched proof depends on structure absent in the current setting.
+10. If a subgoal is solved with a self-contained partial result that the rest of the plan will USE downstream, partial-verify that result with `$verify-proof` in partial-candidate mode before treating it as established. Adopting unverified partial results as building blocks is the single biggest correctness risk; the verifier is the sole authority on whether the partial result really holds.
+11. If all subgoals are solved directly AND the partial results that compose into a full proof have each been partial-verified as needed, mark the plan as solved and assemble the proof draft.
+12. When a direction remains viable and supports sustained progress, work on it
+    deeply for 1–2 hours and try to establish one mathematically deep result that
+    resolves a genuine obstacle or materially advances the main problem. Do not
+    turn each routine calculation into its own fact, and do not bundle shallow
+    observations merely to imitate depth; use supporting steps to prove the one
+    substantive conclusion.
+13. If the plan does not fully go through, then identify the key stuck points as concretely as possible.
+14. Focus on locating the decisive failure modes of the plan after this first full attempt, not on polishing a full proof.
+
+## Output Contract
+
+Publish one record per attempted subgoal to global memory with `gm_add` (kind
+`proof_attempt`): `claim` = the subgoal + its status, `evidence` = the attempt /
+the partial proof if solved, plus these fields:
+
+```json
+{
+  "plan_id": "...",
+  "attempt_type": "direct",
+  "subgoal": "...",
+  "attempt_summary": "...",
+  "status": "solved|partial|stuck",
+  "used_examples": ["..."],
+  "used_counterexamples": ["..."],
+  "counterexample_search_for_stuck_subgoal": {
+    "performed": true,
+    "summary": "...",
+    "result": "refuted|not_refuted|inconclusive|not_needed"
+  },
+  "key_stuck_points": ["..."],
+  "used_results": ["..."],
+  "adapted_from": ["relevant statements or proofs whose ideas were migrated"],
+  "migration_failures": ["why a proof adaptation or migration failed"],
+  "branch_id": "optional"
+}
+```
+
+Record the plan's updated status (`screening` / `screened` / `solved`) in your
+local memory or as a follow-up `plan` finding.
+
+## Tools
+
+- `gm_add` (publish the proof-attempt finding)
+- `gm_search` (recall examples, counterexamples, dead-ends, and verified facts)
+- `fact_submit` (verify any self-contained partial result before building on it; see `$verify-proof`)
+- `search_arxiv_theorems`
+
+## Failure Logging
+
+If a decomposition plan does not solve the problem directly after attempting all of its subgoals, publish a `dead_end` finding (`gm_add`) that summarizes the plan-local stuck points and any important proof-migration failures, so siblings skip them.
+
+apply patch
+patch: completed
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/events.jsonl
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/notes.jsonl
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/events.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/events.jsonl
+index 68025e0c89dd5336f6adfc85fbc4068267102576..9317a286a1cef8935057654f434fa4397a6ee4b6
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/events.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/events.jsonl
+@@ -14,3 +14,5 @@
+ {"event_type":"branch_closure","timestamp_utc":"2026-11-07T18:00:00Z","accepted_facts":["612669a43fded6ef"],"summary":"Closed A_lin by a relative constructible incidence: transverse rank growth q^(n-1) beats total lower-history dimension q^(n-C-1), yielding a nonempty real finite Monge-jet open locus forcing D_0 and hence beta to be same-span. Published conclusion 5cb02d5e43edd08d."}
+ {"event_type":"verification_repair","timestamp_utc":"2026-11-07T17:26:00Z","rejected_claim":"Combined all-codimension theorem with raw Zariski jet locus and finite-jet infinitesimal rigidity","summary":"Verifier accepted the positive-codimension ingredients but rejected the composition because 5ed40ac only gives Euclidean open-dense invariant saturation, not a principal raw Zariski-open certificate; the statement also incorrectly used codimension-zero exact germ rigidity to infer infinitesimal rigidity and did not prove a uniform fixed-domain neighborhood. Repair: apply conditional theorem 39058bbf91cf1fc7 directly to the open-dense invariant A_lin saturation for r>=1, and prove the r=0 Killing equation plus uniform local-diffeomorphism argument separately."}
+ {"event_type":"target_verification","timestamp_utc":"2026-11-07T17:30:00Z","accepted_facts":["a29013690addb881"],"summary":"Verifier accepted the repaired final theorem: generic exact pointed-germ local rigidity for every n<=N<n(n+1)/2, with codimension zero unconditional. Published global conclusion d05b61cac5720f88. Explicitly excludes the stronger quotient-wide global injectivity claim."}
++{"event_type":"memory_recall","timestamp_utc":"2026-11-08T10:55:18Z","summary":"Re-read TASK.md, local memory, latest master_guidance d36de90a911e1be0, the rejected uniform-Hilbert repair direction 87547f472d197fc9, and verified facts 442fb933624bd538, cc43163824c377fb, 05c8cf7de3038a1d, 45ea3b0d271f8fd2, and 7f6a211d3315ae3b. The only rejected interface was applying immersion-stated BBG support facts to arbitrary universal fibers; the repair is to use one real Monge-realizable fiber and propagate its entire Hilbert function by generic freeness."}
++{"event_type":"search_math_results","timestamp_utc":"2026-11-08T10:55:18Z","query":"Generic freeness for a finite module over a finite-type algebra over a Noetherian domain","program_stage":"mature_subproblem","active_program":"replace the manuscript's relative-geometry uniform BBG Hilbert-family step by elementary graded algebra","missing_mechanism":"one degree-zero localization making the entire universal graded cokernel flat over the parameter ring","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","new_direction_requires_exact_paper":false,"literature_depth_reached":"local_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":false,"results_summary":["Matlas returned the exact generic-freeness statement in Cid-Ruiz--Smirnov: if A is a Noetherian domain, B a finitely generated A-algebra, and M a finitely generated B-module, then M becomes free over a nonzero localization of A.","The theorem's hypotheses apply with A=A0, B=A0 tensor Sym(T), and M=Q=coker(F). The exact statement and source were already audited in verified fact 442fb933624bd538, so this repair remains within the previously audited regime."],"useful_references":[{"title":"Effective generic freeness and applications to local cohomology","complete_statement":"Let A be a Noetherian domain, B a finitely generated A-algebra, and M a finitely generated B-module. Then there exists nonzero a in A such that M tensor_A A_a is a free A_a-module.","url_or_id":"arXiv:2302.08196","paper_id":"arXiv:2302.08196","arxiv_id":"2302.08196","theorem_id":"Corollary 2.6 / Generic Freeness Lemma","expanded_definitions":["finite means finitely generated module","localization is at one nonzero degree-zero parameter function"],"applicability_check":["A0 is a polynomial domain over C","R is a finitely generated A0-algebra","Q is a finitely generated graded R-module"],"partial_result_analysis":[],"proof_insights":["Apply the theorem once to Q, then exploit the grading to obtain flatness and finite local freeness of every piece simultaneously."],"why_useful":"It supplies one parameter localization for all infinitely many graded degrees at once."}],"branch_id":"paper_uniform_hilbert_repair"}
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/notes.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/notes.jsonl
+index 249ff1e0cabaf38f8f224353664b82c9c6b25306..94b5ec3ddbc81530154eb19c6924d428fdaf03c7
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/notes.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/high3/local_memory/notes.jsonl
+@@ -11,3 +11,4 @@
+ {"timestamp_utc":"2026-11-07T17:45:00Z","branch":"A_lin_to_B_span_interface","note":"Verified 325bc620f2ab7581: in the horizontal orthogonal identification of normal bundles along f_t=f+tT, the transported geometric variations are dot h=beta and dot D^perp=E, where (beta,E) is the Dajczer--Jimenez associated pair. Under an arbitrary orthogonal gauge Q_t with A=dot Q_0 skew, they become (beta+A h,E-D^perp A). Hence the BBG base variation D_0 equals beta+A h, so D_0 is same-span iff beta is, and the symmetric state a+a* is gauge invariant. This closes the exact A_lin-to-B_span bridge."}
+ {"timestamp_utc":"2026-11-07T18:00:00Z","branch":"A_lin_history_incidence","note":"Verified 612669a43fded6ef: for every C>=1 with r=p-n-C>=1, there is a finite q and a nonempty real Zariski-open Monge (q+2)-jet locus such that every triangular BBG history has D_0 in End(W)H. Proof projectivizes the locally closed transverse lower-history family; its dimension is at most h_{q-1}-1 with h=O(q^{n-C-1}) (bounded for C>=n-1), while pairing the order-q equation with P_H^(q) makes every transverse D_0 impose codimension at least c_q=binom(n+q-e-1,n-1). For q large c_q>h-1, so the bad incidence projection has proper Zariski closure. The triangular Monge coordinate map pulls the good open set back to raw immersion jets; 325bc620f2ab7581 turns D_0 same-span into beta same-span."}
+ {"timestamp_utc":"2026-11-07T17:30:00Z","branch":"final_pointed_germ_theorem","note":"Verified final fact a29013690addb881: for every n>=2 and n<=N<p=n(n+1)/2, generic exact pointed-germ local rigidity holds. For r=N-n>=1, 612669a43fded6ef plus invariant saturation 5ed40ac76a7a6fd9 satisfies conditional theorem 39058bbf91cf1fc7, which incorporates verified B_span and midpoint/topology. For r=0, every immersion is locally a coordinate map; the Euclidean Killing equation gives infinitesimal rigidity and equal-metric nearby embeddings differ by a Euclidean local isometry, hence a rigid motion on one fixed connected ball. Scope: open-dense pointed local rigidity, not global quotient-wide injectivity."}
++{"timestamp_utc":"2026-11-08T10:55:18Z","branch":"paper_uniform_hilbert_repair","note":"Direct plan closes algebraically. Apply generic freeness once to universal Q=coker F over A0 tensor Sym(T). After degree-zero localization A, Q_A is A-flat and graded; each piece is an A-direct summand, finite flat, hence finite locally free of constant rank h(q) on irreducible Spec A. Right exactness gives (Q_A)_q tensor k(H)=coker Phi_H^(q) for every H and q, so the entire Hilbert function is common. Replace the localization by its intersection with its conjugate and the BBG-general open; choose real H0 by Zariski density and realize it as h_0 of x maps to (x,H0(x,x)/2). Apply 05c8cf7de3038a1d and cc43163824c377fb only at H0. Hilbert--Serre on Q_H0 gives common P,q1 and uniform growth; 45ea3b0d271f8fd2 gives uniform eventual zero for empty support. At r=n(n-1)/2-C, d=max(-1,n-C-2)."}
+
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+codex
+All four proof obligations now close in a single chain: flat graded family, exact fiber cokernels, one legitimate BBG-realizable fiber, and Hilbert–Serre propagation. I’m submitting this as one narrowly scoped verifier-gated replacement lemma.
+exec
+/bin/bash -lc "sed -n '1,360p' /workspace/danus/agents/skills/worker/verify-proof/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high3
+ succeeded in 0ms:
+---
+name: verify-proof
+description: Verify a result and, on acceptance, write it as a fact — via the fact_submit tool. Use for the full target theorem AND for every sharply-delimited intermediate result, lemma, construction, or formula you intend to build on. The verifier is the sole authority on mathematical correctness.
+---
+
+# Verify Proof
+
+The verifier is the **canonical and sole authority on mathematical correctness**.
+Mathematics requires 100% accuracy; even though this verifier is not a formal
+proof assistant, it is the strongest correctness check in the system. No LLM
+consultation, panel, or self-critique substitutes for it.
+
+**You verify and write a fact through one tool: `fact_submit`.** It runs the
+glossary-coverage check, calls the verifier, and writes the fact to the fact graph
+**iff the verifier accepts** — there is no other way a fact enters the graph.
+
+## When to submit
+
+- **The full target theorem** — when you have assembled a complete proof of the
+  whole problem (as a self-contained statement + proof, citing its predecessors by
+  `fact_id`).
+- **Every intermediate result you intend to USE downstream** — a lemma, a
+  candidate construction, an arithmetic/closed-form claim, a saturation or
+  local-to-global claim, any sharply-delimited step. **Adopting an unverified
+  partial result as a building block is the single biggest correctness risk.** When
+  in doubt, submit.
+
+Choose a substantive mathematical boundary, not the smallest checkable line.
+Routine calculations, substitutions, and bookkeeping identities should normally
+remain internal steps in the proof of a deeper fact. The submitted fact should
+state one mathematically significant conclusion; depth must not be simulated by
+bundling several shallow or unrelated claims. Split supporting claims only when
+they have independent downstream uses, separate proof obligations, or need
+isolated verifier repair.
+
+Do **not** build on an unverified finding from global memory. A `conclusion` /
+`example` / `counterexample` there is awareness, not a brick — re-derive it as a
+self-contained statement+proof and submit it before relying on it.
+
+## Before you submit — write an "ugly-proof" fact
+
+A fact in the fact graph is written in **"ugly-but-rigorous"** form (the operator
+may call it an **"ugly-proof"**). The one goal of
+this form is that the fact is **mechanically checkable for correctness** by a
+reader with no memory and no math intuition (an agent with no recall, a human, the
+verifier). It is allowed — encouraged — to be **ugly**: redundant, machine-flavored,
+verbose. It is **not allowed** to be ambiguous, vague, or context-dependent.
+"Ugly" is the deliberate contrast with the polished arXiv paper (a separate
+pipeline); here, only mechanical correctness matters.
+
+Concretely, before you submit:
+
+- **Self-contained.** A reader using only this fact + its declared predecessors +
+  the project glossary can decide whether the math is correct. No appeal to chart
+  positions, parse status, project history, or "as we know".
+- **Define every symbol.** Each symbol used in the statement/proof is defined: in
+  this fact's `glossary_introduces`, in a cited predecessor's glossary, in the
+  project glossary, or in the **global glossary** of universal notation (Z, Q, R,
+  C, floor/ceil, gcd/lcm, intervals, Greek parameter names). Don't redefine
+  universal notation — `glossary_introduces` is for project-specific symbols only.
+  Reuse the project's existing symbol for the same object. `fact_submit` returns
+  `undefined_symbols` if you missed one.
+- **Cite every dependency by `fact_id`** — never "by the result above", never the
+  problem statement as a math source.
+- **Every quantifier explicit; every introduced parameter (epsilon, k, …) carries
+  an explicit range.**
+- **No handwave** ("obviously", "easy to see", "routine", "analogously",
+  "by some classical argument") and **no chart-position references** ("as above").
+- **Avoid duplicates.** `gm_search` the fact graph / global memory (or read
+  `fact_graph/facts/`) for an existing fact with the same statement; if one
+  exists, cite its `fact_id` instead of re-proving it.
+
+## Submit and repair
+
+Call `fact_submit(statement, proof, predecessors=[...], glossary_introduces={...})`.
+Read the result:
+
+- `accepted: true, fact_id` — the fact is written. **Cite `fact_id`** downstream.
+- `accepted: false, repair_hints` (+ `undefined_symbols`) — revise: resolve
+  critical errors first, then all remaining gaps; do not assume the fix is local —
+  change strategy or backtrack if needed; then resubmit. Treat any `wrong` verdict,
+  any critical error, or any gap as failure.
+- `verdict: "error"` — the verify service was unavailable; retry.
+- `accepted: true, write_error` (e.g. a predecessor was revoked) — the fact was not
+  written; re-prove or avoid that predecessor.
+
+Every outcome is auto-logged to global memory (kind `verification`), so the
+feedback is shared — `gm_search` it to learn from others' rejections.
+
+## The verifier is the only correctness authority
+
+If your own reasoning, the main agent's `master_guidance`, or any other LLM calls
+a result correct but `fact_submit` rejects it, the verifier wins. Always. Note the
+disagreement (a `dead_end` finding) and treat the "looks correct" opinion as the
+unreliable signal it was. A non-verifier opinion (including `master_guidance`) is
+for ideas and directions, never for correctness.
+
+## Tools
+
+- `fact_submit` (the only path to verify a result and write a fact)
+- `gm_search` (check for an existing fact before submitting; read others' verification outcomes)
+- the fact graph is read directly (`fact_graph/facts/`, `glossary.json`)
+

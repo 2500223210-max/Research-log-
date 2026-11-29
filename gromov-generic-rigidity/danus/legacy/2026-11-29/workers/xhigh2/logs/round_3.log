@@ -1,0 +1,968 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+model: gpt-5.6-sol
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: xhigh
+reasoning summaries: none
+session id: 01a1b709-e47f-7982-8051-3fcd068e3635
+--------
+user
+You are worker 'xhigh2' on project 'gromov_generic_local_rigidity'. Continue solving the problem (this is a continuation round, not a fresh start).
+1. Read TASK.md — your current assignment (which direction/subgoal is yours).
+2. Follow AGENTS.md (worker.md) exactly — your standing contract (the adaptive control loop, memory discipline, the fact_submit gate). Drive toward a full verified result.
+3. Resume from state: gm_search relevant findings + dead ends, read the fact graph and the latest master_guidance — DO NOT restart from zero; build on what is already there.
+4. Keep going: assess -> pick skills adaptively -> act -> persist, repeatedly. An open problem is not a reason to stop. Do NOT finalize prematurely.
+5. Persist as you go: rough progress to local memory; shareable findings via gm_add; any verified result via fact_submit.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Under-development features enabled: current_time_reminder. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /workspace/danus/runtime/codex-home/config.toml.
+codex
+I’m resuming the assigned branch from the shared state. I’ll use the query-memory workflow first to recover prior conclusions, verification feedback, and current steering before doing new mathematics; all mathematical exploration will remain text-only.
+exec
+/bin/bash -lc "pwd && sed -n '1,260p' /workspace/danus/agents/skills/worker/query-memory/SKILL.md && find . -maxdepth 3 -type f -print | sort | sed -n '1,240p'" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+---
+name: query-memory
+description: Recall what is already known — your own prior reasoning, the swarm's shared findings (including dead ends and verifier feedback), and the verified facts — before doing new work. Use when prior conclusions, examples, dead branches, verification outcomes, or verified results may inform the current question, claim, subgoal, or branch decision.
+---
+
+# Query Memory
+
+Before spending effort, check what already exists. There are three places to
+look, in the three-memory model:
+
+1. **Your own local memory** (private): read/grep `local_memory/notes.jsonl` and
+   `events.jsonl` for your prior reasoning and what you already tried.
+2. **Global memory** (shared findings): `gm_search(query, kinds=...)` over the
+   swarm's findings. Especially useful kinds:
+   - `dead_end` / `obstacle` — paths that already died (skip them);
+   - `verification` — outcomes of others' `fact_submit` (learn from rejections);
+   - `conclusion` / `example` / `counterexample` / `plan` — others' results to build on.
+   You can also read the `global_memory/<kind>.jsonl` files directly.
+3. **Fact graph** (verified truth): `fact_search(query)` (BM25 over the verified
+   facts) to find results you can cite or that show your subgoal is already
+   proved — it returns `{fact_id, statement}`; read the full proof from
+   `fact_graph/facts/<fact_id>.md` on a relevant hit, and `fact_graph/glossary.json`
+   to reuse the project's symbol definitions. A proof may build **only** on facts
+   (cite a `fact_id`).
+
+## Procedure
+
+1. Obey the current prompt's restrictions first. If it forbids a direction, file,
+   or search, that overrides default recall. If it recommends specific results or
+   directions, raise their priority.
+2. Start with the cheapest relevant source: your own local memory for your
+   context; `gm_search` for the swarm's findings; the fact graph for verified
+   building blocks.
+3. Prefer a narrow, targeted query (specific `kinds`, a sharp query string) over
+   reading everything.
+4. **Workspace boundary:** stay inside your own working directory and the shared
+   project stores. Do not scan parent directories, other workers' private
+   `local_memory/`, or other projects.
+
+## Retrieval priority
+
+- A relevant **verified fact** (fact graph) is the strongest hit — you can build
+  on it directly by citing its `fact_id`.
+- A sibling's **`dead_end`/`obstacle`** saves you from re-walking a dead path.
+- A sibling's **`verification`** rejection tells you why a similar claim failed.
+- A `conclusion`/`example`/`counterexample` is awareness — useful, but **never a
+  brick** (only facts are). Re-verify anything you intend to build on.
+
+## Output
+
+Note what you recalled and how you used it in your local memory (`events`). Do not
+re-publish others' findings; just use them.
+
+## Tools
+
+- `gm_search` (recall shared findings; BM25 over global memory)
+- `fact_search` (recall verified facts; BM25 over the fact graph — novelty + citation lookup)
+- local memory is read directly (no tool — read/grep the files); read a fact's full
+  proof from its `fact_graph/facts/<fact_id>.md` once `fact_search` surfaces it
+./.codex/config.toml
+./.pid
+./.pid.lock
+./.role
+./.status.json
+./TASK.md
+./downloads/BBG1983_gausseq.pdf
+./downloads/dajczer_jimenez_1911.01863.pdf
+./downloads/dajczer_jimenez_1911.01863_source.tar
+./local_memory/events.jsonl
+./local_memory/notes.jsonl
+./logs/loop.log
+./logs/round_1.log
+./logs/round_2.log
+./logs/round_3.log
+
+exec
+/bin/bash -lc "sed -n '1,260p' TASK.md && sed -n '1,260p' local_memory/notes.jsonl && sed -n '1,260p' local_memory/events.jsonl" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+Adversarially audit the proposed A_incidence theorem. Search for a counterexample in the algebraic geometry of projectivizing complete histories: D0 approaching End(W)H, unbounded lower histories, rank drop at the boundary, nonproper projection from a quasi-projective transverse locus, nonflat history families, or the possibility that the fresh rank condition does not give codimension after an affine offset. Either produce a precise failure or give a rigorous repair proving the bad projection closure remains proper. Pure text symbolic reasoning only: no Python, CAS, numerical or brute-force computation, proof assistants, or executable mathematical experiments.
+{"timestamp_utc":"2026-11-07T16:15:00Z","branch":"gauss_dimension","note":"Let p=n(n+1)/2 and k=n^2(n^2-1)/12. The source has dimension rp. For r<=p, generic h:S^2T->W is surjective, hence Stab_{O(W)}(h)={1} and the orbit has dimension q=r(r-1)/2. On the open dense maximal-rank locus of dgamma intersected with the surjective locus, a level set is a smooth manifold of dimension rp-s, s<=k; its free proper O(W)-quotient has dimension rp-s-q >= delta=rp-q-k. Thus delta>0 gives actual local non-O(W) solutions, not merely infinitesimal ones."}
+{"timestamp_utc":"2026-11-07T16:16:00Z","branch":"threshold_comparison","note":"D(r)=rp-r(r-1)/2=r(2p-r+1)/2. Necessary for generically finite pointwise quotient fibers is D(r)<=k. For 0<=r<=p, D is increasing, so r<=rho_n where rho_n=(n^2+n+1-sqrt((n(n+1)(n+2)(n+3)+3)/3))/2. At r_B=(n-1)(n-2)/2, delta=n(n-1)(n-3)(n+10)/24, positive for n>=4. At r_G=p-n=n(n-1)/2, delta=n(n^2-1)(n+6)/24. At r=p-n-C, delta=delta(r_G)-C(2n+1+C)/2, positive for every fixed C and all sufficiently large n. Therefore pointwise Gauss uniqueness cannot reach N=p-C; higher covariant derivatives/prolongations are structurally necessary."}
+{"timestamp_utc":"2026-11-07T16:40:00Z","branch":"fixed_order_prolongation","note":"For m>=0, the formal extrinsic symmetric-jet space is E_m=direct_sum_{q=0}^m W tensor S^{q+2}T^*, with dimension r[binom(n+m+2,m+2)-n-1]. The intrinsic target is C_m=direct_sum K^(q), K^(q)=Schur_(q+2,2)T^*, with dim K^(q)=(q+1)(n-1)n^2(n+1)...(n+q+1)/(2(q+3)!). At r=p-n-C and after subtracting dim O(r), the source-minus-target dimension has leading coefficient 1/24 for m=0 and 1/(m+3)! for every fixed m>=1. Thus each fixed prolongation order leaves positive-dimensional generic fibers for n large; the order would have to grow with n or the proof must exploit constraints beyond the naive symmetric curvature jet map."}
+{"timestamp_utc":"2026-11-07T16:33:00Z","branch":"same_span_linearized_GCR","note":"Let base Euclidean GCR data be (g,E,<,>,D,h), with h fiberwise surjective. A same-span variation has beta=a h and normal-skew connection variation b. Define s=a+a^* and c=Da+b. Linearized Gauss becomes <s h(X,Z),h(Y,T)>=<s h(X,T),h(Y,Z)>. Linearized Codazzi becomes c_X h(Y,Z)=c_Y h(X,Z). Metricity gives Ds=c+c^*. With Ricci convention <R^D(X,Y)eta,xi>=<[A_eta,A_xi]X,Y>, the variation of R^D is a R^D+R^D a^*. Since b=c-Da and d^D(Da)=[R^D,a], linearized Ricci becomes d^D c=R^D s. A skew gauge u acts (a,b)->(a+u,b-Du), leaving (s,c) fixed. Conversely any (s,c) satisfying M has canonical representative a=s/2, b=(c-c^*)/2, and all representatives differ by that gauge. Thus (G,C,M,R) is exactly the same-span linearized GCR system modulo normal O(E) gauge."}
+{"timestamp_utc":"2026-11-07T16:34:00Z","branch":"same_span_linearized_GCR","note":"Sign check against verified Dajczer-Jimenez fact d6940fd332506373: their Codazzi equation moves E_Y h(X,Z)-E_X h(Y,Z) to the left, giving c=Da+E. Pairing their Ricci equation with xi gives the variation <delta R^D eta,xi>=<[A_{a^*eta},A_xi]+[A_eta,A_{a^*xi}]X,Y>, hence delta R^D=aR^D+R^D a^*. This agrees with d^D c=R^D s and with pure gauge (a,b)=(u,-Du) mapping to s=c=0."}
+{"timestamp_utc":"2026-11-07T16:46:00Z","branch":"same_span_ambient_killing","note":"Accepted fact 6d53803e8bff0b1c: for a full-first-normal-span immersion, a same-span infinitesimal bending is ambient-Killing-trivial iff s=0. Equation M makes c skew when s=0; C plus skew-Codazzi fact a19882bd1d131162 forces c=0. Dajczer-Jimenez Proposition 5 identifies the resulting pair (a h,-Da), a skew, with a constant ambient skew endomorphism plus translation."}
+{"timestamp_utc":"2026-11-07T16:57:00Z","branch":"same_span_finite_prolongation","note":"Accepted conditional fact 0681a843a3485e24 derives the first Ricci-Bianchi equation B_R(c)=sum_cyc(c_X R_YZ+R_YZ c_X^*)=0. Stress test then found it adds no rank: accepted fact 3a39bf0ccae8ffd5 proves ker C_h is contained in ker B_R by expanding R through h and using total symmetry of T_c(X,Y,Z)=c_Xh(Y,Z). Hence the joint-rank plan is vacuous wherever Codazzi has kernel, in particular near p-C by fc8b97e91e549f87."}
+{"timestamp_utc":"2026-11-07T17:04:00Z","branch":"same_span_finite_prolongation","note":"Accepted fact 3317f73cf29af0c2: if r=p-n-C and (n+4)(n+3)>20(n+C), every surjective h admits nonzero c with C_h(c)=0 and Gamma_h(c_X+c_X^*)=0. Construction: pick nonzero F in S^5T^* intersect (S^3T^* tensor U_h), whose dimension is positive by codimension count; full symmetry factors F through h twice to make c. Thus one differentiated Gauss equation at s=0 is universally noninjective; next progress must use at least the next coupled prolongation."}
+{"timestamp_utc":"2026-11-07T17:23:08Z","branch":"same_span_finite_prolongation","note":"Accepted facts 828826a146936308 and 097bc338ca10f927 clarify the successful weighted prolongation mechanism: at order q the M,C,R subsystem has top unknowns (D^q s,D^(q-1)c), is independent of the fresh D^q h, and is generically injective at high order; the fresh Gauss row then detects nonzero s, with coefficient rank at least q+1 under rank-one avoidance. The stronger verified closure is fact 83262d07e4a149ea: generic-function-field stabilization plus fresh-jet independence yields a finite Q and a nonempty real Zariski-open Monge-jet locus on which every same-span solution has s=c=0 and is pure gauge."}
+{"timestamp_utc":"2026-11-07T17:23:08Z","branch":"final_closure","note":"Accepted final synthesis fact a75231ae3ffe4033. Fact d6a1ebbf6de4e889 gives a nonempty finite Monge-jet open forcing every infinitesimal bending into beta=a composed with h. Fact 5ed40ac76a7a6fd9 saturates it to an open dense raw-jet locus. Conditional closure fact 39058bbf91cf1fc7 then combines B_span fact 83262d07e4a149ea, Killing reconstruction 6d53803e8bff0b1c, and the finite-jet topology upgrade to prove generic exact local rigidity of pointed immersion germs for n>=2,C>=1,r=p-n-C>=1,N=p-C. The verified conclusion is pointed-germ local rigidity, not global injectivity of the metric operator on one open dense quotient subset."}
+{"event_type":"memory_recovery","timestamp_utc":"2026-11-07T16:02:39Z","assignment":"Pointwise Gauss map modulo O(W): dimensions, generic stabilizer/fiber, BBG versus Gromov thresholds","recalled":{"master_guidance_id":"94f9fc6b573d1067","facts":[],"related_findings":[],"dead_ends":[]},"decision":"Develop a self-contained algebraic dimension obstruction; do not assume any literature lead as fact."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:10:00Z","query":"generic fibers of the quadratic Gauss map and BBG characteristic threshold","program_stage":"fresh_orientation","active_program":"Pointwise algebraic Gauss map modulo O(W)","missing_mechanism":"A rigorous generic stabilizer/fiber dimension calculation and comparison to r=(n-1)(n-2)/2 and r<p-n","search_mode":"repair","blocker_search_allowed":true,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"The primary BBG setup fixes the precise Gauss map and confirms that prolonged equations, not pointwise Gauss uniqueness alone, can produce rigidity.","new_direction_requires_exact_paper":true,"literature_depth_reached":"downloaded_exact","search_intent":"background","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"Use the primary paper only to contextualize the elementary dimension obstruction; keep the submitted lemma self-contained.","results_summary":["The theorem-index search did not locate the desired algebraic uniqueness theorem.","The primary BBG 1983 paper defines gamma: W tensor Sym^2(V*) -> K and states its general-submanifold characteristic threshold.","BBG explicitly notes n=4,r=2 has generic Gauss fiber dimension 2 although O(2)-orbits have dimension 1, so differential prolongation is essential."],"useful_references":[{"title":"The Gauss Equations and Rigidity of Isometric Embeddings","complete_statement":"For a general local isometric embedding M^n into E^{n+r}, if r <= (n-1)(n-2)/2 the embedding depends only on constants; the paper further notes that for n=4,r=2 a general pointwise Gauss fiber has dimension 2 although the normal O(2)-orbit has dimension 1.","url_or_id":"doi:10.1215/S0012-7094-83-05039-1","paper_id":"BBG1983","arxiv_id":"","theorem_id":"Main Theorem and Introduction section 0(e)","local_pdf_path":"downloads/BBG1983_gausseq.pdf","expanded_definitions":["general means the second fundamental form lies in a specified dense Zariski-open set","r is codimension and K is the space of algebraic curvature tensors"],"applicability_check":["The paper's pointwise Gauss map is exactly the map in TASK.md.","The main theorem concerns differential local embeddings, so it cannot be used as a pointwise uniqueness assertion."],"partial_result_analysis":["The paper is analytic/EDS-based and its depends-only-on-constants conclusion is weaker than exact uniqueness unless the constants are classified.","Its n=4,r=2 example proves conceptually that pointwise Gauss nonuniqueness need not preclude differential rigidity."],"proof_insights":["Compare the fiber dimension with the normal rotation orbit before invoking prolongations."],"why_useful":"It validates the notation and shows exactly why a pointwise obstruction should be presented as a limitation of the zero-jet route, not as a counterexample to differential rigidity."}]}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:35:00Z","query":"symmetric curvature prolongations K^(q) and Young module (q+2,2)","program_stage":"active_program","active_program":"Finite-order dimension obstruction for prolonged Gauss data","missing_mechanism":"Identify the free symmetric q-jets of the second fundamental form and the dimension of the corresponding symmetrized curvature-jet space","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"BBG's equations (1.48)-(1.50) and Section 5 identify the precise source W tensor S^(q+2) and target Schur module (q+2,2), allowing a fixed-order asymptotic dimension obstruction.","new_direction_requires_exact_paper":false,"literature_depth_reached":"local_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"Count the total source and intrinsic curvature data through order m, quotient once by O(W), and compare leading coefficients at r=p-n-C.","results_summary":["The arXiv theorem index was weak; arXiv:1512.04046 and Fiedler's arXiv:math/0310020 confirm the Young-symmetrizer description for curvature derivatives.","The already downloaded primary BBG paper directly states H^(q) lies in W tensor S^(q+2), R^(q) lies in K^(q), the prolonged Gauss equation has leading term 2 gamma(H,H^(q)), and K^(q) is the irreducible GL(T)-module of partition (q+2,2).","BBG also remarks that arbitrary finite q-jets of second fundamental forms occur for submanifold jets, validating the full formal source-space count."],"useful_references":[{"title":"The Gauss Equations and Rigidity of Isometric Embeddings","complete_statement":"For q>=0, the symmetrized q-th covariant derivative H^(q) of the second fundamental form lies in W tensor S^(q+2)(T^*), the symmetrized q-th curvature derivative lies in K^(q), and the prolonged Gauss equation is R^(q)=2 gamma(H,H^(q)) plus a universal lower-order polynomial; moreover K^(q) is the irreducible GL(T)-module with partition (q+2,2).","url_or_id":"doi:10.1215/S0012-7094-83-05039-1","paper_id":"BBG1983","arxiv_id":"","theorem_id":"equations (1.48)-(1.50), equation (3.46), and Section 5(g) proposition","local_pdf_path":"downloads/BBG1983_gausseq.pdf","expanded_definitions":["H^(q) and R^(q) are symmetrized covariant derivatives","K^(q) is the algebraic curvature-prolongation module inside K tensor S^q(T^*)"],"applicability_check":["This is precisely the formal pointwise prolonged Gauss data used in the current count.","The count concerns fixed finite order and does not claim that the full EDS remains non-finite-type at order depending on n."],"partial_result_analysis":["BBG proves injectivity at sufficiently large q only in its smaller codimension range; a fixed m as n grows is a different regime.","A dimension obstruction for fixed m does not rule out an order m(n) increasing with n or extra coupled compatibility."],"proof_insights":["Use the hook-length formula for partition (q+2,2) and the hockey-stick identity for the source sum."],"why_useful":"It makes the fixed-prolongation-order obstruction rigorous and sharply states its limitations."}]}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T16:31:00Z","accepted_facts":[{"fact_id":"346a91d96b8bc723","content":"generic full-span stabilizer is trivial and quotient Gauss fiber dimension lower bound"},{"fact_id":"0791a8c29267603e","content":"exact pointwise dimension threshold and BBG/Gromov comparisons"},{"fact_id":"a5ac08c6562fb357","content":"necessary prolongation order for injectivity of the q-th BBG symbol"},{"fact_id":"edfee3f0d89bb757","content":"Gram-form quotient and affine S^4 fiber model"}],"rejected_then_repaired":[{"source":"2136aafd6a7f90db","issue":"statement imported notation instead of restating hypotheses","resolution":"accepted as 0791a8c29267603e after self-contained rewrite"},{"source":"27adcb19f2d2c479","issue":"N undefined and n=2 endpoint invalid","resolution":"accepted as a5ac08c6562fb357 after defining N and restricting the endpoint"}],"strategic_conclusion":"Pointwise Gauss uniqueness is dimensionally impossible near N=p-C; the q-th symbol can only be injective at order at least quadratic in n for fixed C, while the verified BBG characteristic variety remains positive-dimensional in that range. Any successful route must use a mechanism beyond zero-order Gauss algebra and beyond BBG finite-type closure."}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T16:34:00Z","accepted_facts":[{"fact_id":"6942df6e8d8f2afb","content":"exact gauge-invariant (G,C,M,R) system for same-span linearized GCR variations"}],"plan_id":"same_span_linearized_GCR_reduction","status":"solved","strategic_conclusion":"The remaining same-span rigidity problem is exactly to prove that generic solutions of (G,C,M,R) have s=c=0; all skew normal-frame freedom has been quotiented out with verified signs."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:43:00Z","query":"Dajczer-Jimenez characterization of trivial infinitesimal bendings by associated pairs","program_stage":"active_program","active_program":"same-span ambient-Killing reconstruction interface","missing_mechanism":"identify pure normal gauge with an actual ambient Euclidean Killing field","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"Proposition 5 should identify the gauge pair (u h,-Du) exactly with ambient Killing restrictions.","new_direction_requires_exact_paper":false,"literature_depth_reached":"downloaded_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"combine Proposition 5 with verified facts 6942df6e8d8f2afb and a19882bd1d131162","results_summary":["arXiv:1911.01863 Proposition 5 states the exact trivial-bending criterion","the source proof constructs an ambient-parallel skew endomorphism and a constant translation"],"useful_references":[{"title":"Infinitesimal variations of submanifolds","complete_statement":"An infinitesimal bending is trivial iff its associated pair is (u composed with h,-Du) for a skew normal-bundle endomorphism u.","url_or_id":"arXiv:1911.01863","paper_id":"DJ20","arxiv_id":"1911.01863","theorem_id":"Proposition 5","local_pdf_path":"downloads/dajczer_jimenez_1911.01863.pdf","expanded_definitions":["trivial means the restriction of a constant ambient skew map plus translation","associated pair is defined from the first and second ambient derivatives of the bending"],"applicability_check":["the paper's alpha and normal connection are exactly h and D","its E tensor is the b used in the verified GCR system"],"partial_result_analysis":[],"proof_insights":["build an ambient skew endomorphism along f, prove it is parallel, then integrate to a constant ambient Killing field"],"why_useful":"It closes the precise geometric interface from gauge-trivial GCR data to ambient Killing triviality."}],"branch_id":"same_span_ambient_killing","subgoal_id":"killing_reconstruction"}
+{"event_type":"decomposition_plan_screening","timestamp_utc":"2026-11-07T17:05:00Z","plans":[{"plan_id":"same_span_ricci_bianchi_rank","status":"failed","reason":"B_R vanishes identically on ker C_h by fact 3a39bf0ccae8ffd5"},{"plan_id":"same_span_one_gauss_prolongation","status":"failed","reason":"universal quintic kernel by fact 3317f73cf29af0c2"}],"surviving_direction":"analyze the second and higher coupled Gauss-Codazzi-Ricci prolongations, using weighted finite type only as a high-order termination theorem and not as zero-state vanishing"}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1, r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
+
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+codex
+The recovered state changes the audit’s posture: the incidence theorem has already been accepted in several formulations. I’m now reading the accepted proof itself and the verification trail, then I’ll stress-test exactly the boundary/properness interfaces named in `TASK.md`; I will not treat the acceptance alone as a substitute for an adversarial check.
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+exec
+/bin/bash -lc 'for f in ed5631bed4ae435c f3d3514fd8278b77 490d61d9329ff7c7 7f6a211d3315ae3b a2505ed5cacdc0a0 325bc620f2ab7581; do echo "===== $f ====="; sed -n '"'1,320p' ../../fact_graph/facts/"'$f.md; done' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+===== ed5631bed4ae435c =====
+---
+fact_id: ed5631bed4ae435c
+problem_id: gromov_generic_local_rigidity
+author: high
+predecessors: []
+glossary_introduces:
+  B: the irreducible parameter variety of lower data
+  E: the vector bundle containing the fresh equations
+  I: the universal bad incidence zero set
+  L_t: the linear part of a at history t
+  T: the quasi-projective family of projectivized transverse histories
+  V: the vector bundle of fresh coefficients
+  a: the equation morphism, affine-linear in the fresh coefficient
+  c: a uniform lower bound for ranks of fresh linear parts
+  h: a uniform upper bound for dimensions of history fibers
+external_refs: []
+---
+
+## statement
+Let k be a field, let B be an irreducible k-variety, let V→B be a vector bundle of rank m, and let T→B be a quasi-projective morphism of finite type whose every fiber has dimension at most h. Let E→T be a vector bundle and let a:T×_B V→E be a morphism over T that is affine-linear in the V-variable. Assume that at every t∈T the linear part L_t:V_{b(t)}→E_t has rank at least c. Let I={ (t,v)∈T×_B V:a(t,v)=0 }. If c>h, then the Zariski closure in V of the projection of I is a proper closed subset. More precisely, dim I≤dim B+h+m−c<dim V. This remains valid when T is a transverse open locus inside a projective history family: taking the closure of I along the omitted projective boundary cannot increase its dimension or make its projection dense.
+
+## proof
+For fixed t∈T, the fiber I_t is the solution set of the affine equation L_t(v)+a(t,0)=0 in the m-dimensional vector space V_{b(t)}. It is either empty or an affine translate of ker L_t, hence dim I_t≤m−rank L_t≤m−c. The fiber-dimension inequality for I→T gives dim I≤dim T+m−c. Since every fiber of T→B has dimension at most h, the same inequality gives dim T≤dim B+h. Therefore dim I≤dim B+h+m−c.
+
+The vector-bundle total space V is irreducible of dimension dim B+m. If c>h, then dim I<dim V. By Chevalley's theorem the image of I in V is constructible, and the dimension of its Zariski closure is at most dim I. Hence that closure has dimension strictly smaller than dim V and is a proper closed subset.
+
+No properness assumption on T→B is needed. In particular, suppose T is obtained from a projective history family by deleting a boundary, such as the locus where a transverse projective coordinate vanishes. The incidence I is still quasi-projective and of the dimension just proved. Its closure in any projective compactification has the same dimension as I: every irreducible component of a closure contains the corresponding component of I as a dense open subset. Thus boundary points arising in that closure cannot create a component of larger dimension. Equivalently, the constructible-image argument already bounds the closure of the projection directly. Therefore the omitted boundary cannot turn the bad projection into a dense subset of V.
+===== f3d3514fd8278b77 =====
+---
+fact_id: f3d3514fd8278b77
+problem_id: gromov_generic_local_rigidity
+author: high2
+predecessors: [46dafb510242359c, 490d61d9329ff7c7, 7f6a211d3315ae3b, a2505ed5cacdc0a0, 325bc620f2ab7581]
+glossary_introduces:
+  A_lin: the nonempty finite Monge-jet open locus forcing every infinitesimal bending to have same-span beta
+  G_q: the vector space W tensor Sym^(q+2)(T^*) of fresh order-q extrinsic jets
+  I: the constructible bad-history incidence in Z_tr times G_q
+  L_q: the lower-history term dPhi_q(D_0,...,D_{q-1}) in the order-q linearized triangular equation
+  MMonge_{n,r}^k: the real vector space of normalized order-k Monge jets F with F(0)=0 and dF(0)=0
+  S_H: the same-span subspace End(W) composed with H
+  Z_j: the vector space of triangular linearized BBG histories (D_0,...,D_j) through order j
+  Z_tr: the constructible projectivized family of lower histories whose base value D_0 is transverse to S_H
+  c_q: the uniform rank lower bound binomial(n+q-e-1,n-1)
+external_refs: []
+---
+
+## statement
+Let n and C be integers with n>=2 and C>=1, put p:=n(n+1)/2 and r:=p-n-C=n(n-1)/2-C, and assume r>=1. Let T_R=R^n and let W_R=R^r with its Euclidean inner product. For an integer k>=2, let MMonge_{n,r}^k be the real vector space of k-jets at 0 of maps F:T_R->W_R with F(0)=0 and dF(0)=0, regarded as normalized Monge immersion jets x->(x,F(x)).
+
+There are an integer q>=0, with k_A:=q+2, and a nonempty real Zariski-open subset A_lin of MMonge_{n,r}^{k_A} with the following property. Let f be a smooth Euclidean immersion, let x be a point, and suppose that after source coordinates and an orthogonal target normalization its k_A-jet at x is represented by an element of A_lin. Let h be its second fundamental form, let H:=h_x:S^2(T_xM)->N_{f,x}M, and let v be any infinitesimal bending of f. If beta is the second-fundamental-form component of the Dajczer--Jimenez associated pair of v, then
+beta_x=a_x composed with H
+for a unique endomorphism a_x of N_{f,x}M. Consequently, if the normalized k_A-jet of f belongs to A_lin at every point of an open set, then beta=a composed with h there for a smooth normal-bundle endomorphism field a.
+
+More precisely, q can be chosen so that, on the common generic locus of facts 490d61d9329ff7c7 and 7f6a211d3315ae3b, if Z_{q-1}(H,J_1,...,J_{q-1}) is the vector space of all sequences (D_0,...,D_{q-1}) satisfying the linearized triangular BBG equations of fact a2505ed5cacdc0a0 through order q-1, then
+binomial(n+q-e-1,n-1)>dim_C Z_{q-1}(H,J_1,...,J_{q-1})-1,
+where e is the uniform detecting degree of fact 490d61d9329ff7c7 after complexification. The open set A_lin may be chosen as the pullback, under the triangular Monge-jet coordinates (H,J_1,...,J_q), of the complement of the Zariski closure of the incidence of projective lower histories with D_0 not in End(W) composed with H that extend through order q. Thus A_lin has a finite polynomial nonvanishing certificate.
+
+## proof
+All dimension arguments are first made over C and then descended to the real form.
+
+1. Common generic reference locus and history bound. Intersect the nonempty generic loci in facts 490d61d9329ff7c7 and 7f6a211d3315ae3b, after complexification, and shrink further to the surjective locus for H:S^2T->W. Denote the resulting nonempty conjugation-invariant open set by U. The complex rank-amplification assertion used below also follows directly from fact 46dafb510242359c: if e is its uniform detecting degree, D is not in S_H:=End(W) composed with H, and lambda_0 in P_H^(e) satisfies Phi_D^(e)(lambda_0) nonzero, then multiplication by every element of Sym^(q-e)T produces lambda in P_H^(q) with Phi_D^(q)(lambda) nonzero. Since Sym(T) is an integral domain, the resulting subspace in the image has dimension
+c_q:=dim Sym^(q-e)T=binomial(n+q-e-1,n-1).
+Thus rank(Phi_D^(q)|P_H^(q))>=c_q for every complex D not in S_H and every q>=e. This is the complex version of the real conclusion of fact 490d61d9329ff7c7.
+
+Fix H in U and base extrinsic jets J_1,...,J_{q-1}. Let Z_j(H,J_1,...,J_j) be the vector space of sequences (D_0,...,D_j) satisfying the equations in fact a2505ed5cacdc0a0 through order j. These equations are homogeneous linear equations in the D_i. At order zero, Z_0=ker gamma_H^(0). For j>=1, fact a2505ed5cacdc0a0 says that every nonempty fiber of the truncation Z_j->Z_{j-1} is an affine translate of ker gamma_H^(j). Therefore
+dim Z_{q-1}<=sum_{j=0}^{q-1} dim ker gamma_H^(j).
+Finite-dimensional duality identifies dim ker gamma_H^(j) with dim coker Phi_H^(j). Fact 7f6a211d3315ae3b gives a constant A, uniform on U, such that the last sum is at most A(q+1)^(n-C-1) when 1<=C<=n-2. When C>=n-1, the high-degree cokernels vanish uniformly, so the sums are bounded by one constant independent of q. In both cases c_q is a polynomial in q of degree n-1 with positive leading coefficient, whereas the displayed history bound has degree at most n-C-1<n-1. Choose one q>=e so large that
+c_q>dim Z_{q-1}-1
+for every H in U and every choice of J_1,...,J_{q-1}.
+
+2. Elimination of D_q and the codimension of one bad-history fiber. Fix a lower history z=(D_0,...,D_{q-1}) in Z_{q-1}. The order-q equation of fact a2505ed5cacdc0a0 is
+2 gamma_H^(q)(D_q)+2 gamma_{D_0}^(q)(J_q)+L_q(z)=0,
+where L_q(z):=dPhi_q(D_0,...,D_{q-1}) depends linearly on z and polynomially on H,J_1,...,J_{q-1}, but does not depend on the fresh tensor J_q. This equation has a solution D_q only if its right-hand side annihilates the kernel P_H^(q) of the transpose Phi_H^(q). Equivalently, for every lambda in P_H^(q),
+2 <Phi_{D_0}^(q)(lambda),J_q>+<lambda,L_q(z)>=0.   (*)
+Conversely these equations are also sufficient, because in finite dimensions the annihilator of ker Phi_H^(q) is im gamma_H^(q).
+
+Suppose D_0 is not in S_H. The coefficient map in (*) from J_q to (P_H^(q))^* is the transpose of Phi_{D_0}^(q)|P_H^(q), so its rank is at least c_q by Step 1. Hence, for fixed z, the set of fresh tensors J_q for which z extends to order q is either empty or an affine linear subspace of W tensor Sym^(q+2)(T^*) of codimension at least c_q. Scaling z scales every equation in (*), so the same affine subset is attached to its projective class [z].
+
+3. Universal incidence and the open good locus. Let
+B:=U times product_{j=1}^{q-1}(W tensor Sym^(j+2)(T^*))
+be the irreducible parameter space of H and lower base jets. Over B, impose the homogeneous linear triangular equations through order q-1 on the finite vector space of variables (D_0,...,D_{q-1}). Their solution set is an algebraic family whose fiber over every b in B is Z_{q-1}(b). Projectivize the nonzero history variables, and retain the constructible subset on which D_0 is not in S_H. Call this constructible projective-history set Z_tr. The fiber dimension estimate in Step 1 gives
+dim Z_tr<=dim B+sup_b dim Z_{q-1}(b)-1.
+
+Let G_q:=W tensor Sym^(q+2)(T^*) and form the constructible incidence I contained in Z_tr times G_q cut out by equations (*). Step 2 and the fiber-dimension inequality give
+dim I<=dim B+sup_b dim Z_{q-1}(b)-1+dim G_q-c_q
+<dim B+dim G_q.
+By Chevalley's theorem the image of I in B times G_q is constructible, and its Zariski closure has dimension at most dim I. It is therefore a proper closed subset. Let O be its complement. Then O is a nonempty Zariski-open subset of the finite space of tuples (H,J_1,...,J_q). For a tuple in O, no lower history with D_0 outside S_H extends through the order-q equation. Every full history through order q consequently has D_0 in S_H.
+
+This construction does not infer that an abstract kernel inclusion is open. The good set is explicitly the complement of the Zariski closure of a constructible bad incidence whose dimension is strictly smaller than the parameter space. Since all the maps, equations, U, and S_H are defined over R, the proper closed set and O are defined over R. Real points are Zariski dense in the real affine parameter space, so O has a nonempty real Zariski-open locus. Replacing O by a nonempty principal open subset shows that membership has one finite polynomial nonvanishing certificate.
+
+4. Passage to Monge jets and actual bendings. Fact a2505ed5cacdc0a0 gives, in normalized Monge coordinates,
+J_j=D^(j+2)F(0)+Psi_j(D^2F(0),...,D^(j+1)F(0)),
+with identity coefficient on the fresh derivative D^(j+2)F(0). Recursively, the map from (D^2F(0),...,D^(q+2)F(0)) to (H,J_1,...,J_q) is a triangular polynomial isomorphism. Pulling the nonempty real open O back by this isomorphism defines the asserted nonempty real Zariski-open A_lin in MMonge_{n,r}^{q+2}.
+
+Let v be an actual infinitesimal bending. Fact a2505ed5cacdc0a0 associates to v a history (D_0,...,D_q) satisfying every triangular equation through order q. At an A_lin jet, Step 3 forces D_0 in S_H. Fact 325bc620f2ab7581 says D_0=beta_x+A H for some skew-adjoint A, and therefore D_0 belongs to End(W) composed with H if and only if beta_x does. Hence beta_x=a_x composed with H. Surjectivity of H makes a_x unique: if a_x H=0, then a_x=0.
+
+If the A_lin condition holds at every point, choose locally a smooth right inverse R of the surjective bundle map h:S^2TM->N_fM. The unique coefficient is a=beta composed with R, so it varies smoothly. This proves the final assertion.
+
+## intuition
+The lower compatible bending histories occupy only O(q^(n-C-1)) parameters, but every transverse base variation makes the q-th fresh second-fundamental-form jet satisfy Theta(q^(n-1)) independent affine equations. For large q, the universal bad incidence has smaller dimension than the fresh-jet space. Removing its closure gives an honest finite polynomial open condition, and the actual-bending triangular identities place every bending inside this formal incidence.
+===== 490d61d9329ff7c7 =====
+---
+fact_id: 490d61d9329ff7c7
+problem_id: gromov_generic_local_rigidity
+author: high2
+predecessors: [46dafb510242359c, b38b20088526020d]
+glossary_introduces:
+  A^*: the induced endomorphism flat^{-1} A flat of W_R
+  D: a real comparison direction
+  H: the real reference W_R-valued quadratic form
+  K_R: the real vector space of algebraic curvature tensors on T_R
+  L_H: the finite evaluation map D->(Phi_D^(e)(p_i))
+  P_H^(q): the kernel of Phi_H^(q)
+  Phi_H^(q): the real degree-q BBG dual prolonged-Gauss map determined by H
+  R_H,D^(q): the restriction of Phi_D^(q) to P_H^(q)
+  S_H: the linear same-span subspace {A^*H}
+  T_R: the real n-dimensional tangent vector space
+  U_R: the nonempty real Zariski-open dense reference locus
+  W_R: the real r-dimensional normal vector space
+  e: the uniform finite detecting degree
+  flat: the inner-product isomorphism W_R to W_R^*
+  p_i: a real basis element of the degree-e reference kernel
+external_refs: []
+---
+
+## statement
+Let T_R be a real vector space of dimension n>=2, let W_R be a real vector space of dimension r with a positive-definite inner product, and assume 1<=r<n(n-1)/2. Let K_R be the space of real algebraic curvature tensors on T_R. For a real W_R-valued quadratic form H and q>=0, let Phi_H^(q):K_R^* tensor Sym^q(T_R)->W_R^* tensor Sym^(q+2)(T_R) be the real degree-q BBG dual prolonged-Gauss map, and put P_H^(q)=ker(Phi_H^(q)). For A in End(W_R^*), define A^*=flat^{-1} A flat in End(W_R), where flat is induced by the inner product. Then there exist an integer e>=0 and a nonempty real Zariski-open dense set U_R of W_R tensor Sym^2(T_R^*) with the following properties.
+
+For each H in U_R there are finitely many real homogeneous elements p_1,...,p_m in P_H^(e), indeed a basis of P_H^(e), such that for every real D in W_R tensor Sym^2(T_R^*), simultaneous vanishing Phi_D^(e)(p_i)=0 for all i is equivalent to D=A^*H for a unique A in End(W_R^*). Put S_H={A^*H:A in End(W_R^*)}. For every D not in S_H and every q>=e, the restriction R_H,D^(q):=Phi_D^(q)|_{P_H^(q)} has
+rank_R R_H,D^(q) >= dim_R Sym^(q-e)(T_R)=binomial(n+q-e-1,n-1).
+The restricted map depends only on the class of D modulo S_H, so this bound is uniform over every nonzero projective transverse class [D] in P((W_R tensor Sym^2(T_R^*))/S_H).
+
+These assertions have finite algebraic rank certificates. At degree e the linear evaluation map L_H:D->(Phi_D^(e)(p_1),...,Phi_D^(e)(p_m)) has kernel S_H; after choosing a complement to S_H, its full-column-rank maximal minors certify the first assertion. For q>=e, after choosing bases, the common vanishing of all binomial(n+q-e-1,n-1)-minors of R_H,D^(q) is exactly the failure of the displayed rank bound, and this determinantal locus is disjoint from the projective transverse space. On algebraic charts where the kernel spaces have chosen frames, these minors are polynomial in H and homogeneous polynomial in D. In particular the statement applies at r=n(n-1)/2-C for every integer C>=1 with r>=1.
+
+## proof
+Complexify T_R and W_R. Fact 46dafb510242359c supplies an integer e and a nonempty complex Zariski-open set U_C such that, for H in U_C and arbitrary complex D,
+P_H^(e) contained in P_D^(e)
+if and only if D=A^*H for a unique complex A in End(W^*). Replace U_C by its intersection with its complex conjugate. This is still nonempty because the complex parameter space is irreducible. The real points are Zariski dense in the complex parameter space, so the real locus U_R=U_C intersect (W_R tensor Sym^2(T_R^*)) is nonempty and real Zariski-open dense. Shrink it further, if necessary, to the constant-rank locus of Phi_H^(e); then the spaces P_H^(e) form an algebraic vector bundle of constant rank.
+
+Fix real H in U_R and choose a real basis p_1,...,p_m of P_H^(e). If Phi_D^(e)(p_i)=0 for every i, then P_H^(e) is contained in P_D^(e). Fact 46dafb510242359c over the complexification gives D=A^*H for a unique complex A. Since D and H are real, conjugating gives D=conjugate(A)^*H; uniqueness implies A=conjugate(A), so A is real. Conversely, D=A^*H gives Phi_D^(q)=A Phi_H^(q) in every degree, hence it kills every p_i. This proves the finite witness assertion over the real numbers.
+
+Now let D not belong to S_H. Some p_i must have v:=Phi_D^(e)(p_i) nonzero. Let q>=e. Because the BBG maps are homogeneous Sym(T_R)-module maps, for every s in Sym^(q-e)(T_R) one has s p_i in P_H^(q) and
+Phi_D^(q)(s p_i)=s v.
+The map s->s p_i is injective: p_i is a nonzero vector with polynomial components and Sym(T_R) is an integral domain. Likewise s->s v is injective, because a nonzero component of the vector-valued polynomial v remains nonzero after multiplication by a nonzero polynomial. Therefore the image of R_H,D^(q) contains a subspace isomorphic to Sym^(q-e)(T_R). This proves
+rank R_H,D^(q)>=dim Sym^(q-e)(T_R)=binomial(n+q-e-1,n-1).
+The bound is independent of D and q except through the displayed binomial.
+
+If D is replaced by D+A^*H, then on P_H^(q)
+Phi_{D+A^*H}^(q)=Phi_D^(q)+A Phi_H^(q)=Phi_D^(q).
+Thus R_H,D^(q) depends only on the quotient class of D modulo S_H, and scaling D scales the restricted map without changing its rank. Hence the assertion is well defined and uniform on the projective quotient.
+
+For the algebraic certificates, the map L_H is linear in D and its kernel is exactly S_H by the first part. The reference H has full normal span on U_R: otherwise every characteristic fiber would fail surjectivity, contradicting the codimension-at-least-two characteristic support built into fact 46dafb510242359c. Hence A->A^*H is injective and dim S_H=r^2. After choosing a complement, L_H has full column rank dim(W_R tensor Sym^2(T_R^*))-r^2, which is certified by its maximal minors.
+
+For fixed q, R_H,D^(q) is a linear map between finite-dimensional spaces and its entries are linear in D once a basis of P_H^(q) is chosen. Rank below c_q:=binomial(n+q-e-1,n-1) is exactly the simultaneous vanishing of all c_q by c_q minors. The rank bound proves that these minors have no common zero at any nonzero projective transverse class. As H varies on a constant-rank algebraic chart, the kernels P_H^(q) admit algebraic frames; in such a frame the matrix entries, and hence the minors, are regular in H and homogeneous of degree c_q in D. Clearing a chart denominator gives ordinary polynomial minors without changing their nonvanishing locus on that chart. These are the stated finite determinantal equations for projective incidence.
+
+## intuition
+A single bounded-degree kernel element that a transverse direction fails to kill propagates to every higher degree by multiplication with arbitrary polynomials. Because the symmetric algebra has no zero divisors, these multiples remain linearly independent after applying the comparison Gauss map. This converts qualitative one-sided faithfulness into a sharp, uniform polynomial-rank lower bound and explicit determinantal witnesses.
+===== 7f6a211d3315ae3b =====
+---
+fact_id: 7f6a211d3315ae3b
+problem_id: gromov_generic_local_rigidity
+author: xhigh
+predecessors: [442fb933624bd538, cc43163824c377fb]
+glossary_introduces:
+  A: A uniform positive bound constant.
+  A_0: The coordinate ring of S_0.
+  C: The positive deficit from the ambient threshold.
+  F: The universal graded BBG map.
+  H: A W-valued quadratic form.
+  K: The space of algebraic curvature tensors on T.
+  Phi_H^(q): The degree-q BBG dual prolonged-Gauss map associated with H.
+  Q: An upper limit in the cumulative degree sum.
+  R: The universal graded polynomial algebra A_0 tensor Sym(T).
+  S_0: The affine parameter space of W-valued quadratic forms.
+  T: The complex n-dimensional tangent vector space.
+  U: A nonempty dense parameter open set.
+  W: The complex r-dimensional normal vector space.
+  d: The projective dimension of the characteristic-cokernel support.
+  mathcal Q: The sheafified universal cokernel family on projective space times the parameter base.
+  q: A graded prolongation degree.
+  q_1: A uniform degree beyond which the common Hilbert polynomial equals the cokernel dimension.
+external_refs: []
+---
+
+## statement
+Let T be a complex vector space of dimension n>=2, let W be a complex vector space of dimension r with 1<=r<n(n-1)/2, let K be the space of algebraic curvature tensors on T, and let Phi_H^(q):K^* tensor Sym^q(T)->W tensor Sym^(q+2)(T) be the degree-q BBG dual prolonged-Gauss map of fact 442fb933624bd538. There is a nonempty Zariski-open dense subset U of W tensor Sym^2(T^*) and constants q_1 and A, depending only on n and r, such that the cokernel dimensions dim_C coker(Phi_H^(q)) have one common Hilbert polynomial for all H in U and q>=q_1. If the common projective characteristic-cokernel support dimension is d>=0, then dim_C coker(Phi_H^(q))<=A(q+1)^d uniformly for H in U and q>=0, and the cumulative sum from q=0 through Q is O((Q+1)^(d+1)) uniformly in H. If the characteristic support is empty, the cokernels vanish for all sufficiently large q, uniformly in H. In particular, at r=n(n-1)/2-C>=1 with C>=1, one may take d=n-C-2 when 1<=C<=n-2, giving per-degree O(q^(n-C-2)) and cumulative O(q^(n-C-1)); when C>=n-1 the high-degree cokernels vanish uniformly.
+
+## proof
+Let S_0=W tensor Sym^2(T^*) be the affine parameter space, let A_0 be its coordinate ring, and put R=A_0 tensor Sym(T) with its standard grading in the Sym(T) variables. The universal W-valued quadratic form defines a homogeneous R-linear map F:K^* tensor R -> W tensor R(2). Let Q=coker(F), a finitely generated graded R-module. By generic freeness, after localizing A_0 at a nonzero element f, Q_f is flat over A_0,f. Let B=Spec(A_0,f), and let mathcal Q be the coherent sheaf on X times B, where X=P(T^*)=P^{n-1}, obtained by sheafifying Q_f.
+
+Intersect B with the BBG-general open set from fact cc43163824c377fb and, if necessary, with one connected nonempty principal open subset; call the result U. The sheaf mathcal Q is flat over U. For a projective flat family, the Hilbert polynomial of the fibers is locally constant, hence constant on this connected U. Relative Serre vanishing and cohomology-and-base-change give an integer q_1, independent of H in U, such that for q>=q_1 the degree-q cokernel dimension equals this common Hilbert polynomial. Equivalently, after increasing q_1 if necessary, sheafification introduces no degree-q discrepancy and higher cohomology vanishes uniformly. The degree of the common Hilbert polynomial is the dimension d of the projective support of a fiber, and its leading coefficient is nonnegative. Hence there is A_1 such that dim coker(Phi_H^(q))<=A_1(q+1)^d for all H in U and q>=q_1. For the finitely many degrees below q_1, the cokernel is a quotient of W tensor Sym^(q+2)(T), so enlarging the constant to A gives the same bound for every q>=0. Summing the polynomial bound through Q gives O((Q+1)^(d+1)), with a constant independent of H.
+
+If the fiber support is empty, its Hilbert polynomial is zero. The same uniform q_1 therefore makes every degree-q cokernel zero for q>=q_1.
+
+Finally set r=n(n-1)/2-C>=1. Fact cc43163824c377fb gives projective characteristic dimension max{-1,n-C-2}. For 1<=C<=n-2 this is d=n-C-2, and for C>=n-1 the support is empty. Substitution yields the stated exponents and uniform vanishing case.
+
+## intuition
+The BBG symbol matrices have fixed size and degree and vary algebraically with H. After one generic localization their cokernels form a flat projective family, so neither the Hilbert polynomial nor the onset of polynomial behavior can drift with H. The characteristic codimension C+1 then gives the exact exponent saving C below the full-dimensional separation term.
+===== a2505ed5cacdc0a0 =====
+---
+fact_id: a2505ed5cacdc0a0
+problem_id: gromov_generic_local_rigidity
+author: high3
+predecessors: [442fb933624bd538, 8eb8d93b9c43bcb9]
+glossary_introduces:
+  A: infinitesimal skew normal rotation arising from changing iota_t
+  D: normal connection
+  D_j: first variation of the transported tensor J_j(t)
+  H: the value h_x
+  J_j: fully symmetrized j-th covariant derivative of h at x
+  K(T): space of algebraic curvature tensors on T
+  K_j: symmetrized j-th covariant derivative of intrinsic curvature at x
+  Phi_j: universal lower-extrinsic-jet polynomial in the triangular curvature identity
+  Psi_j: universal lower Taylor-jet polynomial in the Monge formula
+  T: tangent space T_xM
+  W: normal fiber N_{f,x}M
+  f: smooth Euclidean immersion
+  f_t: the path f+t v
+  gamma: symmetric bilinear polarization of the Euclidean Gauss quadratic
+  gamma_H^(j): order-j prolonged polarized-Gauss map with one factor H
+  h: second fundamental form
+  iota_t: orthogonal identification from the normal fiber of f_t at x to W
+  u: normal-valued Monge graph function
+  v: infinitesimal bending field along f
+  x: fixed source base point
+external_refs: []
+---
+
+## statement
+Let f:M^n→R^{n+r} be a smooth immersion, let x∈M, put T:=T_xM and W:=N_{f,x}M, and let h, D, and ∇ denote its second fundamental form, normal connection, and Levi-Civita connection. Put H:=h_x and J_j:=Sym((D,∇)^j h)_x∈W⊗S^{j+2}(T^*) for j≥0, where J_0=H and Sym is total symmetrization over the j derivative slots and the two h-slots. For W-valued symmetric two-tensors P,Q define the polarized Gauss tensor gamma(P,Q) by gamma(P,Q)(X,Y,Z,U)=1/2(⟨P(X,Z),Q(Y,U)⟩+⟨Q(X,Z),P(Y,U)⟩−⟨P(X,U),Q(Y,Z)⟩−⟨Q(X,U),P(Y,Z)⟩). Thus R_x=gamma(H,H). For j≥0 let gamma_H^(j):W⊗S^{j+2}(T^*)→S^j(T^*)⊗K(T) be its symmetrized order-j prolongation, obtained by inserting the j symmetric derivative slots of the input tensor and applying gamma(H,−) to the remaining two slots, where K(T) is the space of algebraic curvature tensors on T. Then, for every j≥1, there is a universal natural polynomial Phi_j, depending only on H,J_1,…,J_{j−1}, such that K_j:=Sym(∇^jR)_x=2 gamma_H^(j)(J_j)+Phi_j(H,J_1,…,J_{j−1}). One may take Phi_1=0.
+
+Let v be an infinitesimal bending of f and set f_t=f+t v, so d/dt|_0(f_t^*g_Euc)=0. Choose any smooth orthogonal identifications iota_t:N_{f_t,x}M→W with iota_0=Id, form H_t and J_j(t) from f_t and transport their normal values by iota_t, and put D_j:=dJ_j(t)/dt|_0. Then D_0,D_1,… satisfy the necessary BBG formal equations 0=2 gamma_H^(0)(D_0) and, for every j≥1, 0=2 gamma_H^(j)(D_j)+2 gamma_{D_0}^(j)(J_j)+dPhi_j|_(H,J_1,…,J_{j−1})(D_0,D_1,…,D_{j−1}). Consequently, after H,J_1,…,J_j and D_0,…,D_{j−1} are fixed, the set of possible D_j satisfying the order-j equation is either empty or an affine translate of ker(gamma_H^(j)). No independent normal-connection-variation history is required: it is already contained in D_j. If another orthogonal identification is used, with infinitesimal normal rotation A∈so(W), then every D_j changes to D_j+A J_j, and the displayed equations remain valid.
+
+Finally, in Monge coordinates F(y)=(y,u(y)) with u(0)=du(0)=0, one has J_j=D^{j+2}u(0)+Psi_j(D^2u(0),…,D^{j+1}u(0)) for a universal polynomial Psi_j. Hence the highest Taylor coefficient D^{j+2}u(0) freely realizes an arbitrary fresh value of J_j while all lower immersion jets, and therefore H,J_1,…,J_{j−1}, remain fixed.
+
+## proof
+1. Symmetrization of extrinsic derivatives. Let A_j denote the unsymmetrized j-th covariant derivative (D,∇)^j h at x. We claim inductively that every permutation of the j derivative slots and two h-slots of A_j equals J_j plus a universal polynomial in H,J_1,…,J_{j−1}. For j=0 this is the symmetry of h, and for j=1 it is the Euclidean Codazzi equation, which makes (D,∇)h totally symmetric. For the induction step, adjacent transpositions generate all permutations. Swapping the two h-slots uses the symmetry of h. Swapping a derivative slot with an h-slot uses a covariant derivative of Codazzi; moving the differentiating operators into the required order produces commutators. Swapping two derivative slots directly produces the same commutators. The Ricci commutation formula on W-valued covariant tensors says that each commutator is the normal curvature R^D acting on the W-output minus the intrinsic curvature R acting on the tangent covariant slots, applied to a derivative of h of strictly smaller order; further outside derivatives distribute between the curvature factor and that lower derivative.
+
+Both curvature factors are lower extrinsic data. The Gauss equation is R=gamma(h,h). The Ricci equation is ⟨R^D(X,Y)eta,xi⟩=⟨[A_eta,A_xi]X,Y⟩, where A_eta is the shape operator of h. Thus R and R^D are quadratic polynomials in H. After taking covariant derivatives, their derivatives of order ℓ are universal sums of contractions of derivatives of h of orders at most ℓ. Applying the induction hypothesis to those derivatives rewrites them in H,J_1,…,J_ℓ. In every commutator arising while symmetrizing A_j, ℓ<j. Hence all commutator contributions are universal polynomials in H,J_1,…,J_{j−1}. This proves the claim. It also proves the requested bookkeeping assertion: normal Ricci terms and tangent commutator terms never contain the fresh totally symmetric jet J_j.
+
+2. Triangular differentiated Gauss equation. Because the tangent and normal connections preserve their metrics and pairings, differentiating R=gamma(h,h) j times gives the covariant Leibniz sum in which the derivatives are distributed between the two h-factors. After symmetrizing the j derivative indices, the two summands in which all j derivatives fall on one factor are equal. By Step 1, their fresh part is precisely 2 gamma_H^(j)(J_j); replacing the unsymmetrized A_j by J_j changes only lower-jet terms. Every other Leibniz summand differentiates each h-factor fewer than j times, so Step 1 rewrites it as a universal polynomial in H,J_1,…,J_{j−1}. Their sum, together with the lower commutator corrections, is Phi_j. For j=1 there is no split Leibniz term and Codazzi makes A_1=J_1, so Phi_1=0. The undifferentiated base equation is R_x=gamma(H,H).
+
+3. Linearization along an actual infinitesimal bending. The path f_t=f+t v consists of immersions after shrinking in t. The infinitesimal-bending equation is exactly dot g=0 for g_t=f_t^*g_Euc. The standard variation formula for the Levi-Civita connection,
+2g(dot∇_X Y,Z)=(∇_X dot g)(Y,Z)+(∇_Y dot g)(X,Z)−(∇_Z dot g)(X,Y),
+therefore gives dot∇=0. It follows from the curvature definition that dot R=0 and then dot(∇^jR)=0 for every j. Apply the triangular identity of Step 2 to each f_t after transporting only its tensor value at x by iota_t. Orthogonality of iota_t preserves the normal pairing in gamma. Differentiating R=gamma(H,H) gives 0=2 gamma_H^(0)(D_0). For j≥1, differentiation of the fresh term gives
+2 gamma_H^(j)(D_j)+2 gamma_{D_0}^(j)(J_j),
+and differentiation of the lower polynomial gives the displayed dPhi_j term. This proves every formal equation.
+
+The normal connection of f_t is used internally when J_j(t) is formed before transport. Its variation, together with the variation of h_t and all projection terms, is therefore part of the single tensor D_j; no identification of normal bundles on a neighborhood of x and no separate connection-history variable is needed. If iota_t is replaced by Q_t iota_t for Q_t∈O(W), Q_0=Id, and A=dot Q_0, then A∈so(W) and the product rule gives D_j'=D_j+A J_j. Since the triangular identities hold before either identification and gamma and Phi_j are O(W)-equivariant, the equations remain valid. For fixed lower D's the order-j equation has the form 2 gamma_H^(j)(D_j)=a with fixed a, so its solution set is empty or D_j^0+ker(gamma_H^(j)).
+
+4. Free Monge highest jets. Write an immersion near x as F(y)=(y,u(y)) after an ambient rigid motion, with u(0)=du(0)=0. At 0 the tangent and normal spaces are the coordinate factors and h(0)=D^2u(0). In any covariant derivative of h, the only term containing a derivative of u of order j+2 is the raw derivative D^{j+2}u(0), with coefficient the identity on W; derivatives of the tangent and normal projections and of the induced connection use derivatives of u of order at most j+1. Total symmetrization leaves D^{j+2}u(0) unchanged because it is already symmetric. This gives the displayed formula for J_j. Adding to u an arbitrary W-valued homogeneous polynomial of degree j+2 changes D^{j+2}u(0), and hence J_j, arbitrarily while leaving all derivatives of u through order j+1 fixed. This proves the stated free realization and agrees with verified fact 8eb8d93b9c43bcb9.
+
+## intuition
+The Gauss equation is quadratic in h. At derivative order j its only genuinely new term comes from putting all derivatives on one h-factor, twice. Codazzi and Ricci commutation convert every failure of full symmetry into lower curvature and hence lower extrinsic jets. Thus actual bendings map into the BBG formal history with triangular affine fibers, while Monge coordinates show each fresh symmetric extrinsic jet is an independent raw immersion coefficient.
+===== 325bc620f2ab7581 =====
+---
+fact_id: 325bc620f2ab7581
+problem_id: gromov_generic_local_rigidity
+author: high3
+predecessors: [d6940fd332506373, a2505ed5cacdc0a0, 6942df6e8d8f2afb]
+glossary_introduces:
+  A: skew-adjoint infinitesimal normal gauge dot Q_0
+  B: ambient tensor B(X,Y)=tilde∇_X(L(Y))−L(∇_X Y)
+  D^t: normal connection of f_t
+  D_0: base BBG variation of the transported second fundamental form
+  E: normal-skew one-form in the Dajczer–Jimenez associated pair
+  L: ambient derivative L(X)=tilde∇_X T
+  Q_t: orthogonal gauge change of the normal-bundle identification
+  T: infinitesimal bending field along f
+  Y: tangent-valued normal map characterized by the displayed orthogonality identity
+  beta: symmetric normal-valued tensor in the Dajczer–Jimenez associated pair
+  f: smooth Euclidean isometric immersion
+  f_t: the path f+tT
+  h_t: second fundamental form of f_t
+  iota_t: horizontal orthogonal normal-bundle identification from N_{f_t}M to N_fM
+external_refs: []
+---
+
+## statement
+Let f:M→R^m be a smooth isometric immersion, let T be an infinitesimal bending, put f_t=f+tT, and let (beta,E) be the Dajczer–Jimenez associated pair of T as in fact d6940fd332506373. On a neighborhood of any base point there are smooth orthogonal bundle isomorphisms iota_t:N_{f_t}M→N_fM with iota_0=Id such that, after transporting the second fundamental form h_t and normal connection D^t by iota_t, their first variations are dot h=beta and dot D=E. For an arbitrary other orthogonal identification hat iota_t=Q_t iota_t, where Q_0=Id and A:=dot Q_0∈so(N_fM), the transported variations are dot hat h=beta+A h and dot hat D=E−D A. In particular, the base BBG variation D_0 in fact a2505ed5cacdc0a0 satisfies D_0=beta+A h for some skew-adjoint A, so D_0 lies in End(N_fM) composed with h if and only if beta does. If D_0=a composed with h, the self-adjoint normal-metric state a+a^* is independent of the chosen orthogonal normal identification.
+
+## proof
+Write L(X):=tilde∇_X T and B(X,Y):=tilde∇_X(L(Y))−L(∇_X Y), so beta(X,Y)=B(X,Y)^perp. Let Y:N_fM→df(TM) be the tangent-valued normal map characterized by ⟨Y eta,df(X)⟩+⟨eta,L(X)⟩=0. These are the definitions used in the associated pair, and E is characterized by E(X,eta)=h(X,Y eta)+(L(A_eta X))^perp.
+
+First choose a horizontal identification. The orthogonal projection from N_fM to N_{f_t}M is an isomorphism for small t. Composing it with the inverse square root of its positive Gram operator gives a smooth orthogonal isomorphism from N_fM to N_{f_t}M; let iota_t be its inverse. If eta is a normal section and eta_t:=iota_t^{-1}eta, differentiating ⟨eta_t,df_t(X)⟩=0 gives
+⟨dot eta,df(X)⟩+⟨eta,L(X)⟩=0.
+The polar normalization has no first-order normal component, so dot eta=Y eta. This also follows by choosing an orthonormal normal frame whose derivative has zero normal component.
+
+For the transported second fundamental form, pair with a fixed normal eta. Since eta_t is normal to f_t,
+⟨iota_t h_t(X,Y),eta⟩=⟨h_t(X,Y),eta_t⟩=⟨tilde∇_X(df_t(Y)),eta_t⟩.
+Differentiating at t=0 yields
+⟨tilde∇_X L(Y),eta⟩+⟨tilde∇_X(df(Y)),Y eta⟩.
+Use tilde∇_X L(Y)=B(X,Y)+L(∇_X Y) and the Gauss formula tilde∇_X(df(Y))=df(∇_X Y)+h(X,Y). The definition of Y gives
+⟨L(∇_X Y),eta⟩+⟨df(∇_X Y),Y eta⟩=0,
+while h(X,Y) is normal and Y eta is tangent. The derivative is therefore ⟨beta(X,Y),eta⟩. Hence dot h=beta.
+
+Let D_t denote the normal connection transported by iota_t. For fixed normal sections eta,xi and their horizontal representatives eta_t,xi_t,
+⟨D_{t,X}eta,xi⟩=⟨tilde∇_X eta_t,xi_t⟩.
+Differentiating and using dot eta=Y eta and dot xi=Y xi gives
+⟨tilde∇_X(Y eta),xi⟩+⟨tilde∇_X eta,Y xi⟩.
+The first term is ⟨h(X,Y eta),xi⟩. By the Weingarten formula tilde∇_X eta=−df(A_eta X)+D_X eta, the second is −⟨df(A_eta X),Y xi⟩=⟨xi,L(A_eta X)⟩, where the last equality again uses the definition of Y. Thus the sum is ⟨h(X,Y eta)+(L(A_eta X))^perp,xi⟩=⟨E(X,eta),xi⟩. Hence dot D=E.
+
+Now let hat iota_t=Q_t iota_t with Q_t orthogonal, Q_0=Id, and A=dot Q_0. Orthogonality gives A^*=-A. The transported second fundamental form is hat h_t=Q_t h_t, so dot hat h=beta+A h. The transported normal connection is hat D_t=Q_t D_t Q_t^{-1}. For a fixed normal section eta,
+d/dt|_0(hat D_{t,X}eta)=A D_Xeta+E(X,eta)+D_X(−A eta)=E(X,eta)−(D_XA)eta.
+Thus dot hat D=E−D A. This is exactly the infinitesimal orthogonal gauge action in fact 6942df6e8d8f2afb.
+
+At a single base point the D_0 of fact a2505ed5cacdc0a0 is dot hat h, hence D_0=beta+A h. Adding the skew A does not change whether the tensor is in the End(N_fM)-span of h. If D_0=a h, then beta=(a−A)h and (a−A)+(a−A)^*=a+a^*, proving the final gauge-invariance assertion.
+
+## intuition
+The associated pair is precisely the geometric first variation of the second fundamental form and normal connection in a horizontal normal gauge. Any other orthogonal identification adds exactly the standard skew normal gauge, so the BBG GL-span conclusion passes without loss to the same-span Dajczer–Jimenez system.
+
+codex
+The accepted proof survives the first pass, but I’m now switching to the counterexample-construction workflow because the assignment explicitly asks for adversarial boundary tests. I’ll model each proposed pathology symbolically—especially homogenization at \(D_0\in\mathrm{End}(W)H\)—and then either isolate a genuine failure or submit a sharper repaired lemma through the verifier.
+exec
+/bin/bash -lc "sed -n '1,320p' /workspace/danus/agents/skills/worker/construct-counterexamples/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+---
+name: construct-counterexamples
+description: Construct candidate counterexamples to test a proposed conjecture, lemma, or intermediate claim by keeping the assumptions true while making the claimed conclusion fail. Use when a proposed conjecture/claim feels fragile or unproved, or when you are stuck in reasoning and want to see where the assumptions take effect and gain intuition.
+---
+
+# Construct Counterexamples
+
+Actively falsify proposed conjectures or intermediate claims by finding examples that satisfy the assumptions but violate the claimed conclusion.
+
+## Input Contract
+
+Read:
+
+- the specific conjecture/claim to test
+- active branch assumptions
+- candidate lemmas/proof steps
+- current `immediate_conclusions` and `toy_examples`
+- previously found counterexamples that can be reused against new claims
+
+## Procedure
+
+1. Identify the assumptions that must hold and the conclusion to fail.
+2. Use reasoning, decomposition, and retrieval to search for standard obstructions, pathological constructions, or previously known counterexamples.
+3. Decide status:
+   - `refuted`: assumptions hold and the claim fails
+   - `not_refuted`: no counterexample found yet
+   - `inconclusive`: search space unclear or partially explored
+4. If the search produces a concrete example that is informative but is not actually a counterexample, save that example as well in `toy_examples`.
+5. If refuted, store the counterexample for reuse against future claims and mark impacted branches/lemmas as invalid.
+6. If no counterexample is found, treat that only as evidence that the claim may be correct, not as a proof.
+
+## Output Contract
+
+Publish to global memory with `gm_add` (kind `counterexample`): `claim` = what is
+refuted/tested, `evidence` = the candidate construction, plus these fields:
+
+```json
+{
+  "target_claim": "...",
+  "candidate_counterexample": "...",
+  "status": "refuted|not_refuted|inconclusive",
+  "assumptions_satisfied": ["..."],
+  "failed_conclusion": "...",
+  "impact": "...",
+  "branch_id": "optional",
+  "subgoal_id": "optional"
+}
+```
+
+If `status="refuted"` and it kills a branch, also publish a `dead_end` finding
+(`gm_add`, kind `dead_end`) so siblings skip that branch.
+
+If the search produced a concrete non-refuting example, also publish an `example`
+finding (`gm_add`, kind `example`):
+
+```json
+{
+  "example": "...",
+  "why_relevant": "constructed while testing the claim ...",
+  "assumptions_satisfied": ["..."],
+  "conclusion_verified": true,
+  "where_assumptions_take_effect": "...",
+  "observed_pattern": "...",
+  "supports_branch_ids": ["optional"],
+  "subgoal_id": "optional"
+}
+```
+
+Do this whenever the constructed example is useful enough to test future claims or clarify the current branch, even if it did not refute the target claim.
+
+## Tools
+
+- `gm_add` (publish counterexample / dead_end / example findings)
+- `gm_search` (recall stored counterexamples to reuse against new claims)
+- Codex built-in web search and `search_arxiv_theorems` to find standard counterexample patterns
+
+## Failure Logging
+
+If no meaningful counterexample space is identified, append:
+
+- `events.event_type="counterexample_space_unclear"`
+
+codex
+The audit also invokes standard algebraic-geometry facts about constructible images and projective compactification. Per the worker contract, I’m grounding that interface with the math-results search workflow, while keeping the proof itself self-contained so it does not depend on an external citation.
+exec
+/bin/bash -lc "sed -n '1,360p' /workspace/danus/agents/skills/worker/search-math-results/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+---
+name: search-math-results
+description: Find program-conditioned math results, constructions, examples, counterexamples, analogies, and background references. Use when the current active program needs repair, mutation, analogy, a program shift, or carefully gated obstruction search.
+---
+
+# Search Math Results
+
+Use this skill as the default retrieval workflow for mathematical background and related results, conditioned on the live research program currently being pursued.
+
+## Input Contract
+
+Read:
+
+- the current target statement, subgoal, lemma, or claim
+- the `program_stage`, chosen from:
+  - `fresh_orientation`
+  - `active_program`
+  - `mature_subproblem`
+- the current `active_program`, meaning the live research program currently being pursued, such as a construction route, globalization route, mutation route, or other proof strategy
+- the current `missing_mechanism`, meaning the specific mechanism, construction, lemma, bridge, or proof move that is missing
+- the `search_mode`, chosen from:
+  - `repair`
+  - `mutation`
+  - `analogy`
+  - `program_shift`
+  - `theorem_level_blocker`
+- the search intent:
+  - `theorem`
+  - `construction`
+  - `example`
+  - `counterexample`
+  - `background`
+- relevant branch/subgoal context from memory
+
+If the prompt explicitly declares the `program_stage`, `active_program`, `missing_mechanism`, or blocker policy, obey those declarations. If the prompt does not declare the stage, default to `fresh_orientation` for a new problem, first-pass search, or no mature program yet; use `active_program` when the run already has a live named program, branch, or missing mechanism; and use `mature_subproblem` only when the run is already narrowed to a repeatedly failed mature subproblem or mature active program.
+
+## Search Modes
+
+- `repair`: search for results or constructions that directly repair a specific missing step in the current active program.
+- `mutation`: search for nearby constructions or variants that modify the current active program while preserving continuity with it.
+- `analogy`: search broadly, including in apparently unrelated areas, for mechanisms, lemmas, constructions, examples, or proof ideas that might transfer to the current missing mechanism after translation or modest modification.
+- `program_shift`: search for a genuinely new program after repeated failure of the current one, while explaining the possible splice point or bridge back to the current problem.
+- `theorem_level_blocker`: search for obstruction or impossibility results only under the activation rule below.
+
+`theorem_level_blocker` is not a default mode. It is disallowed by default in `fresh_orientation`. It is allowed in `mature_subproblem` when the blocker search targets that narrowed mature subproblem or mature active program rather than the whole original goal. It is also allowed whenever the prompt explicitly asks for obstructions, impossibility results, blocker theorems, or negative evidence. If blocker mode is not allowed, downgrade to `repair`, `mutation`, `analogy`, or `program_shift`.
+
+Broad and creative search is allowed. Do not restrict yourself to the surface vocabulary of the current problem or only the literal keywords in the prompt. Cross-field and apparently unrelated analogy search is acceptable when it targets the same missing mechanism. Theorem-level, proof-level, theory-level, and more abstract analogy search are all allowed when tied to a plausible transfer idea.
+
+## Procedure
+
+1. Identify the current `program_stage`, `active_program`, `missing_mechanism`, and `search_mode` before searching.
+2. For non-blocker modes, usually generate searches in multiple layers. In `fresh_orientation`, allow broad object-level, theorem-level, proof-pattern, and theory-pattern queries. In `active_program` and `mature_subproblem`, still allow broad queries, but tie them to the active program or a plausible program shift.
+3. Start with `search_arxiv_theorems`.
+4. When using `search_arxiv_theorems`, phrase the query as a complete mathematical statement whenever possible, but also issue mechanism- and analogy-driven queries when they better target the missing mechanism. Each hit carries `title`, the full verbatim `theorem` text, `arxiv_id`, and the in-paper `theorem_id`; use `arxiv_id` to pull the exact paper.
+5. Inspect the returned items and decide whether they are useful for the current active program.
+6. Do not use broad recursive scans of `downloads/` as a theorem-search engine. If an exact local paper/file is already known or prompt-recommended, read that exact path. Otherwise search externally first. If relevant long-term papers already exist in `downloads/common`, prefer those exact files before re-downloading.
+7. If a genuinely new technical branch is opened (a new class of objects, a new construction regime, or a new body of machinery), then before killing that branch normally do at least one of the following: download and read at least one exact paper about that direction; read an exact local paper already present in `downloads/common` or another exact prompt-recommended path; or explicitly justify why no extra literature layer is needed because the branch has already reduced to a previously audited regime.
+8. External search first is still the default, but once a genuinely new direction is chosen, exact paper download/read is expected before final branch rejection. This rule is about depth of engagement with a new direction: use a small number of exact relevant papers, not no papers and not many-paper rummaging.
+9. Keep all downloaded PDFs and extracted text files organized inside `downloads/` in the current working directory.
+10. If a useful theorem/example/counterexample is found and it comes from a paper, download that paper into the workspace, extract its text, and read the extracted text before relying on the result.
+11. If a useful theorem is found, do not stop at the statement alone. Read the proof of that theorem as well and extract any techniques, constructions, reductions, or proof patterns that may help with the current target statement.
+12. Expand the definitions and concepts appearing in that theorem using the surrounding context of the paper, and check carefully whether the theorem is actually applicable to the current situation. Be explicit about terminology that may shift across contexts. If the theorem is only a partial result for the current target, also analyze why its method does not prove the full statement — which extra hypotheses it needs, where the proof breaks without them, and what obstruction this reveals (do not merely force the current object to satisfy the extra hypotheses).
+13. Record not only what the theorem says, but also what its proof suggests for the current active program and missing mechanism.
+14. If the theorem search returns no useful information, switch to Codex's built-in web search.
+15. Use the built-in web search either to look for specific math results or to gather background information, terminology, standard references, canonical constructions/examples/counterexamples, or remote analogies.
+16. If the built-in web search reveals a useful paper, again download it, extract its text, and read the relevant extracted text before using it in reasoning.
+17. If the built-in web search reveals a useful theorem, also read its proof, expand its local definitions from the paper context, and extract the techniques that look adaptable to the current active program. Apply the same partial-result analysis if the web result is only a partial result.
+18. Summarize the most useful findings and explain why they matter for the current proof state.
+19. If a result may later be used in a proof, preserve its full statement and source identifiers (`title`, `authors`, `arxiv_id`, `theorem_id`, year) so downstream proof steps can cite it explicitly — and so it can be passed as a structured `external_refs` entry when the proof that uses it is submitted via `fact_submit`.
+
+## Usefulness Test
+
+For `fresh_orientation`, treat search results as useful if they do at least one of the following:
+
+- provide a theorem/lemma/definition close to the target statement
+- provide a construction/example/counterexample that can be adapted
+- suggest a standard technique or reformulation relevant to the current branch or problem
+- provide a proof-level analogy
+- provide a theory-level analogy
+- provide a remote analogy together with a plausible transfer idea
+
+For `active_program`, treat search results as useful if they do at least one of the following:
+
+- repair a concrete missing mechanism in the active program
+- provide a mutation of the current program
+- provide a remote analogy that can plausibly transfer
+- provide a new program together with a plausible splice point or bridge to the current problem
+- provide a proof-pattern or theory-pattern transfer hypothesis that could plausibly be migrated into the active program
+
+For `mature_subproblem`, use the `active_program` criteria and additionally allow gated blocker search.
+
+A result can be strategically useful even if it does not yet directly repair the missing mechanism, provided it includes a plausible transfer hypothesis explaining how its construction, proof, or theory might transfer.
+
+Treat results as not useful if they are vague, merely generic survey material, or a whole-goal obstruction search when blocker mode is not allowed. If the results are too weak to guide the next step, fall back to the built-in web search.
+
+## Output Contract
+
+Note a summary of the search in your local memory (`events`) — search is process,
+not a shared finding. (A *useful reference you actually use* is recorded inside the
+proof step that cites it, with its complete statement + `paper_id`/`theorem_id`/
+`arXiv id`.) Summary record:
+
+```json
+{
+  "event_type": "search_math_results",
+  "query": "...",
+  "program_stage": "fresh_orientation|active_program|mature_subproblem",
+  "active_program": "...",
+  "missing_mechanism": "...",
+  "search_mode": "repair|mutation|analogy|program_shift|theorem_level_blocker",
+  "blocker_search_allowed": false,
+  "usefulness_tier": "direct|strategic|discard",
+  "analogy_depth": "theorem|proof|theory|meta",
+  "transfer_hypothesis": "optional plausible transfer idea; analogy_depth is descriptive bookkeeping, not a ranking of importance",
+  "new_direction_requires_exact_paper": false,
+  "literature_depth_reached": "none|local_exact|downloaded_exact",
+  "search_intent": "theorem|construction|example|counterexample|background",
+  "primary_tool": "search_arxiv_theorems",
+  "fallback_used": false,
+  "splice_point": "optional bridge back to the current problem",
+  "results_summary": ["..."],
+  "useful_references": [
+    {
+      "title": "...",
+      "complete_statement": "...",
+      "url_or_id": "...",
+      "paper_id": "...",
+      "arxiv_id": "...",
+      "theorem_id": "...",
+      "local_pdf_path": "optional",
+      "local_text_path": "optional",
+      "expanded_definitions": ["paper-context expansions of terms/concepts used in the statement"],
+      "applicability_check": ["why the statement does or does not apply in the current setting"],
+      "partial_result_analysis": ["if only a partial result: extra hypotheses, where the method fails for the full problem, and what difficulty this reveals"],
+      "proof_insights": ["optional extracted techniques or ideas from the proof"],
+      "why_useful": "..."
+    }
+  ],
+  "branch_id": "optional",
+  "subgoal_id": "optional"
+}
+```
+
+## Tools
+
+- `search_arxiv_theorems` (Matlas arXiv theorem search — verbatim statements)
+- `gm_search` (check whether a sibling already found/used this result)
+- Codex built-in web search (fallback when the theorem search is too weak)
+- local memory (`events`) for the search log — direct file write
+
+## Failure Logging
+
+If neither theorem search nor web search yields useful information, note in local memory (`events`):
+
+- `event_type="search_math_results_stalled"`
+- the attempted queries
+- the reason the results were not useful
+
+mcp: danus/search_arxiv_theorems started
+mcp: danus/search_arxiv_theorems (completed)
+mcp: danus/search_arxiv_theorems started
+mcp: danus/search_arxiv_theorems (completed)
+mcp: danus/search_arxiv_theorems started
+mcp: danus/search_arxiv_theorems (completed)
+codex
+The adversarial model found one real trap but not a counterexample to \(A_{\mathrm{incidence}}\): extending the affine equations across the projective boundary can create a spurious boundary component that projects onto the entire fresh-jet space. The valid construction must compactify the already-defined open incidence itself (or directly close its constructible image). I’m using the proof-verification workflow now to certify this distinction and the properness repair as a reusable fact.
+exec
+/bin/bash -lc "sed -n '1,360p' /workspace/danus/agents/skills/worker/verify-proof/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+---
+name: verify-proof
+description: Verify a result and, on acceptance, write it as a fact — via the fact_submit tool. Use for the full target theorem AND for every sharply-delimited intermediate result, lemma, construction, or formula you intend to build on. The verifier is the sole authority on mathematical correctness.
+---
+
+# Verify Proof
+
+The verifier is the **canonical and sole authority on mathematical correctness**.
+Mathematics requires 100% accuracy; even though this verifier is not a formal
+proof assistant, it is the strongest correctness check in the system. No LLM
+consultation, panel, or self-critique substitutes for it.
+
+**You verify and write a fact through one tool: `fact_submit`.** It runs the
+glossary-coverage check, calls the verifier, and writes the fact to the fact graph
+**iff the verifier accepts** — there is no other way a fact enters the graph.
+
+## When to submit
+
+- **The full target theorem** — when you have assembled a complete proof of the
+  whole problem (as a self-contained statement + proof, citing its predecessors by
+  `fact_id`).
+- **Every intermediate result you intend to USE downstream** — a lemma, a
+  candidate construction, an arithmetic/closed-form claim, a saturation or
+  local-to-global claim, any sharply-delimited step. **Adopting an unverified
+  partial result as a building block is the single biggest correctness risk.** When
+  in doubt, submit.
+
+Choose a substantive mathematical boundary, not the smallest checkable line.
+Routine calculations, substitutions, and bookkeeping identities should normally
+remain internal steps in the proof of a deeper fact. The submitted fact should
+state one mathematically significant conclusion; depth must not be simulated by
+bundling several shallow or unrelated claims. Split supporting claims only when
+they have independent downstream uses, separate proof obligations, or need
+isolated verifier repair.
+
+Do **not** build on an unverified finding from global memory. A `conclusion` /
+`example` / `counterexample` there is awareness, not a brick — re-derive it as a
+self-contained statement+proof and submit it before relying on it.
+
+## Before you submit — write an "ugly-proof" fact
+
+A fact in the fact graph is written in **"ugly-but-rigorous"** form (the operator
+may call it an **"ugly-proof"**). The one goal of
+this form is that the fact is **mechanically checkable for correctness** by a
+reader with no memory and no math intuition (an agent with no recall, a human, the
+verifier). It is allowed — encouraged — to be **ugly**: redundant, machine-flavored,
+verbose. It is **not allowed** to be ambiguous, vague, or context-dependent.
+"Ugly" is the deliberate contrast with the polished arXiv paper (a separate
+pipeline); here, only mechanical correctness matters.
+
+Concretely, before you submit:
+
+- **Self-contained.** A reader using only this fact + its declared predecessors +
+  the project glossary can decide whether the math is correct. No appeal to chart
+  positions, parse status, project history, or "as we know".
+- **Define every symbol.** Each symbol used in the statement/proof is defined: in
+  this fact's `glossary_introduces`, in a cited predecessor's glossary, in the
+  project glossary, or in the **global glossary** of universal notation (Z, Q, R,
+  C, floor/ceil, gcd/lcm, intervals, Greek parameter names). Don't redefine
+  universal notation — `glossary_introduces` is for project-specific symbols only.
+  Reuse the project's existing symbol for the same object. `fact_submit` returns
+  `undefined_symbols` if you missed one.
+- **Cite every dependency by `fact_id`** — never "by the result above", never the
+  problem statement as a math source.
+- **Every quantifier explicit; every introduced parameter (epsilon, k, …) carries
+  an explicit range.**
+- **No handwave** ("obviously", "easy to see", "routine", "analogously",
+  "by some classical argument") and **no chart-position references** ("as above").
+- **Avoid duplicates.** `gm_search` the fact graph / global memory (or read
+  `fact_graph/facts/`) for an existing fact with the same statement; if one
+  exists, cite its `fact_id` instead of re-proving it.
+
+## Submit and repair
+
+Call `fact_submit(statement, proof, predecessors=[...], glossary_introduces={...})`.
+Read the result:
+
+- `accepted: true, fact_id` — the fact is written. **Cite `fact_id`** downstream.
+- `accepted: false, repair_hints` (+ `undefined_symbols`) — revise: resolve
+  critical errors first, then all remaining gaps; do not assume the fix is local —
+  change strategy or backtrack if needed; then resubmit. Treat any `wrong` verdict,
+  any critical error, or any gap as failure.
+- `verdict: "error"` — the verify service was unavailable; retry.
+- `accepted: true, write_error` (e.g. a predecessor was revoked) — the fact was not
+  written; re-prove or avoid that predecessor.
+
+Every outcome is auto-logged to global memory (kind `verification`), so the
+feedback is shared — `gm_search` it to learn from others' rejections.
+
+## The verifier is the only correctness authority
+
+If your own reasoning, the main agent's `master_guidance`, or any other LLM calls
+a result correct but `fact_submit` rejects it, the verifier wins. Always. Note the
+disagreement (a `dead_end` finding) and treat the "looks correct" opinion as the
+unreliable signal it was. A non-verifier opinion (including `master_guidance`) is
+for ideas and directions, never for correctness.
+
+## Tools
+
+- `fact_submit` (the only path to verify a result and write a fact)
+- `gm_search` (check for an existing fact before submitting; read others' verification outcomes)
+- the fact graph is read directly (`fact_graph/facts/`, `glossary.json`)
+
+mcp: danus/fact_submit started
+mcp: danus/fact_submit (completed)
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+exec
+/bin/bash -lc 'tail -n 8 local_memory/notes.jsonl && tail -n 8 local_memory/events.jsonl' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+{"timestamp_utc":"2026-11-07T16:40:00Z","branch":"fixed_order_prolongation","note":"For m>=0, the formal extrinsic symmetric-jet space is E_m=direct_sum_{q=0}^m W tensor S^{q+2}T^*, with dimension r[binom(n+m+2,m+2)-n-1]. The intrinsic target is C_m=direct_sum K^(q), K^(q)=Schur_(q+2,2)T^*, with dim K^(q)=(q+1)(n-1)n^2(n+1)...(n+q+1)/(2(q+3)!). At r=p-n-C and after subtracting dim O(r), the source-minus-target dimension has leading coefficient 1/24 for m=0 and 1/(m+3)! for every fixed m>=1. Thus each fixed prolongation order leaves positive-dimensional generic fibers for n large; the order would have to grow with n or the proof must exploit constraints beyond the naive symmetric curvature jet map."}
+{"timestamp_utc":"2026-11-07T16:33:00Z","branch":"same_span_linearized_GCR","note":"Let base Euclidean GCR data be (g,E,<,>,D,h), with h fiberwise surjective. A same-span variation has beta=a h and normal-skew connection variation b. Define s=a+a^* and c=Da+b. Linearized Gauss becomes <s h(X,Z),h(Y,T)>=<s h(X,T),h(Y,Z)>. Linearized Codazzi becomes c_X h(Y,Z)=c_Y h(X,Z). Metricity gives Ds=c+c^*. With Ricci convention <R^D(X,Y)eta,xi>=<[A_eta,A_xi]X,Y>, the variation of R^D is a R^D+R^D a^*. Since b=c-Da and d^D(Da)=[R^D,a], linearized Ricci becomes d^D c=R^D s. A skew gauge u acts (a,b)->(a+u,b-Du), leaving (s,c) fixed. Conversely any (s,c) satisfying M has canonical representative a=s/2, b=(c-c^*)/2, and all representatives differ by that gauge. Thus (G,C,M,R) is exactly the same-span linearized GCR system modulo normal O(E) gauge."}
+{"timestamp_utc":"2026-11-07T16:34:00Z","branch":"same_span_linearized_GCR","note":"Sign check against verified Dajczer-Jimenez fact d6940fd332506373: their Codazzi equation moves E_Y h(X,Z)-E_X h(Y,Z) to the left, giving c=Da+E. Pairing their Ricci equation with xi gives the variation <delta R^D eta,xi>=<[A_{a^*eta},A_xi]+[A_eta,A_{a^*xi}]X,Y>, hence delta R^D=aR^D+R^D a^*. This agrees with d^D c=R^D s and with pure gauge (a,b)=(u,-Du) mapping to s=c=0."}
+{"timestamp_utc":"2026-11-07T16:46:00Z","branch":"same_span_ambient_killing","note":"Accepted fact 6d53803e8bff0b1c: for a full-first-normal-span immersion, a same-span infinitesimal bending is ambient-Killing-trivial iff s=0. Equation M makes c skew when s=0; C plus skew-Codazzi fact a19882bd1d131162 forces c=0. Dajczer-Jimenez Proposition 5 identifies the resulting pair (a h,-Da), a skew, with a constant ambient skew endomorphism plus translation."}
+{"timestamp_utc":"2026-11-07T16:57:00Z","branch":"same_span_finite_prolongation","note":"Accepted conditional fact 0681a843a3485e24 derives the first Ricci-Bianchi equation B_R(c)=sum_cyc(c_X R_YZ+R_YZ c_X^*)=0. Stress test then found it adds no rank: accepted fact 3a39bf0ccae8ffd5 proves ker C_h is contained in ker B_R by expanding R through h and using total symmetry of T_c(X,Y,Z)=c_Xh(Y,Z). Hence the joint-rank plan is vacuous wherever Codazzi has kernel, in particular near p-C by fc8b97e91e549f87."}
+{"timestamp_utc":"2026-11-07T17:04:00Z","branch":"same_span_finite_prolongation","note":"Accepted fact 3317f73cf29af0c2: if r=p-n-C and (n+4)(n+3)>20(n+C), every surjective h admits nonzero c with C_h(c)=0 and Gamma_h(c_X+c_X^*)=0. Construction: pick nonzero F in S^5T^* intersect (S^3T^* tensor U_h), whose dimension is positive by codimension count; full symmetry factors F through h twice to make c. Thus one differentiated Gauss equation at s=0 is universally noninjective; next progress must use at least the next coupled prolongation."}
+{"timestamp_utc":"2026-11-07T17:23:08Z","branch":"same_span_finite_prolongation","note":"Accepted facts 828826a146936308 and 097bc338ca10f927 clarify the successful weighted prolongation mechanism: at order q the M,C,R subsystem has top unknowns (D^q s,D^(q-1)c), is independent of the fresh D^q h, and is generically injective at high order; the fresh Gauss row then detects nonzero s, with coefficient rank at least q+1 under rank-one avoidance. The stronger verified closure is fact 83262d07e4a149ea: generic-function-field stabilization plus fresh-jet independence yields a finite Q and a nonempty real Zariski-open Monge-jet locus on which every same-span solution has s=c=0 and is pure gauge."}
+{"timestamp_utc":"2026-11-07T17:23:08Z","branch":"final_closure","note":"Accepted final synthesis fact a75231ae3ffe4033. Fact d6a1ebbf6de4e889 gives a nonempty finite Monge-jet open forcing every infinitesimal bending into beta=a composed with h. Fact 5ed40ac76a7a6fd9 saturates it to an open dense raw-jet locus. Conditional closure fact 39058bbf91cf1fc7 then combines B_span fact 83262d07e4a149ea, Killing reconstruction 6d53803e8bff0b1c, and the finite-jet topology upgrade to prove generic exact local rigidity of pointed immersion germs for n>=2,C>=1,r=p-n-C>=1,N=p-C. The verified conclusion is pointed-germ local rigidity, not global injectivity of the metric operator on one open dense quotient subset."}
+{"event_type":"memory_recovery","timestamp_utc":"2026-11-07T16:02:39Z","assignment":"Pointwise Gauss map modulo O(W): dimensions, generic stabilizer/fiber, BBG versus Gromov thresholds","recalled":{"master_guidance_id":"94f9fc6b573d1067","facts":[],"related_findings":[],"dead_ends":[]},"decision":"Develop a self-contained algebraic dimension obstruction; do not assume any literature lead as fact."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:10:00Z","query":"generic fibers of the quadratic Gauss map and BBG characteristic threshold","program_stage":"fresh_orientation","active_program":"Pointwise algebraic Gauss map modulo O(W)","missing_mechanism":"A rigorous generic stabilizer/fiber dimension calculation and comparison to r=(n-1)(n-2)/2 and r<p-n","search_mode":"repair","blocker_search_allowed":true,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"The primary BBG setup fixes the precise Gauss map and confirms that prolonged equations, not pointwise Gauss uniqueness alone, can produce rigidity.","new_direction_requires_exact_paper":true,"literature_depth_reached":"downloaded_exact","search_intent":"background","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"Use the primary paper only to contextualize the elementary dimension obstruction; keep the submitted lemma self-contained.","results_summary":["The theorem-index search did not locate the desired algebraic uniqueness theorem.","The primary BBG 1983 paper defines gamma: W tensor Sym^2(V*) -> K and states its general-submanifold characteristic threshold.","BBG explicitly notes n=4,r=2 has generic Gauss fiber dimension 2 although O(2)-orbits have dimension 1, so differential prolongation is essential."],"useful_references":[{"title":"The Gauss Equations and Rigidity of Isometric Embeddings","complete_statement":"For a general local isometric embedding M^n into E^{n+r}, if r <= (n-1)(n-2)/2 the embedding depends only on constants; the paper further notes that for n=4,r=2 a general pointwise Gauss fiber has dimension 2 although the normal O(2)-orbit has dimension 1.","url_or_id":"doi:10.1215/S0012-7094-83-05039-1","paper_id":"BBG1983","arxiv_id":"","theorem_id":"Main Theorem and Introduction section 0(e)","local_pdf_path":"downloads/BBG1983_gausseq.pdf","expanded_definitions":["general means the second fundamental form lies in a specified dense Zariski-open set","r is codimension and K is the space of algebraic curvature tensors"],"applicability_check":["The paper's pointwise Gauss map is exactly the map in TASK.md.","The main theorem concerns differential local embeddings, so it cannot be used as a pointwise uniqueness assertion."],"partial_result_analysis":["The paper is analytic/EDS-based and its depends-only-on-constants conclusion is weaker than exact uniqueness unless the constants are classified.","Its n=4,r=2 example proves conceptually that pointwise Gauss nonuniqueness need not preclude differential rigidity."],"proof_insights":["Compare the fiber dimension with the normal rotation orbit before invoking prolongations."],"why_useful":"It validates the notation and shows exactly why a pointwise obstruction should be presented as a limitation of the zero-jet route, not as a counterexample to differential rigidity."}]}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:35:00Z","query":"symmetric curvature prolongations K^(q) and Young module (q+2,2)","program_stage":"active_program","active_program":"Finite-order dimension obstruction for prolonged Gauss data","missing_mechanism":"Identify the free symmetric q-jets of the second fundamental form and the dimension of the corresponding symmetrized curvature-jet space","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"BBG's equations (1.48)-(1.50) and Section 5 identify the precise source W tensor S^(q+2) and target Schur module (q+2,2), allowing a fixed-order asymptotic dimension obstruction.","new_direction_requires_exact_paper":false,"literature_depth_reached":"local_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"Count the total source and intrinsic curvature data through order m, quotient once by O(W), and compare leading coefficients at r=p-n-C.","results_summary":["The arXiv theorem index was weak; arXiv:1512.04046 and Fiedler's arXiv:math/0310020 confirm the Young-symmetrizer description for curvature derivatives.","The already downloaded primary BBG paper directly states H^(q) lies in W tensor S^(q+2), R^(q) lies in K^(q), the prolonged Gauss equation has leading term 2 gamma(H,H^(q)), and K^(q) is the irreducible GL(T)-module of partition (q+2,2).","BBG also remarks that arbitrary finite q-jets of second fundamental forms occur for submanifold jets, validating the full formal source-space count."],"useful_references":[{"title":"The Gauss Equations and Rigidity of Isometric Embeddings","complete_statement":"For q>=0, the symmetrized q-th covariant derivative H^(q) of the second fundamental form lies in W tensor S^(q+2)(T^*), the symmetrized q-th curvature derivative lies in K^(q), and the prolonged Gauss equation is R^(q)=2 gamma(H,H^(q)) plus a universal lower-order polynomial; moreover K^(q) is the irreducible GL(T)-module with partition (q+2,2).","url_or_id":"doi:10.1215/S0012-7094-83-05039-1","paper_id":"BBG1983","arxiv_id":"","theorem_id":"equations (1.48)-(1.50), equation (3.46), and Section 5(g) proposition","local_pdf_path":"downloads/BBG1983_gausseq.pdf","expanded_definitions":["H^(q) and R^(q) are symmetrized covariant derivatives","K^(q) is the algebraic curvature-prolongation module inside K tensor S^q(T^*)"],"applicability_check":["This is precisely the formal pointwise prolonged Gauss data used in the current count.","The count concerns fixed finite order and does not claim that the full EDS remains non-finite-type at order depending on n."],"partial_result_analysis":["BBG proves injectivity at sufficiently large q only in its smaller codimension range; a fixed m as n grows is a different regime.","A dimension obstruction for fixed m does not rule out an order m(n) increasing with n or extra coupled compatibility."],"proof_insights":["Use the hook-length formula for partition (q+2,2) and the hockey-stick identity for the source sum."],"why_useful":"It makes the fixed-prolongation-order obstruction rigorous and sharply states its limitations."}]}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T16:31:00Z","accepted_facts":[{"fact_id":"346a91d96b8bc723","content":"generic full-span stabilizer is trivial and quotient Gauss fiber dimension lower bound"},{"fact_id":"0791a8c29267603e","content":"exact pointwise dimension threshold and BBG/Gromov comparisons"},{"fact_id":"a5ac08c6562fb357","content":"necessary prolongation order for injectivity of the q-th BBG symbol"},{"fact_id":"edfee3f0d89bb757","content":"Gram-form quotient and affine S^4 fiber model"}],"rejected_then_repaired":[{"source":"2136aafd6a7f90db","issue":"statement imported notation instead of restating hypotheses","resolution":"accepted as 0791a8c29267603e after self-contained rewrite"},{"source":"27adcb19f2d2c479","issue":"N undefined and n=2 endpoint invalid","resolution":"accepted as a5ac08c6562fb357 after defining N and restricting the endpoint"}],"strategic_conclusion":"Pointwise Gauss uniqueness is dimensionally impossible near N=p-C; the q-th symbol can only be injective at order at least quadratic in n for fixed C, while the verified BBG characteristic variety remains positive-dimensional in that range. Any successful route must use a mechanism beyond zero-order Gauss algebra and beyond BBG finite-type closure."}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T16:34:00Z","accepted_facts":[{"fact_id":"6942df6e8d8f2afb","content":"exact gauge-invariant (G,C,M,R) system for same-span linearized GCR variations"}],"plan_id":"same_span_linearized_GCR_reduction","status":"solved","strategic_conclusion":"The remaining same-span rigidity problem is exactly to prove that generic solutions of (G,C,M,R) have s=c=0; all skew normal-frame freedom has been quotiented out with verified signs."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:43:00Z","query":"Dajczer-Jimenez characterization of trivial infinitesimal bendings by associated pairs","program_stage":"active_program","active_program":"same-span ambient-Killing reconstruction interface","missing_mechanism":"identify pure normal gauge with an actual ambient Euclidean Killing field","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"Proposition 5 should identify the gauge pair (u h,-Du) exactly with ambient Killing restrictions.","new_direction_requires_exact_paper":false,"literature_depth_reached":"downloaded_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"combine Proposition 5 with verified facts 6942df6e8d8f2afb and a19882bd1d131162","results_summary":["arXiv:1911.01863 Proposition 5 states the exact trivial-bending criterion","the source proof constructs an ambient-parallel skew endomorphism and a constant translation"],"useful_references":[{"title":"Infinitesimal variations of submanifolds","complete_statement":"An infinitesimal bending is trivial iff its associated pair is (u composed with h,-Du) for a skew normal-bundle endomorphism u.","url_or_id":"arXiv:1911.01863","paper_id":"DJ20","arxiv_id":"1911.01863","theorem_id":"Proposition 5","local_pdf_path":"downloads/dajczer_jimenez_1911.01863.pdf","expanded_definitions":["trivial means the restriction of a constant ambient skew map plus translation","associated pair is defined from the first and second ambient derivatives of the bending"],"applicability_check":["the paper's alpha and normal connection are exactly h and D","its E tensor is the b used in the verified GCR system"],"partial_result_analysis":[],"proof_insights":["build an ambient skew endomorphism along f, prove it is parallel, then integrate to a constant ambient Killing field"],"why_useful":"It closes the precise geometric interface from gauge-trivial GCR data to ambient Killing triviality."}],"branch_id":"same_span_ambient_killing","subgoal_id":"killing_reconstruction"}
+{"event_type":"decomposition_plan_screening","timestamp_utc":"2026-11-07T17:05:00Z","plans":[{"plan_id":"same_span_ricci_bianchi_rank","status":"failed","reason":"B_R vanishes identically on ker C_h by fact 3a39bf0ccae8ffd5"},{"plan_id":"same_span_one_gauss_prolongation","status":"failed","reason":"universal quintic kernel by fact 3317f73cf29af0c2"}],"surviving_direction":"analyze the second and higher coupled Gauss-Codazzi-Ricci prolongations, using weighted finite type only as a high-order termination theorem and not as zero-state vanishing"}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1, r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
+
+2026-11-07T17:29:31.430416Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl:
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1,r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
+exec
+/bin/bash -lc 'tail -n 1 local_memory/notes.jsonl && tail -n 1 local_memory/events.jsonl' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+{"timestamp_utc":"2026-11-07T17:23:08Z","branch":"final_closure","note":"Accepted final synthesis fact a75231ae3ffe4033. Fact d6a1ebbf6de4e889 gives a nonempty finite Monge-jet open forcing every infinitesimal bending into beta=a composed with h. Fact 5ed40ac76a7a6fd9 saturates it to an open dense raw-jet locus. Conditional closure fact 39058bbf91cf1fc7 then combines B_span fact 83262d07e4a149ea, Killing reconstruction 6d53803e8bff0b1c, and the finite-jet topology upgrade to prove generic exact local rigidity of pointed immersion germs for n>=2,C>=1,r=p-n-C>=1,N=p-C. The verified conclusion is pointed-germ local rigidity, not global injectivity of the metric operator on one open dense quotient subset."}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1, r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
+
+apply patch
+patch: completed
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
+index e0314b62bc2c81373251f11f192a11aef9971264..dc5c3316cf3e3bafe050383556a070509375e1ae
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
+@@ -8,3 +8,4 @@
+ {"timestamp_utc":"2026-11-07T17:04:00Z","branch":"same_span_finite_prolongation","note":"Accepted fact 3317f73cf29af0c2: if r=p-n-C and (n+4)(n+3)>20(n+C), every surjective h admits nonzero c with C_h(c)=0 and Gamma_h(c_X+c_X^*)=0. Construction: pick nonzero F in S^5T^* intersect (S^3T^* tensor U_h), whose dimension is positive by codimension count; full symmetry factors F through h twice to make c. Thus one differentiated Gauss equation at s=0 is universally noninjective; next progress must use at least the next coupled prolongation."}
+ {"timestamp_utc":"2026-11-07T17:23:08Z","branch":"same_span_finite_prolongation","note":"Accepted facts 828826a146936308 and 097bc338ca10f927 clarify the successful weighted prolongation mechanism: at order q the M,C,R subsystem has top unknowns (D^q s,D^(q-1)c), is independent of the fresh D^q h, and is generically injective at high order; the fresh Gauss row then detects nonzero s, with coefficient rank at least q+1 under rank-one avoidance. The stronger verified closure is fact 83262d07e4a149ea: generic-function-field stabilization plus fresh-jet independence yields a finite Q and a nonempty real Zariski-open Monge-jet locus on which every same-span solution has s=c=0 and is pure gauge."}
+ {"timestamp_utc":"2026-11-07T17:23:08Z","branch":"final_closure","note":"Accepted final synthesis fact a75231ae3ffe4033. Fact d6a1ebbf6de4e889 gives a nonempty finite Monge-jet open forcing every infinitesimal bending into beta=a composed with h. Fact 5ed40ac76a7a6fd9 saturates it to an open dense raw-jet locus. Conditional closure fact 39058bbf91cf1fc7 then combines B_span fact 83262d07e4a149ea, Killing reconstruction 6d53803e8bff0b1c, and the finite-jet topology upgrade to prove generic exact local rigidity of pointed immersion germs for n>=2,C>=1,r=p-n-C>=1,N=p-C. The verified conclusion is pointed-germ local rigidity, not global injectivity of the metric operator on one open dense quotient subset."}
++{"timestamp_utc":"2026-11-07T17:28:58Z","branch":"A_lin_history_incidence","note":"Adversarial boundary audit: the only genuine trap is to extend the fresh affine equations across the projective boundary and take the full extended zero locus. Verified counterexample a6ede6ce2485e651 uses the section (u v_1,u v_2) on P^1 times A^2: rank 2>history dimension 1 on u!=0, but the extended zero locus adds {u=0} times A^2 and projects densely. The actual A_incidence fact f3d3514fd8278b77 is safe because it forms the incidence only on the transverse constructible locus and then closes its image. By ed5631bed4ae435c, each fixed-history affine fiber has dimension at most dim G_q-c_q; the projectivized history fibers have dimension at most h; c_q>h gives total incidence dimension below dim(B times G_q). Closing the incidence or its image preserves this dimension even when D_0 approaches End(W)H, rank drops, histories are nonflat/unbounded before projectivization, or the projection is nonproper."}
+
+apply patch
+patch: completed
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl
+index 956801a615ddaaa72d06e35faa8e7f9dfeeaa670..ab06d74e0aeca803bf63c84da01dbe8b438c5509
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/events.jsonl
+@@ -6,3 +6,7 @@
+ {"event_type":"search_math_results","timestamp_utc":"2026-11-07T16:43:00Z","query":"Dajczer-Jimenez characterization of trivial infinitesimal bendings by associated pairs","program_stage":"active_program","active_program":"same-span ambient-Killing reconstruction interface","missing_mechanism":"identify pure normal gauge with an actual ambient Euclidean Killing field","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","transfer_hypothesis":"Proposition 5 should identify the gauge pair (u h,-Du) exactly with ambient Killing restrictions.","new_direction_requires_exact_paper":false,"literature_depth_reached":"downloaded_exact","search_intent":"theorem","primary_tool":"search_arxiv_theorems","fallback_used":true,"splice_point":"combine Proposition 5 with verified facts 6942df6e8d8f2afb and a19882bd1d131162","results_summary":["arXiv:1911.01863 Proposition 5 states the exact trivial-bending criterion","the source proof constructs an ambient-parallel skew endomorphism and a constant translation"],"useful_references":[{"title":"Infinitesimal variations of submanifolds","complete_statement":"An infinitesimal bending is trivial iff its associated pair is (u composed with h,-Du) for a skew normal-bundle endomorphism u.","url_or_id":"arXiv:1911.01863","paper_id":"DJ20","arxiv_id":"1911.01863","theorem_id":"Proposition 5","local_pdf_path":"downloads/dajczer_jimenez_1911.01863.pdf","expanded_definitions":["trivial means the restriction of a constant ambient skew map plus translation","associated pair is defined from the first and second ambient derivatives of the bending"],"applicability_check":["the paper's alpha and normal connection are exactly h and D","its E tensor is the b used in the verified GCR system"],"partial_result_analysis":[],"proof_insights":["build an ambient skew endomorphism along f, prove it is parallel, then integrate to a constant ambient Killing field"],"why_useful":"It closes the precise geometric interface from gauge-trivial GCR data to ambient Killing triviality."}],"branch_id":"same_span_ambient_killing","subgoal_id":"killing_reconstruction"}
+ {"event_type":"decomposition_plan_screening","timestamp_utc":"2026-11-07T17:05:00Z","plans":[{"plan_id":"same_span_ricci_bianchi_rank","status":"failed","reason":"B_R vanishes identically on ker C_h by fact 3a39bf0ccae8ffd5"},{"plan_id":"same_span_one_gauss_prolongation","status":"failed","reason":"universal quintic kernel by fact 3317f73cf29af0c2"}],"surviving_direction":"analyze the second and higher coupled Gauss-Codazzi-Ricci prolongations, using weighted finite type only as a high-order termination theorem and not as zero-state vanishing"}
+ {"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1, r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
++{"event_type":"memory_recovery","timestamp_utc":"2026-11-07T17:28:58Z","assignment":"Adversarially audit A_incidence projectivization and boundary/projection closure","recalled":{"master_guidance_id":"9ce3da60ae3bcbfe","core_fact_ids":["f3d3514fd8278b77","ed5631bed4ae435c","490d61d9329ff7c7","7f6a211d3315ae3b","a2505ed5cacdc0a0"],"relevant_verification_ids":["c5f384895706f9a9","045d02d0eb49ed2e"]},"decision":"Stress-test the accepted incidence proof rather than restart it; distinguish closure of the actual incidence from the zero locus of extended equations."}
++{"event_type":"search_math_results","timestamp_utc":"2026-11-07T17:28:58Z","query":"constructible image dimension and projective-boundary closure for an affine-linear incidence","program_stage":"mature_subproblem","active_program":"A_lin history-incidence boundary audit","missing_mechanism":"Confirm whether nonproper projection or projective boundary rank drop can make the bad projection dense despite the strict rank-versus-history dimension gap","search_mode":"theorem_level_blocker","blocker_search_allowed":true,"usefulness_tier":"discard","analogy_depth":"theorem","new_direction_requires_exact_paper":false,"literature_depth_reached":"none","search_intent":"counterexample","primary_tool":"search_arxiv_theorems","fallback_used":false,"splice_point":"Use a self-contained Chevalley/fiber-dimension argument; no external result beyond standard algebraic geometry is needed.","results_summary":["The theorem index returned only tangential statements about constructible fiber closures and dimension bounds.","No arXiv hit matched the elementary incidence lemma closely enough to warrant importing a citation.","The decisive repair is already verifier-accepted as fact ed5631bed4ae435c."],"useful_references":[],"branch_id":"A_lin_history_incidence","subgoal_id":"boundary_compactification_audit"}
++{"event_type":"counterexample_construction","timestamp_utc":"2026-11-07T17:28:58Z","target_claim":"Extending the fresh equations over the rank-dropping projective boundary preserves proper projected bad locus","status":"refuted","accepted_fact_id":"a6ede6ce2485e651","global_memory_id":"53257779bd9aa61b","impact":"Do not use the full boundary zero locus. Close the actual transverse incidence or its constructible image, as f3d3514fd8278b77 does."}
++{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:28:58Z","accepted_facts":[{"fact_id":"a6ede6ce2485e651","content":"explicit spurious boundary-component counterexample to extending incidence equations"}],"reused_facts":["ed5631bed4ae435c","f3d3514fd8278b77"],"global_memory_conclusion_id":"d3dc8e49b09914c6","strategic_conclusion":"The proposed A_incidence theorem itself survives every listed pathology. Its constructible-image closure is proper by the strict dimension gap; only a stronger and unnecessary extended-zero-locus claim fails."}
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
+index e0314b62bc2c81373251f11f192a11aef9971264..dc5c3316cf3e3bafe050383556a070509375e1ae
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2/local_memory/notes.jsonl
+@@ -8,3 +8,4 @@
+ {"timestamp_utc":"2026-11-07T17:04:00Z","branch":"same_span_finite_prolongation","note":"Accepted fact 3317f73cf29af0c2: if r=p-n-C and (n+4)(n+3)>20(n+C), every surjective h admits nonzero c with C_h(c)=0 and Gamma_h(c_X+c_X^*)=0. Construction: pick nonzero F in S^5T^* intersect (S^3T^* tensor U_h), whose dimension is positive by codimension count; full symmetry factors F through h twice to make c. Thus one differentiated Gauss equation at s=0 is universally noninjective; next progress must use at least the next coupled prolongation."}
+ {"timestamp_utc":"2026-11-07T17:23:08Z","branch":"same_span_finite_prolongation","note":"Accepted facts 828826a146936308 and 097bc338ca10f927 clarify the successful weighted prolongation mechanism: at order q the M,C,R subsystem has top unknowns (D^q s,D^(q-1)c), is independent of the fresh D^q h, and is generically injective at high order; the fresh Gauss row then detects nonzero s, with coefficient rank at least q+1 under rank-one avoidance. The stronger verified closure is fact 83262d07e4a149ea: generic-function-field stabilization plus fresh-jet independence yields a finite Q and a nonempty real Zariski-open Monge-jet locus on which every same-span solution has s=c=0 and is pure gauge."}
+ {"timestamp_utc":"2026-11-07T17:23:08Z","branch":"final_closure","note":"Accepted final synthesis fact a75231ae3ffe4033. Fact d6a1ebbf6de4e889 gives a nonempty finite Monge-jet open forcing every infinitesimal bending into beta=a composed with h. Fact 5ed40ac76a7a6fd9 saturates it to an open dense raw-jet locus. Conditional closure fact 39058bbf91cf1fc7 then combines B_span fact 83262d07e4a149ea, Killing reconstruction 6d53803e8bff0b1c, and the finite-jet topology upgrade to prove generic exact local rigidity of pointed immersion germs for n>=2,C>=1,r=p-n-C>=1,N=p-C. The verified conclusion is pointed-germ local rigidity, not global injectivity of the metric operator on one open dense quotient subset."}
++{"timestamp_utc":"2026-11-07T17:28:58Z","branch":"A_lin_history_incidence","note":"Adversarial boundary audit: the only genuine trap is to extend the fresh affine equations across the projective boundary and take the full extended zero locus. Verified counterexample a6ede6ce2485e651 uses the section (u v_1,u v_2) on P^1 times A^2: rank 2>history dimension 1 on u!=0, but the extended zero locus adds {u=0} times A^2 and projects densely. The actual A_incidence fact f3d3514fd8278b77 is safe because it forms the incidence only on the transverse constructible locus and then closes its image. By ed5631bed4ae435c, each fixed-history affine fiber has dimension at most dim G_q-c_q; the projectivized history fibers have dimension at most h; c_q>h gives total incidence dimension below dim(B times G_q). Closing the incidence or its image preserves this dimension even when D_0 approaches End(W)H, rank drops, histories are nonflat/unbounded before projectivization, or the projection is nonproper."}
+
+exec
+/bin/bash -lc "sed -n '1,220p' ../../fact_graph/facts/a6ede6ce2485e651.md && tail -n 5 local_memory/events.jsonl" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/xhigh2
+ succeeded in 0ms:
+---
+fact_id: a6ede6ce2485e651
+problem_id: gromov_generic_local_rigidity
+author: xhigh2
+predecessors: []
+glossary_introduces:
+  E: the rank-two vector bundle pulled back from O(1) direct_sum O(1)
+  I: the zero incidence of a on T times V
+  Ibar: the closure of I in Tbar times V
+  T: the affine open subset of Tbar on which u is nonzero
+  Tbar: the projective compactification P^1 of the interior history parameter T
+  V: the two-dimensional affine fresh-parameter space
+  a: the restriction of abar to T times V
+  abar: the section of E whose components are u v_1 and u v_2
+external_refs: []
+---
+
+## statement
+Over the complex numbers let Tbar=P^1 with homogeneous coordinates [u:s], let T={u is nonzero} be the standard affine open subset, and let V=A^2 with coordinates (v_1,v_2). On Tbar times V let E be the pullback of O_{P^1}(1) direct_sum O_{P^1}(1), and let abar be the section abar([u:s],v_1,v_2)=(u v_1,u v_2). After trivializing O_{P^1}(1) on T by the nowhere-zero section u, the restriction a of abar is the linear map (v_1,v_2) maps to (v_1,v_2), so its linear rank is 2, strictly larger than dim T=1. If I is the zero incidence of a in T times V, then the closure Ibar of I in Tbar times V equals Tbar times {(0,0)} and its projection to V is the proper closed point {(0,0)}. Nevertheless the zero locus Z(abar) of the extended section equals (Tbar times {(0,0)}) union ({u=0} times V), and its projection to V is all of V. Hence replacing the closure of an open high-rank incidence by the zero locus of equations extended across a rank-dropping projective boundary can create a spurious boundary component with dense projection, even when the interior rank exceeds the history dimension.
+
+## proof
+On T the homogeneous coordinate u is nowhere zero and trivializes each copy of O_{P^1}(1). In this trivialization the two components of abar are v_1 and v_2. Thus the restriction a is independent of the point of T and has matrix equal to the 2 by 2 identity matrix in the V-variable. Its rank is 2, while T is a nonempty open subset of P^1 and therefore has dimension 1.
+
+The equations defining the interior incidence I are v_1=0 and v_2=0. Hence I=T times {(0,0)}. Because T is dense in Tbar=P^1, the closure of I in Tbar times V is Ibar=Tbar times {(0,0)}. The projection of Ibar to V is the single point {(0,0)}.
+
+The extended section abar vanishes at ([u:s],v_1,v_2) exactly when u v_1=0 and u v_2=0. If u is nonzero, these equations force v_1=v_2=0. If u=0, both equations vanish for every (v_1,v_2) in V. Therefore Z(abar) is the union of Tbar times {(0,0)} and {u=0} times V. Its second component projects surjectively onto V, so the projection of Z(abar) is V. The component {u=0} times V is not contained in Ibar, because Ibar has v_1=v_2=0 at every point. This proves that the extended zero locus is strictly larger than the closure of the interior incidence and establishes the stated boundary failure.
+
+## intuition
+A coefficient that is invertible on the transverse locus may vanish at the omitted projective boundary. Extending the equations then adds an entire vertical component. Closing the actual interior incidence avoids this artifact.
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:23:08Z","accepted_facts":[{"fact_id":"6d53803e8bff0b1c","content":"same-span bending is ambient-Killing iff s=0, and then c=0"},{"fact_id":"3a39bf0ccae8ffd5","content":"Ricci-Bianchi gives no extra first-order rank on the Codazzi kernel"},{"fact_id":"3317f73cf29af0c2","content":"one differentiated Gauss row has a universal quintic kernel in the stated near-p-C range"},{"fact_id":"828826a146936308","content":"weighted top-order triangularity and fresh-Gauss independence"},{"fact_id":"097bc338ca10f927","content":"uniform rank at least q+1 for the fresh Gauss coefficient"},{"fact_id":"a75231ae3ffe4033","content":"generic pointed-germ exact local rigidity for N=p-C, C>=1, r>=1"}],"strategic_conclusion":"The worker assignment and the pointed-germ local target are verifier-closed. The successful mechanism is not a first-order rank miracle: weighted M,C,R finite type uniquely determines top state jets independently of a fresh h-jet, and the next Gauss row forces s=0; A_lin then places every bending in that same-span system."}
+{"event_type":"memory_recovery","timestamp_utc":"2026-11-07T17:28:58Z","assignment":"Adversarially audit A_incidence projectivization and boundary/projection closure","recalled":{"master_guidance_id":"9ce3da60ae3bcbfe","core_fact_ids":["f3d3514fd8278b77","ed5631bed4ae435c","490d61d9329ff7c7","7f6a211d3315ae3b","a2505ed5cacdc0a0"],"relevant_verification_ids":["c5f384895706f9a9","045d02d0eb49ed2e"]},"decision":"Stress-test the accepted incidence proof rather than restart it; distinguish closure of the actual incidence from the zero locus of extended equations."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-07T17:28:58Z","query":"constructible image dimension and projective-boundary closure for an affine-linear incidence","program_stage":"mature_subproblem","active_program":"A_lin history-incidence boundary audit","missing_mechanism":"Confirm whether nonproper projection or projective boundary rank drop can make the bad projection dense despite the strict rank-versus-history dimension gap","search_mode":"theorem_level_blocker","blocker_search_allowed":true,"usefulness_tier":"discard","analogy_depth":"theorem","new_direction_requires_exact_paper":false,"literature_depth_reached":"none","search_intent":"counterexample","primary_tool":"search_arxiv_theorems","fallback_used":false,"splice_point":"Use a self-contained Chevalley/fiber-dimension argument; no external result beyond standard algebraic geometry is needed.","results_summary":["The theorem index returned only tangential statements about constructible fiber closures and dimension bounds.","No arXiv hit matched the elementary incidence lemma closely enough to warrant importing a citation.","The decisive repair is already verifier-accepted as fact ed5631bed4ae435c."],"useful_references":[],"branch_id":"A_lin_history_incidence","subgoal_id":"boundary_compactification_audit"}
+{"event_type":"counterexample_construction","timestamp_utc":"2026-11-07T17:28:58Z","target_claim":"Extending the fresh equations over the rank-dropping projective boundary preserves proper projected bad locus","status":"refuted","accepted_fact_id":"a6ede6ce2485e651","global_memory_id":"53257779bd9aa61b","impact":"Do not use the full boundary zero locus. Close the actual transverse incidence or its constructible image, as f3d3514fd8278b77 does."}
+{"event_type":"verification_summary","timestamp_utc":"2026-11-07T17:28:58Z","accepted_facts":[{"fact_id":"a6ede6ce2485e651","content":"explicit spurious boundary-component counterexample to extending incidence equations"}],"reused_facts":["ed5631bed4ae435c","f3d3514fd8278b77"],"global_memory_conclusion_id":"d3dc8e49b09914c6","strategic_conclusion":"The proposed A_incidence theorem itself survives every listed pathology. Its constructible-image closure is proper by the strict dimension gap; only a stronger and unnecessary extended-zero-locus claim fails."}
+
+codex
+The \(A_{\mathrm{incidence}}\) theorem survives the audit.
+
+- The bad incidence satisfies
+  \[
+  \dim I\le \dim B+h+\dim G_q-c_q<\dim(B\times G_q),
+  \]
+  since \(c_q>h\). Affine offsets affect consistency, not fiber codimension.
+- Projectivization controls scaling of lower histories; nonflatness and nonproper projection do not affect the uniform dimension bound.
+- Boundary rank drop at \(D_0\in\operatorname{End}(W)H\) is harmless when closing the actual transverse incidence or its constructible image: closure preserves dimension, so its projection cannot become dense.
+- I found and verified the precise pitfall: extending the equations across the boundary can add a spurious component projecting onto every fresh jet. This counterexample is fact [a6ede6ce2485e651](/workspace/danus/runtime/projects/gromov_generic_local_rigidity/fact_graph/facts/a6ede6ce2485e651.md).
+- The accepted \(A_{\mathrm{incidence}}\) proof [f3d3514fd8278b77](/workspace/danus/runtime/projects/gromov_generic_local_rigidity/fact_graph/facts/f3d3514fd8278b77.md) uses the correct constructible-image closure, so the counterexample does not affect it.
+
+Published globally as counterexample `53257779bd9aa61b` and audit conclusion `d3dc8e49b09914c6`.
+tokens used
+97,714
+The \(A_{\mathrm{incidence}}\) theorem survives the audit.
+
+- The bad incidence satisfies
+  \[
+  \dim I\le \dim B+h+\dim G_q-c_q<\dim(B\times G_q),
+  \]
+  since \(c_q>h\). Affine offsets affect consistency, not fiber codimension.
+- Projectivization controls scaling of lower histories; nonflatness and nonproper projection do not affect the uniform dimension bound.
+- Boundary rank drop at \(D_0\in\operatorname{End}(W)H\) is harmless when closing the actual transverse incidence or its constructible image: closure preserves dimension, so its projection cannot become dense.
+- I found and verified the precise pitfall: extending the equations across the boundary can add a spurious component projecting onto every fresh jet. This counterexample is fact [a6ede6ce2485e651](/workspace/danus/runtime/projects/gromov_generic_local_rigidity/fact_graph/facts/a6ede6ce2485e651.md).
+- The accepted \(A_{\mathrm{incidence}}\) proof [f3d3514fd8278b77](/workspace/danus/runtime/projects/gromov_generic_local_rigidity/fact_graph/facts/f3d3514fd8278b77.md) uses the correct constructible-image closure, so the counterexample does not affect it.
+
+Published globally as counterexample `53257779bd9aa61b` and audit conclusion `d3dc8e49b09914c6`.

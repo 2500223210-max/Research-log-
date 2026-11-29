@@ -1,0 +1,2502 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-29T11:01:24.769759+00:00",
+  "source_base_commit": "a36990be7630a2ad35a4485414843962dc01f352",
+  "imported_file_count": 259,
+  "imported_bytes": 48900939,
+  "files": [
+    {
+      "source_path": "fact_graph/_revoked/18fb27653646c539.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/_revoked/18fb27653646c539.md",
+      "size": 1898,
+      "sha256": "fa2f1d646696bafbbf5795e2a67d12eef18ed4d38d4803e31efd8317cb29ac4e",
+      "git_blob_sha1": "07de8c2a09840146c500ce79599dd70add56db07"
+    },
+    {
+      "source_path": "fact_graph/_revoked/20dc36e279ce6fb2.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/_revoked/20dc36e279ce6fb2.md",
+      "size": 3626,
+      "sha256": "beb7ea9f83845ccb72f0f172696fc0691ec878d9e035fc74222ccd38507144ba",
+      "git_blob_sha1": "981888a9c1cbc3b9ce0e5a234bb6f5bdeeed753a"
+    },
+    {
+      "source_path": "fact_graph/_revoked/b83055c97be9d2da.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/_revoked/b83055c97be9d2da.md",
+      "size": 2150,
+      "sha256": "8dd69663ca5ec8cdeaafed72f9f519b170d6b1b4622251f28f3d7884e4de541c",
+      "git_blob_sha1": "15f2a318370405c2f10ca4d0fc1eef644da4f869"
+    },
+    {
+      "source_path": "fact_graph/facts/00dab675b3b63aaf.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/00dab675b3b63aaf.md",
+      "size": 3652,
+      "sha256": "43a9a0b15c3d4ce17c26f77856ed8e0bdaa5abf51310f3de4c86352ede566560",
+      "git_blob_sha1": "47286f9f4d17605066763839755bd2db83d9972d"
+    },
+    {
+      "source_path": "fact_graph/facts/0115b9280f0f98bb.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0115b9280f0f98bb.md",
+      "size": 4230,
+      "sha256": "374f913e9ad1498190626a99bd99234d43508237433231f58585af230df637c5",
+      "git_blob_sha1": "9f98ac288bb83d070c58531f2d0b73b18e9a8323"
+    },
+    {
+      "source_path": "fact_graph/facts/026635aa0bc7b28e.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/026635aa0bc7b28e.md",
+      "size": 3469,
+      "sha256": "e6e846ca4e5e15bf9e0f12a472ae0f5031aae73f9b347bf618e20ab18f6d9e2c",
+      "git_blob_sha1": "b20ebba81130248053989caa834f9384b9ec11bc"
+    },
+    {
+      "source_path": "fact_graph/facts/02eab6f60c66ffea.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/02eab6f60c66ffea.md",
+      "size": 904,
+      "sha256": "0e13f7a0434dcf664b0fbf5d2a995547f7d1e7f4de8347c84525759e44d5065a",
+      "git_blob_sha1": "a11e62a3260d7cf3189ff81e77af84f8728e604c"
+    },
+    {
+      "source_path": "fact_graph/facts/0348386da9f87cae.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0348386da9f87cae.md",
+      "size": 5583,
+      "sha256": "f437b4deb97e7c3ec36776348925bd67755f614793017693ed1ba32a9805a2bb",
+      "git_blob_sha1": "6b819df70f8cfc7b48794e9c59aaa252f4d9e46e"
+    },
+    {
+      "source_path": "fact_graph/facts/05c8cf7de3038a1d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/05c8cf7de3038a1d.md",
+      "size": 3575,
+      "sha256": "066dc315d3b3e48bdc7297cdceb9ca16fc33a8419d3bb311f00ef95f8c187d2f",
+      "git_blob_sha1": "e851e17c0e0e49bf709ff4099061d45b67b3a3da"
+    },
+    {
+      "source_path": "fact_graph/facts/0681a843a3485e24.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0681a843a3485e24.md",
+      "size": 4642,
+      "sha256": "26a819d0e481877e86416a092cf77d43515afbe2be27770cc9bd20cbc7afa2f5",
+      "git_blob_sha1": "ac64caff7a0c60a218cda6b54d9968f61f5e1e98"
+    },
+    {
+      "source_path": "fact_graph/facts/0791a8c29267603e.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0791a8c29267603e.md",
+      "size": 5582,
+      "sha256": "a0a68a508687d3e3ee9a1090ebf4fe02fcef49749777e809191668b8a05ad4ee",
+      "git_blob_sha1": "5ebb8ba1dc89fa86ab02d6a05db6d0c34c4fd2aa"
+    },
+    {
+      "source_path": "fact_graph/facts/07a9448a17ca00d0.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/07a9448a17ca00d0.md",
+      "size": 8322,
+      "sha256": "f6e3dd299bc0aa9b414bb5fa7c718b7df5e7b9ae9379483ce8e2c1a47a7e9b2d",
+      "git_blob_sha1": "77196fb2589e2c086508aef6cc29e20837763d9d"
+    },
+    {
+      "source_path": "fact_graph/facts/097bc338ca10f927.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/097bc338ca10f927.md",
+      "size": 3603,
+      "sha256": "6468c62acdf51c6268903550b28028af4a647238af13ee34fc347cac236d79a6",
+      "git_blob_sha1": "7fd40b870418ba834db2cdcd158f77f6342e0e77"
+    },
+    {
+      "source_path": "fact_graph/facts/0e313d081f5de427.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0e313d081f5de427.md",
+      "size": 2552,
+      "sha256": "d9968cebd352457242472af12992693b1c5c5f8521e79f8ca1333ff9f180c911",
+      "git_blob_sha1": "d53b6534d5c06ce72e4d1dcd057bfbbf49ef0fa5"
+    },
+    {
+      "source_path": "fact_graph/facts/0f856ff7e90240e1.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/0f856ff7e90240e1.md",
+      "size": 4874,
+      "sha256": "0d82e78c58923f6e321e2a7942b38d6b0a1eeb86aabd79178f4c7613b6374686",
+      "git_blob_sha1": "83e8e548e36434b4189b6a8e54e76f6011c4e9ee"
+    },
+    {
+      "source_path": "fact_graph/facts/11943bf5c6b79d58.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/11943bf5c6b79d58.md",
+      "size": 2366,
+      "sha256": "0d59bd4dcf97682ce81162c416fcae8d474aea6b1433902c98d883d7c856b6c2",
+      "git_blob_sha1": "3b58b8da8b75f6f83ec5043813b4aa2e69664d32"
+    },
+    {
+      "source_path": "fact_graph/facts/14032ef8276c013d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/14032ef8276c013d.md",
+      "size": 4995,
+      "sha256": "a1629b3772605a758e97d8c1ac3bf54a3cb2244f47b5595dcfc66154b10d5a11",
+      "git_blob_sha1": "5300b4761bf1590da7702433ddf4c0e6d9c32032"
+    },
+    {
+      "source_path": "fact_graph/facts/19a9a66f6c67867a.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/19a9a66f6c67867a.md",
+      "size": 2019,
+      "sha256": "f2ee004b65ad4fc1f7957f1606b1f120b00a447306e280e6f0c86a04bd1d86f5",
+      "git_blob_sha1": "1520c81e35878cac88010bbb37f5e5997ef0525a"
+    },
+    {
+      "source_path": "fact_graph/facts/1c1c9a5957882f66.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/1c1c9a5957882f66.md",
+      "size": 4983,
+      "sha256": "278f9f1bb855549e0e52d1788d4dd1274990ab05f373483e9e694b428b5ac6a6",
+      "git_blob_sha1": "86717df1e28329c917e896c3f9a450d500460662"
+    },
+    {
+      "source_path": "fact_graph/facts/1d4a767acff2c69f.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/1d4a767acff2c69f.md",
+      "size": 2608,
+      "sha256": "eabdeb6be0c48628ca69cadf1c0ccf0cf60447d5851847210e61879d1274d3bb",
+      "git_blob_sha1": "317182968b2266cb3ffeaf6dade9684808b4f9a7"
+    },
+    {
+      "source_path": "fact_graph/facts/20ca82e001031705.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/20ca82e001031705.md",
+      "size": 4460,
+      "sha256": "e262339ea0da1b619d557c9b99ced1e5e2a79c5bcb9219c46cc6f89f643bd0ff",
+      "git_blob_sha1": "ba9b8b1adde669752ce14d74ebe37820cbccdfa5"
+    },
+    {
+      "source_path": "fact_graph/facts/215c457fd18882f5.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/215c457fd18882f5.md",
+      "size": 4881,
+      "sha256": "a9806ee944f3f22e99db91d2461399e6a75e684d93c4027e0db3f3838a780a49",
+      "git_blob_sha1": "d4bcb88b5d9d873dd46a0c87f048f8bd74081d0a"
+    },
+    {
+      "source_path": "fact_graph/facts/224641e5d9af411f.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/224641e5d9af411f.md",
+      "size": 1758,
+      "sha256": "fbd1ba2b45353344b6b2b535e5a2894d8d80dc75f25f79572918e8d37eb130b2",
+      "git_blob_sha1": "e16ed9cb8c8a624fb8d5ff29204c440ca5d59eec"
+    },
+    {
+      "source_path": "fact_graph/facts/22a2444d51ae1542.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/22a2444d51ae1542.md",
+      "size": 2233,
+      "sha256": "50bfbc3462f4a4895c6085d721cb63d1eef1945faaacbc3446e5e8a81fe6ed97",
+      "git_blob_sha1": "290725f55594a87884f829cdb557e00971ba8c9a"
+    },
+    {
+      "source_path": "fact_graph/facts/25bf2b5f917995c9.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/25bf2b5f917995c9.md",
+      "size": 3176,
+      "sha256": "7c23951e06fc6e45170f200169a01e2546828ec3a2665b362ed11c1896f5c6e1",
+      "git_blob_sha1": "4515db77a7b39641f9679853517338df027bce6e"
+    },
+    {
+      "source_path": "fact_graph/facts/28df5170e6fe8563.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/28df5170e6fe8563.md",
+      "size": 2309,
+      "sha256": "13167017805b0ae27beb6e9ffabe56e2c413a435d5554e1693bfbdae891581db",
+      "git_blob_sha1": "2ea302eefda649e924817e2be64912039a8fb7fd"
+    },
+    {
+      "source_path": "fact_graph/facts/296a0ccee00d22e8.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/296a0ccee00d22e8.md",
+      "size": 3044,
+      "sha256": "ed4e6e2052e6d1aea68768253e1bbfaf708633209f27cde2abcf0fda1052c6a9",
+      "git_blob_sha1": "e2a6ea6d18889d38efa473c2f4acc30a9d169c8c"
+    },
+    {
+      "source_path": "fact_graph/facts/2bb84a95ed9f44b5.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/2bb84a95ed9f44b5.md",
+      "size": 2896,
+      "sha256": "5dd41571ff323bbd0695dbdfa6b06cc5b26b2f9903bcd0d060529bf831b9b522",
+      "git_blob_sha1": "00f432c0255c06cf9af27abdd2ee49dcbe2ea9ba"
+    },
+    {
+      "source_path": "fact_graph/facts/307b21fa0cea0b05.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/307b21fa0cea0b05.md",
+      "size": 1467,
+      "sha256": "945774f538ef5581abfd129d8042d3b7e5f9219bfe860a8410bda033f4f4d501",
+      "git_blob_sha1": "592b67987c351783ecbed19d59be1640ada6bd47"
+    },
+    {
+      "source_path": "fact_graph/facts/3247c3267d6a3a5d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3247c3267d6a3a5d.md",
+      "size": 2669,
+      "sha256": "e1cf5913a56ddeeb3998d13cb0c12e2ed73606e27172521d0cbc2819c4628f55",
+      "git_blob_sha1": "513ad99654feab5af62947c72930b707fe7e0333"
+    },
+    {
+      "source_path": "fact_graph/facts/325bc620f2ab7581.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/325bc620f2ab7581.md",
+      "size": 5133,
+      "sha256": "d6d8290b0ea22e7d8f3fddb6629c4beeb276501f4004befd67edfc191400a1a4",
+      "git_blob_sha1": "a905035f98bfb060b084337c95598cb4673e3f56"
+    },
+    {
+      "source_path": "fact_graph/facts/3312d5d3728fd1de.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3312d5d3728fd1de.md",
+      "size": 3997,
+      "sha256": "d2f425d78a45d15299ac5d389892a73fde6750b8186ba166dc2163ea6e11e0a8",
+      "git_blob_sha1": "337a8987c7c2e85be9f6b0ecffddd8e1a3a1aa08"
+    },
+    {
+      "source_path": "fact_graph/facts/3317f73cf29af0c2.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3317f73cf29af0c2.md",
+      "size": 4612,
+      "sha256": "eca2942055c0d9d73934e41456576808a5de00a09d11d485be295fb52e04c4a3",
+      "git_blob_sha1": "bbd40f71e6eb4749c4dddb2b6807132e6a7e73b2"
+    },
+    {
+      "source_path": "fact_graph/facts/346a91d96b8bc723.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/346a91d96b8bc723.md",
+      "size": 5523,
+      "sha256": "cef107b858c8e93259e5431a5f30bb465ac8f5afbde4f78df4410395b9ea88a6",
+      "git_blob_sha1": "258d0e0feeb4c1fdb2804172ccc2cc7ebfb01c47"
+    },
+    {
+      "source_path": "fact_graph/facts/3495bb8c7f507976.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3495bb8c7f507976.md",
+      "size": 2566,
+      "sha256": "e2c546838ef3297f591d68a4ba220137ef58b941aea9ad504eea8d8fed163c8a",
+      "git_blob_sha1": "829ee3319350f8a444dccfb99e4384fa0055dbfa"
+    },
+    {
+      "source_path": "fact_graph/facts/39058bbf91cf1fc7.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/39058bbf91cf1fc7.md",
+      "size": 4849,
+      "sha256": "d889b271d1ed3590d4b31064fd835c8efcd62420925a7de533b120bd737d337f",
+      "git_blob_sha1": "755af251d425afeb980f188a8ebb0a5d8bc0e234"
+    },
+    {
+      "source_path": "fact_graph/facts/3919c879a677ea93.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3919c879a677ea93.md",
+      "size": 3385,
+      "sha256": "121bd818d4a105f8a3e640bbae612632d5083cf45afbbd08722c7a9a4c8e4f49",
+      "git_blob_sha1": "65f1023d638496c00a7e8c6d4f5f725cf6f3de08"
+    },
+    {
+      "source_path": "fact_graph/facts/3a39bf0ccae8ffd5.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3a39bf0ccae8ffd5.md",
+      "size": 3698,
+      "sha256": "f08dfc40a8f1700f7e39f035b42b9fb1cdea69d0fccad48cb84a419f47b1525a",
+      "git_blob_sha1": "eb1f0141b3dbc3d161ea20d18977eb61a7b91ad9"
+    },
+    {
+      "source_path": "fact_graph/facts/3b3341f1fe5f8ce8.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3b3341f1fe5f8ce8.md",
+      "size": 2044,
+      "sha256": "3fc1eeeced561322428ec4b54ba8a44307625aa35cd1e833d2dbb224e73d1e38",
+      "git_blob_sha1": "6fa9c03e56881d98b69153dbc80987d55732d372"
+    },
+    {
+      "source_path": "fact_graph/facts/3ecc8a99d7f1317b.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/3ecc8a99d7f1317b.md",
+      "size": 3282,
+      "sha256": "01ab79af89e06fb4720155e7330eee9cf6934183ccba978b8bcd943515552eb5",
+      "git_blob_sha1": "7410b2a3c6362ad95648ad7420926964cb8d44a7"
+    },
+    {
+      "source_path": "fact_graph/facts/41b7336e80a21b52.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/41b7336e80a21b52.md",
+      "size": 3363,
+      "sha256": "1bd337b025ccdb67783409d240004915cfbbe9bf94c04a357f811b41955a234b",
+      "git_blob_sha1": "9ae79c25a7644c928da3a5e307f69d2f9a405b00"
+    },
+    {
+      "source_path": "fact_graph/facts/442fb933624bd538.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/442fb933624bd538.md",
+      "size": 6477,
+      "sha256": "2d06132b59463389237619abcaef4681d80f10848dab29652ea13ae4a9df6351",
+      "git_blob_sha1": "a6aba0d95f6c77dca7f6b997a4e39ede326e9a28"
+    },
+    {
+      "source_path": "fact_graph/facts/44de0acdf3d78179.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/44de0acdf3d78179.md",
+      "size": 4230,
+      "sha256": "b39f05c4fdfc49e8e3d3c249c7aa9306c0a6c52df87920d777a8b63e3b64ac27",
+      "git_blob_sha1": "d837c024b968c56f3a62c7474a79eb19fe706c90"
+    },
+    {
+      "source_path": "fact_graph/facts/45ea3b0d271f8fd2.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/45ea3b0d271f8fd2.md",
+      "size": 2684,
+      "sha256": "786d99804df6cd761c79b9fb95a404b3e683ac2f3d9d5d9c9d354d5a17d9f746",
+      "git_blob_sha1": "cd623dfedb450e58af3752e7d2eb3ce42cb6357c"
+    },
+    {
+      "source_path": "fact_graph/facts/4635b04ab8fe503f.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/4635b04ab8fe503f.md",
+      "size": 7043,
+      "sha256": "10da6248abba3d90a8850d3f8912b43521f15c015e07d2ab3f0bed4faaff0039",
+      "git_blob_sha1": "203943dc0cc072d745429de2609c35c6af718534"
+    },
+    {
+      "source_path": "fact_graph/facts/46dafb510242359c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/46dafb510242359c.md",
+      "size": 5518,
+      "sha256": "26c430322199eb598ea04bdc843ccdfc573786f0f14a08f43c22389a091c2dc7",
+      "git_blob_sha1": "b338aa758156a665f0a03a3725df322b2d562a2f"
+    },
+    {
+      "source_path": "fact_graph/facts/490d61d9329ff7c7.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/490d61d9329ff7c7.md",
+      "size": 6906,
+      "sha256": "ed01a1cacbc618e2128ea53d7a61239a087b2c36de2f074dd6ea5f72a603685d",
+      "git_blob_sha1": "cd0dd4b69a8092856458e056d6f4b136cada0010"
+    },
+    {
+      "source_path": "fact_graph/facts/4a1240f534823a89.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/4a1240f534823a89.md",
+      "size": 3043,
+      "sha256": "505765503dd06089cb13c6e80998626327830bbf31dac5b29600e39ac3e45653",
+      "git_blob_sha1": "fb5c3941df41450159e7f034fae9ad6286c2ab21"
+    },
+    {
+      "source_path": "fact_graph/facts/5755acbea620cf8e.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5755acbea620cf8e.md",
+      "size": 4426,
+      "sha256": "bd0a345c98d95576dc4bb51bf0efa54faf94c21f0f69cf03dd902c5c5e4899e0",
+      "git_blob_sha1": "3ec260e2aab0acd590cde4aeae7a90b3c9aaf7bc"
+    },
+    {
+      "source_path": "fact_graph/facts/58417c0c57050d27.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/58417c0c57050d27.md",
+      "size": 12703,
+      "sha256": "9506872d9ed52a4ee430631c95802494008a8bf0f9faf02603942c3570475797",
+      "git_blob_sha1": "2de4a239362923894de27f5c76f2f2d4d59e81fa"
+    },
+    {
+      "source_path": "fact_graph/facts/5a542985cd0d2054.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5a542985cd0d2054.md",
+      "size": 1954,
+      "sha256": "1fabe6002cdfb09d236986d62dacc1d07814f894cc2e197dd6f25d78e146f9fd",
+      "git_blob_sha1": "49e72a10b8b1f07b98daa13d38470eb4b372bb75"
+    },
+    {
+      "source_path": "fact_graph/facts/5adfc3f6d731d968.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5adfc3f6d731d968.md",
+      "size": 2785,
+      "sha256": "615eb59fa341cd2a10358f29b6705536c557bdbcfc15d561d727e6d5be3d0ed9",
+      "git_blob_sha1": "9ff5765f1b28bd3f3021dfeca804be123802af61"
+    },
+    {
+      "source_path": "fact_graph/facts/5b1bdde823aef6ad.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5b1bdde823aef6ad.md",
+      "size": 16930,
+      "sha256": "9ed96fb4ee8dc06206f657852814d27dbb7cd8b52033551a1c81207195d8e08e",
+      "git_blob_sha1": "0b5b79ee9929cac8b7782cf79b13e132f1f1e576"
+    },
+    {
+      "source_path": "fact_graph/facts/5ed40ac76a7a6fd9.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5ed40ac76a7a6fd9.md",
+      "size": 6438,
+      "sha256": "fcf42ebc3df2c01d5e54fbcebaac69b1dda999473fb4996461779786fa15977b",
+      "git_blob_sha1": "0a59034174df01a6c544b77553a912fe2f6ed2b0"
+    },
+    {
+      "source_path": "fact_graph/facts/5ef9b2a95b37245d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/5ef9b2a95b37245d.md",
+      "size": 3051,
+      "sha256": "96c42ceaebc2866bf35519b3a4a1f05d3ef9915973a45f580d504360cc5485f2",
+      "git_blob_sha1": "a4e436584c452a3a3ace51ea882df674030c726e"
+    },
+    {
+      "source_path": "fact_graph/facts/612669a43fded6ef.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/612669a43fded6ef.md",
+      "size": 7600,
+      "sha256": "902e812270617e20503115e9bd85761683ef2271aa3b4385d9b1ad362eef68ca",
+      "git_blob_sha1": "4c15ebd719398fdbeeb4cbfe5f110626279f8792"
+    },
+    {
+      "source_path": "fact_graph/facts/6794adc3748a7380.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6794adc3748a7380.md",
+      "size": 3924,
+      "sha256": "9faade944c5bdd47a251a6469cb86122d409e64768e74328e66db59f825ce712",
+      "git_blob_sha1": "b974c71173ee295b880869be3fef1d48e8e2689b"
+    },
+    {
+      "source_path": "fact_graph/facts/6942df6e8d8f2afb.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6942df6e8d8f2afb.md",
+      "size": 6756,
+      "sha256": "b6dfce2dc9669a76952c9b53e8a6fa561f660dde2343f7717ed0517163ea839c",
+      "git_blob_sha1": "8555b688dd80a57c53718a8656a1590ac3d37721"
+    },
+    {
+      "source_path": "fact_graph/facts/6a0c3f902f67fa20.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6a0c3f902f67fa20.md",
+      "size": 1489,
+      "sha256": "0e53d6c247527b1704339954ae862ee0ee510e34e41c663846aa28a0767aeabd",
+      "git_blob_sha1": "4e2d2a282e6dfc5783659b09e8cc00a33798b4ea"
+    },
+    {
+      "source_path": "fact_graph/facts/6a62e5e236dc0100.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6a62e5e236dc0100.md",
+      "size": 1927,
+      "sha256": "8f30d6160747b237ddcd3664e337ea7ca67c3021567ae8eca9e1bf97617f8d29",
+      "git_blob_sha1": "857493f7f9ed70bd1154e24699ff7a72bedca224"
+    },
+    {
+      "source_path": "fact_graph/facts/6ce55156057a325c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6ce55156057a325c.md",
+      "size": 3543,
+      "sha256": "5472086fac7accfbdab8047fea920a6093d4d9fe102f717c31ea19463bee7b93",
+      "git_blob_sha1": "49ab83f9be9ffef987f87824a16e027f69bdc4df"
+    },
+    {
+      "source_path": "fact_graph/facts/6d53803e8bff0b1c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/6d53803e8bff0b1c.md",
+      "size": 5338,
+      "sha256": "7d2fd70cf896042e85ccdbfbeaa4d4d1bbc6b4ad62402038d7de2b1a01f50122",
+      "git_blob_sha1": "e03166692ff374fe4e7b0851234a29f307a179bc"
+    },
+    {
+      "source_path": "fact_graph/facts/71e81407f8566fff.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/71e81407f8566fff.md",
+      "size": 6852,
+      "sha256": "bfb5c39de712c4dd83eacee91f9dc3f07e7a2055a4772629587a392a44cdc8d0",
+      "git_blob_sha1": "e318e71a42984f766eab1b77947e1a89d8872ebd"
+    },
+    {
+      "source_path": "fact_graph/facts/7f6a211d3315ae3b.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/7f6a211d3315ae3b.md",
+      "size": 4685,
+      "sha256": "43aeb1e2ec92880d163121ace0fc83e967e60edc8ad383e61a7b5dfa3bb2f201",
+      "git_blob_sha1": "8870e3eeb409e99580fad455dcef4477f77c18ee"
+    },
+    {
+      "source_path": "fact_graph/facts/80ed9e378547ded2.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/80ed9e378547ded2.md",
+      "size": 4128,
+      "sha256": "d51cee7733e5cbc979ea6b9ef8a8485550ca83a4d584be685ce71a4b2eea4d53",
+      "git_blob_sha1": "c68e3fc95340a5130d778ff3df2a62313c567205"
+    },
+    {
+      "source_path": "fact_graph/facts/828826a146936308.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/828826a146936308.md",
+      "size": 5709,
+      "sha256": "a02f02552694484456d748e04bd8bf6ba76be3f1896d148cdc3edd080eca5eab",
+      "git_blob_sha1": "c614e77b9f3c5556ef06613a7a70ad6168a0d684"
+    },
+    {
+      "source_path": "fact_graph/facts/83262d07e4a149ea.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/83262d07e4a149ea.md",
+      "size": 12314,
+      "sha256": "4bec7194dc5bc6f42f624477ef0cef5f4df26f3e10f82e8e00d65ee9a1d7e313",
+      "git_blob_sha1": "adc038ae3f64e57db9e4e026bbf39da5e18be07d"
+    },
+    {
+      "source_path": "fact_graph/facts/83f66e45e8c91280.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/83f66e45e8c91280.md",
+      "size": 2189,
+      "sha256": "812fbb51f3b5523a4ad08ff93f8c039a288eb9761d33147195403cf8d638b77e",
+      "git_blob_sha1": "12d318d32d02b7c99c03540d7990b7f216f096f4"
+    },
+    {
+      "source_path": "fact_graph/facts/854baf492632f543.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/854baf492632f543.md",
+      "size": 2274,
+      "sha256": "d9f2b875e12c94cd626d7d79e9c0f928d9a693071631bb057e39ea2ee31b0523",
+      "git_blob_sha1": "053e3e133b27a59c08e13bfa29030a5f18c0839d"
+    },
+    {
+      "source_path": "fact_graph/facts/8eb8d93b9c43bcb9.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/8eb8d93b9c43bcb9.md",
+      "size": 3716,
+      "sha256": "b36a288efa4557dd73fc941597a00d692796a9d739a15bff1a12820b2b2b9fa7",
+      "git_blob_sha1": "1996b25de612ae190e9c882628000bc3743f8f06"
+    },
+    {
+      "source_path": "fact_graph/facts/937402198af63c8b.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/937402198af63c8b.md",
+      "size": 2873,
+      "sha256": "74ac23454c4c04fee34747af4a915e8782b9b0664a5dddf69611f1e5c4a35531",
+      "git_blob_sha1": "925653839f42799d48b3fd5859ccb32a07f5ffb4"
+    },
+    {
+      "source_path": "fact_graph/facts/978faa72037df509.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/978faa72037df509.md",
+      "size": 5255,
+      "sha256": "be844da976da9905b4200a42b44a27bbf2880d87a200ba395e8f4a0868104733",
+      "git_blob_sha1": "c3540b42360d0d3a27b4342c28dba649f38c72cf"
+    },
+    {
+      "source_path": "fact_graph/facts/98607d9eb194b55f.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/98607d9eb194b55f.md",
+      "size": 8449,
+      "sha256": "f6913099b6d01a013d74fa13ac60ba9e01801076734570e04b6e1a986545bc08",
+      "git_blob_sha1": "ffd5b8fc23bb8f347e245d22fd8d0383d33af930"
+    },
+    {
+      "source_path": "fact_graph/facts/98b30b0157af21b7.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/98b30b0157af21b7.md",
+      "size": 2259,
+      "sha256": "b271df9e920ae3b052e174d7cc5d02e7befc6c44a83f9f521bf4fbe9319fff6a",
+      "git_blob_sha1": "351d42438f1f330c970b6d2c613865db3ffa89ae"
+    },
+    {
+      "source_path": "fact_graph/facts/9d4f039a807fc11b.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/9d4f039a807fc11b.md",
+      "size": 5545,
+      "sha256": "b411c2b4c26c6f69019fe445fcbe40dbd48bf5fae635a1707ded60dd16631855",
+      "git_blob_sha1": "35fc6f9cdd947a388c05500ec6c070ddf899ac6b"
+    },
+    {
+      "source_path": "fact_graph/facts/a0cdbb36114c6988.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a0cdbb36114c6988.md",
+      "size": 2551,
+      "sha256": "8922db2206454463da822b72d81f387c2b1620cae8fb99af07f7726c34f1bfde",
+      "git_blob_sha1": "053631e4401f157d5e0d9b38fd0b013eee1a9f0e"
+    },
+    {
+      "source_path": "fact_graph/facts/a19882bd1d131162.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a19882bd1d131162.md",
+      "size": 2289,
+      "sha256": "0ed74b2c5005d0a4b47dc60558033c5ce32afc2fbf12505f0bc2af1bae98240d",
+      "git_blob_sha1": "96b6a7673ba263305795fe6a3f9f69cf4cbcb2f2"
+    },
+    {
+      "source_path": "fact_graph/facts/a2505ed5cacdc0a0.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a2505ed5cacdc0a0.md",
+      "size": 9243,
+      "sha256": "c879f4b0cb25d40e2435036f82662cf356d810587551c9e4495be2e64bb2314a",
+      "git_blob_sha1": "010ecb1511fa35eaa30ff6bad92899c9f448d6b9"
+    },
+    {
+      "source_path": "fact_graph/facts/a29013690addb881.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a29013690addb881.md",
+      "size": 5706,
+      "sha256": "b142980ff1214ae11e25f651f7edd24677c1c6d238389d2dfdb944669865f152",
+      "git_blob_sha1": "102847035c6376afd3b94836d966585323b7fcd5"
+    },
+    {
+      "source_path": "fact_graph/facts/a3fa259d06fab7e5.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a3fa259d06fab7e5.md",
+      "size": 4577,
+      "sha256": "351f06a130dc8ba01684685463c4e95234857bb264e01628ddfa1eb24adfac8e",
+      "git_blob_sha1": "e9af1ead77e0a75573fc9dd9aee68dad03cb3d17"
+    },
+    {
+      "source_path": "fact_graph/facts/a4288ce6dcd9e603.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a4288ce6dcd9e603.md",
+      "size": 12863,
+      "sha256": "9a8e50be50a8a5e32a0103c2b18a5017199609d599251d1e8c4c7124bb0cd0c6",
+      "git_blob_sha1": "42503425f22c8ffee7538b954bd710ec32547bb6"
+    },
+    {
+      "source_path": "fact_graph/facts/a5ac08c6562fb357.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a5ac08c6562fb357.md",
+      "size": 5853,
+      "sha256": "b1ab37dbbd22fa495ed0641bce91a6e90f689f8e0d4e61ba833dac363ad2d062",
+      "git_blob_sha1": "115d93137e3eba44cd61ea0fd6111b74d500e006"
+    },
+    {
+      "source_path": "fact_graph/facts/a6ede6ce2485e651.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a6ede6ce2485e651.md",
+      "size": 3169,
+      "sha256": "f1d66c37b86fe9314759040a8cf468c59001ed32f8b599ac83834b8c3090fc91",
+      "git_blob_sha1": "263b1e74537b52955f2f88e4825323f1b85c8652"
+    },
+    {
+      "source_path": "fact_graph/facts/a75231ae3ffe4033.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a75231ae3ffe4033.md",
+      "size": 3259,
+      "sha256": "fe473fb73338e21a08221ca9003f9128618637330ed58b944540cbfd3ce62e47",
+      "git_blob_sha1": "1ec8c8d7bada9549417257a10b905b8ea8c7c06c"
+    },
+    {
+      "source_path": "fact_graph/facts/a752597c087ad6b9.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/a752597c087ad6b9.md",
+      "size": 2200,
+      "sha256": "a988de6f9c0d5499a5211dcb704749b43e654e3c3c2ca4b1202890ad07331e90",
+      "git_blob_sha1": "234ff4dcac92a8a8774bbc015336e4d5a7abca14"
+    },
+    {
+      "source_path": "fact_graph/facts/aad248a15daa4089.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/aad248a15daa4089.md",
+      "size": 3322,
+      "sha256": "eceb06542b5d064b07648a5163ae65738dfde822473defd97db8f7e4da7adf95",
+      "git_blob_sha1": "9ade4e9895c847719e85b57a37f95242399321f8"
+    },
+    {
+      "source_path": "fact_graph/facts/b38b20088526020d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/b38b20088526020d.md",
+      "size": 6321,
+      "sha256": "a985400dc4c483796dbbdab5c8abef390ef3ff70ca46279319b3824deb25dcd7",
+      "git_blob_sha1": "6f5fe280fa1e28409a21adbe5dad86c4b19fbe18"
+    },
+    {
+      "source_path": "fact_graph/facts/b4b6f92dff6e103e.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/b4b6f92dff6e103e.md",
+      "size": 4651,
+      "sha256": "0a4d5d626bb2a08898a5dbe6b2de02a82516659e64e4e9fbdf89626fa7f38cf6",
+      "git_blob_sha1": "59b86381ba839a349c9d4b091a37aa48954f77f9"
+    },
+    {
+      "source_path": "fact_graph/facts/bad91e9001e6d65d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/bad91e9001e6d65d.md",
+      "size": 2052,
+      "sha256": "6e6a93581cb78ac51ec0053e3ab6ff5e0720799251bbd87e2f0aee53980acc85",
+      "git_blob_sha1": "8d99ff48197088ba7752eae355e29c2b563f3517"
+    },
+    {
+      "source_path": "fact_graph/facts/c017bc991d2305ed.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c017bc991d2305ed.md",
+      "size": 1918,
+      "sha256": "91345fa3bc76ae1c64edf54014e33fcaede35c6975e07dec0de35aec5212c69f",
+      "git_blob_sha1": "6dda973054d61a5272c7d0c71c17132ab7a43aee"
+    },
+    {
+      "source_path": "fact_graph/facts/c0602d3f78380e28.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c0602d3f78380e28.md",
+      "size": 3189,
+      "sha256": "cc4c48e987fe2f5a0a327213af2c64e1be30abc6326b58b501e03fbcfe59a323",
+      "git_blob_sha1": "744b6ad1c6bcb82bf608f25264a188571e761ce6"
+    },
+    {
+      "source_path": "fact_graph/facts/c3b19b2f31b61fbe.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c3b19b2f31b61fbe.md",
+      "size": 1941,
+      "sha256": "137865346710d77d3300e8f98cb150ffed00054b1dc0dcdff19cf014b6a285a4",
+      "git_blob_sha1": "685846911bd255b0e1751efa1b539a3bb82f1be4"
+    },
+    {
+      "source_path": "fact_graph/facts/c5b0dc4890fa8b00.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c5b0dc4890fa8b00.md",
+      "size": 4777,
+      "sha256": "a778f5c4c5a0dd043cb409e448d9d1e4272d8b464c90441800b1b19414b80e38",
+      "git_blob_sha1": "9d58324fcca31130915fb679c7f5c1e949637b73"
+    },
+    {
+      "source_path": "fact_graph/facts/c7063aed4fc64f71.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c7063aed4fc64f71.md",
+      "size": 2575,
+      "sha256": "a31157cda1e9f122cf9ecbafab482d19e811535c15ac10863bc666d258203d2a",
+      "git_blob_sha1": "5c1c767f94703cb1a39d3ded3f6b9e94ce4b1f00"
+    },
+    {
+      "source_path": "fact_graph/facts/c98a404dfc79aa4a.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/c98a404dfc79aa4a.md",
+      "size": 5187,
+      "sha256": "a5a505e8c05c8e6c90cf4daab96a10e060ff5424566901ba1816e9c5b416dac9",
+      "git_blob_sha1": "505ee8ca514c87be7e3e4123a5bcfd35fa8e378c"
+    },
+    {
+      "source_path": "fact_graph/facts/cc43163824c377fb.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/cc43163824c377fb.md",
+      "size": 5022,
+      "sha256": "a814183d9faeff5fc00f83a101a1fdc994ad9fbbb1f979377d30588a03bd39d0",
+      "git_blob_sha1": "2299401fd631e1ffd2a596bdcc62bb9afb47a3f0"
+    },
+    {
+      "source_path": "fact_graph/facts/d1d61629401804e1.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/d1d61629401804e1.md",
+      "size": 6823,
+      "sha256": "9d1a8ac42af43330676a11eb76e3f22979db1792db8237407f0e4cf8bdceac72",
+      "git_blob_sha1": "91c5afeb3880100bfffd0f90b8fc6ffbbc0351ef"
+    },
+    {
+      "source_path": "fact_graph/facts/d2ccc85433cc0cb1.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/d2ccc85433cc0cb1.md",
+      "size": 4999,
+      "sha256": "95bb39b4fee86137e1cf905edb3f26672999b084f334c0c355e33ab33a3028d9",
+      "git_blob_sha1": "cd0ee68e3b6c39d237b16d65df99343a1752b3fd"
+    },
+    {
+      "source_path": "fact_graph/facts/d3fe90756b7e076d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/d3fe90756b7e076d.md",
+      "size": 2493,
+      "sha256": "403ae07d4e860099bb6c2b0cb7598bdf11dfb88c8ced8bbcf70af6a492aab45f",
+      "git_blob_sha1": "b56753709f55200360ad4d5eccec32f8dbce1b10"
+    },
+    {
+      "source_path": "fact_graph/facts/d6940fd332506373.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/d6940fd332506373.md",
+      "size": 3254,
+      "sha256": "918f33b43e3485fcd8d1c0e6e9fbb155d5ed842af0353af0d219a1280de6baa3",
+      "git_blob_sha1": "2fd3426b7eb224889e9ad3224e407c253894664c"
+    },
+    {
+      "source_path": "fact_graph/facts/d6a1ebbf6de4e889.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/d6a1ebbf6de4e889.md",
+      "size": 10829,
+      "sha256": "69b0db4605962cfe8d7d42a52f3e44053d12bcab035401427cf0d84769aa9016",
+      "git_blob_sha1": "9815587b8484fc5035046d4149ebbe490d3bc5c5"
+    },
+    {
+      "source_path": "fact_graph/facts/de1c3a5cc90d66e3.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/de1c3a5cc90d66e3.md",
+      "size": 2301,
+      "sha256": "ef1506531c0b2a191a2cff610b714955e5263274743dad25fbb4e9f5d5e70370",
+      "git_blob_sha1": "c2c51e6f4dba295182b1780c8b81e61c88b52365"
+    },
+    {
+      "source_path": "fact_graph/facts/e2d4def8b7f3dc9a.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/e2d4def8b7f3dc9a.md",
+      "size": 5477,
+      "sha256": "1588bb2577d1a208e12920d63822ab66479f0ec86a01aa5d5c7365cf5817c560",
+      "git_blob_sha1": "67fc0d983631883ed54920ec81368c359d9f03eb"
+    },
+    {
+      "source_path": "fact_graph/facts/e4d70cd58cd22aa9.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/e4d70cd58cd22aa9.md",
+      "size": 2447,
+      "sha256": "fb29204414cc144e99b7ab1350c30fc9aba2af3027e56146ee9af44c62654f91",
+      "git_blob_sha1": "26272a87edca415d802eabc6ef393875f736c19d"
+    },
+    {
+      "source_path": "fact_graph/facts/e71dd68befd5702b.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/e71dd68befd5702b.md",
+      "size": 2713,
+      "sha256": "5aa82a281337779c8fd5f5197117a564cc4fc9a5557b50a99791505970e62eea",
+      "git_blob_sha1": "b0ea55b11252e604711f9acadf7b02c0cfa06e8f"
+    },
+    {
+      "source_path": "fact_graph/facts/ed5631bed4ae435c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/ed5631bed4ae435c.md",
+      "size": 2913,
+      "sha256": "731354744d3f0e047dc594a973850a6184eea59ffa6e57819bdeed2fe8ff8e27",
+      "git_blob_sha1": "8046ae6487d6c8de130bfbbc7d5ba3adf49ee775"
+    },
+    {
+      "source_path": "fact_graph/facts/edfee3f0d89bb757.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/edfee3f0d89bb757.md",
+      "size": 6531,
+      "sha256": "c787ffe223178876d6987b1502699d1f665a6312139a2bbe9e5f712de4ace353",
+      "git_blob_sha1": "f53d4a9970273147bc6f73f02d3935e065bcf56c"
+    },
+    {
+      "source_path": "fact_graph/facts/f06774e475ccdace.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f06774e475ccdace.md",
+      "size": 8839,
+      "sha256": "4f306a65b69c8b91f044e245c7fa1a3b29a55bd526409331c34c6ab39b49e9f5",
+      "git_blob_sha1": "8533dfbc27a6b09593916cb9b47cbfb36ac465d9"
+    },
+    {
+      "source_path": "fact_graph/facts/f1e454ccd60bff91.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f1e454ccd60bff91.md",
+      "size": 9816,
+      "sha256": "6e95605b17d8422dd6a778101e0a71d94f081e7b595cfac20adbfb257338b26d",
+      "git_blob_sha1": "9da91ea40372b104b307d2dabf986af14d6dd3e3"
+    },
+    {
+      "source_path": "fact_graph/facts/f3a3598e33c87423.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f3a3598e33c87423.md",
+      "size": 2614,
+      "sha256": "32796a85aad779d0d38ea06c24547d2bb704c385c54bf61f920860bcb2437fcc",
+      "git_blob_sha1": "66e674f2dc235a42efb4ba8ea26848482c754285"
+    },
+    {
+      "source_path": "fact_graph/facts/f3d3514fd8278b77.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f3d3514fd8278b77.md",
+      "size": 9691,
+      "sha256": "9c7005181b59289de932389014d4b9a0173a262df7009055221bb1daeaf8c148",
+      "git_blob_sha1": "7dfd01515b20ca7e7acf8288c85a2848eb6f5fd6"
+    },
+    {
+      "source_path": "fact_graph/facts/f5ab815815ce43e8.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f5ab815815ce43e8.md",
+      "size": 8206,
+      "sha256": "9a7eb6dd31af099d841fa09ae8593a53fbcb21bb8065c917114efebbbc4e75d9",
+      "git_blob_sha1": "59dcc252be0cd0809f940e6de0a73806a22ba06b"
+    },
+    {
+      "source_path": "fact_graph/facts/f76c5548d5c05e2e.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f76c5548d5c05e2e.md",
+      "size": 3209,
+      "sha256": "67b9458d054531676a540f069c26cce4c2064cd32dcb3b59b48a7e59cf485976",
+      "git_blob_sha1": "4a02f2a2137ad30beff4b544515b1ef17a467cc9"
+    },
+    {
+      "source_path": "fact_graph/facts/f87956dab596ae0c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f87956dab596ae0c.md",
+      "size": 2685,
+      "sha256": "3db653ee50df9468367abfcdde093d392f712f1954f62b2dffe6935d77c43687",
+      "git_blob_sha1": "a45443920a7b2b6d59e41fe664669d7932b4b6f5"
+    },
+    {
+      "source_path": "fact_graph/facts/f8b7d849e0cf055d.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/f8b7d849e0cf055d.md",
+      "size": 1887,
+      "sha256": "1a64f2b722c032e1d3d252902707fcd13a898c318950614cd605ff67d0bd33d9",
+      "git_blob_sha1": "07323572c45b478eecb3405ff682d5a3cf7f04a1"
+    },
+    {
+      "source_path": "fact_graph/facts/fbe96eb7e9126753.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/fbe96eb7e9126753.md",
+      "size": 5634,
+      "sha256": "862f6e23b1383cff42a8a00960ff36d8a251dcc46868351a8824f4b5dda18593",
+      "git_blob_sha1": "a1dbefa86aedab348f00ef0056a51f3671b13a56"
+    },
+    {
+      "source_path": "fact_graph/facts/fc8b97e91e549f87.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/fc8b97e91e549f87.md",
+      "size": 4254,
+      "sha256": "ca9f7ea021d613425534c26b730bf86251892ad132377327bbb59b7e8112252c",
+      "git_blob_sha1": "ea413762329256ca8d8cf0bdc11ab1d4dbebe65f"
+    },
+    {
+      "source_path": "fact_graph/facts/fd71907f579dea4c.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/fd71907f579dea4c.md",
+      "size": 3439,
+      "sha256": "5c97746f7c37abc55f2bae43c5c4181987acaa0b05a96103b031175ea5c14dfe",
+      "git_blob_sha1": "51e23984f74c1b8db92a9466de6ef064b1d3e9d2"
+    },
+    {
+      "source_path": "fact_graph/facts/fdca85fc934c0378.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/facts/fdca85fc934c0378.md",
+      "size": 2508,
+      "sha256": "04b80e2413fd917ab1420c0e92623584d8fc08dd1d20a0c18c02132ede16d345",
+      "git_blob_sha1": "ef40a2c9cbd67dd416084e2e16bdb6fa6423bdb2"
+    },
+    {
+      "source_path": "fact_graph/glossary.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/glossary.json",
+      "size": 40286,
+      "sha256": "eda9297fddc885d2440270083f385acafb08ddd296dc5d098b3b04b2141c3384",
+      "git_blob_sha1": "ed618a583c7c4258afc77690eb0b84476d6c0b7d"
+    },
+    {
+      "source_path": "fact_graph/revocation_log.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/revocation_log.jsonl",
+      "size": 837,
+      "sha256": "5a585e8580453cca74d92a0b3f9e634e77da4b6819bf9d08ff2e3dde31c0cbaa",
+      "git_blob_sha1": "edde8c7449b8fda4a435b1e8c5949a96c6808b19"
+    },
+    {
+      "source_path": "global_memory/conclusion.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/conclusion.jsonl",
+      "size": 138158,
+      "sha256": "29bb95d3b1b9eb2585e4a1db3a52bdf283a1707cbbaef72c00dfacdd76752118",
+      "git_blob_sha1": "8ab0754764d87a648def0793ff840f249eaf21d8"
+    },
+    {
+      "source_path": "global_memory/counterexample.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/counterexample.jsonl",
+      "size": 38724,
+      "sha256": "38750953212e21878955a9a92e77e66d990fe5825ce3a0b1043f1e32bc2ce667",
+      "git_blob_sha1": "ebd6d911472b2950cf12ee55d2de2c932d02d057"
+    },
+    {
+      "source_path": "global_memory/dead_end.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/dead_end.jsonl",
+      "size": 17076,
+      "sha256": "871b138d056c25d0d28f9a4e4bc312436060e4d6e3928859e3f40da0c2ab6bbd",
+      "git_blob_sha1": "7e5cf53842e94269ba366df0d7aef7ed6bd0edc3"
+    },
+    {
+      "source_path": "global_memory/direction.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/direction.jsonl",
+      "size": 9016,
+      "sha256": "afd9485121d046d47f510933806c60ae67151b4b61b492163351578b5bc60437",
+      "git_blob_sha1": "d7969c6e70d0aa43c6cece5ec5d9bfc485424db9"
+    },
+    {
+      "source_path": "global_memory/elaboration.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/elaboration.jsonl",
+      "size": 104761,
+      "sha256": "08c19585804c386dcdf6e58b9fbbc0f00778fe5e7dcb3efe66982e3fcf4f6e77",
+      "git_blob_sha1": "0bcefc2d36b1176237de8c03e06cfe5b25ca9377"
+    },
+    {
+      "source_path": "global_memory/example.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/example.jsonl",
+      "size": 3964,
+      "sha256": "e74cc01296508b32bafaf252063361fb75537f4d48f5aba75a21c4a50ace220d",
+      "git_blob_sha1": "c78ab9453732eaeb28f82ce458108b5d5e790616"
+    },
+    {
+      "source_path": "global_memory/master_guidance.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/master_guidance.jsonl",
+      "size": 83929,
+      "sha256": "1a24d39149d6e2f08c398a3f1b093674d67db1b01bb72c9a29aa0e1d9b075c68",
+      "git_blob_sha1": "ef981dd3ee9ec913012f91799e191471e777e46e"
+    },
+    {
+      "source_path": "global_memory/obstacle.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/obstacle.jsonl",
+      "size": 12555,
+      "sha256": "513feb68539a5c58de8203695d9a4beda263bf5dc3adb7eb15b6bc88f4050f52",
+      "git_blob_sha1": "e2895cdad1fc12d63efb13eb7abdf8f8f559da3c"
+    },
+    {
+      "source_path": "global_memory/plan.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/plan.jsonl",
+      "size": 27447,
+      "sha256": "856a34c4238f39e986dcb95cbdf4e2ae27cbbd777d035f4526af6975c2e3bcd6",
+      "git_blob_sha1": "dc55820cf90011b648d2333346d36b787996551e"
+    },
+    {
+      "source_path": "global_memory/proof_attempt.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/proof_attempt.jsonl",
+      "size": 187457,
+      "sha256": "8f24c34db6638ddb69fd75e4075ea50aed10496663c02b8942b93613c01547a2",
+      "git_blob_sha1": "d815f664805a6493549eb676c8b5671c4d4efc06"
+    },
+    {
+      "source_path": "global_memory/verification.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/global_memory/verification.jsonl",
+      "size": 367732,
+      "sha256": "aba63a2053a7025b7d76c8ea0d123253afd6fa73d731a058e42518cd9322a54c",
+      "git_blob_sha1": "8b5c39f6c6150d445256e99c7db7fbbc827ac811"
+    },
+    {
+      "source_path": "paper/.provenance.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.provenance.json",
+      "size": 506,
+      "sha256": "8e354982e79c8736506fa465ed595954244ee42a1220a58ffe68806f17b89332",
+      "git_blob_sha1": "f1a0fdd7b8919eb2e3fedf985a9d78cdb9bb6f33"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-07T19-05-46.422888+00-00-paper_write/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-07T19-05-46.422888+00-00-paper_write/log.md",
+      "size": 460742,
+      "sha256": "014efdbcece2dec67ba1bd8543bd88a083e43978c833b920732c4ec91fa081bb",
+      "git_blob_sha1": "c2cb1254e01d6a4f656d493947083cb45b08e38d"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-07T19-13-09.120392+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-07T19-13-09.120392+00-00-paper_revise/log.md",
+      "size": 233352,
+      "sha256": "9f4c3db4bcefed7e0cc83636275ac3f13908ba6ae9c24ae18a8ca93a26805069",
+      "git_blob_sha1": "437e086f17f282bdcc5fff51a107ec2df59138fc"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-07T19-15-29.973603+00-00-reference_audit/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-07T19-15-29.973603+00-00-reference_audit/log.md",
+      "size": 187552,
+      "sha256": "f6b6204f62de977fc0a28bb8e896ff998300a12a24d64fba40fb2ff6f8716717",
+      "git_blob_sha1": "fc2db628faef033b5d294ba295cbdd6328d8a8e9"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T09-12-22.198439+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T09-12-22.198439+00-00-paper_revise/log.md",
+      "size": 360757,
+      "sha256": "c4791f583e76119b988c640f0bab5e1c38c995f35ec8d7072d79ca2a7825327d",
+      "git_blob_sha1": "426e682e0141410cf7e61efbd9ce2391d2499996"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T09-16-52.941655+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T09-16-52.941655+00-00-paper_revise/log.md",
+      "size": 266186,
+      "sha256": "aa939ae70845e0ebf0f61f37cf6d3eebe29b9c0b025d6df3a79080b2f1c520ea",
+      "git_blob_sha1": "12d838c0d8ccd23c7f18646aebb82cb9c7c38929"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T09-27-36.395289+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T09-27-36.395289+00-00-paper_revise/log.md",
+      "size": 294121,
+      "sha256": "7e808dbb61168012cdbbeea25b3dffb0f952fdcf8746cae1b9ba861deb3a4b3f",
+      "git_blob_sha1": "2bc5c987e6014f35029781aef657ff17158c53c0"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T09-30-05.914068+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T09-30-05.914068+00-00-paper_revise/log.md",
+      "size": 259052,
+      "sha256": "2c87b1bace16154f3a0f3bafd7fde39606077bf05ad40e8f1a048a1a05809e93",
+      "git_blob_sha1": "0cdbc5043ef69d584868471fb76cbb7cb5af46a2"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T10-30-38.700884+00-00-paper_verify_math/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T10-30-38.700884+00-00-paper_verify_math/log.md",
+      "size": 191735,
+      "sha256": "0b1d1d3db9a0687fcc65a8fc27284287e6f5da20246d36f55938c8e6374a412b",
+      "git_blob_sha1": "d80a8aa913c7a55cd0240b580f03865cd67e3e4b"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T11-05-58.781800+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T11-05-58.781800+00-00-paper_revise/log.md",
+      "size": 192161,
+      "sha256": "f1605638c9ee5f72c3116898b089a82d1900521fd3c0fa5709a7316348009ae5",
+      "git_blob_sha1": "3f57e5ae5e02d14b70792196e98536bd0dce6f30"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T11-12-20.887854+00-00-paper_verify_math/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T11-12-20.887854+00-00-paper_verify_math/log.md",
+      "size": 218078,
+      "sha256": "933a4de39548f326aea14c8ac0ec1b1aa3d0d0ae6af8db882f8fb1541ffab4a8",
+      "git_blob_sha1": "d5e942261e9fb0e028c80baa319955397137e26e"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T11-28-12.901002+00-00-paper_revise/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T11-28-12.901002+00-00-paper_revise/log.md",
+      "size": 478834,
+      "sha256": "fb634f7347a6665777a1a5f298c64773306642be408ac2fdd0bcabc3dc77a633",
+      "git_blob_sha1": "59fda4d66e4cb90899022ddeb83450ad96b66924"
+    },
+    {
+      "source_path": "paper/.runs/2026-11-08T11-35-08.425073+00-00-paper_verify_math/log.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/.runs/2026-11-08T11-35-08.425073+00-00-paper_verify_math/log.md",
+      "size": 217460,
+      "sha256": "e81441ff10c12c728dfd5596b7ce741193e9b0b5879577a318528c5674454329",
+      "git_blob_sha1": "be6663ec660a692b8b74c97cc5a967b56836407d"
+    },
+    {
+      "source_path": "paper/main.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/main.pdf",
+      "size": 277575,
+      "sha256": "a9ffe52945b9b70e56817c8ae60b0f10f1f34eacac9d7e399ee78653d619815a",
+      "git_blob_sha1": "14de6b21e140a2752660640218c1a9e12fc5917f"
+    },
+    {
+      "source_path": "paper/main.tex",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/main.tex",
+      "size": 93234,
+      "sha256": "3961e2943d307724eb9a4cf35752ddf54da752511bad18f2fea508f856d827c3",
+      "git_blob_sha1": "3bcf79bdb8ec69223084eaab46f719dbcd16265e"
+    },
+    {
+      "source_path": "paper/MANUAL_REFERENCE_CHECK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/MANUAL_REFERENCE_CHECK.md",
+      "size": 5465,
+      "sha256": "6de5cf96e783e04f6e218c9b44391e1c601cb7a0575c5d4c8f528b765c4e6965",
+      "git_blob_sha1": "8d5ef635b403ee65aefb06d3f84739c098098cae"
+    },
+    {
+      "source_path": "paper/PENDING_REVISION_NOTES.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/PENDING_REVISION_NOTES.md",
+      "size": 10486,
+      "sha256": "08bb3b73cf353463a3bb7e41299a613f88c3df84965de8a4be717d37f80f517f",
+      "git_blob_sha1": "c4e7125004bb0e07b855d769af476502e0286672"
+    },
+    {
+      "source_path": "paper/PROJECT_BRIEF.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/PROJECT_BRIEF.md",
+      "size": 2470,
+      "sha256": "578bf24d81b0925d29d66262862daeea91114a4db8622aa61aeabae12ae119e2",
+      "git_blob_sha1": "c886268fc596c84f8dbf4747095cdf57f211001a"
+    },
+    {
+      "source_path": "paper/REFERENCE_LEDGER.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/REFERENCE_LEDGER.md",
+      "size": 2821,
+      "sha256": "dca6c5cbeceffbe3ea950790cdcbfdf4cffd9ebdaad47e0fcdafc3d77e565550",
+      "git_blob_sha1": "bfaeaf127ef15c1a08597a06f16032aea64ac183"
+    },
+    {
+      "source_path": "paper/REVISION_LOG.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/REVISION_LOG.md",
+      "size": 23355,
+      "sha256": "eafe6a7552a1c8d60ed4ed1c9ac21a9b3b8f5cf7bd6a82e99d62a1a606f6539b",
+      "git_blob_sha1": "4a4dfe865c06db8cdfa0274659fc767609746fba"
+    },
+    {
+      "source_path": "paper/VERIFY_LEDGER.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/paper/VERIFY_LEDGER.md",
+      "size": 866,
+      "sha256": "0bf4274d39ca69921e34da1b22b741fe351fd8b1c1655c41a8ccafb844253f35",
+      "git_blob_sha1": "1e8afd0f8ae0b31edd2c2ec3bb71961829c46aed"
+    },
+    {
+      "source_path": "PROBLEM.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/PROBLEM.md",
+      "size": 5817,
+      "sha256": "b389281136e06473e9ca942ca6430f4fa0d60a38bfeb7727506b3a9bc88f3680",
+      "git_blob_sha1": "7554ac6c5942d128e536b5cde0da0f8e93e66135"
+    },
+    {
+      "source_path": "project.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/project.json",
+      "size": 212,
+      "sha256": "50e3cc6e1db459d98878b23a04f0d3d78319f50921f10f30f6982fc2e0d9c0c1",
+      "git_blob_sha1": "4bf1a787aa3daebb7963fa58e564e18a3bf47996"
+    },
+    {
+      "source_path": "TARGET.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/TARGET.md",
+      "size": 210,
+      "sha256": "64ed3571fb8492ebe0c65d9926b2c5509b20c8459ea7461f29085f66b7a61e25",
+      "git_blob_sha1": "7ccca1fc37ad31deddf9a13500f0c2d2339f74c4"
+    },
+    {
+      "source_path": "workers/high/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/.role",
+      "size": 68,
+      "sha256": "acb577008018855bcc915712af85ddf37aa7161ca256ffc25f0d4cc4f2beb6fa",
+      "git_blob_sha1": "d871962c5a534c6f269daa3b78cc837b7a36b553"
+    },
+    {
+      "source_path": "workers/high/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/.status.json",
+      "size": 506,
+      "sha256": "75e0227d936c81bb00d6ed08f6ad9b095be5f5eae51dece07f474ad146a538d9",
+      "git_blob_sha1": "2d3e237cc940458ccdac2b1aca0b54da5f59764e"
+    },
+    {
+      "source_path": "workers/high/downloads/gromov_1985_isometric_immersions.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/downloads/gromov_1985_isometric_immersions.pdf",
+      "size": 498395,
+      "sha256": "6a5cc51eff0e874de98f13bf94fc042b1c2a1fd3da34c0c2970b94fc5552c7bb",
+      "git_blob_sha1": "d0a2677c95591f2044701a27a9eb3268e2139385"
+    },
+    {
+      "source_path": "workers/high/downloads/gromov_1985_isometric_immersions.txt",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/downloads/gromov_1985_isometric_immersions.txt",
+      "size": 11734,
+      "sha256": "bb316ce51e1f8a36c19cfbffd334f264e90cc15cec834f4a6aa533cedbe3fe20",
+      "git_blob_sha1": "c72ae3fcbf9a276fc9bf123088c3e1ba3ef1445d"
+    },
+    {
+      "source_path": "workers/high/downloads/gromov_page131.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/downloads/gromov_page131.png",
+      "size": 260060,
+      "sha256": "341b133b54f3b9dedb81a5b37f7c7af5621eb8a89d0b67482d555a33c3906d1a",
+      "git_blob_sha1": "f3fbf5c51e58af82a31708bf26075ecd623dbcb5"
+    },
+    {
+      "source_path": "workers/high/downloads/gromov_page132.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/downloads/gromov_page132.png",
+      "size": 330066,
+      "sha256": "de57ce4abda30084715918e1923c4f5c13c28a25e90a0b7fa41fc4088548ae7a",
+      "git_blob_sha1": "56e5f85124dc6144d7e1ff2acc1b97f03f98d790"
+    },
+    {
+      "source_path": "workers/high/downloads/gromov_page133.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/downloads/gromov_page133.png",
+      "size": 288750,
+      "sha256": "a500ebba725481713ce0754c8a5243787ce54cdba94f5539447ab3cfbe739c47",
+      "git_blob_sha1": "a7c1454c080db8f7793f9b73cef4bd0ccb2412b1"
+    },
+    {
+      "source_path": "workers/high/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/local_memory/events.jsonl",
+      "size": 6054,
+      "sha256": "f9bb5edb5b4beb7fa33607501ac4730ebc304de80e39f8cd0abba8d9f6b039da",
+      "git_blob_sha1": "a6c340efd8aa966ad58017824dc97c90ed8308e8"
+    },
+    {
+      "source_path": "workers/high/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/local_memory/notes.jsonl",
+      "size": 5688,
+      "sha256": "c08e965d6b76d8a8295653d9d75f0a851b25ff06d5fbd077900793c159f546d2",
+      "git_blob_sha1": "0397ddbae81fcb3a1ba0cc58ca535e0f4bdba774"
+    },
+    {
+      "source_path": "workers/high/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/high/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/logs/round_1.log",
+      "size": 971321,
+      "sha256": "68ab7191fba41e0c180cfacad2b7d2e53f4e696da16a96fd11689fe279e822e7",
+      "git_blob_sha1": "3bf52b76e9fe448eee4e50fda96b69d0ab86279b"
+    },
+    {
+      "source_path": "workers/high/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/logs/round_2.log",
+      "size": 45513,
+      "sha256": "50a0b2ff02b95afc81e75d0af8734968985d0f9a221f6f5b9b7fb25df77882e1",
+      "git_blob_sha1": "2ff44dfe082b058dd954570284e4ec4952165a19"
+    },
+    {
+      "source_path": "workers/high/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high/TASK.md",
+      "size": 1364,
+      "sha256": "bc08e26cd3ba3b6525f75f90fc2208a0e07b8475de1b9159b4e212555fcc4e5e",
+      "git_blob_sha1": "34b01c35c72e388eb04a75b2753c335408dfe098"
+    },
+    {
+      "source_path": "workers/high2/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/.role",
+      "size": 69,
+      "sha256": "5647a8285ffb3faae2e9a2d1c9682a30c88d990aca209ae8b9f4e7b8028b0b1d",
+      "git_blob_sha1": "04bab7e07bf1b4231711ce21d58ea3443afcd25f"
+    },
+    {
+      "source_path": "workers/high2/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/.status.json",
+      "size": 507,
+      "sha256": "cd49e434067f0280d54e7888f32c2b3d7103521421209d675cec5131ea730120",
+      "git_blob_sha1": "599b2a7384f1eb87d787843f6fd26eee7114bfca"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG1983_gausseq.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG1983_gausseq.pdf",
+      "size": 5981613,
+      "sha256": "94916d15e5e27707e3b295d2cb62bef5d635c6042e1b58d62b5dfe61d75173f9",
+      "git_blob_sha1": "75581894f589a120cca040ad5b84909c861411d2"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG1983_gausseq.txt",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG1983_gausseq.txt",
+      "size": 193651,
+      "sha256": "293e81060e9309a91b21bf16148bd46ad08a15e6adf3c6dc8adf8313342cecfd",
+      "git_blob_sha1": "83643e7e0a3a9fd7741d6d0b197d91877bd1665f"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_exact-52.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_exact-52.png",
+      "size": 188224,
+      "sha256": "6d3dd1d120d562639fa7095845472ed6ab964794ff75be9ff3415d903ad498c3",
+      "git_blob_sha1": "290b0c8a5ec3f66ea51550f9556da6037242e4bd"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_exact-53.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_exact-53.png",
+      "size": 311199,
+      "sha256": "17c4f26cd70a8ddbb216a2d654cd4c4763b60f184787ac61158dc0d1a54825a1",
+      "git_blob_sha1": "ec7cfda938458c9c9145486fd5f009a21b18f5c7"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_general-42.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_general-42.png",
+      "size": 205022,
+      "sha256": "bacd3720f84a034b1a16892acbf46994029fa87eddafdf8eddce10aaebd264e3",
+      "git_blob_sha1": "518391c6240b0979e7f7da5b50c95773e2e465dd"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_main-02.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_main-02.png",
+      "size": 269065,
+      "sha256": "cc95c6ca09d50d76f5dbf9796da60e0c3174b25127636c18150300225f49bf69",
+      "git_blob_sha1": "b45a4ac5d59bb0bb138c1728d34f32a618061f9d"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_page-50.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_page-50.png",
+      "size": 162004,
+      "sha256": "0aa67b37195a7667e109e979a4bfd8a366d5b1a106b1336fe8f34aa547029388",
+      "git_blob_sha1": "1fc43af93215f32fb87af5106319bb7edc670b35"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_page-51.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_page-51.png",
+      "size": 208580,
+      "sha256": "b9e959c2ce996603e8fe5adc676f1cde4c76cb65be1a0e993f61c621a0e17d4b",
+      "git_blob_sha1": "330e96c332af190595c7a204bac7effca4ca5589"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_step2-44.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_step2-44.png",
+      "size": 179672,
+      "sha256": "738ca66ccd5a32ea9227ec4de12cbc0a1340c9ca5cd55be68babe590d78a834a",
+      "git_blob_sha1": "4c93a56c83ebc189367c71d38e61afb66076fca0"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_step2-45.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_step2-45.png",
+      "size": 167362,
+      "sha256": "60c3389d09da1f1d01c844cddb5dad367e98dc8afb04b4bd7c5cbb9a3c56d29d",
+      "git_blob_sha1": "c1f8a47566dcf1d5bc77ad0630f8b5f67e6f9e3e"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_thmA-35.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_thmA-35.png",
+      "size": 217413,
+      "sha256": "6fed7174ecab882cc0377ae03c67dde2c8feed218c58210889aa2890c1496410",
+      "git_blob_sha1": "c9295b18f8e30717aa15aa9bd48f2f9fe96d5876"
+    },
+    {
+      "source_path": "workers/high2/downloads/BBG_Z-40.png",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BBG_Z-40.png",
+      "size": 191272,
+      "sha256": "00f6eab18372b954fe088a090f425f412449198d6c80809cdf680706d6dcbe19",
+      "git_blob_sha1": "83c03e9e38cf39b9ae1de34260925a0532fcaab2"
+    },
+    {
+      "source_path": "workers/high2/downloads/BCG1982_exterior_differential.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BCG1982_exterior_differential.pdf",
+      "size": 5026150,
+      "sha256": "be2d6e6bef669793f6d857cb0d408176cce00d570150c3ece29b9d6ea9b9bb2b",
+      "git_blob_sha1": "d7eacb0294a1e08cef5e2e473fe859a833af4cf5"
+    },
+    {
+      "source_path": "workers/high2/downloads/BCG1982_exterior_differential.txt",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/BCG1982_exterior_differential.txt",
+      "size": 60,
+      "sha256": "3145aa55a01a70f7e2f8603ac9c64e90a3985b0a61048089ccfcd4405b808206",
+      "git_blob_sha1": "ba05c3154979e001cdf98ebd1a93e14c58bde798"
+    },
+    {
+      "source_path": "workers/high2/downloads/page-50.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/downloads/page-50.pdf",
+      "size": 42505,
+      "sha256": "683d81a4a4d1da8d68cd97f4ce209ae19c6d4e3dbdccbb3faeca1043096b81b3",
+      "git_blob_sha1": "ebcebaca52b6894a5354bb84ba7cabd403c2560a"
+    },
+    {
+      "source_path": "workers/high2/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/local_memory/events.jsonl",
+      "size": 12196,
+      "sha256": "e9e33ddda1fc94a416e09288c98feb4bb56f4ad71d22af3702a454b71af0c401",
+      "git_blob_sha1": "e67fa07802f603353f09e21d4b2d9640dc4139bc"
+    },
+    {
+      "source_path": "workers/high2/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/local_memory/notes.jsonl",
+      "size": 7693,
+      "sha256": "f22aab71d2d253dc30e4dca515e622eb97438808868a8fd29eb24b4170a020b8",
+      "git_blob_sha1": "f02dc2637b532dc9ac0a269b3eb12828da917010"
+    },
+    {
+      "source_path": "workers/high2/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/high2/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/logs/round_1.log",
+      "size": 168966,
+      "sha256": "7c706941bd0e7c558795aa338763e4de7565b27122f712abfb4723ddb2cced3b",
+      "git_blob_sha1": "d2ed39cee22ce790d1822393e3bdd4e7c119d075"
+    },
+    {
+      "source_path": "workers/high2/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/logs/round_2.log",
+      "size": 113902,
+      "sha256": "4867b9fc4d970538ec85c0325b0c5cbbb3d1f8aff949324912c8c06c843299b4",
+      "git_blob_sha1": "2c12093801a1e047c3377a4051c0f1be2c5a516d"
+    },
+    {
+      "source_path": "workers/high2/logs/round_3.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/logs/round_3.log",
+      "size": 226435,
+      "sha256": "ffc35e919804424d4cb05b39fee785397a2fac91e19d1c58f8ccf5954f9a5731",
+      "git_blob_sha1": "840c9eba171492189b1954bd2ed3c1370b0a9dd2"
+    },
+    {
+      "source_path": "workers/high2/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high2/TASK.md",
+      "size": 1132,
+      "sha256": "3a5288b2de7d67950a01a7ae90a3a7caedda55a5ab09604bdc379aaf6ba7e134",
+      "git_blob_sha1": "f8eab241a86e3390e67d538948fc7fcaa4407753"
+    },
+    {
+      "source_path": "workers/high3/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/.role",
+      "size": 69,
+      "sha256": "e49b914cb771d69b2d2e82bee8325b31d492056e98f5211ec7801399749748da",
+      "git_blob_sha1": "164415932bc54f02acd9b852eb09562a7be5610f"
+    },
+    {
+      "source_path": "workers/high3/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/.status.json",
+      "size": 492,
+      "sha256": "6adf9425705aca9b3e04fbc4967be2569fe1391c0a9488e9fb6062627ad4d4f3",
+      "git_blob_sha1": "45c460a6391eae65a9eff4f91b7935876ed0e8c7"
+    },
+    {
+      "source_path": "workers/high3/downloads/1911.01863-source.tar",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/downloads/1911.01863-source.tar",
+      "size": 12431,
+      "sha256": "99b5ade61f562f38e765d7d47f7c4c1926bface17f1f5f7a60268a25dc00aa76",
+      "git_blob_sha1": "13825c71f32b50813e1122c30a51dfa9579b48fe"
+    },
+    {
+      "source_path": "workers/high3/downloads/BBG1983_gauss_equations_rigidity.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/downloads/BBG1983_gauss_equations_rigidity.pdf",
+      "size": 5981613,
+      "sha256": "94916d15e5e27707e3b295d2cb62bef5d635c6042e1b58d62b5dfe61d75173f9",
+      "git_blob_sha1": "75581894f589a120cca040ad5b84909c861411d2"
+    },
+    {
+      "source_path": "workers/high3/downloads/isometricinfnew.tex",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/downloads/isometricinfnew.tex",
+      "size": 41012,
+      "sha256": "a44327040fd8889ccd3addeba3c5c30116453794f926e7a00729e2584d0aab8e",
+      "git_blob_sha1": "10444d98f0ed4264a87d904d09d53de2a5fdf85f"
+    },
+    {
+      "source_path": "workers/high3/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/local_memory/events.jsonl",
+      "size": 14801,
+      "sha256": "1d791f0ffb85b2d375563b08dab36764179e716f9a028e0e4ad09ebfc483fb78",
+      "git_blob_sha1": "9317a286a1cef8935057654f434fa4397a6ee4b6"
+    },
+    {
+      "source_path": "workers/high3/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/local_memory/notes.jsonl",
+      "size": 8871,
+      "sha256": "c0b98894ef5668cb4aaa2c3be65dced4741adcb23b72822cf59dd490b2318f09",
+      "git_blob_sha1": "94b5ec3ddbc81530154eb19c6924d428fdaf03c7"
+    },
+    {
+      "source_path": "workers/high3/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/high3/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/logs/round_1.log",
+      "size": 123290,
+      "sha256": "4eb9e39382b3d673f72851a5395fe6bfc28df3946f76b99bcf8fcd0f31f6c091",
+      "git_blob_sha1": "3ecafd597a03d15059a6ae5021c0482af94d8951"
+    },
+    {
+      "source_path": "workers/high3/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/logs/round_2.log",
+      "size": 303050,
+      "sha256": "b084f43d49615339fd63f03929efa9d64b491d302a86ffcc41c578b79ec732f0",
+      "git_blob_sha1": "5410c7c2831505e0f41bb9bdb1c6c59257b8ea44"
+    },
+    {
+      "source_path": "workers/high3/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/high3/TASK.md",
+      "size": 2097,
+      "sha256": "6909b4fb482ca1b9cfd81f67f5a55bd94c1f445ce3756eecc9a2a40f072db2e1",
+      "git_blob_sha1": "14d10287b415c7a45a04ca733fbe60980af5f5c9"
+    },
+    {
+      "source_path": "workers/xhigh/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/.role",
+      "size": 71,
+      "sha256": "0dc05cf452c3fdac6229ee62970773516672595874d98a05901092977ef27094",
+      "git_blob_sha1": "e41d3ba6157e9173994d88fbbce4fbde38014248"
+    },
+    {
+      "source_path": "workers/xhigh/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/.status.json",
+      "size": 511,
+      "sha256": "a3798186eb622367aed0e1e27d53b075232dade07f11053e51c37fbe95ed57c2",
+      "git_blob_sha1": "bb312ab0386f5c0079ff2a98afb912a91cdceb58"
+    },
+    {
+      "source_path": "workers/xhigh/downloads/bbg_1981_pnas.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/downloads/bbg_1981_pnas.pdf",
+      "size": 715795,
+      "sha256": "7eaa7139349678883aafa9a32d61c12e64768c79bc744ebc35edcf5fd3a52767",
+      "git_blob_sha1": "b8fb29ba5527f91516a1e7171a0f94d157e6e476"
+    },
+    {
+      "source_path": "workers/xhigh/downloads/bbg_1983_gauss_equations.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/downloads/bbg_1983_gauss_equations.pdf",
+      "size": 5981613,
+      "sha256": "94916d15e5e27707e3b295d2cb62bef5d635c6042e1b58d62b5dfe61d75173f9",
+      "git_blob_sha1": "75581894f589a120cca040ad5b84909c861411d2"
+    },
+    {
+      "source_path": "workers/xhigh/downloads/gromov_1985_isometric_immersions.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/downloads/gromov_1985_isometric_immersions.pdf",
+      "size": 498395,
+      "sha256": "6a5cc51eff0e874de98f13bf94fc042b1c2a1fd3da34c0c2970b94fc5552c7bb",
+      "git_blob_sha1": "d0a2677c95591f2044701a27a9eb3268e2139385"
+    },
+    {
+      "source_path": "workers/xhigh/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/local_memory/events.jsonl",
+      "size": 8556,
+      "sha256": "bdfd8b05b8a542be68248a6250c9fce9e680eeb3ea53aa57519f0b1ba3683010",
+      "git_blob_sha1": "c37240bb14c060f50a754816aacd0ddfaf4513a1"
+    },
+    {
+      "source_path": "workers/xhigh/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/local_memory/notes.jsonl",
+      "size": 4184,
+      "sha256": "88f12ed491b23429364e41e46cba8ec5db239bfcc126a37fe5f631e9b5bf24dd",
+      "git_blob_sha1": "30cc9f47777b4ae5c1be55c970ca0f4ddc238424"
+    },
+    {
+      "source_path": "workers/xhigh/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/xhigh/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/logs/round_1.log",
+      "size": 320365,
+      "sha256": "d11529509b249623f07916c1dc3ca24abedd37f66e2b87cbb3cb6b6d04236009",
+      "git_blob_sha1": "5753bea6b61bfb484b4e68eca7ba5e1d19c97c34"
+    },
+    {
+      "source_path": "workers/xhigh/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh/TASK.md",
+      "size": 1049,
+      "sha256": "d2787cee1ac7cfdb6d8f74772200b4dc57bab1a721898c692d11a108ad3a0a51",
+      "git_blob_sha1": "0fd8547e6918df0d858304b02551f2f9f717d436"
+    },
+    {
+      "source_path": "workers/xhigh2/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/.role",
+      "size": 72,
+      "sha256": "7ee7ac5ce8b688618cad85ab094d530c85e03f52874784c3252c3535a0ea7b0c",
+      "git_blob_sha1": "5d8c1335a2becc24b73f3c8a5dd35d46b305115d"
+    },
+    {
+      "source_path": "workers/xhigh2/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/.status.json",
+      "size": 511,
+      "sha256": "e78b62566508760917992eb00519bffdbbbb1b51d32e06459a1170610eee635c",
+      "git_blob_sha1": "8c63cd4c50b23ac99ac72b8146c9b5aec7e78380"
+    },
+    {
+      "source_path": "workers/xhigh2/downloads/BBG1983_gausseq.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/downloads/BBG1983_gausseq.pdf",
+      "size": 5981613,
+      "sha256": "94916d15e5e27707e3b295d2cb62bef5d635c6042e1b58d62b5dfe61d75173f9",
+      "git_blob_sha1": "75581894f589a120cca040ad5b84909c861411d2"
+    },
+    {
+      "source_path": "workers/xhigh2/downloads/dajczer_jimenez_1911.01863.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/downloads/dajczer_jimenez_1911.01863.pdf",
+      "size": 184847,
+      "sha256": "0007ba2bd590639fe2c7ff9bf3c5d8a631162ad64f7ff4c3ff5ee955d0b09771",
+      "git_blob_sha1": "ab87ef7b32c50a2015fbefe57e91b57c681b72e6"
+    },
+    {
+      "source_path": "workers/xhigh2/downloads/dajczer_jimenez_1911.01863_source.tar",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/downloads/dajczer_jimenez_1911.01863_source.tar",
+      "size": 12431,
+      "sha256": "99b5ade61f562f38e765d7d47f7c4c1926bface17f1f5f7a60268a25dc00aa76",
+      "git_blob_sha1": "13825c71f32b50813e1122c30a51dfa9579b48fe"
+    },
+    {
+      "source_path": "workers/xhigh2/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/local_memory/events.jsonl",
+      "size": 14977,
+      "sha256": "626e58a8bfbbb964ea243f71013ed5d03555f4c2e6a22cf2363c56c038a3405d",
+      "git_blob_sha1": "ab06d74e0aeca803bf63c84da01dbe8b438c5509"
+    },
+    {
+      "source_path": "workers/xhigh2/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/local_memory/notes.jsonl",
+      "size": 7103,
+      "sha256": "57d2852041a4573d61e52c6df83fadda03d3b9b752f7b3da42991a3d405edb19",
+      "git_blob_sha1": "dc5c3316cf3e3bafe050383556a070509375e1ae"
+    },
+    {
+      "source_path": "workers/xhigh2/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/xhigh2/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/logs/round_1.log",
+      "size": 117104,
+      "sha256": "8873cfdac0434b6a9672a7275d7eef3041ad6356139fb36dd9ab2f169852917d",
+      "git_blob_sha1": "f0700ea53163991a4d005caf8ea1321879e1f648"
+    },
+    {
+      "source_path": "workers/xhigh2/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/logs/round_2.log",
+      "size": 275380,
+      "sha256": "e6e265ba9521bdd78aa47178f38c49c63d41cce5c0bc260a48b651c744bd4c2d",
+      "git_blob_sha1": "06bf08495d22834ccb02738ecfa3db8f92d4c1e1"
+    },
+    {
+      "source_path": "workers/xhigh2/logs/round_3.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/logs/round_3.log",
+      "size": 133127,
+      "sha256": "c2f448c6bf2023d36216aa8fd1f2dcb07143e2bcb13c47ed0b69446f6b4b8594",
+      "git_blob_sha1": "6dbc153ecaf7faa3770cc7834dafe005a57b4933"
+    },
+    {
+      "source_path": "workers/xhigh2/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh2/TASK.md",
+      "size": 669,
+      "sha256": "efcd76e961a12332c4753c4fdb4a053fadfa97d62fbeb6d39aea689426bb919b",
+      "git_blob_sha1": "dd1c7cbb69e0d607120a4988358f2fff02ec9d98"
+    },
+    {
+      "source_path": "workers/xhigh3/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/.role",
+      "size": 72,
+      "sha256": "7cc53a9bf81c65ae0929cdfbcea9ddbdf4abdd772ae821f5cc63deb5ee0aa232",
+      "git_blob_sha1": "3ed8fe40491ee84e166b466e1469b95ca83fbc4d"
+    },
+    {
+      "source_path": "workers/xhigh3/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/.status.json",
+      "size": 512,
+      "sha256": "cac27c22536b9f7c78ca6c4be6c067b70341b25300b7c8869519386e490321cb",
+      "git_blob_sha1": "b1e92b4eb46b4bc57b80c0b184a7d70c7fc43c6f"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/dajczer_florit_2004.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/dajczer_florit_2004.pdf",
+      "size": 215941,
+      "sha256": "44f6ea45045a4c1dc6fefb19a9de4b9832689c00926e5b2d44331f356980d897",
+      "git_blob_sha1": "bbfcd4a826de7e1c81ccd1ce541df17591da2afd"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/dajczer_jimenez_2019.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/dajczer_jimenez_2019.pdf",
+      "size": 243623,
+      "sha256": "a85be11a4f1db0b9ee64b21c7e724d62054fcdeb00b1943a34b5a330c9799be8",
+      "git_blob_sha1": "ac84aed43c9147c44d1202c03d1c6857eae0d594"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/dajczer_jimenez_2020.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/dajczer_jimenez_2020.pdf",
+      "size": 184847,
+      "sha256": "0007ba2bd590639fe2c7ff9bf3c5d8a631162ad64f7ff4c3ff5ee955d0b09771",
+      "git_blob_sha1": "ab87ef7b32c50a2015fbefe57e91b57c681b72e6"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/dajczer_rodriguez_1990.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/dajczer_rodriguez_1990.pdf",
+      "size": 883185,
+      "sha256": "b7ce3bafcdb8ac4771390037f6b9ec6d62a16bf5b6a9f43b2612c1c049a7b812",
+      "git_blob_sha1": "47af249ea8021945024a52e99ab9c7cf81eca559"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/de_leo_2017.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/de_leo_2017.pdf",
+      "size": 214882,
+      "sha256": "0ca4e49cb6d949952a6a4423671d455ef8534d630a2b8d4202e64c38b32cb0e0",
+      "git_blob_sha1": "e650d7c05599b526aabca001e13fe7a52a644c39"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/genuineinf.tex",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/genuineinf.tex",
+      "size": 60294,
+      "sha256": "53b489612c4d52b72cfcfd75b4c90343dfb56fdcd1ff92771ca4a317bf83e5c3",
+      "git_blob_sha1": "8cb67458bfc9039e14eb97a65a0b2131ad8ec088"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/genuineinf.tex.gz",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/genuineinf.tex.gz",
+      "size": 17685,
+      "sha256": "2c91916ba6a5bb8f5b3095b8cd886909a42d23cecbf03258bad9476aebea65aa",
+      "git_blob_sha1": "0384ab9e2f64b9f50fcc51b1e62a369771c95e1d"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/han_khuri_2011.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/han_khuri_2011.pdf",
+      "size": 287241,
+      "sha256": "ae5893735349086060447b92c748e080a2a0708c5ae9caebf60f056cd0748e90",
+      "git_blob_sha1": "6d1d09bd6430d89f566a14ed2f4b658b086ab10d"
+    },
+    {
+      "source_path": "workers/xhigh3/downloads/silva_2001.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/downloads/silva_2001.pdf",
+      "size": 258421,
+      "sha256": "090393627c10153c7e44e186136f434451444707af6f3ddbee790862e024e3ce",
+      "git_blob_sha1": "6394864d6100de86b669471165a8ba41599a7332"
+    },
+    {
+      "source_path": "workers/xhigh3/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/local_memory/events.jsonl",
+      "size": 8484,
+      "sha256": "84b3ff0bd8744f52d7dccba09379b499493b651e245d70fcb28a67de7e15e372",
+      "git_blob_sha1": "bad0f099f55f581967ab509e7706fecf916171e3"
+    },
+    {
+      "source_path": "workers/xhigh3/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/local_memory/notes.jsonl",
+      "size": 4078,
+      "sha256": "3f5af90db0f0a64e29287fece7e3a96edec98400cfe8a4706889fb801fef8327",
+      "git_blob_sha1": "022282ae2c81736ef7a2dd0fff10d89bfe653975"
+    },
+    {
+      "source_path": "workers/xhigh3/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/xhigh3/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/logs/round_1.log",
+      "size": 405037,
+      "sha256": "343d218a5e5badcb02feed0884fc0d2a6a4eacaafccbb0a43b5df8dfb343e2e8",
+      "git_blob_sha1": "3604cdf3756d5d9bff0f4d7bcad94df73ab64bea"
+    },
+    {
+      "source_path": "workers/xhigh3/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/logs/round_2.log",
+      "size": 429484,
+      "sha256": "d3c93f6acfd033ed1ee4373426c3ed9856076eeee9df461a1e23b67f8468b656",
+      "git_blob_sha1": "9bb86163b429c233b5a30cd3f5090fc0640010a7"
+    },
+    {
+      "source_path": "workers/xhigh3/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh3/TASK.md",
+      "size": 625,
+      "sha256": "b3f4c9077decb3bdd28f741d4ee4d4cdad7fdcd600d5ab3d76360612876a169d",
+      "git_blob_sha1": "3d142028707e8cef13ee46fe63e7bb3a65d3c2e4"
+    },
+    {
+      "source_path": "workers/xhigh4/.role",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/.role",
+      "size": 72,
+      "sha256": "ae6bde632958c2d624b2635bbfa03f65a0ece7dc20f1bf82e3de9e5b35f8826e",
+      "git_blob_sha1": "6ff6f80526e0e5578cee664f9959b52a871f2936"
+    },
+    {
+      "source_path": "workers/xhigh4/.status.json",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/.status.json",
+      "size": 511,
+      "sha256": "ac1e899a1a2b1e37378c64205a231afd9cfd8b4529b5e716fff17312dca9e695",
+      "git_blob_sha1": "bb048d826bbdd74cf8fa0ad75b5a63ca4836afda"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/1201.1672-source.tar",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/1201.1672-source.tar",
+      "size": 72722,
+      "sha256": "a741af43d874b2e7e47d159fd73065a5f40feabec837329d4f708f53829100b4",
+      "git_blob_sha1": "4ab13f7e826bdb8c072c74718e72539ff5ed1d14"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/1201.1672.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/1201.1672.pdf",
+      "size": 772449,
+      "sha256": "97a4b860e378cca2818e09d2305ecf7f516538234af0fd23d725a0dee9fc5ce4",
+      "git_blob_sha1": "d864a5e83de0adf5195a5f429c0983f95393069a"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/1201.1672.tex",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/1201.1672.tex",
+      "size": 242860,
+      "sha256": "82f808732464eef521641057c23fc9ff9e1d859ba6791f67684c3b5ccb90e71e",
+      "git_blob_sha1": "25c11d041a3d6efe484787e1ae83abb34d28694c"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/1205.3262.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/1205.3262.pdf",
+      "size": 666202,
+      "sha256": "83f019a60dcff8a702b165321b1d1a3cc45e2998fde57d66d3d0cd21182e6083",
+      "git_blob_sha1": "96de2a9c10141c7933e00e88179116486a6539f8"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/1905.02661.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/1905.02661.pdf",
+      "size": 667218,
+      "sha256": "33ebc545cc0438fcf974632e60474878b68a20c88cf575c7071fba9ae28f760d",
+      "git_blob_sha1": "cf40c198b98aa9eacc5f50e1c8d71724b1c0a6b2"
+    },
+    {
+      "source_path": "workers/xhigh4/downloads/2005.12605.pdf",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/downloads/2005.12605.pdf",
+      "size": 216424,
+      "sha256": "4b08f696f391b59418a8f07975aeb70c6d7d13c6153fa3ed6819512d7180180a",
+      "git_blob_sha1": "18391ddac044fe98aedb8f41935a1261dcbf1f64"
+    },
+    {
+      "source_path": "workers/xhigh4/local_memory/events.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/local_memory/events.jsonl",
+      "size": 18617,
+      "sha256": "49f381db522d32a49b6d72246b2bf70d80cb637847ea41cee0b99874d3158821",
+      "git_blob_sha1": "13b13cc5b10372597be0d322a43888b49f8c575f"
+    },
+    {
+      "source_path": "workers/xhigh4/local_memory/notes.jsonl",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/local_memory/notes.jsonl",
+      "size": 8484,
+      "sha256": "3f6de944197f5b5a39fcd98250ace558c215eb9f2478833a00e75e5af22d5130",
+      "git_blob_sha1": "4097b0a44300b6ca00ac106c9d09570f50ddec08"
+    },
+    {
+      "source_path": "workers/xhigh4/logs/loop.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/logs/loop.log",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "source_path": "workers/xhigh4/logs/round_1.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/logs/round_1.log",
+      "size": 82858,
+      "sha256": "0d0ce229b6433ac29626bef115dc251532f2d5870c6bb0bde12b711a564a8af6",
+      "git_blob_sha1": "745403b4abc61559500b750568633af7ceed82c4"
+    },
+    {
+      "source_path": "workers/xhigh4/logs/round_2.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/logs/round_2.log",
+      "size": 260387,
+      "sha256": "4f6366a612cfe8d92704b3080d6e9c19ed286634710fde403ab64f0b95d0242e",
+      "git_blob_sha1": "cf563474be65656bb2d1ed65ef8a5c91b73fd76a"
+    },
+    {
+      "source_path": "workers/xhigh4/logs/round_3.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/logs/round_3.log",
+      "size": 100650,
+      "sha256": "cbfa973200ed94df7577456b4ee0a9a5252049ee64c144da528dfaccc81a3626",
+      "git_blob_sha1": "b669450ac28d41e220b3cfab766f0c06d79502df"
+    },
+    {
+      "source_path": "workers/xhigh4/logs/round_4.log",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/logs/round_4.log",
+      "size": 186257,
+      "sha256": "29c4f265856ba2bd6e99c26c5c7652a37c4fdd513b006a385bcd9b5baf0dcad2",
+      "git_blob_sha1": "c3004700aa827c35a2a406b64c797dfa34897789"
+    },
+    {
+      "source_path": "workers/xhigh4/TASK.md",
+      "repository_path": "gromov-generic-rigidity/danus/legacy/2026-11-29/workers/xhigh4/TASK.md",
+      "size": 1300,
+      "sha256": "7fe821b50364d15dd7ba5c9e42a29d615e4431c1cc985d00ad18c6e8f77dc1b4",
+      "git_blob_sha1": "4689a09b74a60a92890323f51b8e3fc2b8df2208"
+    }
+  ],
+  "excluded": [
+    {
+      "source_path": "workers/high/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/high/.pid",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/high/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/high/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high/downloads/tools/debs/libnspr4_2%3a4.35-1.1build1_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/debs/libnss3_2%3a3.98-1ubuntu0.3_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/debs/libopenjp2-7_2.5.0-2ubuntu0.5_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/debs/libpoppler134_24.02.0-1ubuntu9.11_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/debs/poppler-utils_24.02.0-1ubuntu9.11_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfattach",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfdetach",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdffonts",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfimages",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfinfo",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfseparate",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfsig",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdftocairo",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdftohtml",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdftoppm",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdftops",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdftotext",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/bin/pdfunite",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libfreebl3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libfreebl3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libfreeblpriv3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libfreeblpriv3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnspr4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnss3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnssckbi.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnssdbm3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnssdbm3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libnssutil3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libopenjp2.so.2.5.0",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libopenjp2.so.7",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libplc4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libplds4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libpoppler.so.134",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libpoppler.so.134.0.0",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libsmime3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libsoftokn3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libsoftokn3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/lib/x86_64-linux-gnu/libssl3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libnspr4/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libnspr4/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libnss3/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libnss3/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libopenjp2-7/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libopenjp2-7/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/AUTHORS",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/NEWS.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/README-XPDF.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/libpoppler134/README.md.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/poppler-utils/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/doc/poppler-utils/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/lintian/overrides/libnspr4",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/lintian/overrides/libnss3",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfattach.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfdetach.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdffonts.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfimages.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfinfo.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfseparate.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfsig.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdftocairo.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdftohtml.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdftoppm.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdftops.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdftotext.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high/downloads/tools/root/usr/share/man/man1/pdfunite.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high2/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/high2/.pid",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/high2/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/high2/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high2/downloads/libnspr4_2%3a4.35-1.1build1_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/libnss3_2%3a3.98-1ubuntu0.3_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/libopenjp2-7_2.5.0-2ubuntu0.5_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/libpoppler134_24.02.0-1ubuntu9.11_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler-utils_24.02.0-1ubuntu9.11_amd64.deb",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfattach",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfdetach",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdffonts",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfimages",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfinfo",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfseparate",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfsig",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdftocairo",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdftohtml",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdftoppm",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdftops",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdftotext",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/bin/pdfunite",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libfreebl3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libfreebl3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libfreeblpriv3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libfreeblpriv3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnspr4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnss3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnssckbi.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnssdbm3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnssdbm3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libnssutil3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libopenjp2.so.2.5.0",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libopenjp2.so.7",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libplc4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libplds4.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libpoppler.so.134",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libpoppler.so.134.0.0",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libsmime3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libsoftokn3.chk",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libsoftokn3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/lib/x86_64-linux-gnu/libssl3.so",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libnspr4/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libnspr4/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libnss3/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libnss3/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libopenjp2-7/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libopenjp2-7/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/AUTHORS",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/NEWS.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/README-XPDF.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/libpoppler134/README.md.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/poppler-utils/changelog.Debian.gz",
+      "reason": "downloaded_tool_runtime",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/doc/poppler-utils/copyright",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/lintian/overrides/libnspr4",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/lintian/overrides/libnss3",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfattach.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfdetach.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdffonts.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfimages.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfinfo.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfseparate.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfsig.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdftocairo.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdftohtml.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdftoppm.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdftops.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdftotext.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high2/downloads/poppler_local/usr/share/man/man1/pdfunite.1.gz",
+      "reason": "downloaded_tool_runtime"
+    },
+    {
+      "source_path": "workers/high3/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/high3/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/high3/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/high3/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/xhigh/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/xhigh/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh2/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh2/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/xhigh2/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/xhigh2/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh3/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh3/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/xhigh3/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/xhigh3/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh4/.agents/skills",
+      "reason": "machine_configuration_or_external_skill_link",
+      "winerror": 1920
+    },
+    {
+      "source_path": "workers/xhigh4/.codex/config.toml",
+      "reason": "machine_configuration_or_external_skill_link"
+    },
+    {
+      "source_path": "workers/xhigh4/.pid.lock",
+      "reason": "process_id_or_lock"
+    },
+    {
+      "source_path": "workers/xhigh4/AGENTS.md",
+      "reason": "unreadable_windows_reparse_point",
+      "winerror": 1920
+    }
+  ],
+  "source_project": "gromov_generic_local_rigidity",
+  "source_root_disclosure": "Machine-specific absolute source root omitted from public inventory."
+}

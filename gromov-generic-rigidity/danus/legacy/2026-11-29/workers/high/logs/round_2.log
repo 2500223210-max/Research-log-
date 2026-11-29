@@ -1,0 +1,309 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+model: gpt-5.6-sol
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1bacd-f3c2-7b30-b3ff-0ac49da45d1e
+--------
+user
+You are worker 'high' on project 'gromov_generic_local_rigidity'. Continue solving the problem (this is a continuation round, not a fresh start).
+1. Read TASK.md — your current assignment (which direction/subgoal is yours).
+2. Follow AGENTS.md (worker.md) exactly — your standing contract (the adaptive control loop, memory discipline, the fact_submit gate). Drive toward a full verified result.
+3. Resume from state: gm_search relevant findings + dead ends, read the fact graph and the latest master_guidance — DO NOT restart from zero; build on what is already there.
+4. Keep going: assess -> pick skills adaptively -> act -> persist, repeatedly. An open problem is not a reason to stop. Do NOT finalize prematurely.
+5. Persist as you go: rough progress to local memory; shareable findings via gm_add; any verified result via fact_submit.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Codex is ignoring 2 unrecognized configuration settings. Check for typos or deprecated settings.
+  project (/workspace/danus/.codex/config.toml): `disable_response_storage` is ignored.
+  project (/workspace/danus/.codex/config.toml): `windows_wsl_setup_acknowledged` is ignored.
+warning: Under-development features enabled: current_time_reminder. Under-development features are incomplete and may behave unpredictably. To suppress this warning, set `suppress_unstable_features_warning = true` in /workspace/danus/runtime/codex-home/config.toml.
+codex
+I’m resuming from the assigned lane and shared state, using the query-memory workflow first so I can build on verified and recorded work rather than retrace it. I’ll keep all mathematics text-only and promote anything reusable only through the verifier gate.
+exec
+/bin/bash -lc "pwd && rg --files -g 'TASK.md' -g 'PROBLEM.md' -g 'SKILL.md' -g '*.jsonl' -g '*.md' | sed -n '1,160p'" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+ succeeded in 0ms:
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+TASK.md
+local_memory/events.jsonl
+local_memory/notes.jsonl
+
+exec
+/bin/bash -lc "sed -n '1,240p' TASK.md && sed -n '1,260p' /workspace/danus/agents/skills/worker/query-memory/SKILL.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+ succeeded in 0ms:
+Prove and submit a verifier-accepted bridge fact that makes the uniform Hilbert assertion self-contained. In precise algebraic form, treat an integral finite-type complex parameter ring A, the standard graded ring A tensor Sym(T), and a fixed homogeneous map between finite graded free modules with cokernel Q. Prove that after one nonzero localization of A there is a uniform degree q0 such that every fiber has the same eventual Hilbert polynomial, the fiber degree-q cokernel agrees with the relevant coherent-sheaf/global-section or equivalent graded construction for all q at least q0, support dimension d gives a uniform O(q^d) bound and cumulative O(q^(d+1)), and empty projective support gives uniform high-degree vanishing. Then specialize explicitly to the universal BBG map used in facts 7f6a211d3315ae3b and 46dafb510242359c. The proof must close the exact gap flagged by the paper verifier: do not merely name relative Serre vanishing, cohomology/base change, or Hilbert-polynomial constancy without deriving the needed uniform statement. An elementary finite Groebner-specialization argument is acceptable if fully justified. Search the fact graph first, cite predecessors, and call fact_submit. All mathematical work is text-only: do not run Python, code, numerical or symbolic experiments, SAT/SMT, proof assistants, or any executable computation.
+---
+name: query-memory
+description: Recall what is already known — your own prior reasoning, the swarm's shared findings (including dead ends and verifier feedback), and the verified facts — before doing new work. Use when prior conclusions, examples, dead branches, verification outcomes, or verified results may inform the current question, claim, subgoal, or branch decision.
+---
+
+# Query Memory
+
+Before spending effort, check what already exists. There are three places to
+look, in the three-memory model:
+
+1. **Your own local memory** (private): read/grep `local_memory/notes.jsonl` and
+   `events.jsonl` for your prior reasoning and what you already tried.
+2. **Global memory** (shared findings): `gm_search(query, kinds=...)` over the
+   swarm's findings. Especially useful kinds:
+   - `dead_end` / `obstacle` — paths that already died (skip them);
+   - `verification` — outcomes of others' `fact_submit` (learn from rejections);
+   - `conclusion` / `example` / `counterexample` / `plan` — others' results to build on.
+   You can also read the `global_memory/<kind>.jsonl` files directly.
+3. **Fact graph** (verified truth): `fact_search(query)` (BM25 over the verified
+   facts) to find results you can cite or that show your subgoal is already
+   proved — it returns `{fact_id, statement}`; read the full proof from
+   `fact_graph/facts/<fact_id>.md` on a relevant hit, and `fact_graph/glossary.json`
+   to reuse the project's symbol definitions. A proof may build **only** on facts
+   (cite a `fact_id`).
+
+## Procedure
+
+1. Obey the current prompt's restrictions first. If it forbids a direction, file,
+   or search, that overrides default recall. If it recommends specific results or
+   directions, raise their priority.
+2. Start with the cheapest relevant source: your own local memory for your
+   context; `gm_search` for the swarm's findings; the fact graph for verified
+   building blocks.
+3. Prefer a narrow, targeted query (specific `kinds`, a sharp query string) over
+   reading everything.
+4. **Workspace boundary:** stay inside your own working directory and the shared
+   project stores. Do not scan parent directories, other workers' private
+   `local_memory/`, or other projects.
+
+## Retrieval priority
+
+- A relevant **verified fact** (fact graph) is the strongest hit — you can build
+  on it directly by citing its `fact_id`.
+- A sibling's **`dead_end`/`obstacle`** saves you from re-walking a dead path.
+- A sibling's **`verification`** rejection tells you why a similar claim failed.
+- A `conclusion`/`example`/`counterexample` is awareness — useful, but **never a
+  brick** (only facts are). Re-verify anything you intend to build on.
+
+## Output
+
+Note what you recalled and how you used it in your local memory (`events`). Do not
+re-publish others' findings; just use them.
+
+## Tools
+
+- `gm_search` (recall shared findings; BM25 over global memory)
+- `fact_search` (recall verified facts; BM25 over the fact graph — novelty + citation lookup)
+- local memory is read directly (no tool — read/grep the files); read a fact's full
+  proof from its `fact_graph/facts/<fact_id>.md` once `fact_search` surfaces it
+
+exec
+/bin/bash -lc 'tail -n 120 local_memory/notes.jsonl; tail -n 120 local_memory/events.jsonl' in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+ succeeded in 0ms:
+{"timestamp_utc":"2026-11-07T16:30:00Z","branch":"gromov-primary-source","note":"Verified facts: 28df5170e6fe8563 definitions of D,p,q; 5a542985cd0d2054 exact meagerness source audit; 19a9a66f6c67867a q<p quotient rigidity conjecture; 6a62e5e236dc0100 q>p submersion conjecture; c3b19b2f31b61fbe corrected equal-metric approximation theorem q>=p/2+2n+2. Facts 18fb27653646c539 and b83055c97be9d2da were accepted from faulty OCR and are flagged in shared obstacle 8967cf3b303b7703 for revocation. Direct scan p.132 says double points expected substantial p<2q, result C0-dense for informal p<<2q, theorem q>=p/2+2n+2. Direct scan p.133 says D+ on free maps is Serre fibration q>=p+2n+3 and universal smooth immersion at q=p+2n+3; Nash-Kuiper assumes an underlying immersion into Rq with q>n (approximately sqrt(2p))."}
+{"timestamp_utc":"2026-11-07T16:46:00Z","branch":"gromov-primary-source","note":"Additional accepted facts: 3b3341f1fe5f8ce8 printed Nash/free-map range q>=p+2n; 224641e5d9af411f free-map Serre fibration q>=p+2n+3 and smooth endpoint q=p+2n+3, with stated unknown p<=q<endpoint; bad91e9001e6d65d analytic initial extension q>=p and Janet-Cartan q=p; 307b21fa0cea0b05 Nash-Kuiper C1 q>n conditional on some immersion. Comprehensive shared conclusion 6dcec9a758b63793. Main agent must revoke OCR-corrupted accepted facts 18fb27653646c539 and b83055c97be9d2da; do not cite them."}
+{"timestamp_utc":"2026-11-07T17:10:00Z","branch":"hilbert-growth","note":"Retasked by master guidance/TASK.md to prove BBG cokernel growth. Accepted 25bf2b5f917995c9: exact shift S(2)_j=S_{j+2}, (Q_H)_j dual to ker gamma_H^(j), Hilbert O(j^d), conditional cumulative O(m^(d+1)). Accepted 05c8cf7de3038a1d: direct fiber calculation w↦Gamma_{h_w}(xi^2) gives Supp(Qtilde_H)=Xi_H and d=n-C-2 at N=p-C. Accepted 0e313d081f5de427: unrestricted triangular identity a2505ed5cacdc0a0 makes actual fixed-H prolonged Gauss-history fibers affine translates of ker gamma, hence cumulative O(m^(n-C-1)); extra Codazzi/Ricci constraints only reduce dimension. Shared conclusion e07928a69d8e2700."}
+{"timestamp_utc":"2026-11-07T17:20:00Z","branch":"hilbert-growth","note":"Updated P0 task completed in accepted Fact 80ed9e378547ded2. It includes: d=max(-1,n-C-2); per-degree Q growth and eventual zero at d=-1; cumulative O(q^(n-C-1)) for 1<=C<=n-2 and O(1) for C>=n-1; exact dim ker gamma_j=dim Q_j shift; finite homogeneous generation of P_H; for e=max generator degree, every nonzero degree-zero graded θ:P_H→free module has rank θ_j>=dim S_(j-e)=binomial(n+j-e-1,n-1), hence exponent n-1. Shared conclusion 0db7dbbdba08abfc. This provides the desired exponent gap without assuming sheaf faithfulness."}
+{"timestamp_utc":"2026-11-07T17:35:00Z","branch":"A_incidence","note":"Final GL-transverse incidence theorem accepted as 71e81407f8566fff, based on abstract quasi-projective incidence fact ed5631bed4ae435c. Construction: lower base B_(q-1)=U×E_1×...×E_(q-1); closed projectivized compatible-history family Y; transverse open T where D0 mod S_H nonzero; order-q equation is a section of coker(gamma_H^q)⊗O(1) affine-linear in fresh J_q. History fiber h_q=O(q^(n-C-1)) or O(1); fresh rank c_q=binomial(n+q-e-1,n-1)=Theta(q^(n-1)); c_q>h_q makes the projection closure proper. Nonempty open A_inc forces D0∈End(W)H for every compatible history. Shared conclusion 90fca81ccf5ab0ae; direct-proof records 4e0ee7c8b9983814,40e1349a1f936a08,020178d36664983a,dad6614b7c2eba0a. Remaining branch is same-span elimination handled by weighted GCR workers."}
+{"timestamp_utc":"2026-11-07T17:27:37Z","branch":"target-closure-audit","note":"Queried global memory and fact graph after completing A_incidence. Full proofs inspected: f3d3514fd8278b77 gives a nonempty finite Monge-jet A_lin locus from the same BBG incidence mechanism; d6a1ebbf6de4e889 independently proves the same-span A_lin theorem; a75231ae3ffe4033 closes fixed-deficit pointed-germ exact rigidity; 0115b9280f0f98bb and 20ca82e001031705 close the full range n<=N<p=n(n+1)/2, using a0cdbb36114c6988 at N=n and 39058bbf91cf1fc7 in positive codimension. Shared conclusions e78c667a324b31f7 and 2d787b4eb2107288 already record solved status, so no duplicate gm_add was made. Logical boundary retained: this is generic pointed-germ exact local rigidity, not Gromov's stronger global injectivity on one open dense quotient subset."}
+{"timestamp_utc":"2026-11-08T10:58:00Z","branch":"paper-hilbert-repair","note":"Accepted verifier Fact 5b1bdde823aef6ad. For any integral finite-type complex parameter algebra and fixed homogeneous map of finite graded free modules, one principal localization admits a monic generic Groebner basis plus finite Schreyer certificates surviving every fiber. Consequences: common full Hilbert function, fixed fiberwise exact free resolution, explicit uniform q0 with Q_p,q=H0(Proj,~Q_p(q)) and higher-cohomology vanishing proved by the Laurent-monomial Cech complex, uniform O(q^d)/O(q^(d+1)), uniform empty-support vanishing, and specialized kernel generation in one degree. BBG specialization uses a real point in the principal open, the explicit Monge graph x->(x,H(x,x)/2), and propagation by the common Hilbert polynomial. This directly repairs the uniform Hilbert and kernel-specialization gaps flagged by the whole-paper verifier."}
+{"event_type":"search_math_results","query":"Gromov 1985 metric operator D, q<p rigidity conjecture, q>p submersion conjecture, free maps, double points and equal-metric thresholds","program_stage":"active_program","active_program":"primary-source audit of Gromov's 1985 Astérisque note","missing_mechanism":"exact reconstruction of parameter spaces, topologies, logical status, and numerical thresholds","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"direct","analogy_depth":"theorem","new_direction_requires_exact_paper":true,"literature_depth_reached":"downloaded_exact","search_intent":"background","primary_tool":"search_arxiv_theorems","fallback_used":true,"results_summary":["Matlas returned no useful hit for the 1985 source.","Downloaded the exact NUMDAM PDF and inspected printed pp. 129, 132, 133.","Browser/PDF OCR systematically dropped lower bars from some >= glyphs; direct scan inspection corrected the equal-metric theorem to q>=p/2+2n+2 and Serre-fibration threshold to q>=p+2n+3.","The scan reads the Nash stable-range sentence as q>=p+2n, though the verifier's OCR read it as strict >; resubmission explicitly requests visual glyph comparison."],"useful_references":[{"title":"Isometric immersions of Riemannian manifolds","complete_statement":"Primary source for D, p, the q<p and q>p conjectures, equal-metric approximation, free maps, and stable thresholds.","url_or_id":"https://www.numdam.org/article/AST_1985__S131__129_0.pdf","paper_id":"AST_1985__S131__129_0","local_pdf_path":"downloads/gromov_1985_isometric_immersions.pdf","local_text_path":"downloads/gromov_1985_isometric_immersions.txt","expanded_definitions":["D(f)=f^*e","p=n(n+1)/2","q is Euclidean target dimension","free means first and symmetric second derivative vectors are pointwise independent"],"applicability_check":["This is the exact assigned primary source."],"partial_result_analysis":["The q<p and q>p generic statements are conjectures; only stable subranges are stated as theorems."],"proof_insights":["The quotient by Euclidean isometries occurs only in the q<p rigidity conjecture."],"why_useful":"Directly resolves the assigned source-critical question."}]}
+{"event_type":"query_memory","timestamp_utc":"2026-11-07T17:27:37Z","query":"final theorem generic pointed-germ exact local rigidity and A_incidence predecessor chain","sources_checked":["local_memory/notes.jsonl","local_memory/events.jsonl","global memory conclusions and master guidance","verified facts d6a1ebbf6de4e889, f3d3514fd8278b77, a75231ae3ffe4033, 0115b9280f0f98bb, 20ca82e001031705"],"result":"The project target is verifier-closed for every n>=2 and n<=N<n(n+1)/2 in the pointed-germ sense. Existing shared conclusions already announce this, so the finding was not republished.","logical_boundary":"No global one-to-one statement on a single open dense subset of the entire quotient immersion space follows."}
+{"event_type":"query_memory","timestamp_utc":"2026-11-08T10:42:00Z","query":"uniform Hilbert polynomial localization graded BBG cokernel and paper verifier gap","sources_checked":["TASK.md","local_memory","global master_guidance/verification/obstacle stores","facts 7f6a211d3315ae3b, 46dafb510242359c, 25bf2b5f917995c9, 80ed9e378547ded2, cc43163824c377fb","paper/VERIFY_LEDGER.md"],"result":"The exact reopened gap is self-containment of the uniform projective Hilbert statement and the uniform specialized-kernel generation interface; the existing proofs merely invoke relative Serre vanishing/cohomology-base-change and generic freeness."}
+{"event_type":"search_math_results","timestamp_utc":"2026-11-08T10:47:00Z","query":"generic graded specialization with constant Hilbert function, monic Groebner bases, and uniform projective regularity","program_stage":"mature_subproblem","active_program":"replace the paper's relative-Serre/base-change paragraph by an elementary finite Groebner-specialization proof","missing_mechanism":"one localization giving a fixed standard-monomial basis, a specialized exact free resolution, and a uniform degree for global sections","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"strategic","analogy_depth":"proof","transfer_hypothesis":"A monic generic Groebner basis and its finite Schreyer certificates survive every residue-field specialization and directly give both the constant Hilbert function and a uniform resolution.","new_direction_requires_exact_paper":false,"literature_depth_reached":"none","search_intent":"background","primary_tool":"search_arxiv_theorems","fallback_used":false,"splice_point":"Apply the elementary mechanism to the universal BBG matrix over the coordinate ring of W tensor Sym^2(T^*).","results_summary":["Matlas found generic-freeness/local-cohomology results (arXiv:2002.12053 and 2106.07777) and ring-valued Groebner-basis background (arXiv:1304.6889 and 0910.0970).","No external theorem is needed in the submitted proof: all specialization, cohomology, and growth claims will be derived from finite Buchberger-Schreyer certificates and the standard Cech cover."],"useful_references":[]}
+
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+codex
+The resumed state shows this exact bridge was already accepted in the immediately preceding round as Fact `5b1bdde823aef6ad`. I’m auditing that node and the latest shared guidance now; if the accepted statement fully matches `TASK.md`, I’ll avoid duplicate submission and record the assignment as verifier-closed.
+mcp: danus/fact_search started
+mcp: danus/fact_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+exec
+/bin/bash -lc "sed -n '1,320p' /workspace/danus/runtime/projects/gromov_generic_local_rigidity/fact_graph/facts/5b1bdde823aef6ad.md" in /workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high
+ succeeded in 0ms:
+---
+fact_id: 5b1bdde823aef6ad
+problem_id: gromov_generic_local_rigidity
+author: high
+predecessors: [442fb933624bd538, 05c8cf7de3038a1d, cc43163824c377fb, 7f6a211d3315ae3b, 46dafb510242359c]
+glossary_introduces:
+  A_par: the integral finitely generated complex parameter algebra
+  B: a uniform positive bound constant
+  B': a uniform positive cumulative-bound constant
+  C_bullet(k): the finite generic Schreyer free resolution
+  C_bullet(p): the specialization of the fixed free resolution at p
+  C_i(p): the homological-degree-i term of C_bullet(p)
+  D_+(x_i): the standard projective open on which x_i is nonzero
+  F_BBG: the universal graded BBG map over the parameter ring
+  HP_Q: the common eventual Hilbert polynomial of the fiber cokernels
+  H_0: a real BBG-general parameter point used for geometric realization
+  L: the fixed monomial initial submodule of the image after localization
+  LT: leading term for the fixed module monomial order
+  L_0: a nonnegative upper degree in a cumulative sum
+  N_k: the image of the generic-fiber map
+  P(p): the graded kernel of the fiber map u_p
+  Q(p): the graded cokernel of the fiber map u_p
+  Q_k: the generic-fiber cokernel
+  S_p: the polynomial ring over the residue field at p
+  Sigma: the proper BBG exceptional algebraic subset
+  X_p: the projective space Proj(S_p) over the residue field at p
+  a_1: the first nonzero localization element clearing Buchberger denominators
+  b_i_nu: a fixed grading shift in C_i(p)
+  c_ijl: a coefficient in a recorded critical-pair reduction
+  d_j: the degree of p_j
+  delta: the Krull dimension of a homogeneous prime quotient
+  e: a uniform upper bound on degrees of fiber-kernel generators
+  g_i: a member of the generic homogeneous Groebner basis
+  h(q): the common degree-q dimension of every fiber cokernel
+  h_i: a coefficient in a chosen module representation
+  p_j: a specialized homogeneous kernel generator
+  rho: a homogeneous prime in a prime filtration
+  u: the fixed degree-zero homogeneous map between finite graded free modules
+  u_k: the generic-fiber map over Frac(A_par)
+  u_p: the specialization of u at p
+  x_i: a degree-one homogeneous coordinate on projective space
+  y_i: a degree-one element used in homogeneous Noether normalization
+external_refs: []
+---
+
+## statement
+Let A_par be an integral finitely generated complex algebra, let T be a complex vector space of dimension n>=1, put S=Sym(T) with its standard grading and R=A_par tensor_C S, and let u:F->G be a degree-zero homogeneous R-linear map between finite graded free R-modules (arbitrary fixed grading shifts are allowed). Put Q=coker(u). There exist a nonzero a in A_par and integers q_0,e>=0 with the following properties. For every prime p in Spec(A_par[a^{-1}]), with residue field k(p), write S_p=k(p) tensor_C S, u_p=u tensor_A_par k(p), Q(p)=coker(u_p), P(p)=ker(u_p), and X_p=Proj(S_p).
+
+(1) The number dim_{k(p)} Q(p)_q is independent of p for every integer q. In particular there is one polynomial HP_Q in Q[q] such that dim Q(p)_q=HP_Q(q) for every p and every q>=q_0.
+
+(2) For every p and q>=q_0, the canonical map Q(p)_q -> H^0(X_p, tilde(Q(p))(q)) is an isomorphism, and H^i(X_p,tilde(Q(p))(q))=0 for every i>0.
+
+(3) If tilde(Q(p)) is nonzero, its support dimension d is independent of p and deg(HP_Q)=d. There is a constant B, independent of p, such that dim Q(p)_q <= B(q+1)^d for every p and q>=0, and sum_{0<=j<=L_0} dim Q(p)_j = O((L_0+1)^(d+1)) with a constant independent of p. If the projective support is empty, then Q(p)_q=0 for every p and every q>=q_0, so the cumulative dimensions are uniformly bounded.
+
+(4) After possibly increasing e, P(p) is generated as a graded S_p-module by homogeneous elements of degrees at most e for every p, these generators are specializations of one finite list over A_par[a^{-1}], and P(p)_e generates the sheaf tilde(P(p)) on X_p.
+
+For the universal BBG map of Facts 7f6a211d3315ae3b and 46dafb510242359c, take A_par=C[W tensor Sym^2(T^*)], R=A_par tensor Sym(T), and
+u=F_BBG:K^* tensor R -> W^* tensor R(2).
+Its degree-q fiber at H is Phi_H^(q), and Q(H)_q=coker(Phi_H^(q)). After one further nonzero localization inside the BBG-general locus, if r=dim W=n(n-1)/2-C>=1 with C>=1, then d=n-C-2 for 1<=C<=n-2, giving the uniform bounds O(q^(n-C-2)) per degree and O(q^(n-C-1)) cumulatively; for C>=n-1 the projective support is empty and the cokernels vanish in all uniformly sufficiently high degrees. Clause (4) supplies the uniform single-degree kernel-sheaf generation used in Fact 46dafb510242359c.
+
+## proof
+Write k=Frac(A_par), choose homogeneous bases of F and G, and fix a degree-compatible monomial order on each free module over k tensor_C S. Let N_k be the image of u_k. We first construct finite algebraic certificates over k and then spread those certificates over one localization.
+
+Step 1: a monic Groebner basis that survives every specialization. Apply the homogeneous Buchberger procedure to the finitely many columns of u_k. It terminates because a strictly increasing chain of monomial submodules stabilizes: a monomial submodule of a finite free module is a direct sum of monomial ideals, and Dickson's lemma says that every upward-closed subset of N^n has finitely many minimal elements. We obtain homogeneous vectors g_1,...,g_s in N_k. Retain the following finite data produced by the divisions:
+(a) expressions of each g_i as a k tensor S-linear combination of the original columns;
+(b) expressions of every original column as a combination of the g_i;
+(c) for each critical pair of g_i and g_j with leading terms in the same free summand, an identity
+S(g_i,g_j)=sum_l c_{ijl}g_l
+in which every nonzero leading term of c_{ijl}g_l is strictly smaller than the canceled common leading term.
+There are only finitely many coefficients in this data. Choose 0!=a_1 in A_par divisible by all their denominators and by all nonzero leading coefficients, and rescale each g_i so that its leading coefficient is one. All the displayed identities then hold over A_par[a_1^{-1}] tensor S.
+
+For a prime p of this localization, specialization keeps every leading coefficient equal to one and hence keeps every leading module monomial unchanged. The specialized identities (a) and (b) show that the specialized g_i generate im(u_p), while (c) shows that every specialized critical pair reduces to zero. We include the Buchberger implication. If a nonzero element z of the generated module had leading term not divisible by any LT(g_i), choose a representation z=sum h_i g_i for which the largest module monomial among the LT(h_i g_i) is minimal. That largest monomial must cancel, because it is larger than LT(z). Two summands causing the cancellation have a combination which is a monomial multiple of a critical pair. Replacing that combination by the right side of (c) strictly lowers the largest monomial, contradicting the choice of representation. Thus the specialized g_i are a Groebner basis.
+
+Division by a monic Groebner basis works over the coefficient ring A_par[a_1^{-1}] itself: at every step the leading coefficient one is subtracted without division in the coefficient ring. Existence of a remainder follows from well-ordering of module monomials. Uniqueness follows because the difference of two remainders would lie in N_k after extension to k and have no term divisible by any LT(g_i), contradicting the leading-term property. Consequently the module monomials not lying in the fixed monomial module
+L=<LT(g_1),...,LT(g_s)>
+form an A_par[a_1^{-1}]-basis of Q localized at a_1, and their specializations form a k(p)-basis of Q(p). In each degree q the number h(q) of these standard module monomials is therefore independent of p. This proves the first sentence of (1), including nonclosed primes.
+
+Step 2: simultaneous syzygies and a fixed fiberwise exact free resolution. The same finite-certificate argument applies to syzygies. Augment each Buchberger reduction by its representation vector in the free module on the current generators. A critical-pair reduction to zero gives a syzygy whose leading term is the larger of the two representation terms in the induced Schreyer order. If z is any syzygy, cancellation of the largest term in its image produces one of these critical pairs; subtracting the corresponding monomial multiple of the recorded syzygy strictly lowers LT(z). Well-ordering then proves that the recorded syzygies form a Groebner basis of the whole syzygy module. In particular, applying this to the original columns of u gives a finite homogeneous Groebner basis of ker(u_k).
+
+Iterate this construction on the successive syzygy modules. The pair-by-pair Schreyer construction is finite: at homological degree i its basis labels are strictly increasing (i+1)-tuples of labels from the preceding finite Groebner list, because the leading position of a critical syzygy is the earlier position and the new partner is appended; no tuple can have length exceeding the finite number of initial labels. Thus it gives a finite homogeneous free resolution C_bullet(k) of Q_k, and separately a finite homogeneous generating list for ker(u_k). The proof of exactness at every stage is the leading-term descent in the preceding paragraph.
+
+Only finitely many coefficients, denominators, leading coefficients, and reduction identities occur in this entire finite construction. Enlarge a_1 to one nonzero a in A_par so that all of them lie in A_par[a^{-1}] and all leading coefficients are one. The same leading-term descent, now after specialization to any k(p), proves that C_bullet(p) is an exact homogeneous free resolution of Q(p), with one fixed finite list of grading shifts, and that the specialized kernel list is exactly P(p)=ker(u_p), not merely a submodule of it. Let e dominate the degrees in this kernel list.
+
+If p_1,...,p_t are the specialized kernel generators and deg(p_j)=d_j<=e, then P(p)_e generates tilde(P(p)). Indeed, on the standard projective open D_+(x_i), the sheaf section represented by p_j/x_i^{d_j} is also represented by x_i^{e-d_j}p_j/x_i^e, whose numerator belongs to P(p)_e. These sections generate because the p_j generate P(p). This proves (4).
+
+Step 3: an explicit uniform sheaf/global-section degree. Write every term of the fixed resolution as
+C_i(p)=direct_sum_nu S_p(-b_{i,nu}),
+where the integers b_{i,nu} do not depend on p. Increase q_0 so that q_0>=0 and q_0>=b_{i,nu} for every summand.
+
+We compute the needed projective cohomology directly. On X_p=P^{n-1}_{k(p)}, use the standard cover D_+(x_1),...,D_+(x_n). The degree-m Cech complex for O(m) decomposes as a direct sum indexed by Laurent monomials x^alpha with sum alpha_i=m. Such a monomial occurs in the component indexed by a subset I exactly when I contains every index j with alpha_j<0. If m>=0, not all alpha_j can be negative. Hence the subsets containing the negative-index set form a simplex with at least one cone vertex. Its augmented cochain complex is exact. When every alpha_j>=0, the augmentation contributes exactly the ordinary monomial x^alpha in (S_p)_m. Therefore, for m>=0,
+H^0(X_p,O(m))=(S_p)_m and H^i(X_p,O(m))=0 for all i>0.
+
+For q>=q_0, every twist O(q-b_{i,nu}) in the sheafified resolution has nonnegative degree and is therefore acyclic by this Cech computation. Apply the Cech complex to the sheafified resolution. Computing first in the resolution direction gives the cohomology of tilde(Q(p))(q), because sheafification is localization and hence preserves exactness. Computing first in the Cech direction leaves the degree-q vector-space complex C_bullet(p)_q. That complex is exact except at its last cokernel Q(p)_q. Hence the canonical map
+Q(p)_q -> H^0(X_p,tilde(Q(p))(q))
+is an isomorphism and every higher cohomology group vanishes. This proves (2) without relative Serre vanishing or cohomology-and-base-change.
+
+Step 4: the common polynomial and its degree. Exactness of the fixed specialized resolution gives, for every p and q,
+h(q)=sum_i (-1)^i sum_nu dim_{k(p)}(S_p)_{q-b_{i,nu}},
+where a negatively graded piece is zero. For q>=q_0,
+dim(S_p)_{q-b}=binomial(n-1+q-b,n-1).
+Thus the right side is one polynomial HP_Q(q), independent of p. This completes (1).
+
+We justify the relation between its degree and projective support. A finite graded module over S_p has a finite homogeneous prime filtration: choose a homogeneous element whose annihilator is a homogeneous associated prime, insert the cyclic submodule it generates, and repeat on the Noetherian quotient. The factors are shifts of S_p/rho for homogeneous primes rho. If rho contains the irrelevant ideal, this factor contributes in only finitely many degrees and has empty projective support. Otherwise put delta=dim(S_p/rho). Since k(p) is infinite, homogeneous Noether normalization chooses delta degree-one elements y_1,...,y_delta whose images are algebraically independent and over whose polynomial ring k(p)[y_1,...,y_delta] the domain S_p/rho is finite. The inclusion of that polynomial ring gives a lower bound binomial(q+delta-1,delta-1) for the degree-q dimension. A finite homogeneous generating set over that polynomial ring gives an upper bound by a finite sum of shifted binomial polynomials of degree delta-1. Since the preceding paragraph already proves eventual polynomiality, the factor's polynomial has degree exactly delta-1 and positive leading coefficient. Additivity along the filtration shows that deg(HP_Q) is the maximum of delta-1 over primes in the projective support, namely d=dim Supp(tilde(Q(p))). It also shows that d is independent of p because HP_Q is common.
+
+For d>=0, one fixed polynomial of degree d is bounded by B(q+1)^d after enlarging B, for q>=q_0. The common values h(q) in the finitely many degrees 0<=q<q_0 allow B to be enlarged once more, proving the bound for every q>=0. Summing gives a constant B' with sum_{0<=j<=L_0}h(j)<=B'(L_0+1)^{d+1}. If the projective support is empty, (2) gives Q(p)_q=H^0(X_p,0)=0 for all q>=q_0, uniformly. This proves (3).
+
+Step 5: BBG specialization, with the realization quantifier made explicit. Let A_par=C[S_0], where S_0=W tensor Sym^2(T^*). The universal quadratic form gives the homogeneous map F_BBG in the statement; by R(2)_q=Sym^{q+2}(T), its degree-q fiber is Phi_H^(q), so Q(H)_q=coker(Phi_H^(q)).
+
+Let Sigma be the proper complex algebraic exceptional set in Fact cc43163824c377fb. Choose a nonzero polynomial b in its vanishing ideal. Replace a by ab. Since A_par is a domain, ab is nonzero and D(ab) is a nonempty principal open contained in S_0 minus Sigma. The real vector space of real W-valued quadratic forms is Zariski dense in its complexification S_0: a complex polynomial vanishing on all real points is zero, by induction on the number of real coordinates. Therefore D(ab) contains a real closed point H_0.
+
+Realize H_0 geometrically as follows. Identify neighborhoods of zero in the real forms of T and W with Euclidean vector spaces, and define the Monge immersion
+f(x)=(x,(1/2)H_0(x,x))
+from a neighborhood of zero in T_R to T_R direct_sum W_R. At zero, df is the inclusion of T_R, the normal space is W_R, and the normal component of the second derivative is H_0. Thus H_0 is the second fundamental form at zero of f for its induced Riemannian metric. Its complexification lies outside Sigma.
+
+Facts 05c8cf7de3038a1d and cc43163824c377fb now apply at this one realizable point H_0. They give
+dim Supp(tilde(Q(H_0)))=max{-1,r-1-(n-1)(n-2)/2}.
+No assertion about arbitrary nonreal H is imported from those facts. Instead, Step 4 says that every prime of D(ab) has the same Hilbert polynomial as H_0, and Step 4 proves internally that the degree of that polynomial is the projective support dimension, with the zero polynomial equivalent to empty projective support. Hence the displayed support dimension propagates from H_0 to every prime of D(ab).
+
+If r=n(n-1)/2-C, the propagated dimension is max{-1,n-C-2}. Clauses (1)-(3) give the per-degree, cumulative, and empty-support conclusions in the statement, making the uniform assertion of Fact 7f6a211d3315ae3b self-contained. Finally, Step 2 says that the localized universal kernel specializes to ker(Phi_H), and supplies one degree e whose fiber piece generates its sheaf. This is the uniform specialization and generation assertion used in Fact 46dafb510242359c. No relative Serre theorem, cohomology-and-base-change theorem, or unproved Hilbert-polynomial constancy statement is used.
+
+## intuition
+A generic module Groebner basis can be made monic after inverting finitely many parameter functions. Its finite Buchberger and Schreyer certificates then survive every specialization, fixing all standard monomials and all resolution shifts. The standard Cech cover of projective space converts that fixed resolution into a uniform global-section threshold. One real Monge realization fixes the BBG support dimension, and the common Hilbert polynomial propagates it to the whole localization.
+
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+mcp: danus/gm_search started
+mcp: danus/gm_search (completed)
+codex
+The audit confirms exact closure: the verifier marked the bridge correct with no critical errors or gaps, and the accepted node covers all four requested uniform assertions plus both BBG specializations. Because the project’s headline theorem is already verified and current guidance authorizes no extra proof search beyond these two paper seams, I’m recording this lane’s completion rather than manufacturing a duplicate fact.
+mcp: danus/gm_add started
+mcp: danus/gm_add (completed)
+apply patch
+patch: completed
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/events.jsonl
+/workspace/danus/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/notes.jsonl
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/events.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/events.jsonl
+index c3c11f56b34bafe462cf6f6d9b617a27d31aa07e..a6c340efd8aa966ad58017824dc97c90ed8308e8
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/events.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/events.jsonl
+@@ -2,3 +2,4 @@
+ {"event_type":"query_memory","timestamp_utc":"2026-11-07T17:27:37Z","query":"final theorem generic pointed-germ exact local rigidity and A_incidence predecessor chain","sources_checked":["local_memory/notes.jsonl","local_memory/events.jsonl","global memory conclusions and master guidance","verified facts d6a1ebbf6de4e889, f3d3514fd8278b77, a75231ae3ffe4033, 0115b9280f0f98bb, 20ca82e001031705"],"result":"The project target is verifier-closed for every n>=2 and n<=N<n(n+1)/2 in the pointed-germ sense. Existing shared conclusions already announce this, so the finding was not republished.","logical_boundary":"No global one-to-one statement on a single open dense subset of the entire quotient immersion space follows."}
+ {"event_type":"query_memory","timestamp_utc":"2026-11-08T10:42:00Z","query":"uniform Hilbert polynomial localization graded BBG cokernel and paper verifier gap","sources_checked":["TASK.md","local_memory","global master_guidance/verification/obstacle stores","facts 7f6a211d3315ae3b, 46dafb510242359c, 25bf2b5f917995c9, 80ed9e378547ded2, cc43163824c377fb","paper/VERIFY_LEDGER.md"],"result":"The exact reopened gap is self-containment of the uniform projective Hilbert statement and the uniform specialized-kernel generation interface; the existing proofs merely invoke relative Serre vanishing/cohomology-base-change and generic freeness."}
+ {"event_type":"search_math_results","timestamp_utc":"2026-11-08T10:47:00Z","query":"generic graded specialization with constant Hilbert function, monic Groebner bases, and uniform projective regularity","program_stage":"mature_subproblem","active_program":"replace the paper's relative-Serre/base-change paragraph by an elementary finite Groebner-specialization proof","missing_mechanism":"one localization giving a fixed standard-monomial basis, a specialized exact free resolution, and a uniform degree for global sections","search_mode":"repair","blocker_search_allowed":false,"usefulness_tier":"strategic","analogy_depth":"proof","transfer_hypothesis":"A monic generic Groebner basis and its finite Schreyer certificates survive every residue-field specialization and directly give both the constant Hilbert function and a uniform resolution.","new_direction_requires_exact_paper":false,"literature_depth_reached":"none","search_intent":"background","primary_tool":"search_arxiv_theorems","fallback_used":false,"splice_point":"Apply the elementary mechanism to the universal BBG matrix over the coordinate ring of W tensor Sym^2(T^*).","results_summary":["Matlas found generic-freeness/local-cohomology results (arXiv:2002.12053 and 2106.07777) and ring-valued Groebner-basis background (arXiv:1304.6889 and 0910.0970).","No external theorem is needed in the submitted proof: all specialization, cohomology, and growth claims will be derived from finite Buchberger-Schreyer certificates and the standard Cech cover."],"useful_references":[]}
++{"event_type":"query_memory","timestamp_utc":"2026-11-08T10:58:11Z","query":"audit accepted uniform Hilbert bridge and latest paper-repair guidance","sources_checked":["TASK.md","local_memory","global master_guidance/conclusion/verification/obstacle findings","fact graph search","full proof of Fact 5b1bdde823aef6ad"],"result":"Assignment is verifier-closed. Fact 5b1bdde823aef6ad exactly covers the localized full Hilbert function, uniform Cech comparison and higher-cohomology vanishing, support-dimension growth and cumulative bounds, empty-support vanishing, uniform specialized kernel generation, and the explicit universal BBG specialization. Verifier verdict correct with no critical errors or gaps.","action":"Published global conclusion 1bbfc0eea41958f6; no duplicate fact submission or unassigned proof search because the headline theorem is already verified and the latest main guidance limits workers to the two identified paper seams."}
+diff --git a/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/notes.jsonl b/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/notes.jsonl
+index b1ce164cff6de74a2b8ae56454f61c7b738ed8b0..0397ddbae81fcb3a1ba0cc58ca535e0f4bdba774
+--- a/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/notes.jsonl
++++ b/runtime/projects/gromov_generic_local_rigidity/workers/high/local_memory/notes.jsonl
+@@ -5,3 +5,4 @@
+ {"timestamp_utc":"2026-11-07T17:35:00Z","branch":"A_incidence","note":"Final GL-transverse incidence theorem accepted as 71e81407f8566fff, based on abstract quasi-projective incidence fact ed5631bed4ae435c. Construction: lower base B_(q-1)=U×E_1×...×E_(q-1); closed projectivized compatible-history family Y; transverse open T where D0 mod S_H nonzero; order-q equation is a section of coker(gamma_H^q)⊗O(1) affine-linear in fresh J_q. History fiber h_q=O(q^(n-C-1)) or O(1); fresh rank c_q=binomial(n+q-e-1,n-1)=Theta(q^(n-1)); c_q>h_q makes the projection closure proper. Nonempty open A_inc forces D0∈End(W)H for every compatible history. Shared conclusion 90fca81ccf5ab0ae; direct-proof records 4e0ee7c8b9983814,40e1349a1f936a08,020178d36664983a,dad6614b7c2eba0a. Remaining branch is same-span elimination handled by weighted GCR workers."}
+ {"timestamp_utc":"2026-11-07T17:27:37Z","branch":"target-closure-audit","note":"Queried global memory and fact graph after completing A_incidence. Full proofs inspected: f3d3514fd8278b77 gives a nonempty finite Monge-jet A_lin locus from the same BBG incidence mechanism; d6a1ebbf6de4e889 independently proves the same-span A_lin theorem; a75231ae3ffe4033 closes fixed-deficit pointed-germ exact rigidity; 0115b9280f0f98bb and 20ca82e001031705 close the full range n<=N<p=n(n+1)/2, using a0cdbb36114c6988 at N=n and 39058bbf91cf1fc7 in positive codimension. Shared conclusions e78c667a324b31f7 and 2d787b4eb2107288 already record solved status, so no duplicate gm_add was made. Logical boundary retained: this is generic pointed-germ exact local rigidity, not Gromov's stronger global injectivity on one open dense quotient subset."}
+ {"timestamp_utc":"2026-11-08T10:58:00Z","branch":"paper-hilbert-repair","note":"Accepted verifier Fact 5b1bdde823aef6ad. For any integral finite-type complex parameter algebra and fixed homogeneous map of finite graded free modules, one principal localization admits a monic generic Groebner basis plus finite Schreyer certificates surviving every fiber. Consequences: common full Hilbert function, fixed fiberwise exact free resolution, explicit uniform q0 with Q_p,q=H0(Proj,~Q_p(q)) and higher-cohomology vanishing proved by the Laurent-monomial Cech complex, uniform O(q^d)/O(q^(d+1)), uniform empty-support vanishing, and specialized kernel generation in one degree. BBG specialization uses a real point in the principal open, the explicit Monge graph x->(x,H(x,x)/2), and propagation by the common Hilbert polynomial. This directly repairs the uniform Hilbert and kernel-specialization gaps flagged by the whole-paper verifier."}
++{"timestamp_utc":"2026-11-08T10:58:11Z","branch":"paper-hilbert-repair","note":"Continuation-round audit complete: full Fact 5b1bdde823aef6ad and its verification report match every clause of TASK.md; no gaps or critical errors. Shared completion as conclusion 1bbfc0eea41958f6. Do not resubmit this fact. Await main-agent paper integration or a new TASK.md assignment."}
+
+codex
+Assignment completed and verifier-closed.
+
+- Accepted bridge: Fact `5b1bdde823aef6ad`
+- Verifier verdict: correct, with no gaps or critical errors
+- Covers uniform Hilbert behavior, explicit Čech comparison, growth/vanishing bounds, kernel specialization, and both BBG interfaces
+- Published completion finding: `1bbfc0eea41958f6`
+- Updated local memory; no duplicate submission made
+
+Awaiting paper integration or reassignment.
+tokens used
+49,436
+Assignment completed and verifier-closed.
+
+- Accepted bridge: Fact `5b1bdde823aef6ad`
+- Verifier verdict: correct, with no gaps or critical errors
+- Covers uniform Hilbert behavior, explicit Čech comparison, growth/vanishing bounds, kernel specialization, and both BBG interfaces
+- Published completion finding: `1bbfc0eea41958f6`
+- Updated local memory; no duplicate submission made
+
+Awaiting paper integration or reassignment.
