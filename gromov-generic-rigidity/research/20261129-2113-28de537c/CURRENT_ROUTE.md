@@ -125,3 +125,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 主符号的真实乘积与六阶下界
 
 一般首端已有 Hessian 行包含时，统一三阶读取的最小充分标量阶 D(n) 满足 limsup D(n) loglog(n)/log(n) ≤1。 scalar-recovery-with-products-of-symbols.md 用初始单项式和分块替代此前的高阶 Koszul/低秩分层。在最大次临界靶且 n 充分大时，一般首端在标量六阶保留四阶全部三次项，维数 n(n+1)(n−7)/6，对后续五阶图层一致。 fourth-through-sixth-in-large-dimension.md 与 jacobian-sixth-sparse-plateau.md 可对照阅读。上一版 curvature-symbol-budget-below-log.md 的常数2仅对向同一边嵌套的成本；非梳形树按叶数加树高再加一。
+
+## 固定阶检验为何在高维失效
+
+最大次临界靶固定D≥4时，大n的一般图D阶标量三次投影严格等于四阶，维n(n+1)(n−7)/6。一般标量读取最小阶为 Θ(log n/loglog n)，归一化下、上极限分别有界于1/2与1之间。 见 fixed-order-plateau-and-sharp-growth-scale.md。分组自由 Lie 场给普通图，正合的主符号关系使低阶消元止于原行和一重交换。保持上界与下界不同方向；线性阶的曲率冻结接口见 globalalt-front-curvature-radial-symbol.md。
