@@ -136,3 +136,7 @@
 ## 固定方向充分性的完整秩条件与低靶一阶误差检验
 
 请优先核查 which-fixed-direction-speeds-determine-a-generic-map.md 对所有固定方向的证明。比较只在一般二阶喷射确有多项式错端，与较高阶一般解析或光滑首端的真实刚性。源图固定及平方评价的有效秩必须写清。
+
+## 普通坐标的一次冻结变分闭合第一篇定性证明
+
+请将 ordinary-jets-and-one-frozen-coordinate.md 作为全度量第一篇简化目前的首要独立复核入口，尤其核查原始喷射的两个最高系数、同一组有限频率的实非零性、冻结的 S0 与变动 S(x) 在相减中的位置。PROMPT_FOR_INDEPENDENT_REVIEW.md 已更新。
