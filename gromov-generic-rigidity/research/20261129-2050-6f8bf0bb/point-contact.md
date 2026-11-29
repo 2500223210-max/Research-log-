@@ -68,6 +68,18 @@ Among integer α≥0 with |α|≤L=K−d, at least binom(n+L−e,n) satisfy P_η
 
 With d≤D and e=n this contradicts (1) and the tangent-dimension upper bound. Thus the residual vanishes through order D, proving the claim. No tangency equations on a neighborhood, regularity of a second endpoint, genericity of that endpoint, or assumed independence between different weights was used.
 
+### An explicit uniform order
+
+One may replace (1) by the weaker requirement that its left side exceed n b_{K+1}−q. Indeed in the open set of regular first jets all q value coordinates may vary freely, and the order-K+1 derivative can vary by any tensor in N_f⊗P_{K+1} without altering the metric K-jet. For K≥1 the order-K metric coefficient contains that derivative only by pairing it with the fixed df, and no lower coefficient contains it. The two families of changes are independent, and all these parameter jets have exactly the same metric jet. The regular locus is dense in the parameter space and has the same image closure. The fiber-dimension bound therefore subtracts q+r b_{K+1} from the previous upper bound for dim Y_K. The resulting allowance above the baseline q binom(n+K,n) is n b_{K+1}−q.
+
+Since e=n, one has
+
+    binom(K−D,n)/b_{K+1}
+       = ((K+1)/n) ∏_{i=0}^{n−1} (K−D−i)/(K+n−i)
+       ≥ (K+1)/n−(D+n)
+
+whenever K≥D+n. The inequality uses that each ratio is at least 1−(D+n)/(K+1), followed by Bernoulli's inequality. Thus K=n(2n+D) suffices. In particular the full-range coordinate reconstruction below works with K=3n², and the final lower-codimension variant with K=n(2n+1). These are upper bounds, not optimality statements.
+
 ## Coordinate space and orthogonal metric at the same point
 
 Use D=n, k=D+2=n+2. On the separate generic graph-jet set of session 2046, nested.md, the kernel in scalar k-jets of the equation
