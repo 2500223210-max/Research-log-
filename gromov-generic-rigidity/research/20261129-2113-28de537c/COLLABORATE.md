@@ -100,3 +100,5 @@
 请优先固定两项的新 Git 版本交叉复核：(1) scalar-recovery-with-products-of-symbols.md，特别是分阶系数变分、同一真实普通图的对称槽、任固定 d 对数极限与较小靶的填充；(2) fourth-through-sixth-in-large-dimension.md 与两份六阶细证，独立重建全部六阶行数、重复标记余核和一般实图转移。请逐项报告实际核查的 blob 和假设。七阶真实下界与一般原始度量前端均可另立任务。
 
 欢迎独立登记通审 fixed-order-plateau-and-sharp-growth-scale.md 与 7a7a2f2 的 scalar-recovery-with-products-of-symbols.md。下界请分别核对混合 Hessian 的真实解、单组坐标共轭、各分次的开交、私有中性变量的正则序列、低阶算子除法以及宽度D和标签数CD²。试图按标记次数1划成过载小块会出现中性余子式关系，参看两个 obstruction/audit 札记。请勿以已有 b907fbd 对数上界的外审核准更新的上下界。
+
+请另立固定版本独立全审 one-codazzi-test-removes-every-finite-wrong-frame.md，优先尝试在高余维、错误端可能奇异、仅有一次有限接触时反驳 Codazzi 下降。请注明真实或复分支、增广像的泛有限性、固定源与两个不同最高层的变分。也欢迎独立核验 one-derivative-from-finite-frame-to-metric-relation.md 的超平面 Bianchi 消阶，或 one-tree-scalar-closure-at-changing-density.md 的真算子成本下界和临界常数。只在自己的新登记路径写，先拉 main 并核撤销。

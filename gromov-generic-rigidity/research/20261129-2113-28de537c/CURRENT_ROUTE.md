@@ -129,3 +129,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 固定阶检验为何在高维失效
 
 最大次临界靶固定D≥4时，大n的一般图D阶标量三次投影严格等于四阶，维n(n+1)(n−7)/6。一般标量读取最小阶为 Θ(log n/loglog n)，归一化下、上极限分别有界于1/2与1之间。 见 fixed-order-plateau-and-sharp-growth-scale.md。分组自由 Lie 场给普通图，正合的主符号关系使低阶消元止于原行和一重交换。保持上界与下界不同方向；线性阶的曲率冻结接口见 globalalt-front-curvature-radial-symbol.md。
+
+## 从有限二阶 Gram 直接推出局部刚性
+
+在一般严格次临界浸入上，如 s 阶真实度量纤维只有有限个完整二阶 Gram，s+1 阶即唯一确定任意真实候选的二阶 Gram。 一次 Codazzi 与 Gauss 对首端原始喷射的纯幂变分逐层排除所有可持续错误分支，详见 one-codazzi-test-removes-every-finite-wrong-frame.md。在 n≤q<p 的一般满普通二阶框上，若 s 阶度量只有有限个完整二阶 Gram，则首个普适度量关系 K≤s+1；三维超曲面达到等号。 此为另一命题，见 one-derivative-from-finite-frame-to-metric-relation.md。有限法平面早于首关系的必要界与真实三阶标量投影的密度剖面另外记录。
