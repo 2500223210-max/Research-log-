@@ -121,3 +121,7 @@ external-reviews-ordinary-count.md 区分两篇 77638de 审阅范围、已有前
 ## 已知行包含后的统一对数阶
 
 一般的 n<q<p 首端，在已获普通行包含后，取 D=ceil(log_phi n) 阶标量截断可排除所有归零二阶的非零三次项（充分大 n）；可再减 (3/2)log_phi(log n) 并加绝对常数。 在 logarithmic-scalar-closure.md 由嵌套交换的真实阶数和截断 Koszul 直和导出。实际最低阶与原始度量的前端仍开；curvature-weighted-log-order.md 推广到密度 m/n 和固定幂次 m。
+
+## 主符号的真实乘积与六阶下界
+
+一般首端已有 Hessian 行包含时，统一三阶读取的最小充分标量阶 D(n) 满足 limsup D(n) loglog(n)/log(n) ≤1。 scalar-recovery-with-products-of-symbols.md 用初始单项式和分块替代此前的高阶 Koszul/低秩分层。在最大次临界靶且 n 充分大时，一般首端在标量六阶保留四阶全部三次项，维数 n(n+1)(n−7)/6，对后续五阶图层一致。 fourth-through-sixth-in-large-dimension.md 与 jacobian-sixth-sparse-plateau.md 可对照阅读。上一版 curvature-symbol-budget-below-log.md 的常数2仅对向同一边嵌套的成本；非梳形树按叶数加树高再加一。
