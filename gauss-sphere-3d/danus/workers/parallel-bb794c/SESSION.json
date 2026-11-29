@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "session_id": "parallel-bb794c",
+  "record_type": "observed_legacy_source",
+  "source_commit": "23d52ec8c535deb12aaf54228887558de8612897",
+  "legacy_path": "gauss-sphere-3d/parallel-bb794c",
+  "runtime_state": "unknown",
+  "assigned_by_this_change": false
+}
