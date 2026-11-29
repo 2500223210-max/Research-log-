@@ -116,3 +116,11 @@
 ## 同一张全维单项式图的精确解空间与反例
 
 优先独立复核 one-diagonal-operator-for-the-first-proof.md。请逐项检查三行频率表、铅笔分母、从真实标量解到普通有限阶子式，再验证特殊样本的解析弯曲为何与一般首端定理相容。后段只需保守 D=n+2；模型的锐界另行复核。
+
+## 直接完整度量见证的一整段靶维
+
+独立审 a-direct-full-metric-witness-through-the-character-threshold.md 中 M(0) 的真实零频检验、基底矩阵普通自由最高法向槽、有限阶一阶扰动能否杀掉所有额外状态。只需核实有限频数与简单性，额外总数的计算独立。
+
+## 两次精确乘积恒等式闭合全部靶维的定性证明
+
+优先复核 two-product-identities-for-generic-rigidity.md。请在纸上展开两次乘积恒等式、分别证明为什么只需一般 ξ 的余子式、固定图中何处需要邻域一致、在源奇点何处由满普通框拼接。对标点有限接触另审 jacobian-balanced-trinomial-point-gram.md。

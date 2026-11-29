@@ -1,0 +1,28 @@
+# Even a prescribed first Hessian-plane jet leaves moving Gauss Grams in large dimension
+
+For every n≥33 at maximal target q=binom(n+1,2)−1, a generic regular first-end jet admits a family of genuine finite comparison jets having the same metric through order three and the same normal Hessian plane and its first derivative. The second-frame normal Gram varies through a real family of dimension at least
+
+    n(n³−34n²+35n+22)/24.
+
+Already at n=33 this gives 121 dimensions. This concerns Gauss and its first Codazzi-compatible derivative at a point. It does not assert that the comparisons realize a separately prescribed longer metric jet or extend to equal-metric germs.
+
+**Exact linear reduction.** Choose common intrinsic normal coordinates and normal frames with vanishing connections at the point. Let h:S²V→W be the surjective normal Hessian map, I=ker h of dimension m=n+1, C:S³V→W its covariant derivative. Write B_j=S_j/(I)_j for the quadratic quotient and K_j its dual. A Gram difference at fixed plane is hᵀS h with S symmetric on W. Equal Gauss is exactly that this form is a fully symmetric quartic T, thus T∈K₄. Every small S has I_W+S=MᵀM positive and can be realized by h'=Mh. Write
+
+    W_abc,de=〈C'_abc,M h_de〉−〈C_abc,h_de〉.
+
+Here the same letter W with indices denotes a tensor, not the normal vector space. Codazzi makes it symmetric in the first three and last two slots separately. It must vanish when the last pair is contracted with Q∈I. Equality of the first plane derivatives means C'(Q,c)=M C(Q,c). This is equivalent to W_Qc,de=G_c(Q,de), where G_c(Q,de)=〈S C(Q,c),h_de〉. Equality of the differentiated Gauss equation means P_a(bcde)=W_abc,de+W_ade,bc is quartic-symmetric in its last four arguments.
+
+Conversely choose n quartics P_a. Define twice W by the signed five-term sum P_a(bcde)+P_b(acde)+P_c(abde)−P_d(abce)−P_e(abcd). This has the stated two block symmetries and its pairwise sum recovers P_a. Write D_Q(P)_abc=Σ Q^ij P_i(jabc). Directly contracting the last and the first pairs in that sum shows that both prescribed contractions of W hold whenever
+
+    P_c(Q,de)=G_c(Q,de),
+    2D_Q(P)_abc=G_a(Q,bc)+G_b(Q,ac)+G_c(Q,ab).
+
+Thus these two linear requirements suffice; all signs and multiplicities here use actual tensor contraction. Given them, the last-pair vanishing reconstructs a genuine symmetric C' by the displayed definition of W, since Mh surjects. This is an exact construction for each sufficiently small S.
+
+**Cost of the requirements.** For generic I the only degree-four syzygies on its m generators with quadratic coefficients are Koszul. Indeed specialize to coordinate squares and L², L=sum z_i. For the squares the assertion follows from monomials; in their square-free quotient L² is injective from degree two to four for n≥6 by Boolean strong Lefschetz. Thus the extra generator gives no further syzygy. For these open ranks and for generic I, b_j=dim B_j=binom(n,j)−binom(n,j−2) for j=3,4. The first requirement on P has a solution for every T, because its prescribed values vanish on all interchanged pairs of generators. Choose a linear lift. Its freedom is n copies of K₄.
+
+Contract the second requirement in b,c with Q'∈I. The left-hand side becomes 2Σ Q^ij〈S C(Q',i),h_ja〉 by the first requirement. On the right, the term with h(Q') vanishes, and the others sum to 2Σ Q'^ij〈S C(Q,i),h_ja〉. The resulting obstruction is alternating in Q,Q', so costs at most n binom(m,2) scalar conditions on T. After imposing them, the residual in the second requirement belongs to m copies of K₃. Its remaining obstruction is at most the cokernel dimension of the map from n copies of K₄ to m copies of K₃ given by D_Q; this map indeed preserves annihilation by I because its contractions commute. The transpose in the quadratic quotient sends (v_i)∈B₃^m to (Σ_i (∂_j Q_i)v_i)_j∈B₄^n, up to a common normalization.
+
+Bound its kernel on the same Boolean specialization. Projection to the last component (the L² generator) costs at most b₃ dimensions. In the kernel of that projection each coordinate-square generator contributes at most the nullity of z_i:B₃→B₄. Its cokernel is the degree-four part of B/(z_i), the same Boolean quotient on n−1 variables, so nullity equals b₃(n)−b₄(n)+b₄(n−1)=binom(n−1,2)−1. Thus generic cokernel is at most b₃+n[binom(n−1,2)−1] by an open minor, since the quotient dimensions are constant on the generic chart through this specialization. Subtracting both obstruction bounds from b₄ proves the dimension asserted above. Its numerator divided by 24 at n=33+k expands as 121+17501k/12+3203k²/24+49k³/12+k⁴/24.
+
+**Actual metric contact.** The data h,C and h',C' are freely realizable normal second and third derivatives in flat-slope coordinates at a marked immersion. Choose the partner's common tangent first and second frame parts. The homogeneous second metric error is removed by a tangent cubic derivative since its linear Saint-Venant obstruction is the Gauss difference. Once lower metric jets agree, the homogeneous cubic metric error is removed by a tangent quartic derivative: its compatibility obstruction is the difference of curvature derivatives, zero by the constructed P. This is the homogeneous polynomial strain exactness in each degree. Tangent-cubic adjustment preserves the normal cubic at the point, where tangent connection coefficients vanish. Thus these are physical third metric jets (using fourth ordinary map jets). The construction does not require the finite H assumption and specifically shows that abstractly handed-in H and dH, even together with the first intrinsic curvature derivative, need not yield a finite Gram.
