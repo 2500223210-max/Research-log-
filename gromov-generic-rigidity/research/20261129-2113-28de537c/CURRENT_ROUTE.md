@@ -44,3 +44,9 @@ fixed-order-gram-lifting.md 与 curvature-graded-persistence.md 证明可以预�
 若要做一次可执行的线性恢复而非简化叙述，single-gram-probe.md 只需固定一个 h=Σx_i^(s+2)+(Σx_i)^(s+2) 和向量值商空间检验；升两阶足够，二维真实模型说明相对于首亏阶通常不能承诺只升一阶。全维有限接触的较好界在 jacobian-codimension-contact.md；不需随恢复阶 ℓ 改变一般首端的开条件。ruled-flexible-frame.md 给单个评价秩无法替代框分离的全维真实反例。trigonometric-gram-completion.md 则给相同完整度量的显式高靶秩丰满实现，直接检验凸 Gram 路的局限。
 
 universal-jet-wronskian.md 把有限维但可不可数的局部判据族一次性整体化；同一首端族能同时适应所有常非退化环境型，签名和较小靶的检验见 curvature-signed-metric-audit.md。额外的比较端 Sobolev 充分正则在 jacobian-sobolev-endpoint.md，三阶可弯 jet 上的障碍见本会话以 globalalt- 开头的 rank-two-hypersurface 与 ruled-bending 文件。这些拓展都独立于原定性结论。
+
+## 一点起步与延拓所需的阶
+
+one-point-continuation.md 说明一般首端在一点采用完整高阶局部证明后，r<binom(n−1,2) 时其余源点只用一般二阶横截。临界 r=binom(n−1,2) 时普通判别墙的单极恒等式及组内复核在 globalalt-simple-characteristic-wall.md 和 jacobian-review-wall.md。更高余维上的第三、四阶传播与六维最大子式障碍在 continuation-by-brackets.md。尚缺高余秩根的简洁统一矩阵延拓。所有这些都是加强“一个种子足够”的替代方案。原定性证明已覆盖全部严格次临界靶，不以这些替代方案全部成立为前提。
+
+0e2fe9b 新取回实际跨会话固定文本核验：2050 的 review-2113-primal-fixed-order.md 复核原像与固定阶两个文本，并指出有限接触中的左逆作用于堆叠的映射；0026 的 probe/audit.md 与 contact/audit.md 分别复核单试函数和正法余维的定量接触，后者特别核对二阶度量极化以及比较端的正则含义。均非旧文或中央准入。另一会话的同阶单探针界已有更好推导，详见其 0e2fe9b 中 probe-count.md 所列先前工作和假设。当前重点继续寻找能够替代原局部有限阶消元的一般几何机制。
