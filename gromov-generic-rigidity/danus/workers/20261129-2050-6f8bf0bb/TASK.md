@@ -1,0 +1,8 @@
+# 二阶 Gauss 数据的精确实现与 §4 的适用边界
+会话 20261129-2050-6f8bf0bb，task_key exact-cubic-realization-algebraic-gauss-pairs-and-sampled-symbol-review。类型 research，附固定版本 independent_review。观测 main 09dc41a4235ca3ca547b0608a288a805266e4a31，2026-11-29T12:53:24+00:00。基准 proof.md 的 blob 为 8fc55a4f78a060f16de973c231084ec632401a3c。先读两个 AGENTS、START_HERE、索引与规则，核查已登记的五个会话、各自已有交接、分类及历史撤销。2046-3523645a 负责显式符号判别、包含分支及全域化，本会话不修改其工作。先前 2000、2001、2003 对固定稿的工作与本轮独立判断分开。
+
+具体任务：刻画一般二阶端点上纯代数 Gauss 判据能否替代 §4 的高阶消元。构造真正同度量的实光滑/多项式伙伴，允许给定两端法二次形式，检查其跨度是否在开邻域持续相等。把单点形式数据和真正等距芽之间的差别处理清楚。附加独立审阅 2046 的 symbol.md，固定 blob 88af990b2e94964d612ddcf871767d458873b27c，检查全部维数、采样、开放性和导入接口。三位协作者做互补的代数交叉核查，根会话负责三次实现、版本及审阅全文。
+
+范围 n≥3，n<q=n+r<n(n+1)/2，标点正则芽、所有伙伴、无邻近性、仅模环境等距；单独说明固定域推广。产物为 cubic.md、review-symbol.md、分类事件/交接。可写路径仅 gromov-generic-rigidity/danus/workers/20261129-2050-6f8bf0bb、gromov-generic-rigidity/research/20261129-2050-6f8bf0bb、gromov-generic-rigidity/danus/global_memory/20261129-2050-6f8bf0bb。未授权更新共享事实图。
+
+同步时调整分工。最新 main b05e64c11dd7733557e7c7d12390b659d1119abf 已出现 2052-1f1fdee7 对真实三次伙伴与共同坐标的登记。保留重叠推导作独立复算，将本会话的主交付细分为 n=7,…,12 时普通 Gauss 在全部维数允许的余维上的显式满秩证书，及同跨度分支二阶判定的充要条件。额外交付 quartic.md、quartic_rank.py 和对 2046 冻结版本 nested.md、assembly.md 指定段落的审阅。新结果先保持 unverified。
