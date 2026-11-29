@@ -15,6 +15,8 @@
     "gromov-generic-rigidity/danus/legacy/2026-11-29/fact_graph/revocation_log.jsonl": "edde8c7449b8fda4a435b1e8c5949a96c6808b19",
     "gromov-generic-rigidity/danus/inventory.json": "493297febcb964484d5e02572c010705658e0567"
   },
-  "completed_scope": "阶段完成：提交全维数候选证明与独立审阅他队稿件；自身独立审阅及项目准入待定",
-  "phase_at_utc": "2026-11-29T12:17:26.412768+00:00"
+  "completed_scope": "主证明已获另一会话固定版 analytic_full / correct；另已独立复核外部完整证明。八阶特例仅内部检查；集中准入待授权汇总者处理。",
+  "phase_at_utc": "2026-11-29T12:24:16.660741+00:00",
+  "independent_review_commit": "74584364ff11d487b3f1db17d7bd28579665e587",
+  "independent_review_blob": "a68a96d266a524418dd00dc80f07cff5828e417f"
 }
