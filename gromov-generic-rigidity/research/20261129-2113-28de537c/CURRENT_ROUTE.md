@@ -89,3 +89,7 @@ ordinary-jets-one-real-count.md 是对已有两份外审的 paired-cauchy-dimens
 ## 原阶何处可以下降
 
 最新普通全维主证固定于 77638de。no-gain-from-local-jet-algebras.md 解释为何在最大靶仅改挑导数、只计算欧氏运动不会降低这条证明的统一阶；这不是实际刚性下界。低正余维可以选小支撑的虚拟测量，参见 curvature-smallest-detecting-slices.md 与 jacobian-small-slice-top-gauge.md。较低和相等靶的稀疏实际速度见 submersion-speeds-by-slices.md、curvature-equal-target-sparse.md。
+
+## 低维如何确实作用于高维
+
+实际测量按完整 d 维整叶确定运动后，在 coordinate-grid-gluing.md 用有限坐标网格把不同运动对齐，预置平面族恰需 ceil(n/d)。另一路 jacobian-weak-codimension-topology.md 只切线性化像，由法余维 r 决定强拓扑和弱伙伴阶数。普通全维一步计数已有内部全文复核 globalalt-review-one-real-count.md；第一稿的次浸入与正余维两个分支仍见原稿第4节。单点数据和邻域刚性不可互换，见 jacobian-curvature-one-count.md、globalalt-zero-strain-row-obstruction.md。
