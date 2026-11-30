@@ -1,0 +1,124 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amsthm,fontspec,unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\usepackage[margin=27mm]{geometry}
+\usepackage{microtype,xcolor,fancyhdr}
+\definecolor{paperlink}{RGB}{0,0,114}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=paperlink,citecolor=paperlink,urlcolor=paperlink,pdftitle={Generic metric rigidity of smooth maps},pdfdisplaydoctitle=true,pdfstartview=Fit}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1em}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Generic metric rigidity of smooth maps}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\numberwithin{equation}{section}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\id}{\mathrm I}
+\newtheorem*{maintheorem}{Theorem}
+\title{Generic metric rigidity of smooth maps}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2.8em}
+
+\begin{abstract}
+The pullback of the Euclidean metric records the inner products of the first derivatives of a smooth map. We prove that on an open dense set it determines the entire map up to a Euclidean motion whenever the target dimension is smaller than the number of independent metric coefficients. A differential identity for the metric constrains the Hessians of every map inducing it. An explicit polynomial graph shows that the resulting scalar equations determine each component locally up to an affine combination of the original components. First and second derivatives then determine a single motion on the connected source.
+\end{abstract}
+
+\begin{maintheorem}
+Let~$V$ be a connected, second-countable smooth manifold without boundary, of dimension~$n\ge2$, and let~$1\le q<n(n+1)/2$. There is an open dense subset~$\mathcal O\subset C^\infty(V,\RR^q)$ such that, for every~$f\in\mathcal O$ and every smooth map~$g\colon V\to\RR^q$ satisfying~$g^*\delta=f^*\delta$, there exist~$Q\in O(q)$ and~$b\in\RR^q$ with
+\begin{equation*}
+g(x)=Qf(x)+b\qquad\text{for all }x\in V\,.
+\end{equation*}
+Here~$\delta$ is the Euclidean metric. The mapping space carries the usual~$C^\infty$ topology for compact~$V$ and the strong Whitney~$C^\infty$ topology for noncompact~$V$.
+\end{maintheorem}
+
+We may assume that~$V$ is nonempty. Write~$p=n(n+1)/2$ and~$N=p-1$. We first work in the largest target~$\RR^N$. The local question is what one can recover about a single component~$u$ of~$g$ from the common metric. Section~\ref{sec:metric} obtains equations for its Hessian. Section~\ref{sec:graph} uses one polynomial graph to identify the second derivatives allowed by those equations and to show that a finite number of their derivatives determines~$u$ up to an affine combination of the components of~$f$. Section~\ref{sec:motion} recovers the local motion. Section~\ref{sec:global} extends it across the exceptional points and passes to the smaller targets.
+
+\section{A differential identity for the metric}\label{sec:metric}
+
+Use local coordinates on~$V$ and write~$f_i=\partial_i f$ and~$f_{ij}=\partial_i\partial_j f$. The metric coefficients are~$m_{ij}=\langle f_i,f_j\rangle$. At a fixed point the jet~$j^s f$ consists of the value of~$f$ and its partial derivatives through order~$s$. These are independent coordinates on the jet space, since every such list is realized by a Taylor polynomial.
+
+\paragraph{A relation of least order.}
+The map~$\Phi_j\colon j^{j+1}f\mapsto j^j(f^*\delta)$ is polynomial. Its source and target dimensions are
+\begin{equation*}
+a=N\binom{n+j+1}{n},\qquad b=p\binom{n+j}{n}\,.
+\end{equation*}
+Once~$j+1>nN$, we have~$b>a$. In that case the~$b$ coordinate functions of~$\Phi_j$ satisfy a polynomial relation. Indeed, the~$\binom{b+d}{b}$ formal monomials of degree at most~$d$ in these functions give polynomials of degree at most~$2d$ in~$a$ variables. Their span has dimension at most~$\binom{a+2d}{a}$, which is smaller for large~$d$.
+
+Choose the least order~$K$ admitting a nonzero polynomial~$P$ with~$P\circ\Phi_K=0$. At order zero the image contains every positive definite matrix, since~$N\ge n$. Thus~$K\ge1$. Among relations of order~$K$, minimize the total degree in the block of metric variables of order exactly~$K$. That degree is positive. Some partial derivative of~$P$ with respect to this block is a nonzero polynomial. Its pullback by~$\Phi_K$ is also nonzero, since otherwise the derivative would itself be a relation of smaller degree in that block.
+
+\paragraph{Two variations of the same metric.}
+Linearize~$P(j^K m)$ at the metric~$m$. With~$m_{ij,\alpha}=\partial^\alpha m_{ij}$, the linearization~$\mathcal L_m$ and its principal symbol~$T_m$ are
+\begin{align*}
+\mathcal L_m h&=\sum_{i\le j,\,|\alpha|\le K}P_{m_{ij,\alpha}}(j^K m)\,\partial^\alpha h_{ij}\,,\\
+T_m(\xi)[h]&=\sum_{i\le j,\,|\alpha|=K}P_{m_{ij,\alpha}}(j^K m)\,\xi^\alpha h_{ij}\,.
+\end{align*}
+For fixed~$\xi$, the symbol is a linear functional on~$E=\Sym^2((\RR^n)^*)$, the space of symmetric forms. The partial derivative chosen above gives a nonzero polynomial condition on~$j^{K+1}f$ under which~$T_m(\xi)$ is not identically zero as a function of~$\xi$.
+
+Suppose now that~$f$ is an immersion in a coordinate ball and that~$g^*\delta=f^*\delta=m$. Write~$\nabla$ for the Levi-Civita connection of~$m$, and use~$\xi\odot\eta=(\xi\otimes\eta+\eta\otimes\xi)/2$. Given a one-form~$v$, the tangent field~$W=\sum_{i,j}m^{ij}v_i f_j$ along~$f$ satisfies~$\langle W,f_i\rangle=v_i$ and~$\langle W,f_{ij}\rangle=\sum_k\Gamma^k_{ij}v_k$. The second equality follows from
+\begin{equation*}
+2\langle f_{ij},f_a\rangle=\partial_i m_{ja}+\partial_j m_{ia}-\partial_a m_{ij}\,.
+\end{equation*}
+Differentiating the metric of~$f+tW$ at~$t=0$ therefore gives~$2\operatorname{sym}\nabla v$. A second variation changes just one component~$u$ of either~$f$ or~$g$ to~$u+t\phi$. Its metric derivative is~$2\,du\odot d\phi$. Both variations start at the same metric, and every varied map satisfies the identity~$P=0$. Hence~$\mathcal L_m$ annihilates both tensors. Taking~$v=\phi\,du$ and subtracting gives~$\mathcal L_m(\phi\,\Hess_m u)=0$, where~$(\Hess_m u)_{ij}=u_{ij}-\sum_a\Gamma^a_{ij}u_a$.
+
+Fix a point~$x_0$ and let~$\ell(x)=\xi\cdot(x-x_0)$. Take~$v=\ell^{K+1}\eta$ in the tangent variation, with~$\eta$ a constant one-form, and take~$\phi=\ell^K$ in the Hessian identity. At~$x_0$ the lower-order terms vanish. After division by the nonzero factorials we obtain
+\begin{equation}\label{eq:symbol}
+T_m(\xi)[\xi\odot\eta]=0,\qquad T_m(\xi)[\Hess_m u]=0\,.
+\end{equation}
+The same functional thus tests the Hessians of every component of both maps.
+
+\section{Two calculations on one polynomial graph}\label{sec:graph}
+
+At an immersion point of~$f$, define the normal vectors~$h_{ij}=f_{ij}-\sum_a\Gamma^a_{ij}f_a$ and the space of their scalar components
+\begin{equation*}
+H_f=\big\{(\langle v,h_{ij}\rangle)_{ij}:v\perp\spn(f_1,\ldots,f_n)\big\}\subset E\,.
+\end{equation*}
+The preceding metric derivative formula shows that~$h_{ij}$ is normal. Thus~$H_f$ is the span of the covariant Hessians of the components of~$f$ and has dimension at most~$r=N-n$. By~\eqref{eq:symbol}, each space~$H_f+\xi\odot(\RR^n)^*$ lies in~$\ker T_m(\xi)$. To recover~$H_f$ from these constraints we will show that, for generic jets of~$f$, the spaces are hyperplanes whose intersection is~$H_f$. The same example will then determine how many scalar solutions their constraints admit.
+
+\paragraph{The normal Hessians.}
+Put~$k=n-2$ and write the source variables as~$X=(x_1,\ldots,x_k,A,B)$. Consider the graph~$F=(X,Z)\colon\RR^n\to\RR^N$ given by
+\begin{equation}\label{eq:graph}
+Z=\big((Ax_i x_j)_{i<j},\ (Bx_i)_{i=1}^k,\ (ABx_i)_{i=1}^k\big)\,.
+\end{equation}
+There are~$\binom{k}{2}+2k=r$ vertical coordinates. A normal vector has the form~$(-DZ^{\mathsf T}v,v)$, and its inner product with~$F_{IJ}$ is~$v\cdot Z_{IJ}$. Consequently~$H_F$ is the span of the ordinary Hessians of the vertical coordinates. At the point~$\mathbf1$ with all coordinates equal to one, they are independent. In a linear relation, the mixed entries~$ij$ first eliminate the coefficients of~$Ax_ix_j$, the entries~$Ai$ then eliminate those of~$ABx_i$, and the entries~$Bi$ eliminate those of~$Bx_i$.
+
+Every such Hessian has zero diagonal. Its mixed entries also satisfy one linear equation with symmetric weights
+\begin{equation*}
+w_{ij}=2,\qquad w_{Ai}=-1,\qquad w_{Bi}=0,\qquad w_{AB}=1\,.
+\end{equation*}
+Indeed, the weighted sums for the three types of vertical coordinate are respectively~$2-1-1$, $0$, and~$-1+0+1$. The space of forms with zero diagonal has dimension~$r+1$. Thus at~$\mathbf1$ it suffices to add the one equation~$\sum_{I<J}w_{IJ}h_{IJ}=0$ to describe~$H_F$.
+
+Take~$\xi$ with all coordinates nonzero. If~$b=h+\xi\odot\eta$ with~$h\in H_F$, the diagonal entries determine~$\eta_I=b_{II}/\xi_I$. The mixed entries give
+\begin{equation*}
+2\sum_{I<J}w_{IJ}b_{IJ}=\sum_{I\ne J}w_{IJ}b_{II}\frac{\xi_J}{\xi_I}\,.
+\end{equation*}
+If~$b$ belongs to these spaces for~$\xi$ in a nonempty Zariski open set, this is a Laurent polynomial identity. The distinct ordered pairs give distinct nonconstant monomials, and every index belongs to a pair with nonzero weight. Therefore every~$b_{II}$ is zero, and~$b\in H_F$. The diagonal entries also give~$H_F\cap(\xi\odot(\RR^n)^*)=0$. The sum has dimension~$r+n=p-1$. For~$n=2$, the vertical list is empty and the single weight~$w_{AB}=1$ gives the same calculation.
+
+\paragraph{Recovering the ordinary derivatives.}
+We transfer this intersection calculation to other jets by a determinant. Choose~$r$ component Hessians of~$F$ that span~$H_F$ at~$\mathbf1$. Write~$b_1,\ldots,b_r$ for the covariant Hessians of the corresponding target components of an arbitrary immersion~$f$. Their entries are rational functions of~$j^2f$, since the inverse metric enters through the Christoffel symbols. In fixed bases of~$E$ and~$(\RR^n)^*$ form
+\begin{equation*}
+\Delta_f(b,\xi)=\det[\,b_1,\ldots,b_r,\ \xi\odot e^1,\ldots,\xi\odot e^n,\ b\,]\,.
+\end{equation*}
+Taking the coefficients in~$\xi$ gives a linear map of~$b$. At the model point its kernel is~$H_F$ by the intersection calculation. It therefore has a nonzero minor of size~$p-r=n+1$. Keep this minor and an independence minor of~$b_1,\ldots,b_r$ nonzero, with the empty minor understood as~$1$. Then~$H_f=\spn(b_1,\ldots,b_r)$, and the kernel of the coefficient map contains~$H_f$ and has dimension at most~$r$. It equals~$H_f$. Since~$\Delta_f$ is not identically zero, its first~$p-1$ columns are independent for generic~$\xi$. We have proved
+\begin{equation}\label{eq:pencil}
+\dim\big(H_f+\xi\odot(\RR^n)^*\big)=p-1\quad(\xi\text{ generic}),\qquad
+\bigcap_{\xi\ \mathrm{generic}}\big(H_f+\xi\odot(\RR^n)^*\big)=H_f\,.
+\end{equation}
+Here and below a generic covector ranges over a nonempty Zariski open set. A polynomial that vanishes on any such set vanishes identically, so the intersection identity persists on any smaller nonempty Zariski open set.
+
+Impose also the nonvanishing symbol condition from Section~\ref{sec:metric}. For generic~$\xi$, the hyperplane in~\eqref{eq:pencil} is then the kernel of the nonzero functional~$T_m(\xi)$. By~\eqref{eq:symbol}, the Hessian of every component~$u$ of~$g$ lies in all these hyperplanes, hence in~$H_f$. Choose a tangent vector~$a_T$ with~$\langle a_T,f_i\rangle=u_i$ and a normal vector~$a_\nu$ with~$\langle a_\nu,h_{ij}\rangle=(\Hess_m u)_{ij}$. Adding back the Christoffel terms shows that~$a=a_T+a_\nu$ satisfies both sets of equations
+\begin{equation}\label{eq:ordinary}
+u_i=\langle a,f_i\rangle,\qquad u_{ij}=\langle a,f_{ij}\rangle\,.
+\end{equation}
+So far~$a$ may depend on the point. We now use the graph a second time to determine its derivatives.
