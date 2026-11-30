@@ -3,6 +3,7 @@ import argparse
 from array import array
 from collections import defaultdict
 from itertools import combinations, combinations_with_replacement
+from math import comb
 from pathlib import Path
 from subprocess import Popen, PIPE
 from time import monotonic
@@ -27,7 +28,7 @@ def supports(n):
             [(b,i) for i in ordinary] + [(a,b,i) for i in ordinary])
 
 
-def derivatives(n, order):
+def derivatives(n, order, contact_order):
     full = supports(n)
     nout = len(full)
     a,b = n-2,n-1
@@ -48,9 +49,11 @@ def derivatives(n, order):
     k1[a,e2],k1[e2,a] = -1,1
     o = [np.eye(nout,dtype=np.int64)]
     for degree in range(order):
-        term = o[-1] @ k0
-        if degree:
-            term += o[-2] @ k1
+        term = np.zeros_like(k0)
+        if degree >= contact_order:
+            term = o[degree-contact_order] @ k0
+        if degree > contact_order:
+            term += o[degree-contact_order-1] @ k1
         o.append(term * pow(degree+1,-1,P) % P)
     second = [[defaultdict(int) for i in range(n)] for s in full]
     for d,coeff in enumerate(o):
@@ -113,9 +116,9 @@ def emit_column(out,row_id,n,irow,alpha):
     out.write(packet.tobytes())
 
 
-def verify(n,k,side):
+def verify(n,k,side,contact_order):
     start=monotonic()
-    f,g=derivatives(n,k)
+    f,g=derivatives(n,k,contact_order)
     verify_closed(g,n,k)
     assert metric(f,n,k)==metric(g,n,k)
     slots=list(combinations_with_replacement(range(n),2))
@@ -138,9 +141,12 @@ def verify(n,k,side):
     output=proc.stdout.read().decode().strip()
     if proc.wait():
         raise RuntimeError('echelon failed')
-    print(f'n {n} K {k} side {side} {output} seconds {monotonic()-start:.2f}',flush=True)
-    if side=='joint':
-        assert int(output.split()[5])==len(rows)
+    print(f'n {n} K {k} contact {contact_order} side {side} {output} seconds {monotonic()-start:.2f}',flush=True)
+    defect = comb(k,n) if k >= n else 0
+    if side == 'joint' and k-contact_order >= n:
+        defect -= comb(k-contact_order,n)
+    if side in ('joint','f'):
+        assert int(output.split()[5]) == len(rows)-defect
 
 
 if __name__=='__main__':
@@ -148,7 +154,11 @@ if __name__=='__main__':
     p.add_argument('n',type=int)
     p.add_argument('orders',type=int,nargs='+')
     p.add_argument('--sides',nargs='+',default=['joint'],choices=['f','g','joint'])
+    p.add_argument('--contacts',type=int,nargs='+',default=[0])
     args=p.parse_args()
+    if args.n < 3 or any(x < 0 for x in args.contacts) or any(x < 0 or x + 1 >= P for x in args.orders):
+        p.error('use n >= 3, contact orders >= 0 and Taylor orders from 0 to 1007')
     for order in args.orders:
-        for side in args.sides:
-            verify(args.n,order,side)
+        for contact_order in args.contacts:
+            for side in args.sides:
+                verify(args.n,order,side,contact_order)
