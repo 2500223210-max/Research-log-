@@ -1,0 +1,26 @@
+VELOCITIES n=6 q=20 J=33 p=1013 seed=21130026 top_f=3451121 top_g=1372384 rss_KiB=533844 elapsed_s=7.95
+SLOT (0,0) compared=3262623 mismatch=0 g_nonzero=3252274 rss_KiB=533844 elapsed_s=8.86
+SLOT (0,1) compared=3262623 mismatch=0 g_nonzero=3252267 rss_KiB=543188 elapsed_s=10.06
+SLOT (0,2) compared=3262623 mismatch=0 g_nonzero=3252348 rss_KiB=543188 elapsed_s=11.26
+SLOT (0,3) compared=3262623 mismatch=0 g_nonzero=3252317 rss_KiB=555988 elapsed_s=12.46
+SLOT (0,4) compared=3262623 mismatch=0 g_nonzero=3258752 rss_KiB=555988 elapsed_s=15.20
+SLOT (0,5) compared=3262623 mismatch=0 g_nonzero=3258808 rss_KiB=577620 elapsed_s=17.05
+SLOT (1,1) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=17.56
+SLOT (1,2) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=18.35
+SLOT (1,3) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=19.15
+SLOT (1,4) compared=3262623 mismatch=0 g_nonzero=3252224 rss_KiB=577620 elapsed_s=21.40
+SLOT (1,5) compared=3262623 mismatch=0 g_nonzero=3252242 rss_KiB=577620 elapsed_s=22.68
+SLOT (2,2) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=23.17
+SLOT (2,3) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=23.93
+SLOT (2,4) compared=3262623 mismatch=0 g_nonzero=3252257 rss_KiB=577620 elapsed_s=26.17
+SLOT (2,5) compared=3262623 mismatch=0 g_nonzero=3252247 rss_KiB=577620 elapsed_s=27.51
+SLOT (3,3) compared=3262623 mismatch=0 g_nonzero=0 rss_KiB=577620 elapsed_s=28.02
+SLOT (3,4) compared=3262623 mismatch=0 g_nonzero=3252269 rss_KiB=577620 elapsed_s=30.35
+SLOT (3,5) compared=3262623 mismatch=0 g_nonzero=3252256 rss_KiB=577620 elapsed_s=31.74
+SLOT (4,4) compared=3262623 mismatch=0 g_nonzero=3259453 rss_KiB=577620 elapsed_s=33.68
+SLOT (4,5) compared=3262623 mismatch=0 g_nonzero=3258722 rss_KiB=577620 elapsed_s=36.68
+SLOT (5,5) compared=3262623 mismatch=0 g_nonzero=3252245 rss_KiB=577620 elapsed_s=37.66
+FINAL n=6 q=20 J=33 p=1013 slots=21 compared=68515083 mismatch=0 g_nonzero=48810681 prefix_J31_compared=48820464 prefix_J31_mismatch=0 peak_RSS_KiB=577620 elapsed_s=37.67
+sha256 int16-colex target 8637adb4a75ae7e3e22bb46a15d94c10ea2928ac2c0c6617e4776811d5564c5a
+sha256 int16-colex raw_f b74d3d1ddd21a9a6eacc6d159703ee9f92779d53b8248262bc96b484d26c52d0
+sha256 int16-colex raw_g ffb58ea80bc77a1f24e6e2c696b8594c0d2f06043fb57b4901996f4559a8d4d1

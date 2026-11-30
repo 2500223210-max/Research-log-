@@ -1,0 +1,2 @@
+n=6 q=20 p=1009 seed=21130026 single_F_obstruction=476
+n=6 q=20 p=1013 seed=21130026 single_F_obstruction=365

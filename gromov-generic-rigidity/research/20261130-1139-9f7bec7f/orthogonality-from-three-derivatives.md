@@ -9,13 +9,12 @@
   2\langle f_{ij},S f_k\rangle=
   \partial_i h_{jk}+\partial_j h_{ik}-\partial_k h_{ij}=0 .
 \]
-加上 \(h_{ik}=0\)，满框即给 \(Sf_k=0\)。设
+加上 \(h_{ik}=0\)，满框即给 \(Sf_k=0\)。把上式先视作邻域内的代数恒等式，保留右端的三个导数。再取一次 \(\partial_l\)，在标点用 \(j^2h=0\)，即得
 \[
- X=\langle f_{ij},S f_{kl}\rangle,\quad
- Y=\langle f_{ik},S f_{jl}\rangle,\quad
- Z=\langle f_{il},S f_{jk}\rangle .
+ 0=\langle f_{ijl},S f_k\rangle+\langle f_{ij},S f_{kl}\rangle
+   =\langle f_{ij},S f_{kl}\rangle .
 \]
-在 \(\partial_{kl}h_{ij}\) 中，两个三阶对一阶的项已消去，剩 \(Y+Z\)。类似地 \(\partial_{jl}h_{ik}=X+Z\)，\(\partial_{jk}h_{il}=X+Y\)。三式皆零，得 \(2X=0\)，所有指标允许重复。至此 \(S\) 对满框任两列的双线性配对均零，故 \(S=0\)。
+这里第一项在标点为零用的是刚得到的 \(Sf_k=0\)；没有对仅在标点为零的量直接求导。至此，\(S\) 对满框中任意两列的配对均零，故 \(S=0\)。这个写法还免去将二阶度量导数按三个指标配对解线性方程。
 
 **二阶压力例。** \(n=3,q=5\) 取源 \((x,y,z)\)，图
 \[

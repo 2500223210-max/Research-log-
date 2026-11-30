@@ -122,9 +122,15 @@ def verify(n,k,side,contact_order):
     verify_closed(g,n,k)
     assert metric(f,n,k)==metric(g,n,k)
     slots=list(combinations_with_replacement(range(n),2))
-    rows=[(a,h) for deg in reversed(range(k+1)) for a in monomials(n,deg) for h in slots]
+    # For the optional equivalent system the column identity in the report
+    # accounts for every extra AA monomial with A-exponent >= contact_order.
+    use_extra_columns = side == 'reduced_joint'
+    anchor = n-2
+    rows=[(a,h) for deg in reversed(range(k+1)) for a in monomials(n,deg) for h in slots
+          if not (use_extra_columns and h == (anchor,anchor) and a[anchor] >= contact_order)]
+    extra = len(slots)*comb(n+k,n)-len(rows)
     row_id={r:i for i,r in enumerate(rows)}
-    if side=='f':
+    if side in ('f','reduced_joint'):
         all_fields=f
     elif side=='g':
         all_fields=g
@@ -141,11 +147,11 @@ def verify(n,k,side,contact_order):
     output=proc.stdout.read().decode().strip()
     if proc.wait():
         raise RuntimeError('echelon failed')
-    print(f'n {n} K {k} contact {contact_order} side {side} {output} seconds {monotonic()-start:.2f}',flush=True)
+    print(f'n {n} K {k} contact {contact_order} side {side} {output} extra_AA {extra} full_rank {extra+int(output.split()[5])} seconds {monotonic()-start:.2f}',flush=True)
     defect = comb(k,n) if k >= n else 0
-    if side == 'joint' and k-contact_order >= n:
+    if side in ('joint','reduced_joint') and k-contact_order >= n:
         defect -= comb(k-contact_order,n)
-    if side in ('joint','f'):
+    if side in ('joint','reduced_joint','f'):
         assert int(output.split()[5]) == len(rows)-defect
 
 
@@ -153,7 +159,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('n',type=int)
     p.add_argument('orders',type=int,nargs='+')
-    p.add_argument('--sides',nargs='+',default=['joint'],choices=['f','g','joint'])
+    p.add_argument('--sides',nargs='+',default=['joint'],choices=['f','g','joint','reduced_joint'])
     p.add_argument('--contacts',type=int,nargs='+',default=[0])
     args=p.parse_args()
     if args.n < 3 or any(x < 0 for x in args.contacts) or any(x < 0 or x + 1 >= P for x in args.orders):
