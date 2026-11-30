@@ -15,7 +15,7 @@
 \fancyhf{}
 \fancyhead[L]{\small Generic metric rigidity of smooth maps}
 \fancyhead[R]{\small\thepage}
-\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\headrulewidth}{0.25pt}
 \numberwithin{equation}{section}
 \newcommand{\RR}{\mathbb R}
 \newcommand{\Sym}{\operatorname{Sym}}
@@ -32,7 +32,7 @@
 \vspace{-2.8em}
 
 \begin{abstract}
-The pullback of the Euclidean metric records the inner products of the first derivatives of a smooth map. We prove that on an open dense set it determines the entire map up to a Euclidean motion whenever the target dimension is smaller than the number of independent metric coefficients. A differential identity for the metric constrains the Hessians of every map inducing it. An explicit polynomial graph shows that the resulting scalar equations determine each component locally up to an affine combination of the original components. First and second derivatives then determine a single motion on the connected source.
+The pullback of the Euclidean metric records the inner products of the first derivatives of a smooth map. We prove that on an open dense set it determines the entire map up to a Euclidean motion whenever the target dimension is smaller than the number of independent metric coefficients. A differential identity for the metric constrains the Hessians of every map inducing it. An explicit polynomial graph shows that every component of a map with the same metric must locally be an affine combination of the original components. First and second derivatives then determine a single motion on the connected source.
 \end{abstract}
 
 \begin{maintheorem}
@@ -43,7 +43,7 @@ g(x)=Qf(x)+b\qquad\text{for all }x\in V\,.
 Here~$\delta$ is the Euclidean metric. The mapping space carries the usual~$C^\infty$ topology for compact~$V$ and the strong Whitney~$C^\infty$ topology for noncompact~$V$.
 \end{maintheorem}
 
-We may assume that~$V$ is nonempty. Write~$p=n(n+1)/2$ and~$N=p-1$. We first work in the largest target~$\RR^N$. The local question is what one can recover about a single component~$u$ of~$g$ from the common metric. Section~\ref{sec:metric} obtains equations for its Hessian. Section~\ref{sec:graph} uses one polynomial graph to identify the second derivatives allowed by those equations and to show that a finite number of their derivatives determines~$u$ up to an affine combination of the components of~$f$. Section~\ref{sec:motion} recovers the local motion. Section~\ref{sec:global} extends it across the exceptional points and passes to the smaller targets.
+We may assume that~$V$ is nonempty. Write~$p=n(n+1)/2$ and~$N=p-1$. We first work in the largest target~$\RR^N$. The local question is what one can recover about a single component~$u$ of~$g$ from the common metric. Section~\ref{sec:metric} obtains equations for its Hessian. Section~\ref{sec:graph} uses one polynomial graph to identify the second derivatives allowed by those equations and to show that a finite jet of~$u$ agrees with that of an affine combination of the components of~$f$. Section~\ref{sec:motion} shows why the coefficients are constant and the affine map is a motion. Section~\ref{sec:global} extends it across the exceptional points and passes to the smaller targets.
 
 \section{A differential identity for the metric}\label{sec:metric}
 
@@ -84,14 +84,14 @@ At an immersion point of~$f$, define the normal vectors~$h_{ij}=f_{ij}-\sum_a\Ga
 \begin{equation*}
 H_f=\big\{(\langle v,h_{ij}\rangle)_{ij}:v\perp\spn(f_1,\ldots,f_n)\big\}\subset E\,.
 \end{equation*}
-The preceding metric derivative formula shows that~$h_{ij}$ is normal. Thus~$H_f$ is the span of the covariant Hessians of the components of~$f$ and has dimension at most~$r=N-n$. By~\eqref{eq:symbol}, each space~$H_f+\xi\odot(\RR^n)^*$ lies in~$\ker T_m(\xi)$. To recover~$H_f$ from these constraints we will show that, for generic jets of~$f$, the spaces are hyperplanes whose intersection is~$H_f$. The same example will then determine how many scalar solutions their constraints admit.
+The preceding metric derivative formula shows that~$h_{ij}$ is normal. Thus~$H_f$ is the span of the covariant Hessians of the components of~$f$ and has dimension at most~$r=N-n$. By~\eqref{eq:symbol}, each space~$H_f+\xi\odot(\RR^n)^*$ lies in~$\ker T_m(\xi)$. To recover~$H_f$ from these constraints we will show that, for generic jets of~$f$, the spaces indexed by generic covectors~$\xi$ are hyperplanes whose intersection is~$H_f$. The same example will then determine how many scalar solutions their constraints admit.
 
 \paragraph{The normal Hessians.}
-Put~$k=n-2$ and write the source variables as~$X=(x_1,\ldots,x_k,A,B)$. Consider the graph~$F=(X,Z)\colon\RR^n\to\RR^N$ given by
+Write~$X=(x_1,\ldots,x_k,A,B)$, where~$k=n-2$. Consider the graph~$F=(X,Z)\colon\RR^n\to\RR^N$ given by
 \begin{equation}\label{eq:graph}
 Z=\big((Ax_i x_j)_{i<j},\ (Bx_i)_{i=1}^k,\ (ABx_i)_{i=1}^k\big)\,.
 \end{equation}
-There are~$\binom{k}{2}+2k=r$ vertical coordinates. A normal vector has the form~$(-DZ^{\mathsf T}v,v)$, and its inner product with~$F_{IJ}$ is~$v\cdot Z_{IJ}$. Consequently~$H_F$ is the span of the ordinary Hessians of the vertical coordinates. At the point~$\mathbf1$ with all coordinates equal to one, they are independent. In a linear relation, the mixed entries~$ij$ first eliminate the coefficients of~$Ax_ix_j$, the entries~$Ai$ then eliminate those of~$ABx_i$, and the entries~$Bi$ eliminate those of~$Bx_i$.
+Here~$1\le i<j\le k$ in the first list. There are~$\binom{k}{2}+2k=r$ vertical coordinates. A normal vector has the form~$(-DZ^{\mathsf T}v,v)$, and its inner product with~$F_{IJ}$ is~$v\cdot Z_{IJ}$. Consequently~$H_F$ is the span of the ordinary Hessians of the vertical coordinates. At the point~$\mathbf1$ with all coordinates equal to one, they are independent. In a linear relation, the mixed entries~$ij$ first eliminate the coefficients of~$Ax_ix_j$, the entries~$Ai$ then eliminate those of~$ABx_i$, and the entries~$Bi$ eliminate those of~$Bx_i$.
 
 Every such Hessian has zero diagonal. Its mixed entries also satisfy one linear equation with symmetric weights
 \begin{equation*}
@@ -122,3 +122,95 @@ Impose also the nonvanishing symbol condition from Section~\ref{sec:metric}. For
 u_i=\langle a,f_i\rangle,\qquad u_{ij}=\langle a,f_{ij}\rangle\,.
 \end{equation}
 So far~$a$ may depend on the point. We now use the graph a second time to determine its derivatives.
+\paragraph{The scalar equations on the graph.}
+Let~$J_u$ be the column of all first and second partial derivatives of a scalar function~$u$, listing each mixed derivative once. Let~$J_f$ be the~$(n+p)\times N$ matrix with columns~$J_{f^1},\ldots,J_{f^N}$. Equation~\eqref{eq:ordinary} says exactly that~$J_u\in\operatorname{im}J_f$. On the graph~\eqref{eq:graph}, the horizontal coordinates~$X$ allow us to match the first derivatives however the vertical coefficients are chosen. The second derivatives must lie in the span of the vertical Hessians. Near~$\mathbf1$ those Hessians remain independent, so~$J_F$ has rank~$N$. On this neighborhood the condition~$J_u\in\operatorname{im}J_F$ amounts to
+\begin{equation}\label{eq:scalar}
+u_{II}=0\quad(1\le I\le n),\qquad
+Lu:=2\sum_{i<j}x_ix_j u_{ij}-\sum_i A x_i u_{Ai}+ABu_{AB}=0\,.
+\end{equation}
+Indeed, these equations annihilate all components of~$F$. The coefficient~$AB$ is nonzero near~$\mathbf1$, so the last equation is independent of the diagonal equations. Together they give~$n+1=n+p-N$ independent constraints, the required codimension.
+
+The diagonal equations make a solution affine in each variable separately. On a box this means that~$u$ is a multiaffine polynomial, as one sees by interpolating successively in each variable. The remaining equation acts diagonally on the monomials. Write~$x^S=\prod_{i\in S}x_i$ for~$S\subset\{1,\ldots,k\}$, and put~$d=|S|$. For~$a,b\in\{0,1\}$ one has
+\begin{equation*}
+L(x^S A^a B^b)=\big(d(d-1)-ad+ab\big)x^S A^a B^b\,.
+\end{equation*}
+When~$a=0$, the roots~$d=0,1$ give~$1,x_i,B,Bx_i$. When~$(a,b)=(1,0)$, the roots~$d=0,2$ give~$A,Ax_ix_j$ with~$i<j$. When~$(a,b)=(1,1)$, the only root is~$d=1$, giving~$ABx_i$. These are exactly the constant and the coordinates of~$F$, with each index restricted to the given~$k$. This includes~$k=0$, when the list is~$1,A,B$.
+
+\paragraph{How many derivatives suffice.}
+Set~$D=n+2$. Represent a scalar~$D$-jet at~$\mathbf1$ by its Taylor polynomial~$U$ of degree at most~$D$. Require the equations~\eqref{eq:scalar} and their derivatives through order~$D-2$ to vanish at~$\mathbf1$. Each~$U_{II}$ has degree at most~$D-2$, so its vanishing Taylor coefficients give~$U_{II}=0$ identically. Thus~$U$ is multiaffine, of total degree at most~$n$. The operator~$L$ preserves total degree, so~$LU$ also has degree at most~$n=D-2$. The available derivatives determine it completely and give~$LU=0$. The monomial calculation therefore describes the entire kernel on~$D$-jets. Its dimension is~$N+1$.
+
+Choose a set~$I$ of~$N$ independent rows of~$J_F(\mathbf1)$, and let~$I^c$ denote the remaining rows. Wherever~$(J_f)_I$ is invertible, eliminate the coefficient vector from~\eqref{eq:ordinary} by setting
+\begin{equation*}
+E_f(u)=(J_u)_{I^c}-(J_f)_{I^c}(J_f)_I^{-1}(J_u)_I\,.
+\end{equation*}
+Then~$E_f(u)=0$ if and only if~$J_u\in\operatorname{im}J_f$. On the model near~$\mathbf1$, the two systems~$E_F$ and~\eqref{eq:scalar} have the same kernel in the space of first and second derivatives. Both have independent rows. Their rows therefore differ by a smooth invertible matrix. Its entries are obtained by restricting the rows of~\eqref{eq:scalar} to the columns~$I^c$, on which~$E_F$ is the identity. By the product rule, multiplication by this matrix or its inverse preserves vanishing through order~$D-2$.
+
+For any map jet in this chart, the linear map~$j^D u\mapsto j^{D-2}E_f(u)$ has entries rational in~$j^D f$. Its kernel contains the jets of~$1,f^1,\ldots,f^N$. These are independent because~$J_f$ has full column rank and the constant has nonzero value. At the model their span is the whole kernel by the preceding calculation. A minor of the rank attained there stays nonzero on a nonempty jet chart. On that chart the kernel can have dimension at most~$N+1$, so
+\begin{equation}\label{eq:kernel}
+\ker\big(j^D u\longmapsto j^{D-2}E_f(u)\big)
+=\spn\{j^D1,j^Df^1,\ldots,j^Df^N\}\,.
+\end{equation}
+
+\section{From scalar solutions to a local motion}\label{sec:motion}
+
+All the local conditions just obtained can be imposed at once. Set~$s=\max\{K+1,D\}$. Use the Gram determinant for immersion, the chosen coefficient of~$T_m$, the minors for~\eqref{eq:pencil} and~\eqref{eq:kernel}, and~$\det(J_f)_I$. After including the required numerators and denominators, each condition is the nonvanishing of a nonzero polynomial in the ordinary jet coordinates. Passing to the common jet order~$s$ keeps each polynomial nonzero. Their product~$R$ is nonzero because the polynomial ring on this jet space is an integral domain. In particular the symbol and the two rank calculations need not be witnessed at the same jet. In a chosen coordinate chart call~$x$ good when~$R(j^s_x f)\ne0$. This is open in~$x$.
+
+Fix a connected neighborhood of good points and a component~$u$ of a map~$g$ with~$g^*\delta=f^*\delta$. Equation~\eqref{eq:ordinary} gives~$E_f(u)=0$ throughout the neighborhood, so its derivatives through order~$D-2$ vanish there as well. By~\eqref{eq:kernel}, at each point the same coefficients~$a$ and~$c$ give agreement through order~$D$ with the function~$a\cdot f+c$, the coefficients being held fixed in comparing the two jets. As the point varies, the vector~$a=(J_f)_I^{-1}(J_u)_I$ varies smoothly. Differentiate the first- and second-order identities in~\eqref{eq:ordinary} with respect to~$x_l$. Comparing with the already matched second and third derivatives gives
+\begin{equation*}
+(\partial_l a)\cdot f_i=0,\qquad (\partial_l a)\cdot f_{ij}=0\,.
+\end{equation*}
+The rows of~$J_f$ span~$\RR^N$, so~$a$ is constant. Now~$d(u-a\cdot f)=0$, and this difference is constant as well. Applying the argument to each component gives~$g=Cf+c$ for a constant matrix~$C$ and vector~$c$.
+
+It remains to see why~$C$ is orthogonal. Set~$S=C^{\mathsf T}C-\id$. Metric equality says that~$h'_{ij}=\langle f_i,Sf_j\rangle=0$. Since~$S$ is constant and symmetric,
+\begin{equation*}
+2\langle f_{ij},Sf_k\rangle=\partial_i h'_{jk}+\partial_j h'_{ik}-\partial_k h'_{ij}=0\,.
+\end{equation*}
+Thus~$Sf_k$ is orthogonal to every~$f_i$ and~$f_{ij}$, which span the target. It follows that~$Sf_k=0$ throughout the neighborhood. Differentiation gives~$Sf_{kl}=0$, and the same spanning property gives~$S=0$. We have obtained a Euclidean motion near each good point.
+
+\section{One motion on the whole source}\label{sec:global}
+
+The polynomial~$R$ was constructed in a coordinate chart. We need its nonzero points to be dense in the source for an open dense set of maps. We also need the first and second derivatives of~$f$ to span the target at every point, so that the local motions extend across the complement of the good points. The two requirements impose different conditions on jets.
+
+\paragraph{Making the good points dense.}
+Start with~$R_0=R$. Whenever~$R_j$ is nonconstant, choose a target component, denoted temporarily by~$u$, that occurs in~$R_j$. Among the derivatives of that component that occur, choose one~$u_\alpha$ of maximal order~$t$ for which~$R_{j+1}=\partial R_j/\partial u_\alpha$ is nonzero. The total polynomial degree decreases, so the sequence ends at a nonzero constant. For each nonterminal~$j$ let~$D_i R_j$ be the total derivative, characterized by~$(D_i R_j)(j^{s+1}f)=\partial_i(R_j(j^sf))$, and take the ordinary closure in the jet fiber
+\begin{equation*}
+Z_j=\overline{\{R_j=0,\ R_{j+1}\ne0,\ D_1R_j=\cdots=D_nR_j=0\}}\,.
+\end{equation*}
+
+Each~$Z_j$ has codimension at least~$n+1$. Where~$R_{j+1}\ne0$, the equation~$R_j=0$ defines a smooth hypersurface. Vary only the derivatives of~$u$ of order~$t+1$, keeping all other jet coordinates fixed. This preserves~$R_j$ by the choice of~$t$, while the changes in the~$n$ total derivatives are
+\begin{equation*}
+\delta(D_iR_j)=\sum_{|\beta|=t}\frac{\partial R_j}{\partial u_\beta}\,\delta u_{\beta+e_i}\,.
+\end{equation*}
+If a combination with coefficients~$c_i$ vanishes for every variation, all coefficients of the polynomial
+\begin{equation*}
+\left(\sum_i c_i z_i\right)
+\left(\sum_{|\beta|=t}\frac{\partial R_j}{\partial u_\beta}z^\beta\right)
+\end{equation*}
+vanish. The second factor has the nonzero coefficient~$R_{j+1}$, so every~$c_i=0$. The set inside the closure, when nonempty, is therefore a smooth semialgebraic manifold of codimension~$n+1$. Taking its closure preserves its dimension~\cite[Prop.~3.16]{Coste}.
+
+Suppose~$j^{s+1}f$ avoids every~$Z_j$ on a ball. If~$R_0(j^sf)$ vanished on an open subball, all its total derivatives would vanish there. Avoidance of~$Z_0$ would force~$R_1(j^sf)$ to vanish on that subball. Iterating leads to the vanishing of the terminal nonzero constant. Thus the good points are dense on the ball. This argument uses one more jet of~$f$ and makes no regular-value assumption on the polynomial~$R$.
+
+\paragraph{An open dense set of maps.}
+The second exceptional set consists of the jets for which the~$n+p$ rows of~$J_f$ fail to span~$\RR^N$. These rows are independent jet coordinates. For a fixed nonzero covector, annihilating all rows gives~$n+p$ independent scalar equations. The projective direction of the covector contributes~$N-1$ parameters. Thus the rank-deficient set has codimension at least~$(n+p)-(N-1)=n+2$. Equality holds on the rank~$N-1$ stratum, where the annihilating direction is unique. The set is closed by the minor equations. A source coordinate change acts on the first and second derivatives by an invertible block triangular transformation, so full rank is coordinate independent.
+
+Choose a countable locally finite family of compact coordinate neighborhoods~$C_\nu$ whose interiors cover~$V$, each in a larger chart~$U_\nu$. Define~$\mathcal O_N$ by requiring the~$(s+1)$-jets over each~$C_\nu$, computed in its chart, to avoid the sets~$Z_j$ and the inverse image of the rank-deficient set. These are closed sets of jets. Avoidance over a compact set is open, and the strong Whitney topology permits independent bounds on a locally finite family of compact sets. Hence~$\mathcal O_N$ is open.
+
+To prove density, decompose each closed exceptional set in the jet fiber into finitely many smooth semialgebraic strata~\cite[Cor.~3.8]{Coste}. Every stratum has codimension greater than~$n$. Its product with~$U_\nu$ is a smooth submanifold of the jet bundle in that chart. Thom's jet transversality theorem gives a residual family of maps transverse to each such submanifold. There are countably many of them, and the strong~$C^\infty$ mapping space is Baire~\cite[Ch.~III, \S2, Thm.~2.8 and Ch.~II, \S4]{Hirsch}. Simultaneous transversality therefore holds on a dense family of maps. A transverse inverse image of a stratum of codimension greater than~$\dim V$ is empty. This proves the density of~$\mathcal O_N$. For every~$f\in\mathcal O_N$, the good points in the interiors of the~$C_\nu$ form a dense open subset of~$V$, and~$J_f$ has full rank everywhere.
+
+\paragraph{Extending the motion.}
+Take~$f\in\mathcal O_N$ and any smooth~$g$ inducing its metric. In a neighborhood of an arbitrary point, select~$N$ of the vectors~$f_i,f_{ij}$ that form a basis, and use them as the columns of an invertible matrix~$F_0$. Let~$G_0$ consist of the corresponding derivatives of~$g$. Then~$Q=G_0F_0^{-1}$ is a smooth matrix field on the whole neighborhood. Wherever~$g=Q_0f+b_0$ locally for a Euclidean motion, differentiation gives~$G_0=Q_0F_0$. Hence the identities
+\begin{equation*}
+dQ=0,\qquad Q^{\mathsf T}Q=\id,\qquad dg=Q\,df
+\end{equation*}
+hold on the dense open set of good points. By continuity they hold throughout the neighborhood. On overlaps the fields obtained from different coordinates or bases agree on that same dense open set and hence everywhere. They define a locally constant orthogonal matrix on~$V$. Connectedness makes it a single matrix~$Q$, and then~$g-Qf$ is a single constant vector.
+
+\paragraph{Smaller targets.}
+Let~$q<N$ and write a map into~$\RR^N$ as~$(f,h)$ with~$f$ valued in~$\RR^q$. The projection~$\pi(f,h)=f$ is a continuous surjection. Each section~$f\mapsto(f,h)$ with~$h$ fixed is continuous as well, since the derivative bounds on locally finite compact sets can be imposed componentwise. For any open set~$U$, its projection is the union of its inverse images under these sections, so~$\pi$ is open. It follows that~$\mathcal O_q=\pi(\mathcal O_N)$ is open and dense.
+
+Fix~$f\in\mathcal O_q$ and choose~$h$ once so that~$(f,h)\in\mathcal O_N$. For every~$g$ with~$g^*\delta=f^*\delta$, the maps~$(f,h)$ and~$(g,h)$ have the same metric and thus differ by a motion of~$\RR^N$. Their squared chord lengths agree for every pair~$x,y\in V$. Cancelling~$|h(x)-h(y)|^2$ gives~$|f(x)-f(y)|=|g(x)-g(y)|$. Fix~$x_0\in V$. Polarization gives identical pairwise inner products for the two families~$f(x)-f(x_0)$ and~$g(x)-g(x_0)$. Sending each vector of the first family to its partner therefore defines a linear isometry of their spans, since the norm of every finite linear combination is determined by those inner products. Extend orthonormal bases of the two spans to obtain~$Q\in O(q)$ and put~$b=g(x_0)-Qf(x_0)$. Then~$g(x)=Qf(x)+b$ on~$V$.\hfill\qedsymbol
+
+\begin{thebibliography}{9}
+\bibitem{Coste} Michel Coste, \emph{An Introduction to Semialgebraic Geometry}, Institut de recherche math\'ematique de Rennes, October 2002. \href{https://perso.univ-rennes1.fr/michel.coste/polyens/SAG.pdf}{Author's text}.
+\bibitem{Hirsch} Morris W. Hirsch, \emph{Differential Topology}, Graduate Texts in Mathematics, vol.~33, Springer-Verlag, New York, 1976. \href{https://doi.org/10.1007/978-1-4684-9449-5}{doi:10.1007/978-1-4684-9449-5}.
+\end{thebibliography}
+\end{document}
