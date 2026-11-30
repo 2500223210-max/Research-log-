@@ -7,3 +7,5 @@
 - global-and-model.md 核查处处二阶框、强拓扑开稠密性、投影及商，给出两种不同意义的法空间，并由真实弯曲证明奇异样本两端的度量 jet 切像之和全满。
 - finite-direction-check.md 给出全维显式有理方向，对 Laurent 恢复步骤作独立交叉检查。上述文件均在 research/20261130-1139-9f7bec7f/。
 - 接着复查普通坐标变化、有限度量接触与芽的界线，以及每一步实际用到的微分阶。在此阶段不预定最终 verdict。
+
+第二阶段（北京时间约 12:03）。已写出 end-to-end-review.md 的全链重证及 reviewed-inputs.md，复读后明确顶法层维数界要求度量阶至少一、低靶标点版投影及运动量词。orthogonality-from-three-derivatives.md 交叉核查了三阶匹配后矩阵正交的一步。point-contact.md 区分有限度量接触、芽及固定源，why-the-test-graph-is-exceptional.md 专门审查特殊模型的 Jacobian。checks/ 含四维源普通坐标非线性剪切、有理秩、六维二十靶截断核和四维九靶的原始度量 Jacobian。正在复验多维精确秩与相互独立的复算输出，并持续检查是否有新的远端异议。未改变任何他组文件或事实状态。
