@@ -1,0 +1,7 @@
+n 3 K 4 contact 0 side g rows 210 columns 280 rank 210 stored 1155 reductions 2389 extra_AA 0 full_rank 210 seconds 0.02
+n 3 K 5 contact 0 side g rows 336 columns 420 rank 335 stored 2805 reductions 5461 extra_AA 0 full_rank 335 seconds 0.01
+n 3 K 6 contact 0 side g rows 504 columns 600 rank 498 stored 6830 reductions 11882 extra_AA 0 full_rank 498 seconds 0.02
+n 3 K 7 contact 0 side g rows 720 columns 825 rank 703 stored 14356 reductions 24060 extra_AA 0 full_rank 703 seconds 0.03
+n 3 K 8 contact 0 side g rows 990 columns 1100 rank 956 stored 26757 reductions 45582 extra_AA 0 full_rank 956 seconds 0.06
+n 3 K 9 contact 0 side g rows 1320 columns 1430 rank 1262 stored 47005 reductions 79370 extra_AA 0 full_rank 1262 seconds 0.08
+n 3 K 10 contact 0 side g rows 1716 columns 1820 rank 1626 stored 78803 reductions 131139 extra_AA 0 full_rank 1626 seconds 0.11

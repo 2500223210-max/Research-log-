@@ -1,0 +1,14 @@
+n,J,rows,columns,rank,cokernel,bits,seconds 4 2 17 1 1 0 1 0.04
+n,J,rows,columns,rank,cokernel,bits,seconds 4 3 37 5 5 0 1 0.0
+n,J,rows,columns,rank,cokernel,bits,seconds 4 4 67 15 15 0 3 0.0
+n,J,rows,columns,rank,cokernel,bits,seconds 4 5 109 35 35 0 5 0.0
+n,J,rows,columns,rank,cokernel,bits,seconds 4 6 165 70 70 0 6 0.01
+n,J,rows,columns,rank,cokernel,bits,seconds 4 7 237 126 126 0 18 0.04
+n,J,rows,columns,rank,cokernel,bits,seconds 4 8 327 210 209 1 35 0.11
+n,J,rows,columns,rank,cokernel,bits,seconds 4 9 437 330 317 13 49 0.37
+n,J,rows,columns,rank,cokernel,bits,seconds 4 10 569 495 438 57 79 0.81
+n,J,rows,columns,rank,cokernel,bits,seconds 4 11 725 715 583 132 133 1.71
+n,J,rows,columns,rank,cokernel,bits,seconds 4 12 907 1001 754 247 193 3.37
+n,J,rows,columns,rank,cokernel,bits,seconds 4 13 1117 1365 953 412 302 7.65
+n,J,rows,columns,rank,cokernel,bits,seconds 4 14 1357 1820 1182 638 436 18.45
+n,J,rows,columns,rank,cokernel,bits,seconds 4 15 1629 2380 1443 937 575 31.92
