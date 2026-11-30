@@ -1,0 +1,162 @@
+% !TeX program = xelatex
+\IfFileExists{ctexart.cls}{%
+  \documentclass[UTF8,a4paper,11pt,fontset=fandol]{ctexart}%
+}{%
+  \documentclass[a4paper,11pt]{article}%
+  \usepackage{fontspec}%
+  \setmainfont{Noto Serif CJK SC}%
+  \XeTeXlinebreaklocale "zh"\relax
+  \XeTeXlinebreakskip=0pt plus 1pt
+}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=27mm]{geometry}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={光滑映射由拉回欧氏度量确定的一般刚性}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Hess}{\operatorname{Hess}}
+\newcommand{\id}{\mathrm I}
+\newtheorem*{maintheorem}{定理}
+\renewcommand{\refname}{参考文献}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.12}
+\pagestyle{plain}
+\title{\bfseries 光滑映射由拉回欧氏度量确定的一般刚性}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2.3em}
+
+\begin{maintheorem}
+设 \(V\) 是连通、第二可数、无边界的光滑 \(n\) 维流形，\(n\ge2\)，且
+\[
+                    1\le q<\frac{n(n+1)}2 .
+\]
+在 \(C^\infty(V,\RR^q)\) 中存在开稠密集 \(\mathcal O\)，使得对每个
+\(f\in\mathcal O\) 及每个光滑映射 \(g:V\to\RR^q\)，若
+\(g^*\delta=f^*\delta\)，则存在 \(Q\in O(q)\) 和 \(b\in\RR^q\)，使
+\[
+                         g(x)=Qf(x)+b\qquad(x\in V).
+\]
+其中 \(\delta\) 是欧氏度量。紧源上取通常的 \(C^\infty\) 拓扑，非紧源上取强 Whitney \(C^\infty\) 拓扑。
+\end{maintheorem}
+
+记 \(p=n(n+1)/2\)，\(N=p-1\)。先证最大靶维 \(q=N\)。在源的局部坐标中写
+\(f_i=\partial_i f,\ f_{ij}=\partial_i\partial_j f\)，拉回度量的分量为
+\(m_{ij}=\langle f_i,f_j\rangle\)。局部证明分两步。先从度量的一个微分关系推出，
+\(g\) 的每个分量的一、二阶导数都能由 \(f\) 的分量在该点线性表示。
+再证明在一般的 \(f\) 上，这些线性系数在邻域内恒定。两步所需的秩条件都可以在同一张多项式图上计算。
+
+\section{共同度量给出的线性方程}
+
+在一个固定坐标点，\(j^s f\) 表示 \(f\) 的值及所有不超过 \(s\) 阶的普通偏导数。
+这些量可以任意指定，由 Taylor 多项式实现。映射
+\[
+        \Phi_j:j^{j+1}f\longmapsto j^j(f^*\delta)
+\]
+是多项式映射。其参数空间与目标空间的维数分别是
+\(N\binom{n+j+1}{n}\) 和 \(p\binom{n+j}{n}\)。由于 \(N<p\)，当 \(j\) 充分大时目标维数较大，故 \(\Phi_j\) 的坐标函数代数相关。
+取最小的 \(K\)，使存在非零多项式 \(P\) 满足 \(P\circ\Phi_K=0\)。
+零阶 Gram 矩阵的像包含所有正定矩阵，故 \(K\ge1\)。
+在这一阶的所有关系中，选取关于恰好 \(K\) 阶的度量变量次数最小的 \(P\)。这个次数为正。至少有一个关于这些变量的偏导数为非零多项式；它在 \(\Phi_K\) 上的拉回也非零，否则它本身就是次数更低的关系。
+
+固定 \(m=f^*\delta\)，将 \(P(j^Km)\) 对 \(m\) 线性化，得到作用在对称二张量上的标量微分算子
+\[
+ \mathcal L_m h
+ =\sum_{i\le j,\,|\alpha|\le K}
+     \frac{\partial P}{\partial m_{ij,\alpha}}(j^Km)\,
+                      \partial^\alpha h_{ij}.
+\]
+这里 \(m_{ij,\alpha}=\partial^\alpha m_{ij}\)。其最高阶符号是在二次型空间
+\(E=\Sym^2(\RR^n)^*\) 上的线性泛函
+\[
+ T_m(\xi)[h]=
+ \sum_{i\le j,\,|\alpha|=K}
+ \frac{\partial P}{\partial m_{ij,\alpha}}(j^Km)\,\xi^\alpha h_{ij}.
+\]
+前段选定的偏导数在首端 \(j^{K+1}f\) 的一个非空多项式非零集上不消失。因此在这个集合内，\(T_m(\xi)\) 作为 \(\xi\) 的多项式不恒为零。
+
+现设 \(f\) 在坐标球内为浸入，\(g^*\delta=f^*\delta=m\)。记 \(\nabla\) 为 \(m\) 的 Levi-Civita 联络，\(\odot\) 为对称张量积，约定 \(\xi\odot\eta=(\xi\otimes\eta+\eta\otimes\xi)/2\)。
+对任意一形式 \(v\)，沿 \(f\) 取切向变分场 \(W=\sum_{i,j}m^{ij}v_i f_j\)。有
+\[
+ \langle W,f_i\rangle=v_i,\qquad
+ \langle W,f_{ij}\rangle=\sum_k\Gamma^k_{ij}v_k,
+\]
+因为 \(\langle f_{ij},f_a\rangle=(\partial_i m_{ja}+\partial_j m_{ia}-\partial_a m_{ij})/2\)。
+于是 \(f+tW\) 的度量在 \(t=0\) 的导数为 \(2\operatorname{sym}\nabla v\)。
+又设 \(u\) 是 \(f\) 或 \(g\) 的任一靶坐标，在该坐标加上 \(t\phi\)，相应的度量导数为 \(2du\odot d\phi\)。
+两种变分均满足普适恒等式 \(P=0\)，且在 \(t=0\) 有同一度量 \(m\)，所以
+\(\mathcal L_m(\operatorname{sym}\nabla v)=\mathcal L_m(du\odot d\phi)=0\)。
+取 \(v=\phi\,du\)，相减得到
+\[
+                       \mathcal L_m(\phi\,\Hess_m u)=0.
+\]
+在标点 \(x_0\) 令 \(\ell(x)=\xi\cdot(x-x_0)\)。分别在切向恒等式中取
+\(v=\ell^{K+1}\eta\)（\(\eta\) 为常一形式），在最后一式中取 \(\phi=\ell^K\)。
+标点处仅最高阶项留下，故对所有 \(\xi,\eta\) 有
+\begin{equation}\label{eq:symbol}
+       T_m(\xi)[\xi\odot\eta]=0,\qquad
+       T_m(\xi)[\Hess_m u]=0 .
+\end{equation}
+
+\section{由符号恢复一、二阶导数}
+
+在浸入点令 \(\nu_f=(\spn\{f_i\})^\perp\)，并定义
+\[
+  h_{ij}=f_{ij}-\sum_a\Gamma^a_{ij}f_a,\qquad
+  H_f=\big\{(\langle v,h_{ij}\rangle)_{ij}:v\in\nu_f\big\}\subset E .
+\]
+每个 \(h_{ij}\) 都垂直于切空间。因而 \(H_f\) 也就是 \(f\) 的各坐标函数的协变 Hessian 所张的空间。
+记 \(r=N-n=\binom n2-1\)。下面证明，在一个非空的二阶喷射多项式非零集上，\(\dim H_f=r\)，并且
+\begin{equation}\label{eq:pencil}
+ \dim\big(H_f+\xi\odot(\RR^n)^*\big)=p-1\quad\text{对一般的 \(\xi\) 成立},
+ \qquad
+ \bigcap_{\xi\ \text{一般}}\big(H_f+\xi\odot(\RR^n)^*\big)=H_f .
+\end{equation}
+此处“一般的 \(\xi\)”指在一个非空 Zariski 开集内；以下行列式恒等式说明，对该开集作进一步的非空 Zariski 开限制不改变结论。
+
+取 \(k=n-2\)，源坐标为 \(X=(x_1,\dots,x_k,A,B)\)。考虑图 \(F=(X,Z)\)，其中
+\begin{equation}\label{eq:graph}
+ Z=\big((Ax_ix_j)_{i<j},\ (Bx_i)_{i=1}^k,\ (ABx_i)_{i=1}^k\big).
+\end{equation}
+竖坐标共有 \(\binom k2+2k=r\) 个。图的法向量可写为 \((-DZ^{\mathsf T}v,v)\)，它与 \(F_{IJ}\) 的内积就是 \(v\cdot Z_{IJ}\)。故 \(H_F\) 由竖坐标的普通 Hessian 张成。
+在所有坐标均为 \(1\) 的点 \(\mathbf1\)，这些 Hessian 在混合槽 \(ij,Ai,Bi\) 上依次有独立主元，分别来自 \(Ax_ix_j,ABx_i,Bx_i\)。它们的对角槽全为零。赋混合槽以对称的权
+\[
+        w_{ij}=2,\qquad w_{Ai}=-1,\qquad w_{Bi}=0,\qquad w_{AB}=1 .
+\]
+逐个代入 \eqref{eq:graph} 可见加权和亦为零。零对角空间的维数是 \(r+1\)，所以 \(H_F\) 恰由零对角和
+\(\sum_{I<J}w_{IJ}h_{IJ}=0\) 确定。
+
+若 \(b\in H_F+\xi\odot(\RR^n)^*\) 对一般的 \(\xi\) 成立，取各 \(\xi_I\ne0\)，写 \(b=h+\xi\odot\eta\)。
+对角槽给 \(\eta_I=b_{II}/\xi_I\)，而混合槽给
+\[
+ 2\sum_{I<J}w_{IJ}b_{IJ}
+       =\sum_{I\ne J}w_{IJ}b_{II}\,\frac{\xi_J}{\xi_I}.
+\]
+右端各有向边的 Laurent 单项式不同，每个指标又都连接一条非零权边，故所有 \(b_{II}=0\)，于是 \(b\in H_F\)。
+同一对角槽计算给 \(H_F\cap(\xi\odot(\RR^n)^*)=0\)，因而两空间之和的维数为 \(r+n=p-1\)。当 \(k=0\) 时，唯一的混合槽为 \(AB\)，上述计算同样适用。
+
+为将此计算传到一般的 \(f\)，在 \(\mathbf1\) 选出张成 \(H_F\) 的 \(r\) 个坐标函数的协变 Hessian。在一般首端使用同一组坐标函数，记其协变 Hessian 为 \(b_1,\dots,b_r\)，系数都是二阶喷射的有理函数。固定 \(E\) 的基，并对 \(b\in E\) 组成行列式
+\[
+ \Delta_f(b,\xi)=
+ \det[\,b_1,\ldots,b_r,\ \xi\odot e^1,\ldots,\xi\odot e^n,\ b\,],
+\]
+其中 \(e^i\) 为源坐标余基。将它按 \(\xi\) 展开，全部系数给出关于 \(b\) 的线性映射。在 \(F\) 的标点，其核恰是 \(H_F\)，故有一个 \(p-r=n+1\) 阶子式非零。在该子式与所选 \(r\) 个 Hessian 的秩子式仍非零的图上，系数映射的核包含 \(H_f=\spn(b_1,\ldots,b_r)\)，维数至多 \(r\)，从而恰等于 \(H_f\)。此外 \(\Delta_f\) 不恒为零，故其前 \(p-1\) 列对一般的 \(\xi\) 独立。这证明了 \eqref{eq:pencil}。清除分母后，所需条件均可写成普通喷射上的多项式非零条件。
+
+现在令首端还满足 \(T_m\not\equiv0\)。由 \eqref{eq:symbol}，\(T_m(\xi)\) 消去 \(H_f+\xi\odot(\RR^n)^*\)。在 \(\xi\) 的非空开集上，该和空间是超平面且 \(T_m(\xi)\ne0\)，故它恰为 \(T_m(\xi)\) 的核。对每个伙伴分量 \(u\)，遂有 \(\Delta_f(\Hess_m u,\xi)=0\) 在该开集成立。此式对 \(\xi\) 是多项式恒等式，故 \(\Hess_m u\in H_f\)。
+
+这也确定了普通导数的关系。先取切向量 \(a_T\) 使
+\(\langle a_T,f_i\rangle=u_i\)，再取法向量 \(a_\nu\) 使
+\((\Hess_m u)_{ij}=\langle a_\nu,h_{ij}\rangle\)。
+则 \(a=a_T+a_\nu\in\RR^N\) 在该点同时满足
+\begin{equation}\label{eq:ordinary}
+       u_i=\langle a,f_i\rangle,\qquad
+       u_{ij}=\langle a,f_{ij}\rangle .
+\end{equation}
+
+\end{document}
