@@ -9,7 +9,7 @@
  \int_{-R}^R|\gamma'-a|^2\,dt
        =2a\cdot [\,2Ra-\gamma(R)+\gamma(-R)\,]\longrightarrow0 .
 \]
-左边非负且随 \(R\) 不减。因此 \(\gamma'=a\)。整个证明都容许非实极点。
+左边非负且随 \(R\) 不减。因此 \(\gamma'=a\)。整个证明都容许非实极点。单变量引理已有全维先行结果：T. Sakkalis, R. T. Farouki, L. Vaserstein, *Non-existence of rational arc length parameterizations for curves in* Rⁿ, J. Comput. Appl. Math. 228 (2009), 494–497，[论文](https://doi.org/10.1016/j.cam.2008.09.022)。这里给出的线证明及下文的多变量应用可直接核查。
 
 对任一实有理伙伴 \(G\)，取所有分母非零的小坐标盒。固定除 \(X_i\) 外的变量，沿所得坐标线，\(|\partial_iF|^2\) 为常数，因为 \(F\) 对每个坐标分别至多一次。相同度量使 \(G\) 的每条这样的坐标线都是上述恒速有理曲线，其专门化分母在盒上非零，故相应 \(\partial_i^2 G=0\)。逐个变量积分，即得各分量为一个多仿射多项式。有理恒等性给出同一多项式在共同定义域的全部取值；光滑可去点由连续性确定。
 
