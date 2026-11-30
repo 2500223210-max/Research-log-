@@ -42,3 +42,5 @@ Euler 齐次公式给 \(x\cdot v=S/[2(k+1)]\)，于是
 这是一条齐次线性兼容计算。经典的黎曼度量正规坐标 Taylor 展开与曲率喷射之间的对应有更广的非线性内容；此处只固定一个最高齐次层，无需调用完整的喷射同构定理。相关背景见 T. Jentsch, *The Jet Isomorphism Theorem of Riemannian Geometry*, v2 (2026), [原文](https://arxiv.org/abs/1509.08269)。
 
 三维线弹性复形中的直接先例为 S. H. Christiansen、K. Hu、E. Sande, *Poincaré path integrals for elasticity*, J. Math. Pures Appl. 135 (2020), 83–102，[作者稿](https://arxiv.org/pdf/1801.07058)，§3.2, Theorem 4。其三维齐次算子在输入次数 \(r=k-2\) 时分母 \((r+2)(r+3)=k(k+1)\)；四指标的收缩顺序与此处未除二的应变约定已在上式逐项确定。本文不将这一齐次线性投影作为原创定理。
+
+**共同换参的手算。** 平面恒等 \(f(x,y)=(x,y)\) 原有 \(N(m^{[2]})=0\)。取 \(\phi(x,y)=(x+xy,y)\)，\(D\phi(0)=I\)。新度量二次部分 \(E=(y\,dx+x\,dy)^2\)，而 \(\partial_{11}E_{22}+\partial_{22}E_{11}-2\partial_{12}E_{12}=2\)。所以 \(N(E)=(y\,dx-x\,dy)^2/3\ne0\)。与 \(f\) 同度量的平面转动在同一换参下得到相同的非零代表。要同时看非零顶差，可取 \(f_0=(x,y,0),g_0=(x,y,xy)\)；两端的二次径向代表由换参前的 \(0,N(E)\) 变为 \(N(E),2N(E)\)，差始终为 \(N(E)\)，因为共同的零、一阶度量层相同。
