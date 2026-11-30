@@ -104,3 +104,5 @@
 - 在这张特定见证图上，n≥5 且 3≤D≤n−2 时，完整截断核维数为 C(n+1,D)，而它的三阶投影恰好仍是全部合法三阶数据（C(n+1,3) 维）。D=n−1 时才缩为 p 维的图坐标仿射张成。一个显式截断解在 B,x₁,x₃ 的三阶槽已失配。详见 [scalar-order-and-three-jet-projection.md](scalar-order-and-three-jet-projection.md) 与 [scalar-third-jet-extension.md](scalar-third-jet-extension.md)。这项锐阈值限于该图。
 - 三维五靶的另一张整数四次图在六阶给满行秩 504、在七阶给秩 714。其一个有理余法在四个方向的最高行共同恢复整个法铅笔；这是单一参数点的正面校准，实际普适关系在一般点由像光滑部另行保证。二维另有写得出的平坦性普适多项式。见 [checks/positive-ternary/calibration.md](checks/positive-ternary/calibration.md)。六维二十靶的特殊双端在三十三阶的普通速度另作两份素数域逐槽代回，见 [checks/dense-six/README.md](checks/dense-six/README.md)。
 - 主定性链的阻断错误与未填数学缺口均为空。\(D=n\) 那句短注要连同多仿射与两中心消元理解；\(n=2\) 采用正文 \(D=n+2\) 即自动具有三阶匹配。最小度量关系阶 \(K\)、最低可用拓扑与外部学术评议不由此审阅解决。正式中央事实准入另由协调者办理。
+
+最高度量层取商还能由[显式径向代表](radial-representative-of-top-metric.md)直接读取全部系数。该公式将补层时两次 Saint-Venant 原函数积分换成一次齐次代入，三维六阶、七阶均独立逐列比对。它属于定阶与有限正则接口的进一步简化。
