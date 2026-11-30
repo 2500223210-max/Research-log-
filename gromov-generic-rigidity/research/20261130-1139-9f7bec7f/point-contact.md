@@ -11,3 +11,5 @@
 
 
 补充的独立坐标剪切核验见 checks/four-dimensional-shear.md；不需要数值结论作为上述证明的前提。
+
+**按实际三阶需要调整。** 若改用已验证的标量截断 \(D_*=\max(3,n-1)\)，第一、二步只需 \(s=D_*-2\)，各方向检验及普通残差转移照样成立。第三步不再需要原来二次函数论证中的 \(s\ge2\)：直接将 \(j^3g=j^3(Cf+c)\) 及 \(j^2m_g=j^2m_f\) 代入 orthogonality-from-three-derivatives.md 的导数恒等式，即给 \(C\in O(q)\)。于是最大靶只需标点度量到 \(K+D_*-2\) 阶相同即得到同一点两端至 \(D_*\) 阶的全等。这个度量接触阶是充分估计，非最优性声明。三阶投影本身在指定见证图上的最低标量检验阶见 scalar-order-and-three-jet-projection.md。
