@@ -1,6 +1,9 @@
 #include <algorithm>
 #include <cstdint>
 #include <iostream>
+#include <fstream>
+#include <map>
+#include <string>
 #include <vector>
 
 // Sparse columns over F_1009. Ten bits hold one nonzero coefficient.
@@ -23,7 +26,20 @@ bool read_word(int &number) {
     number = value;
     return true;
 }
-int main() {
+int main(int argc, char** argv) {
+    // Optional column-prefix ranks; checkpoint input: prefix_count and label.
+    std::map<int, std::string> checkpoints;
+    if (argc > 2) return 2;
+    if (argc == 2) {
+        std::ifstream input(argv[1]);
+        if (!input) return 2;
+        int prefix;
+        std::string label;
+        while (input >> prefix >> label) {
+            if (prefix < 1 || !checkpoints.emplace(prefix, label).second) return 2;
+        }
+        if (!input.eof()) return 2;
+    }
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
     int rows, column_count;
@@ -76,6 +92,10 @@ int main() {
             }
             col.swap(next);
         }
+        auto mark=checkpoints.find(j+1);
+        if (mark != checkpoints.end())
+            std::cout << "prefix " << j+1 << " label " << mark->second
+                      << " rank " << rank << std::endl;
     }
     std::cout << "rows " << rows << " columns " << column_count << " rank " << rank
               << " stored " << stored << " reductions " << reductions << '\n';

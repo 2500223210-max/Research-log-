@@ -1,0 +1,19 @@
+n=5 J=16 contact=F raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=16 raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=15 raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=14 raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=13 raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=12 raw_F_plus_nested_AA_rank=300867 defect=4368
+n=5 J=16 contact=11 raw_F_plus_nested_AA_rank=300868 defect=4367
+n=5 J=16 contact=10 raw_F_plus_nested_AA_rank=300873 defect=4362
+n=5 J=16 contact=9 raw_F_plus_nested_AA_rank=300888 defect=4347
+n=5 J=16 contact=8 raw_F_plus_nested_AA_rank=300923 defect=4312
+n=5 J=16 contact=7 raw_F_plus_nested_AA_rank=300993 defect=4242
+n=5 J=16 contact=6 raw_F_plus_nested_AA_rank=301119 defect=4116
+n=5 J=16 contact=5 raw_F_plus_nested_AA_rank=301329 defect=3906
+n=5 J=16 contact=4 raw_F_plus_nested_AA_rank=301659 defect=3576
+n=5 J=16 contact=3 raw_F_plus_nested_AA_rank=302154 defect=3081
+n=5 J=16 contact=2 raw_F_plus_nested_AA_rank=302869 defect=2366
+n=5 J=16 contact=1 raw_F_plus_nested_AA_rank=303870 defect=1365
+n=5 J=16 contact=0 raw_F_plus_nested_AA_rank=305235 defect=0
+rows 305235 columns 389025 rank 305235 stored 193135097 reductions 321605477
