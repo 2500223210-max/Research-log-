@@ -5,8 +5,10 @@
   "source_commit": "d39f14e093b1b43f0355ecf13cc0bb18562e38a1",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/research/20261130-1139-9f7bec7f",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261130-1139-9f7bec7f/TASK.md",
   "task_key": "independent-full-audit-two-anchor-diagonal-proof",
-  "task_type": "independent_review"
+  "task_type": "independent_review",
+  "completed_at_utc": "2026-11-30T06:47:59.250772+00:00",
+  "verification_id": "20261130-1139-9f7bec7f:dd6cbe806270475793d76caa7a5eaece"
 }
