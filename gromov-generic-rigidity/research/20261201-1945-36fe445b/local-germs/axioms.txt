@@ -1,0 +1,21 @@
+'GenericRigidity.Jets.Ordinary.coordinatePartial_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothJetAt_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphScalarJet_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exists_global_smooth_of_contDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphL_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_eq_finiteGraphResidual_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.localResidualJets_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_smoothJetAt_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

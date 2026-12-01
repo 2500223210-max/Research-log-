@@ -1,0 +1,1808 @@
+GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {U s : Set E} {f : E → F} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ 1 f U) (hs : U ⊆ closure (U ∩ s)) (hz : ∀ x ∈ U ∩ s, fderiv ℝ f x = 0) : Set.EqOn (fderiv ℝ f) 0 U
+'GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {U s : Set E} {f : E → F}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ 1 f U) (hs : U ⊆ closure (U ∩ s)) (hz : ∀ x ∈ U ∩ s, fderiv ℝ f x = 0) {x : E}
+  (hx : x ∈ U) : ∀ᶠ (y : E) in nhds x, f y = f x
+'GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {s : Set M} {f : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hs : Dense s)
+  (hz : ∀ x ∈ s, mfderiv% f x = 0) : IsLocallyConstant f
+'GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.mfderiv_zero_of_eventually_const.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] {f : M → F} {x : M} {a : F} (h : f =ᶠ[nhds x] fun x => a) : mfderiv% f x = 0
+'GenericRigidity.Gluing.mfderiv_zero_of_eventually_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {s : Set M} {f : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hs : Dense s)
+  (hc : ∀ x ∈ s, ∃ a, f =ᶠ[nhds x] fun x => a) : IsLocallyConstant f
+'GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {s : Set M} {f : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hs : Dense s)
+  (hz : ∀ x ∈ s, mfderiv% f x = 0) (x : M) : mfderiv% f x = 0
+'GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.eq_of_dense_mfderiv_zero.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M] [ChartedSpace E M]
+  [IsManifold (modelWithCornersSelf ℝ E) 1 M] {s : Set M} {f : M → F} [PreconnectedSpace M]
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hs : Dense s)
+  (hz : ∀ x ∈ s, mfderiv% f x = 0) (x y : M) : f x = f y
+'GenericRigidity.Gluing.eq_of_dense_mfderiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.fderiv_of_eventually_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {G : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {f : E → F} {g : E → G} {Q : F →L[ℝ] G} {b : G} {x : E} (hf : DifferentiableAt ℝ f x)
+  (h : g =ᶠ[nhds x] fun y => Q (f y) + b) : fderiv ℝ g x = Q ∘SL fderiv ℝ f x
+'GenericRigidity.Gluing.fderiv_of_eventually_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {f : E → F} {g : E → G} {Q : F →L[ℝ] G} {b : G} {x : E}
+  (hf : ContDiffAt ℝ 2 f x) (h : g =ᶠ[nhds x] fun y => Q (f y) + b) (v w : E) :
+  ((fderiv ℝ (fderiv ℝ g) x) v) w = Q (((fderiv ℝ (fderiv ℝ f) x) v) w)
+'GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.contDiffAt_firstColumn.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {x : E} (hf : ContDiffAt ℝ 3 f x) (v : E) :
+  ContDiffAt ℝ 1 (fun y => (fderiv ℝ f y) v) x
+'GenericRigidity.Gluing.contDiffAt_firstColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contDiffAt_secondColumn.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {x : E} (hf : ContDiffAt ℝ 3 f x) (v w : E) :
+  ContDiffAt ℝ 1 (fun y => ((fderiv ℝ (fderiv ℝ f) y) v) w) x
+'GenericRigidity.Gluing.contDiffAt_secondColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.frameMap.{u_1, u_2, u_3} {P : Type u_1} {E : Type u_2} {H : Type u_3} [NormedAddCommGroup P]
+  [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H] (F : P →L[ℝ] E)
+  (G : P →L[ℝ] H) : E →L[ℝ] H
+'GenericRigidity.Gluing.frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.frameMap_comp.{u_1, u_2, u_3} {P : Type u_1} {E : Type u_2} {H : Type u_3} [NormedAddCommGroup P]
+  [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H] {F : P →L[ℝ] E}
+  (hF : F.IsInvertible) (G : P →L[ℝ] H) : GenericRigidity.Gluing.frameMap F G ∘SL F = G
+'GenericRigidity.Gluing.frameMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.frameMap_eq_of_comp.{u_1, u_2, u_3} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H]
+  [NormedSpace ℝ H] {F : P →L[ℝ] E} {G : P →L[ℝ] H} {Q : E →L[ℝ] H} (hF : F.IsInvertible) (hQ : Q ∘SL F = G) :
+  GenericRigidity.Gluing.frameMap F G = Q
+'GenericRigidity.Gluing.frameMap_eq_of_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.frameMap_eq_of_columns.{u_1, u_2, u_3, u_5} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H]
+  [NormedSpace ℝ H] {ι : Type u_5} (b : Module.Basis ι ℝ P) {F : P →L[ℝ] E} {G : P →L[ℝ] H} {Q : E →L[ℝ] H}
+  (hF : F.IsInvertible) (hQ : ∀ (i : ι), Q (F (b i)) = G (b i)) : GenericRigidity.Gluing.frameMap F G = Q
+'GenericRigidity.Gluing.frameMap_eq_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contDiffAt_frameMap.{u_1, u_2, u_3, u_4} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  {V : Type u_4} [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace P] {n : WithTop ℕ∞}
+  {x : V} {F : V → P →L[ℝ] E} {G : V → P →L[ℝ] H} (hF : ContDiffAt ℝ n F x) (hG : ContDiffAt ℝ n G x)
+  (hinv : (F x).IsInvertible) : ContDiffAt ℝ n (fun y => GenericRigidity.Gluing.frameMap (F y) (G y)) x
+'GenericRigidity.Gluing.contDiffAt_frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contMDiffAt_frameMap.{u_1, u_2, u_3, u_4, u_5, u_6} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  {V : Type u_4} [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [NormedAddCommGroup V] [NormedSpace ℝ V] [CompleteSpace P] {model : Type u_5}
+  {M : Type u_6} [TopologicalSpace model] [TopologicalSpace M] [ChartedSpace model M] {I : ModelWithCorners ℝ V model}
+  {n : WithTop ℕ∞} {x : M} {F : M → P →L[ℝ] E} {G : M → P →L[ℝ] H}
+  (hF : ContMDiffAt I (modelWithCornersSelf ℝ (P →L[ℝ] E)) n F x)
+  (hG : ContMDiffAt I (modelWithCornersSelf ℝ (P →L[ℝ] H)) n G x) (hinv : (F x).IsInvertible) :
+  ContMDiffAt I (modelWithCornersSelf ℝ (E →L[ℝ] H)) n (fun y => GenericRigidity.Gluing.frameMap (F y) (G y)) x
+'GenericRigidity.Gluing.contMDiffAt_frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contMDiffAt_constrL.{u_2, u_3, u_4, u_5, u_6, u_7} {E : Type u_2} {H : Type u_3} {V : Type u_4}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H] [NormedAddCommGroup V]
+  [NormedSpace ℝ V] {ι : Type u_5} {model : Type u_6} {M : Type u_7} [Fintype ι] [FiniteDimensional ℝ H]
+  [TopologicalSpace model] [TopologicalSpace M] [ChartedSpace model M] {I : ModelWithCorners ℝ V model} {n : WithTop ℕ∞}
+  {x : M} (b : Module.Basis ι ℝ E) {col : ι → M → H}
+  (hc : ∀ (i : ι), ContMDiffAt I (modelWithCornersSelf ℝ H) n (col i) x) :
+  ContMDiffAt I (modelWithCornersSelf ℝ (E →L[ℝ] H)) n (fun y => b.constrL fun i => col i y) x
+'GenericRigidity.Gluing.contMDiffAt_constrL' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_frameMap_of_spanning_on.{u_2, u_3, u_4, u_5, u_6, u_7} {E : Type u_2} {H : Type u_3}
+  {V : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H]
+  [NormedAddCommGroup V] [NormedSpace ℝ V] {ι : Type u_5} {model : Type u_6} {M : Type u_7} [FiniteDimensional ℝ E]
+  [FiniteDimensional ℝ H] [TopologicalSpace model] [TopologicalSpace M] [ChartedSpace model M]
+  {I : ModelWithCorners ℝ V model} {n : WithTop ℕ∞} {x : M} {f : ι → M → E} {g : ι → M → H} {U : Set M} (hU : IsOpen U)
+  (hx : x ∈ U) (hf : ∀ (i : ι), ContMDiffOn I (modelWithCornersSelf ℝ E) n (f i) U)
+  (hg : ∀ (i : ι), ContMDiffOn I (modelWithCornersSelf ℝ H) n (g i) U)
+  (hspan : Submodule.span ℝ (Set.range fun i => f i x) = ⊤) :
+  ∃ A,
+    ∀ᶠ (y : M) in nhds x,
+      ContMDiffAt I (modelWithCornersSelf ℝ (E →L[ℝ] H)) n A y ∧
+        ∀ (Q : E →L[ℝ] H), (∀ (i : ι), Q (f i y) = g i y) → A y = Q
+'GenericRigidity.Gluing.exists_frameMap_of_spanning_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_frameMap_of_spanning.{u_2, u_3, u_4, u_5, u_6, u_7} {E : Type u_2} {H : Type u_3}
+  {V : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H]
+  [NormedAddCommGroup V] [NormedSpace ℝ V] {ι : Type u_5} {model : Type u_6} {M : Type u_7} [FiniteDimensional ℝ E]
+  [FiniteDimensional ℝ H] [TopologicalSpace model] [TopologicalSpace M] [ChartedSpace model M]
+  {I : ModelWithCorners ℝ V model} {n : WithTop ℕ∞} {x : M} {f : ι → M → E} {g : ι → M → H}
+  (hf : ∀ (i : ι), ContMDiff I (modelWithCornersSelf ℝ E) n (f i))
+  (hg : ∀ (i : ι), ContMDiff I (modelWithCornersSelf ℝ H) n (g i))
+  (hspan : Submodule.span ℝ (Set.range fun i => f i x) = ⊤) :
+  ∃ A,
+    ∀ᶠ (y : M) in nhds x,
+      ContMDiffAt I (modelWithCornersSelf ℝ (E →L[ℝ] H)) n A y ∧
+        ∀ (Q : E →L[ℝ] H), (∀ (i : ι), Q (f i y) = g i y) → A y = Q
+'GenericRigidity.Gluing.exists_frameMap_of_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.frameMap_overlap.{u_1, u_2, u_3, u_4, u_5} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  {V : Type u_4} [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup H] [NormedSpace ℝ H] [NormedAddCommGroup V] [NormedSpace ℝ V] {X : Type u_5} [TopologicalSpace X]
+  {s : Set X} {F₁ : X → P →L[ℝ] E} {G₁ : X → P →L[ℝ] H} {F₂ : X → V →L[ℝ] E} {G₂ : X → V →L[ℝ] H} (hs : Dense s)
+  (h₁ : Continuous fun x => GenericRigidity.Gluing.frameMap (F₁ x) (G₁ x))
+  (h₂ : Continuous fun x => GenericRigidity.Gluing.frameMap (F₂ x) (G₂ x))
+  (hgood : ∀ x ∈ s, (F₁ x).IsInvertible ∧ (F₂ x).IsInvertible ∧ ∃ Q, Q ∘SL F₁ x = G₁ x ∧ Q ∘SL F₂ x = G₂ x) :
+  (fun x => GenericRigidity.Gluing.frameMap (F₁ x) (G₁ x)) = fun x => GenericRigidity.Gluing.frameMap (F₂ x) (G₂ x)
+'GenericRigidity.Gluing.frameMap_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.comp_eq_of_dense.{u_1, u_2, u_3, u_5} {P : Type u_1} {E : Type u_2} {H : Type u_3}
+  [NormedAddCommGroup P] [NormedSpace ℝ P] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup H]
+  [NormedSpace ℝ H] {X : Type u_5} [TopologicalSpace X] {s : Set X} {Q : X → E →L[ℝ] H} {A : X → P →L[ℝ] E}
+  {B : X → P →L[ℝ] H} (hs : Dense s) (hQ : Continuous Q) (hA : Continuous A) (hB : Continuous B)
+  (hgood : ∀ x ∈ s, Q x ∘SL A x = B x) (x : X) : Q x ∘SL A x = B x
+'GenericRigidity.Gluing.comp_eq_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.norm_eq_of_dense.{u_2, u_3, u_5} {E : Type u_2} {H : Type u_3} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup H] [NormedSpace ℝ H] {X : Type u_5} [TopologicalSpace X] {s : Set X}
+  {Q : X → E →L[ℝ] H} (hs : Dense s) (hQ : Continuous Q) (hgood : ∀ x ∈ s, ∀ (v : E), ‖(Q x) v‖ = ‖v‖) (x : X) (v : E) :
+  ‖(Q x) v‖ = ‖v‖
+'GenericRigidity.Gluing.norm_eq_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.orthogonalOfDense.{u_2, u_5} {E : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {X : Type u_5} [TopologicalSpace X] {s : Set X} [FiniteDimensional ℝ E] {Q : X → E →L[ℝ] E} (hs : Dense s)
+  (hQ : Continuous Q) (hgood : ∀ x ∈ s, ∀ (v : E), ‖(Q x) v‖ = ‖v‖) (x : X) : E ≃ₗᵢ[ℝ] E
+'GenericRigidity.Gluing.orthogonalOfDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.orthogonalOfDense_apply.{u_2, u_5} {E : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {X : Type u_5} [TopologicalSpace X] {s : Set X} [FiniteDimensional ℝ E] {Q : X → E →L[ℝ] E} (hs : Dense s)
+  (hQ : Continuous Q) (hgood : ∀ x ∈ s, ∀ (v : E), ‖(Q x) v‖ = ‖v‖) (x : X) (v : E) :
+  (GenericRigidity.Gluing.orthogonalOfDense hs hQ hgood x) v = (Q x) v
+'GenericRigidity.Gluing.orthogonalOfDense_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.eqOn_open_of_dense.{u_1, u_2} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X]
+  [TopologicalSpace Y] [T2Space Y] {s U : Set X} {f g : X → Y} (hs : Dense s) (hU : IsOpen U) (hf : ContinuousOn f U)
+  (hg : ContinuousOn g U) (heq : Set.EqOn f g (U ∩ s)) : Set.EqOn f g U
+'GenericRigidity.Gluing.eqOn_open_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {ι : Type u_4} {n : WithTop ℕ∞} {s : Set M} (hs : Dense s) {U : ι → Set M}
+  (hU : ∀ (i : ι), IsOpen (U i)) (hcover : ∀ (x : M), ∃ i, x ∈ U i) {A : ι → M → F}
+  (hA : ∀ (i : ι), ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) n (A i) (U i))
+  (hcompat : ∀ (i j : ι), ∀ x ∈ U i, x ∈ U j → x ∈ s → A i x = A j x) :
+  ∃ a, ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) n a ∧ ∀ (i : ι), Set.EqOn a (A i) (U i)
+'GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] [FiniteDimensional ℝ F] [PreconnectedSpace M]
+  {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 g) {s : Set M} (hs : Dense s)
+  (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b)
+  (hreconstruct :
+    ∀ (x : M),
+      ∃ A,
+        ∀ᶠ (y : M) in nhds x,
+          ContMDiffAt (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ (F →L[ℝ] F)) 1 A y ∧
+            ∀ (Q : F ≃ₗᵢ[ℝ] F) (b : F), (g =ᶠ[nhds y] fun z => Q (f z) + b) → A y = ↑↑Q) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.derivativeColumnsInChart.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  (e : OpenPartialHomeomorph M E) (f : M → F) (a : E ⊕ E × E) (y : M) : F
+'GenericRigidity.Gluing.derivativeColumnsInChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contDiffAt_atlasRepresentative.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {f : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M) {z : E}
+  (hz : z ∈ e.target) : ContDiffAt ℝ 3 (f ∘ ↑e.symm) z
+'GenericRigidity.Gluing.contDiffAt_atlasRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {f : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M) (a : E ⊕ E × E) :
+  ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1
+    (GenericRigidity.Gluing.derivativeColumnsInChart e f a) e.source
+'GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M) {y : M}
+  (hy : y ∈ e.source) {Q : F →L[ℝ] F} {b : F} (h : g =ᶠ[nhds y] fun z => Q (f z) + b) (a : E ⊕ E × E) :
+  GenericRigidity.Gluing.derivativeColumnsInChart e g a y = Q (GenericRigidity.Gluing.derivativeColumnsInChart e f a y)
+'GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_reconstruction_in_atlasChart.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [FiniteDimensional ℝ F] {f g : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) {e : OpenPartialHomeomorph M E}
+  (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M) {x : M} (hx : x ∈ e.source)
+  (hspan : Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x) = ⊤) :
+  ∃ A,
+    ∀ᶠ (y : M) in nhds x,
+      ContMDiffAt (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ (F →L[ℝ] F)) 1 A y ∧
+        ∀ (Q : F ≃ₗᵢ[ℝ] F) (b : F), (g =ᶠ[nhds y] fun z => Q (f z) + b) → A y = ↑↑Q
+'GenericRigidity.Gluing.exists_reconstruction_in_atlasChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.coordinateDerivativeColumns.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] (c : M) (f : M → F) (a : E ⊕ E × E) (y : M) : F
+'GenericRigidity.Gluing.coordinateDerivativeColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contDiffAt_chartRepresentative.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M] {f : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f) (c : M) {z : E}
+  (hz : z ∈ (chartAt E c).target) : ContDiffAt ℝ 3 (f ∘ ↑(chartAt E c).symm) z
+'GenericRigidity.Gluing.contDiffAt_chartRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M] {f : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f) (c : M) (a : E ⊕ E × E) :
+  ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1
+    (GenericRigidity.Gluing.coordinateDerivativeColumns c f a) (chartAt E c).source
+'GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M] {f g : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f) (c : M) {y : M}
+  (hy : y ∈ (chartAt E c).source) {Q : F →L[ℝ] F} {b : F} (h : g =ᶠ[nhds y] fun z => Q (f z) + b) (a : E ⊕ E × E) :
+  GenericRigidity.Gluing.coordinateDerivativeColumns c g a y =
+    Q (GenericRigidity.Gluing.coordinateDerivativeColumns c f a y)
+'GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_reconstruction_in_chart.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M] [FiniteDimensional ℝ F] {f g : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) {c x : M} (hx : x ∈ (chartAt E c).source)
+  (hspan : Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns c f a x) = ⊤) :
+  ∃ A,
+    ∀ᶠ (y : M) in nhds x,
+      ContMDiffAt (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ (F →L[ℝ] F)) 1 A y ∧
+        ∀ (Q : F ≃ₗᵢ[ℝ] F) (b : F), (g =ᶠ[nhds y] fun z => Q (f z) + b) → A y = ↑↑Q
+'GenericRigidity.Gluing.exists_reconstruction_in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M] [FiniteDimensional ℝ F] {f g : M → F}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g)
+  (hspan :
+    ∀ (x : M), Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns x f a x) = ⊤)
+  (x : M) :
+  ∃ A,
+    ∀ᶠ (y : M) in nhds x,
+      ContMDiffAt (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ (F →L[ℝ] F)) 1 A y ∧
+        ∀ (Q : F ≃ₗᵢ[ℝ] F) (b : F), (g =ᶠ[nhds y] fun z => Q (f z) + b) → A y = ↑↑Q
+'GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.derivative_span_of_sampled_span.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M] {ι : Type u_4}
+  (v : ι → E) (f : M → F) (e : OpenPartialHomeomorph M E) (x : M)
+  (hspan :
+    Submodule.span ℝ
+        (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f (Sum.map v (Prod.map v v) a) x) =
+      ⊤) :
+  Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x) = ⊤
+'GenericRigidity.Gluing.derivative_span_of_sampled_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.coordinate_span_of_sampled_span.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {ι : Type u_4} (v : ι → E) (f : M → F) (c x : M)
+  (hspan :
+    Submodule.span ℝ
+        (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns c f (Sum.map v (Prod.map v v) a) x) =
+      ⊤) :
+  Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns c f a x) = ⊤
+'GenericRigidity.Gluing.coordinate_span_of_sampled_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M]
+  [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g)
+  (hspan :
+    ∀ (x : M),
+      ∃ e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M,
+        x ∈ e.source ∧
+          Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x) = ⊤)
+  {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas.{u_1, u_2, u_3} {E : Type u_1}
+  {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+  [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) g)
+  (hspan :
+    ∀ (x : M),
+      ∃ e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M,
+        x ∈ e.source ∧
+          Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x) = ⊤)
+  {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts.{u_1, u_2, u_3} {E : Type u_1}
+  {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M]
+  [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g)
+  (hspan :
+    ∀ (x : M),
+      ∃ c,
+        x ∈ (chartAt E c).source ∧
+          Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns c f a x) = ⊤)
+  {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 3 M]
+  [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g)
+  (hspan :
+    ∀ (x : M), Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns x f a x) = ⊤)
+  {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+  [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) g)
+  (hspan :
+    ∀ (x : M), Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.coordinateDerivativeColumns x f a x) = ⊤)
+  {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.symbolContraction.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  (A : MvPolynomial ι K) : ((ι →₀ ℕ) → K) →ₗ[K] ι → K
+'GenericRigidity.Exceptional.symbolContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.symbol_mul_linearForm_injective.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  [Fintype ι] {A : MvPolynomial ι K} (hA : A ≠ 0) : Function.Injective fun c => A * ∑ i, c i • MvPolynomial.X i
+'GenericRigidity.Exceptional.symbol_mul_linearForm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.symbolContraction_surjective.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K] [Fintype ι]
+  {A : MvPolynomial ι K} (hA : A ≠ 0) : Function.Surjective ⇑(GenericRigidity.Exceptional.symbolContraction A)
+'GenericRigidity.Exceptional.symbolContraction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_order_succ_variation.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K] [Fintype ι]
+  {A : MvPolynomial ι K} (hA : A ≠ 0) {t : ℕ} (ht : ∀ β ∈ A.support, Finsupp.degree β = t) (y : ι → K) :
+  ∃ v, (∀ (γ : ι →₀ ℕ), Finsupp.degree γ ≠ t + 1 → v γ = 0) ∧ (GenericRigidity.Exceptional.symbolContraction A) v = y
+'GenericRigidity.Exceptional.exists_order_succ_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.orderSymbolContraction.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  (A : MvPolynomial ι K) (k : ℕ) : ({ γ // Finsupp.degree γ = k } → K) →ₗ[K] ι → K
+'GenericRigidity.Exceptional.orderSymbolContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.orderSymbolContraction_apply.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  (A : MvPolynomial ι K) (k : ℕ) (v : { γ // Finsupp.degree γ = k } → K) (i : ι) :
+  (GenericRigidity.Exceptional.orderSymbolContraction A k) v i =
+    ∑ β ∈ A.support,
+      A.coeff β * if h : Finsupp.degree (β + Finsupp.single i 1) = k then v ⟨β + Finsupp.single i 1, h⟩ else 0
+'GenericRigidity.Exceptional.orderSymbolContraction_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.orderSymbolContraction_surjective.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  [Fintype ι] {A : MvPolynomial ι K} (hA : A ≠ 0) {t : ℕ} (ht : ∀ β ∈ A.support, Finsupp.degree β = t) :
+  Function.Surjective ⇑(GenericRigidity.Exceptional.orderSymbolContraction A (t + 1))
+'GenericRigidity.Exceptional.orderSymbolContraction_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain.{u_1, u_2} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {r : ℕ → M → ℝ} {m : ℕ} {U : Set M}
+  (hU : IsOpen U) (hend : ∀ x ∈ U, r m x ≠ 0)
+  (hstep : ∀ j < m, ∀ x ∈ U, r j x = 0 → mfderiv% (r j) x = 0 → r (j + 1) x = 0) : U ⊆ closure (U ∩ {x | r 0 x ≠ 0})
+'GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dense_nonzero_of_critical_chain.{u_1, u_2} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {r : ℕ → M → ℝ} {m : ℕ}
+  (hend : ∀ (x : M), r m x ≠ 0) (hstep : ∀ j < m, ∀ (x : M), r j x = 0 → mfderiv% (r j) x = 0 → r (j + 1) x = 0) :
+  Dense {x | r 0 x ≠ 0}
+'GenericRigidity.Exceptional.dense_nonzero_of_critical_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain.{u_1, u_2} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {r : ℕ → M → ℝ} {m : ℕ}
+  (hc : Continuous (r 0)) (hend : ∀ (x : M), r m x ≠ 0)
+  (hstep : ∀ j < m, ∀ (x : M), r j x = 0 → mfderiv% (r j) x = 0 → r (j + 1) x = 0) :
+  IsOpen {x | r 0 x ≠ 0} ∧ Dense {x | r 0 x ≠ 0}
+'GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {m : ℕ} {J : Type u_3} {ι : Type u_4}
+  [TopologicalSpace J] {U : Set M} (hU : IsOpen U) (σ : M → J) (R : ℕ → J → ℝ) (D : ℕ → J → ι → ℝ)
+  (hend : ∀ x ∈ U, R m (σ x) ≠ 0)
+  (hderiv : ∀ j < m, ∀ x ∈ U, (mfderiv% fun z => R j (σ z)) x = 0 → ∀ (i : ι), D j (σ x) i = 0)
+  (havoid : ∀ j < m, ∀ x ∈ U, σ x ∉ closure {p | R j p = 0 ∧ R (j + 1) p ≠ 0 ∧ ∀ (i : ι), D j p i = 0}) :
+  U ⊆ closure (U ∩ {x | R 0 (σ x) ≠ 0})
+'GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {ι : Type u_3} {U : ι → Set M}
+  (hU : ∀ (i : ι), IsOpen (U i)) (hcover : ∀ (x : M), ∃ i, x ∈ U i) (r : ι → ℕ → M → ℝ) (m : ι → ℕ)
+  (hend : ∀ (i : ι), ∀ x ∈ U i, r i (m i) x ≠ 0)
+  (hstep : ∀ (i : ι), ∀ j < m i, ∀ x ∈ U i, r i j x = 0 → mfderiv% (r i j) x = 0 → r i (j + 1) x = 0) :
+  Dense (⋃ i, U i ∩ {x | r i 0 x ≠ 0})
+'GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on.{u_2, u_3} {M : Type u_2} [TopologicalSpace M] {ι : Type u_3}
+  {U : ι → Set M} (hU : ∀ (i : ι), IsOpen (U i)) {f : ι → M → ℝ} (hf : ∀ (i : ι), ContinuousOn (f i) (U i)) :
+  IsOpen (⋃ i, U i ∩ {x | f i x ≠ 0})
+'GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.pderiv_ne_zero_of_mem_vars.{u_1, u_3} {V : Type u_1} {K : Type u_3} [Field K] [CharZero K]
+  {P : MvPolynomial V K} {i : V} (hi : i ∈ P.vars) : (MvPolynomial.pderiv i) P ≠ 0
+'GenericRigidity.Exceptional.pderiv_ne_zero_of_mem_vars' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.totalDegree_pderiv_lt.{u_1, u_3} {V : Type u_1} {K : Type u_3} [Field K]
+  {P : MvPolynomial V K} {i : V} (h : (MvPolynomial.pderiv i) P ≠ 0) :
+  ((MvPolynomial.pderiv i) P).totalDegree < P.totalDegree
+'GenericRigidity.Exceptional.totalDegree_pderiv_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_maximal_pderiv.{u_1, u_2, u_3} {V : Type u_1} {T : Type u_2} {K : Type u_3} [Field K]
+  [CharZero K] (component : V → T) (order : V → ℕ) {P : MvPolynomial V K} {v : V} (hv : v ∈ P.vars) :
+  ∃ i ∈ P.vars,
+    component i = component v ∧
+      (∀ w ∈ P.vars, component w = component i → order w ≤ order i) ∧
+        (MvPolynomial.pderiv i) P ≠ 0 ∧ ((MvPolynomial.pderiv i) P).totalDegree < P.totalDegree
+'GenericRigidity.Exceptional.exists_maximal_pderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_polynomial_descent.{u_1, u_2, u_3} {V : Type u_1} {T : Type u_2} {K : Type u_3}
+  [Field K] [CharZero K] (component : V → T) (order : V → ℕ) (P : MvPolynomial V K) (hP : P ≠ 0) :
+  ∃ m ≤ P.totalDegree,
+    ∃ r,
+      r 0 = P ∧
+        (∃ a, a ≠ 0 ∧ r m = MvPolynomial.C a) ∧
+          ∀ j < m,
+            ∃ i ∈ (r j).vars,
+              (∀ w ∈ (r j).vars, component w = component i → order w ≤ order i) ∧
+                r (j + 1) = (MvPolynomial.pderiv i) (r j) ∧ r (j + 1) ≠ 0 ∧ (r (j + 1)).totalDegree < (r j).totalDegree
+'GenericRigidity.Exceptional.exists_polynomial_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinatePartials_eq_of_perm {n : ℕ} {l k : List (Fin n)} (hp : l.Perm k)
+  {f : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ (↑⊤) f) :
+  GenericRigidity.Jets.coordinatePartials f l = GenericRigidity.Jets.coordinatePartials f k
+'GenericRigidity.Exceptional.coordinatePartials_eq_of_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiff_coordinatePartials {n : ℕ} {f : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ (↑⊤) f)
+  (l : List (Fin n)) : ContDiff ℝ (↑⊤) (GenericRigidity.Jets.coordinatePartials f l)
+'GenericRigidity.Exceptional.contDiff_coordinatePartials' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.liftJetVariable {n q s : ℕ} (z : Fin q × GenericRigidity.Jets.JetIndex n s) :
+  Fin q × GenericRigidity.Jets.JetIndex n (s + 1)
+'GenericRigidity.Exceptional.liftJetVariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.nextJetVariable {n q s : ℕ} (i : Fin n) (z : Fin q × GenericRigidity.Jets.JetIndex n s) :
+  Fin q × GenericRigidity.Jets.JetIndex n (s + 1)
+'GenericRigidity.Exceptional.nextJetVariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.totalDerivative {n q s : ℕ} (i : Fin n)
+  (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) :
+  MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n (s + 1)) ℝ
+'GenericRigidity.Exceptional.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_jetAt_single {n q s : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ} (hf : ContDiff ℝ (↑⊤) f)
+  (x : Fin n → ℝ) (z : Fin q × GenericRigidity.Jets.JetIndex n s) (i : Fin n) :
+  (fderiv ℝ (fun y => GenericRigidity.Jets.jetAt s f y z.1 z.2) x) (Pi.single i 1) =
+    Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) (GenericRigidity.Exceptional.nextJetVariable i z)
+'GenericRigidity.Exceptional.fderiv_jetAt_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiff_eval_coordinates.{u_1, u_2} {E : Type u_1} {ι : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] {u : E → ι → ℝ} (hu : ∀ (z : ι), ContDiff ℝ ↑⊤ fun x => u x z) (R : MvPolynomial ι ℝ) :
+  ContDiff ℝ ↑⊤ fun x => (MvPolynomial.eval (u x)) R
+'GenericRigidity.Exceptional.contDiff_eval_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_eval_coordinates.{u_1, u_2} {E : Type u_1} {ι : Type u_2} [Fintype ι]
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {u : E → ι → ℝ} (hu : ∀ (z : ι), ContDiff ℝ ↑⊤ fun x => u x z)
+  (R : MvPolynomial ι ℝ) (x v : E) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval (u y)) R) x) v =
+    ∑ z, (MvPolynomial.eval (u x)) ((MvPolynomial.pderiv z) R) * (fderiv ℝ (fun y => u y z) x) v
+'GenericRigidity.Exceptional.fderiv_eval_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_eval_apply.{u_1} {ι : Type u_1} [Fintype ι] (R : MvPolynomial ι ℝ) (x v : ι → ℝ) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval y) R) x) v = ∑ z, (MvPolynomial.eval x) ((MvPolynomial.pderiv z) R) * v z
+'GenericRigidity.Exceptional.fderiv_eval_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_eval_jetAt_single {n q s : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ} (hf : ContDiff ℝ (↑⊤) f)
+  (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (x : Fin n → ℝ) (i : Fin n) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f y))) R) x) (Pi.single i 1) =
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x)))
+      (GenericRigidity.Exceptional.totalDerivative i R)
+'GenericRigidity.Exceptional.fderiv_eval_jetAt_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_contDiff_of_contDiffOn_open.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {U : Set E}
+  (hU : IsOpen U) {f : E → F} (hf : ContDiffOn ℝ (↑⊤) f U) {x : E} (hx : x ∈ U) :
+  ∃ g, ContDiff ℝ (↑⊤) g ∧ f =ᶠ[nhds x] g
+'GenericRigidity.Exceptional.exists_contDiff_of_contDiffOn_open' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinatePartials_eventuallyEq {n : ℕ} {f g : (Fin n → ℝ) → ℝ} {x : Fin n → ℝ}
+  (h : f =ᶠ[nhds x] g) (l : List (Fin n)) :
+  GenericRigidity.Jets.coordinatePartials f l =ᶠ[nhds x] GenericRigidity.Jets.coordinatePartials g l
+'GenericRigidity.Exceptional.coordinatePartials_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.jetAt_eventuallyEq {n q : ℕ} {f g : (Fin n → ℝ) → Fin q → ℝ} {x : Fin n → ℝ}
+  (h : f =ᶠ[nhds x] g) (s : ℕ) : GenericRigidity.Jets.jetAt s f =ᶠ[nhds x] GenericRigidity.Jets.jetAt s g
+'GenericRigidity.Exceptional.jetAt_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiffOn_jetAt {n q : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ} {U : Set (Fin n → ℝ)}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U) (s : ℕ) : ContDiffOn ℝ (↑⊤) (GenericRigidity.Jets.jetAt s f) U
+'GenericRigidity.Exceptional.contDiffOn_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiffOn_eval_jetAt {n q s : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ} {U : Set (Fin n → ℝ)}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U) (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) :
+  ContDiffOn ℝ (↑⊤) (fun y => (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f y))) R) U
+'GenericRigidity.Exceptional.contDiffOn_eval_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_eval_jetAt_single_on {n q s : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ} {U : Set (Fin n → ℝ)}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U) (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ)
+  {x : Fin n → ℝ} (hx : x ∈ U) (i : Fin n) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f y))) R) x) (Pi.single i 1) =
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x)))
+      (GenericRigidity.Exceptional.totalDerivative i R)
+'GenericRigidity.Exceptional.fderiv_eval_jetAt_single_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.augmentedSymbol_surjective.{u_1, u_2, u_3} {ι : Type u_1} {K : Type u_2} {J : Type u_3}
+  [Field K] [Fintype ι] [AddCommGroup J] [Module K J] {A : MvPolynomial ι K} {t : ℕ} (hA : A ≠ 0)
+  (ht : ∀ β ∈ A.support, Finsupp.degree β = t) (r : J →ₗ[K] K) (D : J →ₗ[K] ι → K)
+  (I : ({ γ // Finsupp.degree γ = t + 1 } → K) →ₗ[K] J) (w : J) (hw : r w ≠ 0) (hr : r ∘ₗ I = 0)
+  (hD : D ∘ₗ I = GenericRigidity.Exceptional.orderSymbolContraction A (t + 1)) : Function.Surjective ⇑(r.prod D)
+'GenericRigidity.Exceptional.augmentedSymbol_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coeff.{u_1, u_2, u_3} {ι : Type u_1} {K : Type u_2}
+  {J : Type u_3} [Field K] [Fintype ι] [AddCommGroup J] [Module K J] {A : MvPolynomial ι K} {t : ℕ}
+  (ht : ∀ β ∈ A.support, Finsupp.degree β = t) (r : J →ₗ[K] K) (D : J →ₗ[K] ι → K)
+  (I : ({ γ // Finsupp.degree γ = t + 1 } → K) →ₗ[K] J) (w : J) (β : ι →₀ ℕ) (hw : r w = A.coeff β) (hβ : A.coeff β ≠ 0)
+  (hr : r ∘ₗ I = 0) (hD : D ∘ₗ I = GenericRigidity.Exceptional.orderSymbolContraction A (t + 1)) :
+  Function.Surjective ⇑(r.prod D)
+'GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.finrank_range_augmentedSymbol.{u_1, u_2, u_3} {ι : Type u_1} {K : Type u_2} {J : Type u_3}
+  [Field K] [Fintype ι] [AddCommGroup J] [Module K J] {A : MvPolynomial ι K} {t : ℕ} (hA : A ≠ 0)
+  (ht : ∀ β ∈ A.support, Finsupp.degree β = t) (r : J →ₗ[K] K) (D : J →ₗ[K] ι → K)
+  (I : ({ γ // Finsupp.degree γ = t + 1 } → K) →ₗ[K] J) (w : J) (hw : r w ≠ 0) (hr : r ∘ₗ I = 0)
+  (hD : D ∘ₗ I = GenericRigidity.Exceptional.orderSymbolContraction A (t + 1)) :
+  Module.finrank K ↥(r.prod D).range = Fintype.card ι + 1
+'GenericRigidity.Exceptional.finrank_range_augmentedSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.finrank_quotKer_augmentedSymbol.{u_1, u_2, u_3} {ι : Type u_1} {K : Type u_2} {J : Type u_3}
+  [Field K] [Fintype ι] [AddCommGroup J] [Module K J] {A : MvPolynomial ι K} {t : ℕ} (hA : A ≠ 0)
+  (ht : ∀ β ∈ A.support, Finsupp.degree β = t) (r : J →ₗ[K] K) (D : J →ₗ[K] ι → K)
+  (I : ({ γ // Finsupp.degree γ = t + 1 } → K) →ₗ[K] J) (w : J) (hw : r w ≠ 0) (hr : r ∘ₗ I = 0)
+  (hD : D ∘ₗ I = GenericRigidity.Exceptional.orderSymbolContraction A (t + 1)) :
+  Module.finrank K (J ⧸ (r.prod D).ker) = Fintype.card ι + 1
+'GenericRigidity.Exceptional.finrank_quotKer_augmentedSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.symbolOfCoefficients.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  (S : Finset (ι →₀ ℕ)) (a : (ι →₀ ℕ) → K) : MvPolynomial ι K
+'GenericRigidity.Exceptional.symbolOfCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coeff_symbolOfCoefficients.{u_1, u_2} {ι : Type u_1} {K : Type u_2} [Field K]
+  (S : Finset (ι →₀ ℕ)) (a : (ι →₀ ℕ) → K) (β : ι →₀ ℕ) [DecidableEq ι] :
+  (GenericRigidity.Exceptional.symbolOfCoefficients S a).coeff β = if β ∈ S then a β else 0
+'GenericRigidity.Exceptional.coeff_symbolOfCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coefficient_table.{u_1, u_2, u_3} {ι : Type u_1}
+  {K : Type u_2} {J : Type u_3} [Field K] [Fintype ι] [AddCommGroup J] [Module K J] [DecidableEq ι]
+  (S : Finset (ι →₀ ℕ)) (a : (ι →₀ ℕ) → K) {t : ℕ} (ht : ∀ β ∈ S, Finsupp.degree β = t) (r : J →ₗ[K] K)
+  (D : J →ₗ[K] ι → K) (I : ({ γ // Finsupp.degree γ = t + 1 } → K) →ₗ[K] J) (w : J) (β₀ : ι →₀ ℕ) (hmem : β₀ ∈ S)
+  (hw : r w = a β₀) (hβ : a β₀ ≠ 0) (hr : ∀ (v : { γ // Finsupp.degree γ = t + 1 } → K), r (I v) = 0)
+  (hD :
+    ∀ (v : { γ // Finsupp.degree γ = t + 1 } → K) (i : ι),
+      D (I v) i =
+        ∑ β ∈ S,
+          a β * if h : Finsupp.degree (β + Finsupp.single i 1) = t + 1 then v ⟨β + Finsupp.single i 1, h⟩ else 0) :
+  Function.Surjective ⇑(r.prod D)
+'GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coefficient_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.DerivativeTower.{u_4, u_5} (E : Type u_4) (F : Type u_5) [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] (r : ℕ) : Type (max (max u_5 u_4) 0)
+'GenericRigidity.Exceptional.DerivativeTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.chartDerivativeTower.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] (r : ℕ) (e : OpenPartialHomeomorph M E)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M) :
+  GenericRigidity.Exceptional.DerivativeTower E F r
+'GenericRigidity.Exceptional.chartDerivativeTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.continuousOn_chartDerivativeTower.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] (r : ℕ) (e : OpenPartialHomeomorph M E)
+  (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) :
+  ContinuousOn (GenericRigidity.Exceptional.chartDerivativeTower r e f) e.source
+'GenericRigidity.Exceptional.continuousOn_chartDerivativeTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_chartDerivativeTower_margin.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] (r : ℕ) (c : GenericRigidity.Whitney.ChartTest E M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (Z : Set (GenericRigidity.Exceptional.DerivativeTower E F r)) (hZ : IsClosed Z)
+  (hf : ∀ x ∈ c.carrier, GenericRigidity.Exceptional.chartDerivativeTower r c.chart f x ∉ Z) :
+  ∃ ε > 0,
+    ∀ x ∈ c.carrier,
+      ∀ (v : GenericRigidity.Exceptional.DerivativeTower E F r),
+        dist v (GenericRigidity.Exceptional.chartDerivativeTower r c.chart f x) < ε → v ∉ Z
+'GenericRigidity.Exceptional.exists_chartDerivativeTower_margin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_avoidance_strongAtOrder.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {ι : Type u_4} (r : ℕ) (c : ι → GenericRigidity.Whitney.ChartTest E M)
+  (hc : LocallyFinite fun i => (c i).carrier) (Z : ι → Set (GenericRigidity.Exceptional.DerivativeTower E F r))
+  (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f | ∀ (i : ι), ∀ x ∈ (c i).carrier, GenericRigidity.Exceptional.chartDerivativeTower r (c i).chart f x ∉ Z i}
+'GenericRigidity.Exceptional.isOpen_avoidance_strongAtOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isOpen_avoidance_strong.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {ι : Type u_4} (r : ℕ) (c : ι → GenericRigidity.Whitney.ChartTest E M)
+  (hc : LocallyFinite fun i => (c i).carrier) (Z : ι → Set (GenericRigidity.Exceptional.DerivativeTower E F r))
+  (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f | ∀ (i : ι), ∀ x ∈ (c i).carrier, GenericRigidity.Exceptional.chartDerivativeTower r (c i).chart f x ∉ Z i}
+'GenericRigidity.Exceptional.isOpen_avoidance_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isOpen_avoidance_weak.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {ι : Type u_4} [Finite ι] (r : ℕ) (c : ι → GenericRigidity.Whitney.ChartTest E M)
+  (Z : ι → Set (GenericRigidity.Exceptional.DerivativeTower E F r)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f | ∀ (i : ι), ∀ x ∈ (c i).carrier, GenericRigidity.Exceptional.chartDerivativeTower r (c i).chart f x ∉ Z i}
+'GenericRigidity.Exceptional.isOpen_avoidance_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isOpen_avoidance_observations_strongAtOrder.{u_1, u_2, u_3, u_4, u_5} {E : Type u_1}
+  {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] {ι : Type u_4} {J : ι → Type u_5} [(i : ι) → TopologicalSpace (J i)] (r : ℕ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (φ : (i : ι) → GenericRigidity.Exceptional.DerivativeTower E F r → J i) (hφ : ∀ (i : ι), Continuous (φ i))
+  (Z : (i : ι) → Set (J i)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f | ∀ (i : ι), ∀ x ∈ (c i).carrier, φ i (GenericRigidity.Exceptional.chartDerivativeTower r (c i).chart f x) ∉ Z i}
+'GenericRigidity.Exceptional.isOpen_avoidance_observations_strongAtOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_avoidance_observations_strong.{u_1, u_2, u_3, u_4, u_5} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {ι : Type u_4} {J : ι → Type u_5} [(i : ι) → TopologicalSpace (J i)] (r : ℕ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (φ : (i : ι) → GenericRigidity.Exceptional.DerivativeTower E F r → J i) (hφ : ∀ (i : ι), Continuous (φ i))
+  (Z : (i : ι) → Set (J i)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f | ∀ (i : ι), ∀ x ∈ (c i).carrier, φ i (GenericRigidity.Exceptional.chartDerivativeTower r (c i).chart f x) ∉ Z i}
+'GenericRigidity.Exceptional.isOpen_avoidance_observations_strong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.criticalBadFiber {n q s : ℕ}
+  (R S : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) :
+  Set (Fin q × GenericRigidity.Jets.JetIndex n (s + 1) → ℝ)
+'GenericRigidity.Exceptional.criticalBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isClosed_criticalBadFiber {n q s : ℕ}
+  (R S : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) :
+  IsClosed (GenericRigidity.Exceptional.criticalBadFiber R S)
+'GenericRigidity.Exceptional.isClosed_criticalBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eval_lift_jetAt {n q s : ℕ} (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ)
+  (f : (Fin n → ℝ) → Fin q → ℝ) (x : Fin n → ℝ) :
+  (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x)))
+      ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) R) =
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) R
+'GenericRigidity.Exceptional.eval_lift_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.subset_closure_nonzero_of_polynomial_avoidance {n q s : ℕ} {f : (Fin n → ℝ) → Fin q → ℝ}
+  {U : Set (Fin n → ℝ)} (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U)
+  (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) {a : ℝ} (ha : a ≠ 0)
+  (hend : r m = MvPolynomial.C a)
+  (havoid :
+    ∀ j < m,
+      ∀ x ∈ U,
+        Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) ∉
+          GenericRigidity.Exceptional.criticalBadFiber (r j) (r (j + 1))) :
+  U ⊆ closure (U ∩ {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) (r 0) ≠ 0})
+'GenericRigidity.Exceptional.subset_closure_nonzero_of_polynomial_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_polynomial_avoidance_chain {n q s : ℕ}
+  (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (hR : R ≠ 0) :
+  ∃ m ≤ R.totalDegree,
+    ∃ r,
+      r 0 = R ∧
+        (∃ a, a ≠ 0 ∧ r m = MvPolynomial.C a) ∧
+          (∀ j < m,
+              ∃ i ∈ (r j).vars,
+                (∀ w ∈ (r j).vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+                  r (j + 1) = (MvPolynomial.pderiv i) (r j) ∧
+                    r (j + 1) ≠ 0 ∧ (r (j + 1)).totalDegree < (r j).totalDegree) ∧
+            ∀ (f : (Fin n → ℝ) → Fin q → ℝ) (U : Set (Fin n → ℝ)),
+              IsOpen U →
+                ContDiffOn ℝ (↑⊤) f U →
+                  (∀ j < m,
+                      ∀ x ∈ U,
+                        Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) ∉
+                          GenericRigidity.Exceptional.criticalBadFiber (r j) (r (j + 1))) →
+                    U ⊆
+                      closure
+                        (U ∩ {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) R ≠ 0})
+'GenericRigidity.Exceptional.exists_polynomial_avoidance_chain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.listDirections {n : ℕ} (l : List (Fin n)) : Fin l.length → Fin n → ℝ
+'GenericRigidity.Exceptional.listDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinatePartials_eq_iteratedFDeriv {n : ℕ} (l : List (Fin n)) {f : (Fin n → ℝ) → ℝ}
+  {x : Fin n → ℝ} (hf : ContDiffAt ℝ (↑⊤) f x) :
+  GenericRigidity.Jets.coordinatePartials f l x =
+    (iteratedFDeriv ℝ l.length f x) (GenericRigidity.Exceptional.listDirections l)
+'GenericRigidity.Exceptional.coordinatePartials_eq_iteratedFDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.jetIndex_listLength_le {n s : ℕ} (α : GenericRigidity.Jets.JetIndex n s) :
+  (Finsupp.toMultiset ↑α).toList.length ≤ s
+'GenericRigidity.Exceptional.jetIndex_listLength_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjection (n q s : ℕ) :
+  GenericRigidity.Exceptional.DerivativeTower (Fin n → ℝ) (Fin q → ℝ) s →L[ℝ] GenericRigidity.Jets.OrdinaryJet n q s
+'GenericRigidity.Exceptional.ordinaryJetProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjection_iteratedFDeriv {n q : ℕ} (s : ℕ) {f : (Fin n → ℝ) → Fin q → ℝ}
+  {x : Fin n → ℝ} (hf : ContDiffAt ℝ (↑⊤) f x) :
+  ((GenericRigidity.Exceptional.ordinaryJetProjection n q s) fun k => iteratedFDeriv ℝ (↑k) f x) =
+    GenericRigidity.Jets.jetAt s f x
+'GenericRigidity.Exceptional.ordinaryJetProjection_iteratedFDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjection_surjective (n q s : ℕ) :
+  Function.Surjective ⇑(GenericRigidity.Exceptional.ordinaryJetProjection n q s)
+'GenericRigidity.Exceptional.ordinaryJetProjection_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjection_chartDerivativeTower.{u_1} {n q : ℕ} {M : Type u_1}
+  [TopologicalSpace M] [ChartedSpace (Fin n → ℝ) M] (s : ℕ) (e : OpenPartialHomeomorph M (Fin n → ℝ))
+  (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ (Fin n → ℝ)) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ (Fin n → ℝ)) (modelWithCornersSelf ℝ (Fin q → ℝ)) M (Fin q → ℝ) ↑⊤) {x : M}
+  (hx : x ∈ e.source) :
+  (GenericRigidity.Exceptional.ordinaryJetProjection n q s) (GenericRigidity.Exceptional.chartDerivativeTower s e f x) =
+    GenericRigidity.Jets.jetAt s (fun z => f (↑e.symm z)) (↑e x)
+'GenericRigidity.Exceptional.ordinaryJetProjection_chartDerivativeTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.derivativeTowerInCoordinates.{u_1, u_2} {n q : ℕ} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] (s : ℕ) (A : E ≃L[ℝ] Fin n → ℝ)
+  (B : F ≃L[ℝ] Fin q → ℝ) :
+  GenericRigidity.Exceptional.DerivativeTower E F s →L[ℝ]
+    GenericRigidity.Exceptional.DerivativeTower (Fin n → ℝ) (Fin q → ℝ) s
+'GenericRigidity.Exceptional.derivativeTowerInCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.derivativeTowerInCoordinates_iteratedFDeriv.{u_1, u_2} {n q : ℕ} {E : Type u_1}
+  {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] (s : ℕ)
+  (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ) (f : E → F) (x : E) :
+  ((GenericRigidity.Exceptional.derivativeTowerInCoordinates s A B) fun k => iteratedFDeriv ℝ (↑k) f x) = fun k =>
+    iteratedFDeriv ℝ (↑k) (fun y => B (f (A.symm y))) (A x)
+'GenericRigidity.Exceptional.derivativeTowerInCoordinates_iteratedFDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates.{u_1, u_2} {n q : ℕ} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] (s : ℕ) (A : E ≃L[ℝ] Fin n → ℝ)
+  (B : F ≃L[ℝ] Fin q → ℝ) :
+  GenericRigidity.Exceptional.DerivativeTower E F s →L[ℝ] GenericRigidity.Jets.OrdinaryJet n q s
+'GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_chartDerivativeTower.{u_1, u_2, u_3} {n q : ℕ}
+  {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  {M : Type u_3} [TopologicalSpace M] [ChartedSpace E M] (s : ℕ) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) {x : M} (hx : x ∈ e.source) :
+  (GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates s A B)
+      (GenericRigidity.Exceptional.chartDerivativeTower s e f x) =
+    GenericRigidity.Jets.jetAt s (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x))
+'GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_chartDerivativeTower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.euclideanJetCoordinates (k : ℕ) : EuclideanSpace ℝ (Fin k) ≃L[ℝ] Fin k → ℝ
+'GenericRigidity.Exceptional.euclideanJetCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.vars_pderiv_subset.{u_1} {ι : Type u_1} (R : MvPolynomial ι ℝ) (w : ι) :
+  ((MvPolynomial.pderiv w) R).vars ⊆ R.vars
+'GenericRigidity.Exceptional.vars_pderiv_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.notMem_vars_lift_of_maximal {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t) (h : Fin q × GenericRigidity.Jets.JetIndex n (s + 1))
+  (ha : h.1 = a) (ht : Finsupp.degree ↑h.2 = t + 1) :
+  h ∉ ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) R).vars
+'GenericRigidity.Exceptional.notMem_vars_lift_of_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.pderiv_totalDerivative_top {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t) (i : Fin n)
+  (h : Fin q × GenericRigidity.Jets.JetIndex n (s + 1)) (ha : h.1 = a) (ht : Finsupp.degree ↑h.2 = t + 1) :
+  (MvPolynomial.pderiv h) (GenericRigidity.Exceptional.totalDerivative i R) =
+    ∑ w,
+      if GenericRigidity.Exceptional.nextJetVariable i w = h then
+        (MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv w) R)
+      else 0
+'GenericRigidity.Exceptional.pderiv_totalDerivative_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.highestVariation {n q s : ℕ} (a : Fin q) (t : ℕ) :
+  ({ γ // Finsupp.degree γ = t + 1 } → ℝ) →ₗ[ℝ] (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ
+'GenericRigidity.Exceptional.highestVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_lift_highestVariation {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (v : { γ // Finsupp.degree γ = t + 1 } → ℝ) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval y) ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) R)) z)
+      ((GenericRigidity.Exceptional.highestVariation a t) v) =
+    0
+'GenericRigidity.Exceptional.fderiv_lift_highestVariation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_totalDerivative_highestVariation {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t) (i : Fin n)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (v : { γ // Finsupp.degree γ = t + 1 } → ℝ) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval y) (GenericRigidity.Exceptional.totalDerivative i R)) z)
+      ((GenericRigidity.Exceptional.highestVariation a t) v) =
+    ∑ w,
+      (MvPolynomial.eval z)
+          ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv w) R)) *
+        (GenericRigidity.Exceptional.highestVariation a t) v (GenericRigidity.Exceptional.nextJetVariable i w)
+'GenericRigidity.Exceptional.fderiv_totalDerivative_highestVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.highestExponents (n s t : ℕ) : Finset (Fin n →₀ ℕ)
+'GenericRigidity.Exceptional.highestExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.highestCoefficient {n q s : ℕ}
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) (a : Fin q) (β : Fin n →₀ ℕ) : ℝ
+'GenericRigidity.Exceptional.highestCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_totalDerivative_highest_sum {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t) (i : Fin n)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (v : { γ // Finsupp.degree γ = t + 1 } → ℝ) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval y) (GenericRigidity.Exceptional.totalDerivative i R)) z)
+      ((GenericRigidity.Exceptional.highestVariation a t) v) =
+    ∑ β ∈ GenericRigidity.Exceptional.highestExponents n s t,
+      GenericRigidity.Exceptional.highestCoefficient R z a β *
+        if h : Finsupp.degree (β + Finsupp.single i 1) = t + 1 then v ⟨β + Finsupp.single i 1, h⟩ else 0
+'GenericRigidity.Exceptional.fderiv_totalDerivative_highest_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.fderiv_lift_single {n q s : ℕ}
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (w : Fin q × GenericRigidity.Jets.JetIndex n s) :
+  (fderiv ℝ (fun y => (MvPolynomial.eval y) ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) R)) z)
+      (Pi.single (GenericRigidity.Exceptional.liftJetVariable w) 1) =
+    (MvPolynomial.eval z)
+      ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv w) R))
+'GenericRigidity.Exceptional.fderiv_lift_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.jetRows_surjective {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (hn :
+    (MvPolynomial.eval z)
+        ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv (a, α)) R)) ≠
+      0) :
+  Function.Surjective
+    ⇑((↑(fderiv ℝ (fun y => (MvPolynomial.eval y) ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) R))
+              z)).prod
+        (LinearMap.pi fun i =>
+          ↑(fderiv ℝ (fun y => (MvPolynomial.eval y) (GenericRigidity.Exceptional.totalDerivative i R)) z)))
+'GenericRigidity.Exceptional.jetRows_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.prolongedEquation {n q s : ℕ}
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ)
+  (y : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) : ℝ × (Fin n → ℝ)
+'GenericRigidity.Exceptional.prolongedEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiff_prolongedEquation {n q s : ℕ}
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) :
+  ContDiff ℝ (↑⊤) (GenericRigidity.Exceptional.prolongedEquation R)
+'GenericRigidity.Exceptional.contDiff_prolongedEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.fderiv_prolongedEquation_surjective {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (hn :
+    (MvPolynomial.eval z)
+        ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv (a, α)) R)) ≠
+      0) :
+  Function.Surjective ⇑(fderiv ℝ (GenericRigidity.Exceptional.prolongedEquation R) z)
+'GenericRigidity.Exceptional.fderiv_prolongedEquation_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.finrank_quotKer_fderiv_prolongedEquation {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (hn :
+    (MvPolynomial.eval z)
+        ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv (a, α)) R)) ≠
+      0) :
+  Module.finrank ℝ
+      (((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) ⧸
+        (↑(fderiv ℝ (GenericRigidity.Exceptional.prolongedEquation R) z)).ker) =
+    n + 1
+'GenericRigidity.Exceptional.finrank_quotKer_fderiv_prolongedEquation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance.{u_1} {n q s : ℕ} {M : Type u_1}
+  [TopologicalSpace M] (e : OpenPartialHomeomorph M (Fin n → ℝ)) (f : M → Fin q → ℝ)
+  (hf : ContDiffOn ℝ (↑⊤) (fun y => f (↑e.symm y)) e.target) {U : Set M} (hU : IsOpen U) (hUs : U ⊆ e.source)
+  (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) {a : ℝ} (ha : a ≠ 0)
+  (hend : r m = MvPolynomial.C a)
+  (havoid :
+    ∀ j < m,
+      ∀ x ∈ U,
+        Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) (fun y => f (↑e.symm y)) (↑e x)) ∉
+          GenericRigidity.Exceptional.criticalBadFiber (r j) (r (j + 1))) :
+  U ⊆
+    closure
+      (U ∩
+        {x |
+          (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s (fun y => f (↑e.symm y)) (↑e x)))) (r 0) ≠
+            0})
+'GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_nonzero_on_chart.{u_1} {n q s : ℕ} {M : Type u_1} [TopologicalSpace M]
+  (e : OpenPartialHomeomorph M (Fin n → ℝ)) (f : M → Fin q → ℝ)
+  (hf : ContDiffOn ℝ (↑⊤) (fun y => f (↑e.symm y)) e.target) {U : Set M} (hU : IsOpen U) (hUs : U ⊆ e.source)
+  (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) :
+  IsOpen
+    (U ∩
+      {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s (fun y => f (↑e.symm y)) (↑e x)))) R ≠ 0})
+'GenericRigidity.Exceptional.isOpen_nonzero_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.open_dense_chart_good_locus.{u_1, u_2} {n q s : ℕ} {M : Type u_1} [TopologicalSpace M]
+  {ι : Type u_2} (e : ι → OpenPartialHomeomorph M (Fin n → ℝ)) (f : M → Fin q → ℝ)
+  (hf : ∀ (i : ι), ContDiffOn ℝ (↑⊤) (fun y => f (↑(e i).symm y)) (e i).target) (U : ι → Set M)
+  (hU : ∀ (i : ι), IsOpen (U i)) (hUs : ∀ (i : ι), U i ⊆ (e i).source) (hcover : ∀ (x : M), ∃ i, x ∈ U i)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) (a : ι → ℝ)
+  (ha : ∀ (i : ι), a i ≠ 0) (hend : ∀ (i : ι), r i (m i) = MvPolynomial.C (a i))
+  (havoid :
+    ∀ (i : ι),
+      ∀ j < m i,
+        ∀ x ∈ U i,
+          Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) (fun y => f (↑(e i).symm y)) (↑(e i) x)) ∉
+            GenericRigidity.Exceptional.criticalBadFiber (r i j) (r i (j + 1))) :
+  IsOpen
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry (GenericRigidity.Jets.jetAt s (fun y => f (↑(e i).symm y)) (↑(e i) x))))
+                (r i 0) ≠
+              0}) ∧
+    Dense
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry (GenericRigidity.Jets.jetAt s (fun y => f (↑(e i).symm y)) (↑(e i) x))))
+                (r i 0) ≠
+              0})
+'GenericRigidity.Exceptional.open_dense_chart_good_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.chartInLinearCoordinates.{u_1, u_2} {n : ℕ} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] (A : E ≃L[ℝ] Fin n → ℝ)
+  (e : OpenPartialHomeomorph M E) : OpenPartialHomeomorph M (Fin n → ℝ)
+'GenericRigidity.Exceptional.chartInLinearCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.chartInLinearCoordinates_source.{u_1, u_2} {n : ℕ} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] (A : E ≃L[ℝ] Fin n → ℝ)
+  (e : OpenPartialHomeomorph M E) : (GenericRigidity.Exceptional.chartInLinearCoordinates A e).source = e.source
+'GenericRigidity.Exceptional.chartInLinearCoordinates_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.chartInLinearCoordinates_apply.{u_1, u_2} {n : ℕ} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] (A : E ≃L[ℝ] Fin n → ℝ) (e : OpenPartialHomeomorph M E)
+  (x : M) : ↑(GenericRigidity.Exceptional.chartInLinearCoordinates A e) x = A (↑e x)
+'GenericRigidity.Exceptional.chartInLinearCoordinates_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.chartInLinearCoordinates_symm_apply.{u_1, u_2} {n : ℕ} {E : Type u_1} {M : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] (A : E ≃L[ℝ] Fin n → ℝ) (e : OpenPartialHomeomorph M E)
+  (y : Fin n → ℝ) : ↑(GenericRigidity.Exceptional.chartInLinearCoordinates A e).symm y = ↑e.symm (A.symm y)
+'GenericRigidity.Exceptional.chartInLinearCoordinates_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.contDiffOn_chartInLinearCoordinates.{u_1, u_2, u_3} {n q : ℕ} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [ChartedSpace E M] (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ) (e : OpenPartialHomeomorph M E)
+  (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) :
+  ContDiffOn ℝ (↑⊤) (fun y => B (f (↑(GenericRigidity.Exceptional.chartInLinearCoordinates A e).symm y)))
+    (GenericRigidity.Exceptional.chartInLinearCoordinates A e).target
+'GenericRigidity.Exceptional.contDiffOn_chartInLinearCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance_in_coordinates.{u_1, u_2, u_3} {n q s : ℕ}
+  {E : Type u_1} {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] [ChartedSpace E M] (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) {U : Set M} (hU : IsOpen U)
+  (hUs : U ⊆ e.source) (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) {a : ℝ} (ha : a ≠ 0)
+  (hend : r m = MvPolynomial.C a)
+  (havoid :
+    ∀ j < m,
+      ∀ x ∈ U,
+        Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x))) ∉
+          GenericRigidity.Exceptional.criticalBadFiber (r j) (r (j + 1))) :
+  U ⊆
+    closure
+      (U ∩
+        {x |
+          (MvPolynomial.eval
+                (Function.uncurry (GenericRigidity.Jets.jetAt s (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x)))))
+              (r 0) ≠
+            0})
+'GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance_in_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.open_dense_chart_good_locus_in_coordinates.{u_1, u_2, u_3, u_4} {n q s : ℕ} {E : Type u_1}
+  {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [ChartedSpace E M] {ι : Type u_4} (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (e : ι → OpenPartialHomeomorph M E) (he : ∀ (i : ι), e i ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (U : ι → Set M)
+  (hU : ∀ (i : ι), IsOpen (U i)) (hUs : ∀ (i : ι), U i ⊆ (e i).source) (hcover : ∀ (x : M), ∃ i, x ∈ U i)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) (a : ι → ℝ)
+  (ha : ∀ (i : ι), a i ≠ 0) (hend : ∀ (i : ι), r i (m i) = MvPolynomial.C (a i))
+  (havoid :
+    ∀ (i : ι),
+      ∀ j < m i,
+        ∀ x ∈ U i,
+          Function.uncurry
+              (GenericRigidity.Jets.jetAt (s + 1) (fun y => B (f (↑(e i).symm (A.symm y)))) (A (↑(e i) x))) ∉
+            GenericRigidity.Exceptional.criticalBadFiber (r i j) (r i (j + 1))) :
+  IsOpen
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry
+                    (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(e i).symm (A.symm y)))) (A (↑(e i) x)))))
+                (r i 0) ≠
+              0}) ∧
+    Dense
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry
+                    (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(e i).symm (A.symm y)))) (A (↑(e i) x)))))
+                (r i 0) ≠
+              0})
+'GenericRigidity.Exceptional.open_dense_chart_good_locus_in_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strongAtOrder.{u_1, u_2, u_3, u_4} {n q : ℕ} {E : Type u_1}
+  {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [ChartedSpace E M] {ι : Type u_4} (s : ℕ) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (Z : ι → Set (Fin q × GenericRigidity.Jets.JetIndex n s → ℝ)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f |
+      ∀ (i : ι),
+        ∀ x ∈ (c i).carrier,
+          Function.uncurry
+              (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(c i).chart.symm (A.symm y)))) (A (↑(c i).chart x))) ∉
+            Z i}
+'GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strongAtOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strong.{u_1, u_2, u_3, u_4} {n q : ℕ} {E : Type u_1}
+  {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [ChartedSpace E M] {ι : Type u_4} (s : ℕ) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (Z : ι → Set (Fin q × GenericRigidity.Jets.JetIndex n s → ℝ)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+  TopologicalSpace.IsOpen
+    {f |
+      ∀ (i : ι),
+        ∀ x ∈ (c i).carrier,
+          Function.uncurry
+              (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(c i).chart.symm (A.symm y)))) (A (↑(c i).chart x))) ∉
+            Z i}
+'GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.criticalChainBadFiber {n q s : ℕ}
+  (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) :
+  Set (Fin q × GenericRigidity.Jets.JetIndex n (s + 1) → ℝ)
+'GenericRigidity.Exceptional.criticalChainBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isClosed_criticalChainBadFiber {n q s : ℕ}
+  (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) :
+  IsClosed (GenericRigidity.Exceptional.criticalChainBadFiber r m)
+'GenericRigidity.Exceptional.isClosed_criticalChainBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.not_mem_criticalChainBadFiber_iff {n q s : ℕ}
+  (r : ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ)
+  (z : Fin q × GenericRigidity.Jets.JetIndex n (s + 1) → ℝ) :
+  z ∉ GenericRigidity.Exceptional.criticalChainBadFiber r m ↔
+    ∀ j < m, z ∉ GenericRigidity.Exceptional.criticalBadFiber (r j) (r (j + 1))
+'GenericRigidity.Exceptional.not_mem_criticalChainBadFiber_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.criticalChainAvoidanceSet.{u_1, u_2, u_3, u_4} {n q s : ℕ} {E : Type u_1} {M : Type u_2}
+  {F : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) :
+  Set (ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+'GenericRigidity.Exceptional.criticalChainAvoidanceSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strongAtOrder.{u_1, u_2, u_3, u_4} {n q s : ℕ}
+  {E : Type u_1} {M : Type u_2} {F : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F] [NormedSpace ℝ F] (A : E ≃L[ℝ] Fin n → ℝ)
+  (B : F ≃L[ℝ] Fin q → ℝ) (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) :
+  TopologicalSpace.IsOpen (GenericRigidity.Exceptional.criticalChainAvoidanceSet A B c r m)
+'GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strongAtOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strong.{u_1, u_2, u_3, u_4} {n q s : ℕ} {E : Type u_1}
+  {M : Type u_2} {F : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M]
+  [ChartedSpace E M] [NormedAddCommGroup F] [NormedSpace ℝ F] (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : LocallyFinite fun i => (c i).carrier)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) :
+  TopologicalSpace.IsOpen (GenericRigidity.Exceptional.criticalChainAvoidanceSet A B c r m)
+'GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.open_dense_good_locus_of_mem_criticalChainAvoidanceSet.{u_1, u_2, u_3, u_4} {n q s : ℕ}
+  {E : Type u_1} {M : Type u_2} {F : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F] [NormedSpace ℝ F] (A : E ≃L[ℝ] Fin n → ℝ)
+  (B : F ≃L[ℝ] Fin q → ℝ) (c : ι → GenericRigidity.Whitney.ChartTest E M) (U : ι → Set M) (hU : ∀ (i : ι), IsOpen (U i))
+  (hUc : ∀ (i : ι), U i ⊆ (c i).carrier) (hcover : ∀ (x : M), ∃ i, x ∈ U i)
+  (r : ι → ℕ → MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ι → ℕ) (a : ι → ℝ)
+  (ha : ∀ (i : ι), a i ≠ 0) (hend : ∀ (i : ι), r i (m i) = MvPolynomial.C (a i))
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (hf : f ∈ GenericRigidity.Exceptional.criticalChainAvoidanceSet A B c r m) :
+  IsOpen
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry
+                    (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(c i).chart.symm (A.symm y))))
+                      (A (↑(c i).chart x)))))
+                (r i 0) ≠
+              0}) ∧
+    Dense
+      (⋃ i,
+        U i ∩
+          {x |
+            (MvPolynomial.eval
+                  (Function.uncurry
+                    (GenericRigidity.Jets.jetAt s (fun y => B (f (↑(c i).chart.symm (A.symm y))))
+                      (A (↑(c i).chart x)))))
+                (r i 0) ≠
+              0})
+'GenericRigidity.Exceptional.open_dense_good_locus_of_mem_criticalChainAvoidanceSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_regular_level_chart.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] {f : E → F}
+  {x : E} {k : WithTop ℕ∞} (hk : k ≠ 0) (hf : ContDiffAt ℝ k f x) (hd : Function.Surjective ⇑(fderiv ℝ f x)) :
+  ∃ e,
+    x ∈ e.source ∧
+      ↑e x = (f x, 0) ∧ (∀ (y : E), (↑e y).1 = f y) ∧ ContDiffAt ℝ k (↑e) x ∧ ContDiffAt ℝ k ↑e.symm (f x, 0)
+'GenericRigidity.Exceptional.exists_regular_level_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_lipschitz_regular_level_patch.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] {f : E → F} {x : E} (hf : ContDiffAt ℝ 1 f x) (hd : Function.Surjective ⇑(fderiv ℝ f x)) :
+  ∃ U ∈ nhds x, ∃ V ∈ nhds 0, ∃ g, (∃ K, LipschitzOnWith K g V) ∧ U ∩ f ⁻¹' {f x} ⊆ g '' V
+'GenericRigidity.Exceptional.exists_lipschitz_regular_level_patch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_regular_level_le.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] {f : E → F}
+  {S : Set E} {b : F} (hlevel : ∀ x ∈ S, f x = b) (hf : ∀ x ∈ S, ContDiffAt ℝ 1 f x)
+  (hd : ∀ x ∈ S, Function.Surjective ⇑(fderiv ℝ f x)) : dimH S ≤ ↑(Module.finrank ℝ E - Module.finrank ℝ F)
+'GenericRigidity.Exceptional.dimH_regular_level_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.rawCriticalFiber {n q s : ℕ}
+  (R S : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) :
+  Set ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+'GenericRigidity.Exceptional.rawCriticalFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.closure_rawCriticalFiber {n q s : ℕ}
+  (R S : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) :
+  closure (GenericRigidity.Exceptional.rawCriticalFiber R S) = GenericRigidity.Exceptional.criticalBadFiber R S
+'GenericRigidity.Exceptional.closure_rawCriticalFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_rawCriticalFiber_pderiv_le {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α) :
+  dimH (GenericRigidity.Exceptional.rawCriticalFiber R ((MvPolynomial.pderiv (a, α)) R)) ≤
+    ↑(q * (n + (s + 1)).choose n - (n + 1))
+'GenericRigidity.Exceptional.dimH_rawCriticalFiber_pderiv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_rawCriticalFiber_of_descent_step {n q s : ℕ}
+  {R S : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ}
+  (hstep :
+    ∃ i ∈ R.vars,
+      (∀ w ∈ R.vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+        S = (MvPolynomial.pderiv i) R ∧ S ≠ 0 ∧ S.totalDegree < R.totalDegree) :
+  dimH (GenericRigidity.Exceptional.rawCriticalFiber R S) ≤ ↑(q * (n + (s + 1)).choose n - (n + 1))
+'GenericRigidity.Exceptional.dimH_rawCriticalFiber_of_descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.RankParameters (r d : ℕ) : Type
+'GenericRigidity.Exceptional.RankParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dependentColumnMap {r d : ℕ} (j : Fin (d + 1))
+  (p : GenericRigidity.Exceptional.RankParameters r d) : Fin r → Fin (d + 1) → ℝ
+'GenericRigidity.Exceptional.dependentColumnMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiff_dependentColumnMap {r d : ℕ} (j : Fin (d + 1)) :
+  ContDiff ℝ (↑⊤) (GenericRigidity.Exceptional.dependentColumnMap j)
+'GenericRigidity.Exceptional.contDiff_dependentColumnMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_dependentColumnMap_of_rank_lt {r d : ℕ} (B : Fin r → Fin (d + 1) → ℝ)
+  (hr : (Matrix.of B).rank < d + 1) : ∃ j p, GenericRigidity.Exceptional.dependentColumnMap j p = B
+'GenericRigidity.Exceptional.exists_dependentColumnMap_of_rank_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.finrank_rankParameters (r d : ℕ) :
+  Module.finrank ℝ (GenericRigidity.Exceptional.RankParameters r d) = (r + 1) * d
+'GenericRigidity.Exceptional.finrank_rankParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_rankDeficient_le (r d : ℕ) : dimH {B | (Matrix.of B).rank < d + 1} ≤ ↑((r + 1) * d)
+'GenericRigidity.Exceptional.dimH_rankDeficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_free_rankDeficient_le.{u_1} (G : Type u_1) [NormedAddCommGroup G] [NormedSpace ℝ G]
+  [FiniteDimensional ℝ G] (r d : ℕ) : dimH {v | (Matrix.of v.2).rank < d + 1} ≤ ↑(Module.finrank ℝ G + (r + 1) * d)
+'GenericRigidity.Exceptional.dimH_free_rankDeficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.UnselectedJet {n s r : ℕ} (d : ℕ) (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) : Type
+'GenericRigidity.Exceptional.UnselectedJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.assembleSelectedJet {n s r d : ℕ} (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s)
+  (p : GenericRigidity.Exceptional.UnselectedJet d pick × (Fin r → Fin (d + 1) → ℝ)) :
+  GenericRigidity.Jets.OrdinaryJet n (d + 1) s
+'GenericRigidity.Exceptional.assembleSelectedJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.contDiff_assembleSelectedJet {n s r d : ℕ}
+  (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) :
+  ContDiff ℝ (↑⊤) (GenericRigidity.Exceptional.assembleSelectedJet pick)
+'GenericRigidity.Exceptional.contDiff_assembleSelectedJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_selectedJetRank_le {n s r : ℕ} (d : ℕ)
+  (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) :
+  dimH {u | (Matrix.of fun i a => u a (pick i)).rank < d + 1} ≤ ↑((d + 1) * ((n + s).choose n - r) + (r + 1) * d)
+'GenericRigidity.Exceptional.dimH_selectedJetRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.secondJetZero (n : ℕ) : GenericRigidity.Jets.JetIndex n 2
+'GenericRigidity.Exceptional.secondJetZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.FirstSecondIndex (n : ℕ) : Type
+'GenericRigidity.Exceptional.FirstSecondIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.card_firstSecondIndex (n : ℕ) :
+  Fintype.card (GenericRigidity.Exceptional.FirstSecondIndex n) = n + n * (n + 1) / 2
+'GenericRigidity.Exceptional.card_firstSecondIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.embedFirstSecondIndex {n s : ℕ} (hs : 2 ≤ s) :
+  GenericRigidity.Exceptional.FirstSecondIndex n ↪ GenericRigidity.Jets.JetIndex n s
+'GenericRigidity.Exceptional.embedFirstSecondIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.firstSecondSelector (n : ℕ) {s : ℕ} (hs : 2 ≤ s) :
+  Fin (n + n * (n + 1) / 2) ↪ GenericRigidity.Jets.JetIndex n s
+'GenericRigidity.Exceptional.firstSecondSelector' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.mem_range_firstSecondSelector_iff {n s : ℕ} (hs : 2 ≤ s)
+  (j : GenericRigidity.Jets.JetIndex n s) :
+  j ∈ Set.range ⇑(GenericRigidity.Exceptional.firstSecondSelector n hs) ↔
+    GenericRigidity.Jets.order ↑j = 1 ∨ GenericRigidity.Jets.order ↑j = 2
+'GenericRigidity.Exceptional.mem_range_firstSecondSelector_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_firstSecondJetRank_le (n d : ℕ) {s : ℕ} (hs : 2 ≤ s) :
+  dimH {u | (Matrix.of fun i a => u a ((GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank < d + 1} ≤
+    ↑((d + 1) * ((n + s).choose n - (n + n * (n + 1) / 2)) + (n + n * (n + 1) / 2 + 1) * d)
+'GenericRigidity.Exceptional.dimH_firstSecondJetRank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_selectedJetRank_add_codim_le {n s r : ℕ} (d : ℕ) (hd : d ≤ r)
+  (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) :
+  dimH {u | (Matrix.of fun i a => u a (pick i)).rank < d + 1} + ↑(r - d) ≤ ↑((d + 1) * (n + s).choose n)
+'GenericRigidity.Exceptional.dimH_selectedJetRank_add_codim_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_firstSecondJetRank_add_n_add_two_le (n d : ℕ) {s : ℕ} (hs : 2 ≤ s)
+  (htarget : d + 2 = n * (n + 1) / 2) :
+  dimH {u | (Matrix.of fun i a => u a ((GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank < d + 1} +
+      ↑(n + 2) ≤
+    ↑((d + 1) * (n + s).choose n)
+'GenericRigidity.Exceptional.dimH_firstSecondJetRank_add_n_add_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_column.{u_1, u_2} {n q s : ℕ} {E : Type u_1}
+  {F : Type u_2} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ) (t : GenericRigidity.Exceptional.DerivativeTower E F s)
+  (α : GenericRigidity.Jets.JetIndex n s) :
+  (fun a => (GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates s A B) t a α) =
+    B
+      ((t ⟨(Finsupp.toMultiset ↑α).toList.length, ⋯⟩) fun i =>
+        A.symm (GenericRigidity.Exceptional.listDirections (Finsupp.toMultiset ↑α).toList i))
+'GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_column' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.iteratedFDeriv_mem_derivativeColumnsInChart.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace M]
+  (e : OpenPartialHomeomorph M E) (f : M → F) (x : M) {k : ℕ} (hk : k = 1 ∨ k = 2) (v : Fin k → E) :
+  (iteratedFDeriv ℝ k (f ∘ ↑e.symm) (↑e x)) v ∈
+    Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x
+'GenericRigidity.Exceptional.iteratedFDeriv_mem_derivativeColumnsInChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.span_derivativeColumnsInChart_of_jet_rank.{u_1, u_2, u_3} {n q s : ℕ} {E : Type u_1}
+  {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [TopologicalSpace M] [ChartedSpace E M] (hs : 2 ≤ s) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) {x : M} (hx : x ∈ e.source)
+  (hr :
+    ¬(Matrix.of fun i a =>
+            GenericRigidity.Jets.jetAt s (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x)) a
+              ((GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank <
+        q) :
+  Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e (⇑f) a x) = ⊤
+'GenericRigidity.Exceptional.span_derivativeColumnsInChart_of_jet_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_ordinaryJet_rank.{u_1, u_2, u_3} {n q s : ℕ}
+  {E : Type u_1} {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+  [PreconnectedSpace M] (hs : 2 ≤ s) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (hr :
+    ∀ (x : M),
+      ∃ e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M,
+        x ∈ e.source ∧
+          ¬(Matrix.of fun i a =>
+                  GenericRigidity.Jets.jetAt s (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x)) a
+                    ((GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank <
+              q)
+  {good : Set M} (hd : Dense good) (hmotion : ∀ x ∈ good, ∃ Q b, ⇑g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_ordinaryJet_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_chartTest_rank.{u_1, u_2, u_3, u_4} {n q s : ℕ}
+  {E : Type u_1} {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+  [PreconnectedSpace M] {ι : Type u_4} (hs : 2 ≤ s) (A : E ≃L[ℝ] Fin n → ℝ) (B : F ≃L[ℝ] Fin q → ℝ)
+  (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (c : ι → GenericRigidity.Whitney.ChartTest E M) (hc : ∀ (x : M), ∃ i, x ∈ (c i).carrier)
+  (hr :
+    ∀ (i : ι),
+      ∀ x ∈ (c i).carrier,
+        ¬(Matrix.of fun j a =>
+                GenericRigidity.Jets.jetAt s (fun y => B (f (↑(c i).chart.symm (A.symm y)))) (A (↑(c i).chart x)) a
+                  ((GenericRigidity.Exceptional.firstSecondSelector n hs) j)).rank <
+            q)
+  {good : Set M} (hd : Dense good) (hmotion : ∀ x ∈ good, ∃ Q b, ⇑g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_chartTest_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dropCoordinate.{u_1} {ι : Type u_1} (j : ι) (x : ι → ℝ) : { i // i ≠ j } → ℝ
+'GenericRigidity.Exceptional.dropCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_le_dropCoordinate_of_regular.{u_1} {ι : Type u_1} [Fintype ι] {S : Set (ι → ℝ)} (j : ι)
+  (p : (ι → ℝ) → ℝ) (hp : ContDiff ℝ 1 p) (hz : ∀ x ∈ S, p x = 0) (hreg : ∀ x ∈ S, (fderiv ℝ p x) (Pi.single j 1) ≠ 0) :
+  dimH S ≤ dimH (GenericRigidity.Exceptional.dropCoordinate j '' S)
+'GenericRigidity.Exceptional.dimH_le_dropCoordinate_of_regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.{u_1} {ι : Type u_1} (d : ℕ) (S : Set (ι → ℝ)) : Prop
+'GenericRigidity.Exceptional.HasCoordinateRelations' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.mono.{u_1} {ι : Type u_1} {d : ℕ} {S T : Set (ι → ℝ)}
+  (h : GenericRigidity.Exceptional.HasCoordinateRelations d S) (hTS : T ⊆ S) :
+  GenericRigidity.Exceptional.HasCoordinateRelations d T
+'GenericRigidity.Exceptional.HasCoordinateRelations.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.union.{u_1} {ι : Type u_1} {d : ℕ} {S T : Set (ι → ℝ)}
+  (hS : GenericRigidity.Exceptional.HasCoordinateRelations d S)
+  (hT : GenericRigidity.Exceptional.HasCoordinateRelations d T) :
+  GenericRigidity.Exceptional.HasCoordinateRelations d (S ∪ T)
+'GenericRigidity.Exceptional.HasCoordinateRelations.union' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.iUnion.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Finite κ] {d : ℕ}
+  {S : κ → Set (ι → ℝ)} (h : ∀ (k : κ), GenericRigidity.Exceptional.HasCoordinateRelations d (S k)) :
+  GenericRigidity.Exceptional.HasCoordinateRelations d (⋃ k, S k)
+'GenericRigidity.Exceptional.HasCoordinateRelations.iUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.image.{u_1, u_2} {ι : Type u_1} {d : ℕ} {S : Set (ι → ℝ)}
+  (h : GenericRigidity.Exceptional.HasCoordinateRelations d S) {κ : Type u_2} [Fintype κ] (b : κ ↪ ι) :
+  GenericRigidity.Exceptional.HasCoordinateRelations d ((fun x => x ∘ ⇑b) '' S)
+'GenericRigidity.Exceptional.HasCoordinateRelations.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.closure.{u_1} {ι : Type u_1} [Fintype ι] {d : ℕ} {S : Set (ι → ℝ)}
+  (h : GenericRigidity.Exceptional.HasCoordinateRelations d S) :
+  GenericRigidity.Exceptional.HasCoordinateRelations d (closure S)
+'GenericRigidity.Exceptional.HasCoordinateRelations.closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_closure_le_of_coordinate_relations.{u_1} {ι : Type u_1} [Fintype ι] (d : ℕ)
+  {S : Set (ι → ℝ)} (h : GenericRigidity.Exceptional.HasCoordinateRelations d S) : dimH (closure S) ≤ ↑d
+'GenericRigidity.Exceptional.dimH_closure_le_of_coordinate_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_ultrafilter_eventually_eval_ne_zero.{u_1, u_2} {X : Type u_1} {ι : Type u_2}
+  (y : X → ι → ℝ) (h : ∀ (P : MvPolynomial ι ℝ), P ≠ 0 → ∃ x, (MvPolynomial.eval (y x)) P ≠ 0) :
+  ∃ U, ∀ (P : MvPolynomial ι ℝ), P ≠ 0 → ∀ᶠ (x : X) in ↑U, (MvPolynomial.eval (y x)) P ≠ 0
+'GenericRigidity.Exceptional.exists_ultrafilter_eventually_eval_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.germ_eval_coordinates.{u_1, u_2} {X : Type u_1} {ι : Type u_2} (U : Filter X)
+  (y : X → ι → ℝ) (P : MvPolynomial ι ℝ) :
+  (MvPolynomial.eval₂Hom ((Filter.Germ.coeRingHom U).comp (RingHom.pi fun x => RingHom.id ℝ)) fun j => ↑fun x => y x j)
+      P =
+    ↑fun x => (MvPolynomial.eval (y x)) P
+'GenericRigidity.Exceptional.germ_eval_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_generic_coordinate_germ.{u_1, u_2} {X : Type u_1} {ι : Type u_2} (y : X → ι → ℝ)
+  (h : ∀ (P : MvPolynomial ι ℝ), P ≠ 0 → ∃ x, (MvPolynomial.eval (y x)) P ≠ 0) :
+  ∃ U,
+    ∀ (P : MvPolynomial ι ℝ),
+      P ≠ 0 →
+        (MvPolynomial.eval₂Hom ((Filter.Germ.coeRingHom ↑U).comp (RingHom.pi fun x => RingHom.id ℝ)) fun j =>
+              ↑fun x => y x j)
+            P ≠
+          0
+'GenericRigidity.Exceptional.exists_generic_coordinate_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.not_algebraicIndependent_of_algebraic_over_base.{u_1} {L : Type u_1} [Field L] [Algebra ℝ L]
+  {k : ℕ} (b : Fin k → L) (y : Fin (k + 1) → L)
+  (hy : ∀ (i : Fin (k + 1)), IsAlgebraic (↥(Algebra.adjoin ℝ (Set.range b))) (y i)) : ¬AlgebraicIndependent ℝ y
+'GenericRigidity.Exceptional.not_algebraicIndependent_of_algebraic_over_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.chartPolynomialValue.{u_1} {k : ℕ} {L : Type u_1} [CommRing L] [Algebra ℝ L] (b : Fin k → L)
+  (u : L) (P : Polynomial (MvPolynomial (Fin k) ℝ)) : L
+'GenericRigidity.Exceptional.chartPolynomialValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isAlgebraic_chart_coordinate.{u_1} {k : ℕ} {L : Type u_1} [Field L] [Algebra ℝ L]
+  (b : Fin k → L) (u y : L) (Q N D : Polynomial (MvPolynomial (Fin k) ℝ))
+  (hQ : GenericRigidity.Exceptional.chartPolynomialValue b u Q = 0)
+  (hdQ : GenericRigidity.Exceptional.chartPolynomialValue b u (Polynomial.derivative Q) ≠ 0)
+  (hD : GenericRigidity.Exceptional.chartPolynomialValue b u D ≠ 0)
+  (hy :
+    y * GenericRigidity.Exceptional.chartPolynomialValue b u D =
+      GenericRigidity.Exceptional.chartPolynomialValue b u N) :
+  IsAlgebraic (↥(Algebra.adjoin ℝ (Set.range b))) y
+'GenericRigidity.Exceptional.isAlgebraic_chart_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_relation_of_algebraic_rational_chart.{u_1} {X : Type u_1} {k : ℕ} (b : X → Fin k → ℝ)
+  (u : X → ℝ) (y : X → Fin (k + 1) → ℝ) (Q : Polynomial (MvPolynomial (Fin k) ℝ))
+  (N D : Fin (k + 1) → Polynomial (MvPolynomial (Fin k) ℝ))
+  (hQ : ∀ (x : X), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) Q = 0)
+  (hdQ : ∀ (x : X), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (Polynomial.derivative Q) ≠ 0)
+  (hD : ∀ (x : X) (j : Fin (k + 1)), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (D j) ≠ 0)
+  (hy :
+    ∀ (x : X) (j : Fin (k + 1)),
+      y x j * GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (D j) =
+        GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (N j)) :
+  ∃ P, P ≠ 0 ∧ ∀ (x : X), (MvPolynomial.eval (y x)) P = 0
+'GenericRigidity.Exceptional.exists_relation_of_algebraic_rational_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinate_relations_of_algebraic_rational_chart.{u_1} {ι : Type u_1} {k : ℕ}
+  (S : Set (ι → ℝ)) (b : ↑S → Fin k → ℝ) (u : ↑S → ℝ) (Q : Polynomial (MvPolynomial (Fin k) ℝ))
+  (N D : ι → Polynomial (MvPolynomial (Fin k) ℝ))
+  (hQ : ∀ (x : ↑S), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) Q = 0)
+  (hdQ : ∀ (x : ↑S), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (Polynomial.derivative Q) ≠ 0)
+  (hD : ∀ (x : ↑S) (j : ι), GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (D j) ≠ 0)
+  (hy :
+    ∀ (x : ↑S) (j : ι),
+      ↑x j * GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (D j) =
+        GenericRigidity.Exceptional.chartPolynomialValue (b x) (u x) (N j))
+  (e : Fin (k + 1) ↪ ι) : ∃ P, P ≠ 0 ∧ ∀ x ∈ S, (MvPolynomial.eval (x ∘ ⇑e)) P = 0
+'GenericRigidity.Exceptional.coordinate_relations_of_algebraic_rational_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.AlgebraicRationalChart.{u_1} {ι : Type u_1} (k : ℕ) (S : Set (ι → ℝ)) : Type u_1
+'GenericRigidity.Exceptional.AlgebraicRationalChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.AlgebraicRationalChart.coordinateRelations.{u_1} {ι : Type u_1} {k : ℕ} {S : Set (ι → ℝ)}
+  (C : GenericRigidity.Exceptional.AlgebraicRationalChart k S) : GenericRigidity.Exceptional.HasCoordinateRelations k S
+'GenericRigidity.Exceptional.AlgebraicRationalChart.coordinateRelations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.AlgebraicRationalChart.dimH_closure_le.{u_1} {ι : Type u_1} {k : ℕ} {S : Set (ι → ℝ)}
+  [Fintype ι] (C : GenericRigidity.Exceptional.AlgebraicRationalChart k S) : dimH (closure S) ≤ ↑k
+'GenericRigidity.Exceptional.AlgebraicRationalChart.dimH_closure_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_closure_le_of_algebraic_rational_cover.{u_1, u_2} {ι : Type u_1} {k : ℕ}
+  {S : Set (ι → ℝ)} [Fintype ι] {κ : Type u_2} [Finite κ] (A : κ → Set (ι → ℝ))
+  (C : (i : κ) → GenericRigidity.Exceptional.AlgebraicRationalChart k (A i)) (h : S ⊆ ⋃ i, A i) : dimH (closure S) ≤ ↑k
+'GenericRigidity.Exceptional.dimH_closure_le_of_algebraic_rational_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.add_free.{u_1, u_2} {κ : Type u_1} {ι : Type u_2} [Fintype κ] {d : ℕ}
+  {S : Set (ι → ℝ)} (hS : GenericRigidity.Exceptional.HasCoordinateRelations d S) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (Fintype.card κ + d) {z | (fun i => z (Sum.inr i)) ∈ S}
+'GenericRigidity.Exceptional.HasCoordinateRelations.add_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.dimH_closure_free_coordinates_le.{u_1, u_2} {κ : Type u_1} {ι : Type u_2} [Fintype κ]
+  [Fintype ι] {d : ℕ} {S : Set (ι → ℝ)} (hS : GenericRigidity.Exceptional.HasCoordinateRelations d S) :
+  dimH (closure {z | (fun i => z (Sum.inr i)) ∈ S}) ≤ ↑(Fintype.card κ + d)
+'GenericRigidity.Exceptional.dimH_closure_free_coordinates_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_column_minor_of_surjective.{u_1} {n : ℕ} {H : Type u_1} [Fintype H]
+  (A : Matrix (Fin n) H ℝ) (hA : Function.Surjective A.mulVec) : ∃ c, (A.submatrix id ⇑c).det ≠ 0
+'GenericRigidity.Exceptional.exists_column_minor_of_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.surjective_subset_minor_cover.{u_1, u_2} {n : ℕ} {H : Type u_1} [Fintype H] {X : Type u_2}
+  (A : X → Matrix (Fin n) H ℝ) : {x | Function.Surjective (A x).mulVec} ⊆ ⋃ c, {x | ((A x).submatrix id ⇑c).det ≠ 0}
+'GenericRigidity.Exceptional.surjective_subset_minor_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_equiv_fin_sum_option.{u_2} {n : ℕ} {J : Type u_2} [Fintype J] (c : Fin n ↪ J)
+  (ell : J) (hell : ell ∉ Set.range ⇑c) : ∃ e, e ell = Sum.inr none ∧ ∀ (j : Fin n), e (c j) = Sum.inr (some j)
+'GenericRigidity.Exceptional.exists_equiv_fin_sum_option' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.highestShiftMatrix {n q s : ℕ}
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (a : Fin q)
+  (α : GenericRigidity.Jets.JetIndex n s)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) :
+  Matrix (Fin n) { h // h.1 = a ∧ Finsupp.degree ↑h.2 = Finsupp.degree ↑α + 1 } ℝ
+'GenericRigidity.Exceptional.highestShiftMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_highestShiftMinor {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (hn :
+    (MvPolynomial.eval z)
+        ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv (a, α)) R)) ≠
+      0) :
+  ∃ c, ((GenericRigidity.Exceptional.highestShiftMatrix R a α z).submatrix id ⇑c).det ≠ 0
+'GenericRigidity.Exceptional.exists_highestShiftMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationCoordinate.{u_1} {n k : ℕ} {J : Type u_1} (e : J ≃ Fin k ⊕ Option (Fin n))
+  (w : J) : (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k
+'GenericRigidity.Exceptional.eliminationCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationSpecialize.{u_1} {n k : ℕ} {J : Type u_1} (e : J ≃ Fin k ⊕ Option (Fin n)) :
+  MvPolynomial J ℝ →+* (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k
+'GenericRigidity.Exceptional.eliminationSpecialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationEval.{u_1} {n k : ℕ} {J : Type u_1} (e : J ≃ Fin k ⊕ Option (Fin n))
+  (z : J → ℝ) : (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k →+* ℝ
+'GenericRigidity.Exceptional.eliminationEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationEval_eq_chartPolynomialValue.{u_1} {n k : ℕ} {J : Type u_1}
+  (e : J ≃ Fin k ⊕ Option (Fin n)) (z : J → ℝ) (P : Polynomial (MvPolynomial (Fin k) ℝ)) :
+  (GenericRigidity.Exceptional.eliminationEval e z) P =
+    GenericRigidity.Exceptional.chartPolynomialValue (fun i => z (e.symm (Sum.inl i))) (z (e.symm (Sum.inr none))) P
+'GenericRigidity.Exceptional.eliminationEval_eq_chartPolynomialValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.eliminationEval_specialize.{u_1} {n k : ℕ} {J : Type u_1} (e : J ≃ Fin k ⊕ Option (Fin n))
+  (z : J → ℝ) (P : MvPolynomial J ℝ) (hvars : ∀ (j : Fin n), e.symm (Sum.inr (some j)) ∉ P.vars) :
+  (GenericRigidity.Exceptional.eliminationEval e z) ((GenericRigidity.Exceptional.eliminationSpecialize e) P) =
+    (MvPolynomial.eval z) P
+'GenericRigidity.Exceptional.eliminationEval_specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.derivative_eliminationSpecialize.{u_1} {n k : ℕ} {J : Type u_1}
+  (e : J ≃ Fin k ⊕ Option (Fin n)) (P : MvPolynomial J ℝ) :
+  Polynomial.derivative ((GenericRigidity.Exceptional.eliminationSpecialize e) P) =
+    (GenericRigidity.Exceptional.eliminationSpecialize e) ((MvPolynomial.pderiv (e.symm (Sum.inr none))) P)
+'GenericRigidity.Exceptional.derivative_eliminationSpecialize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.eliminationMatrix {n q s k : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) :
+  Matrix (Fin n) (Fin n) ((fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k)
+'GenericRigidity.Exceptional.eliminationMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationConstant {n q s k : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (i : Fin n) :
+  (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k
+'GenericRigidity.Exceptional.eliminationConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationCoordinate_decomposition.{u_1} {n k : ℕ} {J : Type u_1}
+  (e : J ≃ Fin k ⊕ Option (Fin n)) (z : J → ℝ) (w : J) :
+  z w =
+    (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.eliminationCoordinate e w) +
+      ∑ j, if e w = Sum.inr (some j) then z (e.symm (Sum.inr (some j))) else 0
+'GenericRigidity.Exceptional.eliminationCoordinate_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.totalDerivative_elimination_affine {n q s k : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t)
+  (hhigh : ∀ (j : Fin n), (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = t + 1)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) (i : Fin n) :
+  (MvPolynomial.eval z) (GenericRigidity.Exceptional.totalDerivative i R) =
+    (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.eliminationConstant e R i) +
+      ∑ j,
+        (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.eliminationMatrix e R i j) *
+          z (e.symm (Sum.inr (some j)))
+'GenericRigidity.Exceptional.totalDerivative_elimination_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.highNumerator {n q s k : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (j : Fin n) :
+  (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k
+'GenericRigidity.Exceptional.highNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.highNumerator_identity {n q s k : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t)
+  (hhigh : ∀ (j : Fin n), (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = t + 1)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+  (hz : ∀ (i : Fin n), (MvPolynomial.eval z) (GenericRigidity.Exceptional.totalDerivative i R) = 0) (j : Fin n) :
+  z (e.symm (Sum.inr (some j))) *
+      (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.eliminationMatrix e R).det =
+    (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.highNumerator e R j)
+'GenericRigidity.Exceptional.highNumerator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationEval_matrix_entry {n q s k : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q} {t : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t)
+  (hhigh : ∀ (j : Fin n), (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = t + 1)
+  (z : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ) (i j : Fin n) :
+  (GenericRigidity.Exceptional.eliminationEval e z) (GenericRigidity.Exceptional.eliminationMatrix e R i j) =
+    ∑ w,
+      if GenericRigidity.Exceptional.nextJetVariable i w = e.symm (Sum.inr (some j)) then
+        (MvPolynomial.eval z)
+          ((MvPolynomial.rename GenericRigidity.Exceptional.liftJetVariable) ((MvPolynomial.pderiv w) R))
+      else 0
+'GenericRigidity.Exceptional.eliminationEval_matrix_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationPatch {n q s k : ℕ}
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (a : Fin q)
+  (α : GenericRigidity.Jets.JetIndex n s) :
+  Set ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) → ℝ)
+'GenericRigidity.Exceptional.eliminationPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.eliminationRationalChart {n q s k : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s)
+  (e : (fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n))
+  (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α)
+  (hscalar : e (GenericRigidity.Exceptional.liftJetVariable (a, α)) = Sum.inr none)
+  (hhigh :
+    ∀ (j : Fin n),
+      (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = Finsupp.degree ↑α + 1) :
+  GenericRigidity.Exceptional.AlgebraicRationalChart k (GenericRigidity.Exceptional.eliminationPatch e R a α)
+'GenericRigidity.Exceptional.eliminationRationalChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_rawCriticalFiber_pderiv {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (q * (n + (s + 1)).choose n - (n + 1))
+    (GenericRigidity.Exceptional.rawCriticalFiber R ((MvPolynomial.pderiv (a, α)) R))
+'GenericRigidity.Exceptional.coordinateRelations_rawCriticalFiber_pderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_pderiv {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (q * (n + (s + 1)).choose n - (n + 1))
+    (GenericRigidity.Exceptional.criticalBadFiber R ((MvPolynomial.pderiv (a, α)) R))
+'GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_pderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_criticalBadFiber_pderiv_le {n q s : ℕ}
+  {R : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ} {a : Fin q}
+  (α : GenericRigidity.Jets.JetIndex n s) (hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α) :
+  dimH (GenericRigidity.Exceptional.criticalBadFiber R ((MvPolynomial.pderiv (a, α)) R)) ≤
+    ↑(q * (n + (s + 1)).choose n - (n + 1))
+'GenericRigidity.Exceptional.dimH_criticalBadFiber_pderiv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_of_descent_step {n q s : ℕ}
+  {R S : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ}
+  (hstep :
+    ∃ i ∈ R.vars,
+      (∀ w ∈ R.vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+        S = (MvPolynomial.pderiv i) R ∧ S ≠ 0 ∧ S.totalDegree < R.totalDegree) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (q * (n + (s + 1)).choose n - (n + 1))
+    (GenericRigidity.Exceptional.criticalBadFiber R S)
+'GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_of_descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_criticalBadFiber_of_descent_step {n q s : ℕ}
+  {R S : MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ}
+  (hstep :
+    ∃ i ∈ R.vars,
+      (∀ w ∈ R.vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+        S = (MvPolynomial.pderiv i) R ∧ S ≠ 0 ∧ S.totalDegree < R.totalDegree) :
+  dimH (GenericRigidity.Exceptional.criticalBadFiber R S) ≤ ↑(q * (n + (s + 1)).choose n - (n + 1))
+'GenericRigidity.Exceptional.dimH_criticalBadFiber_of_descent_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_criticalChainBadFiber {n q s : ℕ}
+  (r : ℕ → MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (m : ℕ)
+  (hstep :
+    ∀ j < m,
+      ∃ i ∈ (r j).vars,
+        (∀ w ∈ (r j).vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+          r (j + 1) = (MvPolynomial.pderiv i) (r j) ∧ r (j + 1) ≠ 0 ∧ (r (j + 1)).totalDegree < (r j).totalDegree) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (q * (n + (s + 1)).choose n - (n + 1))
+    (GenericRigidity.Exceptional.criticalChainBadFiber r m)
+'GenericRigidity.Exceptional.coordinateRelations_criticalChainBadFiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_criticalChainBadFiber_le {n q s : ℕ}
+  (r : ℕ → MvPolynomial ((fun n q s => Fin q × GenericRigidity.Jets.JetIndex n s) n q s) ℝ) (m : ℕ)
+  (hstep :
+    ∀ j < m,
+      ∃ i ∈ (r j).vars,
+        (∀ w ∈ (r j).vars, w.1 = i.1 → GenericRigidity.Jets.order ↑w.2 ≤ GenericRigidity.Jets.order ↑i.2) ∧
+          r (j + 1) = (MvPolynomial.pderiv i) (r j) ∧ r (j + 1) ≠ 0 ∧ (r (j + 1)).totalDegree < (r j).totalDegree) :
+  dimH (GenericRigidity.Exceptional.criticalChainBadFiber r m) ≤ ↑(q * (n + (s + 1)).choose n - (n + 1))
+'GenericRigidity.Exceptional.dimH_criticalChainBadFiber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.exists_finite_critical_bad_family {n q s : ℕ}
+  (R : MvPolynomial (Fin q × GenericRigidity.Jets.JetIndex n s) ℝ) (hR : R ≠ 0) :
+  ∃ m ≤ R.totalDegree,
+    ∃ r,
+      r 0 = R ∧
+        (∃ a, a ≠ 0 ∧ r m = MvPolynomial.C a) ∧
+          IsClosed (GenericRigidity.Exceptional.criticalChainBadFiber r m) ∧
+            GenericRigidity.Exceptional.HasCoordinateRelations (q * (n + (s + 1)).choose n - (n + 1))
+                (GenericRigidity.Exceptional.criticalChainBadFiber r m) ∧
+              dimH (GenericRigidity.Exceptional.criticalChainBadFiber r m) ≤ ↑(q * (n + (s + 1)).choose n - (n + 1)) ∧
+                ∀ (f : (Fin n → ℝ) → Fin q → ℝ) (U : Set (Fin n → ℝ)),
+                  IsOpen U →
+                    ContDiffOn ℝ (↑⊤) f U →
+                      (∀ x ∈ U,
+                          Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) ∉
+                            GenericRigidity.Exceptional.criticalChainBadFiber r m) →
+                        U ⊆
+                          closure
+                            (U ∩ {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) R ≠ 0})
+'GenericRigidity.Exceptional.exists_finite_critical_bad_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dimH_prod_le_of_coordinate_relations.{u_1, u_2} {κ : Type u_1} {ι : Type u_2} [Fintype κ]
+  [Fintype ι] {d : ℕ} {B : Set (ι → ℝ)} (hB : GenericRigidity.Exceptional.HasCoordinateRelations d B)
+  (u : Set (κ → ℝ)) : dimH (u ×ˢ B) ≤ ↑(Fintype.card κ + d)
+'GenericRigidity.Exceptional.dimH_prod_le_of_coordinate_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dense_parameters_avoiding_of_coordinate_relations.{u_1, u_2, u_3} {κ : Type u_1}
+  {ι : Type u_2} {P : Type u_3} [Fintype κ] [Fintype ι] [NormedAddCommGroup P] [NormedSpace ℝ P] {d : ℕ}
+  {B : Set (ι → ℝ)} {u : Set (κ → ℝ)} (hB : GenericRigidity.Exceptional.HasCoordinateRelations d B)
+  (jet : (κ → ℝ) → P → ι → ℝ) (recover : (κ → ℝ) × (ι → ℝ) → P) (hrec : DifferentiableOn ℝ recover (u ×ˢ B))
+  (hinv : ∀ x ∈ u, ∀ (a : P), jet x a ∈ B → recover (x, jet x a) = a) (hlt : Fintype.card κ + d < Module.finrank ℝ P) :
+  Dense {a | ∀ x ∈ u, jet x a ∉ B}
+'GenericRigidity.Exceptional.dense_parameters_avoiding_of_coordinate_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.dense_parameters_avoiding_closure_of_coordinate_relations.{u_1, u_2, u_3} {κ : Type u_1}
+  {ι : Type u_2} {P : Type u_3} [Fintype κ] [Fintype ι] [NormedAddCommGroup P] [NormedSpace ℝ P] {d : ℕ}
+  {B : Set (ι → ℝ)} {u : Set (κ → ℝ)} (hB : GenericRigidity.Exceptional.HasCoordinateRelations d B)
+  (jet : (κ → ℝ) → P → ι → ℝ) (recover : (κ → ℝ) × (ι → ℝ) → P) (hrec : DifferentiableOn ℝ recover (u ×ˢ closure B))
+  (hinv : ∀ x ∈ u, ∀ (a : P), jet x a ∈ closure B → recover (x, jet x a) = a)
+  (hlt : Fintype.card κ + d < Module.finrank ℝ P) : Dense {a | ∀ x ∈ u, jet x a ∉ closure B}
+'GenericRigidity.Exceptional.dense_parameters_avoiding_closure_of_coordinate_relations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.valueFirstJetEmbedding (n s : ℕ) : Option (Fin n) ↪ GenericRigidity.Jets.JetIndex n (s + 1)
+'GenericRigidity.Exceptional.valueFirstJetEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.nextJet_card_ge_succ (n s : ℕ) {q : ℕ} (hq : 0 < q) :
+  n + 1 ≤ Fintype.card (Fin q × GenericRigidity.Jets.JetIndex n (s + 1))
+'GenericRigidity.Exceptional.nextJet_card_ge_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.nextJet_incidence_lt_card (n s : ℕ) {q : ℕ} (hq : 0 < q) :
+  n + (Fintype.card (Fin q × GenericRigidity.Jets.JetIndex n (s + 1)) - (n + 1)) <
+    Fintype.card (Fin q × GenericRigidity.Jets.JetIndex n (s + 1))
+'GenericRigidity.Exceptional.nextJet_incidence_lt_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.nextJet_incidence_lt_ambient (n s : ℕ) {q : ℕ} (hq : 0 < q) :
+  n + (q * (n + (s + 1)).choose n - (n + 1)) < q * (n + (s + 1)).choose n
+'GenericRigidity.Exceptional.nextJet_incidence_lt_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.HasCoordinateRelations.weaken.{u_1} {ι : Type u_1} {d D : ℕ} {S : Set (ι → ℝ)}
+  (hS : GenericRigidity.Exceptional.HasCoordinateRelations d S) (h : d ≤ D) :
+  GenericRigidity.Exceptional.HasCoordinateRelations D S
+'GenericRigidity.Exceptional.HasCoordinateRelations.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_polynomialRange.{u_1, u_2} {κ : Type u_1} {ι : Type u_2} [Fintype κ]
+  (p : ι → MvPolynomial κ ℝ) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (Fintype.card κ) (Set.range fun x j => (MvPolynomial.eval x) (p j))
+'GenericRigidity.Exceptional.coordinateRelations_polynomialRange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_of_finite_polynomial_cover.{u_1, u_2, u_3} {κ : Type u_1} {ι : Type u_2}
+  {L : Type u_3} [Fintype κ] [Finite L] (p : L → ι → MvPolynomial κ ℝ) {S : Set (ι → ℝ)}
+  (h : S ⊆ ⋃ l, Set.range fun x j => (MvPolynomial.eval x) (p l j)) :
+  GenericRigidity.Exceptional.HasCoordinateRelations (Fintype.card κ) S
+'GenericRigidity.Exceptional.coordinateRelations_of_finite_polynomial_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.RankJetParameterIndex {n s r : ℕ} (d : ℕ)
+  (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) : Type
+'GenericRigidity.Exceptional.RankJetParameterIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.rankJetChartPolynomial {n s r d : ℕ} (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s)
+  (l : Fin (d + 1)) (j : Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) :
+  MvPolynomial (GenericRigidity.Exceptional.RankJetParameterIndex d pick) ℝ
+'GenericRigidity.Exceptional.rankJetChartPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_selectedJetRank {n s r : ℕ} (d : ℕ)
+  (pick : Fin r ↪ GenericRigidity.Jets.JetIndex n s) :
+  GenericRigidity.Exceptional.HasCoordinateRelations ((d + 1) * ((n + s).choose n - r) + (r + 1) * d)
+    {z | (Matrix.of fun i a => z (a, pick i)).rank < d + 1}
+'GenericRigidity.Exceptional.coordinateRelations_selectedJetRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_firstSecondJetRank (n d : ℕ) {s : ℕ} (hs : 2 ≤ s)
+  (htarget : d + 2 = n * (n + 1) / 2) :
+  GenericRigidity.Exceptional.HasCoordinateRelations
+    (Fintype.card (Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) - (n + 2))
+    {z | (Matrix.of fun i a => z (a, (GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank < d + 1}
+'GenericRigidity.Exceptional.coordinateRelations_firstSecondJetRank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.combinedBadFiber {n d s : ℕ} (hs : 2 ≤ s + 1)
+  (r : ℕ → MvPolynomial (Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) :
+  Set (Fin (d + 1) × GenericRigidity.Jets.JetIndex n (s + 1) → ℝ)
+'GenericRigidity.Exceptional.combinedBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.isClosed_combinedBadFiber {n d s : ℕ} (hs : 2 ≤ s + 1)
+  (r : ℕ → MvPolynomial (Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ) :
+  IsClosed (GenericRigidity.Exceptional.combinedBadFiber hs r m)
+'GenericRigidity.Exceptional.isClosed_combinedBadFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Exceptional.coordinateRelations_combinedBadFiber {n d s : ℕ} (hs : 2 ≤ s + 1)
+  (htarget : d + 2 = n * (n + 1) / 2) (r : ℕ → MvPolynomial (Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) ℝ) (m : ℕ)
+  (hcrit :
+    GenericRigidity.Exceptional.HasCoordinateRelations
+      (Fintype.card (Fin (d + 1) × GenericRigidity.Jets.JetIndex n (s + 1)) - (n + 1))
+      (GenericRigidity.Exceptional.criticalChainBadFiber r m)) :
+  GenericRigidity.Exceptional.HasCoordinateRelations
+    (Fintype.card (Fin (d + 1) × GenericRigidity.Jets.JetIndex n (s + 1)) - (n + 1))
+    (GenericRigidity.Exceptional.combinedBadFiber hs r m)
+'GenericRigidity.Exceptional.coordinateRelations_combinedBadFiber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Exceptional.exists_combined_bad_family {n d s : ℕ} (hs : 2 ≤ s + 1) (htarget : d + 2 = n * (n + 1) / 2)
+  (R : MvPolynomial (Fin (d + 1) × GenericRigidity.Jets.JetIndex n s) ℝ) (hR : R ≠ 0) :
+  ∃ m ≤ R.totalDegree,
+    ∃ r,
+      r 0 = R ∧
+        IsClosed (GenericRigidity.Exceptional.combinedBadFiber hs r m) ∧
+          GenericRigidity.Exceptional.HasCoordinateRelations
+              (Fintype.card (Fin (d + 1) × GenericRigidity.Jets.JetIndex n (s + 1)) - (n + 1))
+              (GenericRigidity.Exceptional.combinedBadFiber hs r m) ∧
+            dimH (GenericRigidity.Exceptional.combinedBadFiber hs r m) ≤
+                ↑(Fintype.card (Fin (d + 1) × GenericRigidity.Jets.JetIndex n (s + 1)) - (n + 1)) ∧
+              ∀ (f : (Fin n → ℝ) → Fin (d + 1) → ℝ) (U : Set (Fin n → ℝ)),
+                IsOpen U →
+                  ContDiffOn ℝ (↑⊤) f U →
+                    (∀ x ∈ U,
+                        Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) ∉
+                          GenericRigidity.Exceptional.combinedBadFiber hs r m) →
+                      U ⊆
+                          closure
+                            (U ∩
+                              {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) R ≠ 0}) ∧
+                        ∀ x ∈ U,
+                          (Matrix.of fun i a =>
+                                GenericRigidity.Jets.jetAt (s + 1) f x a
+                                  ((GenericRigidity.Exceptional.firstSecondSelector n hs) i)).rank =
+                            d + 1
+'GenericRigidity.Exceptional.exists_combined_bad_family' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-12-01T14:26:15.275Z",
+  "candidates": [
+    {
+      "commit": "71d3ad5aa1f0e0d1bdb33f4e1895bdd11e53a7d0",
+      "run": 46662129177,
+      "job": 142694252975,
+      "conclusion": "failure",
+      "audit": "skipped"
+    },
+    {
+      "commit": "9cca913d9dd1c596c95d94d8c0974304c0f55bcf",
+      "run": 46663908442,
+      "job": 142700524660,
+      "conclusion": "failure",
+      "audit": "skipped"
+    },
+    {
+      "commit": "4b2e22a52b59afe77c7981680db37ac854abbcd5",
+      "run": 46665638874,
+      "job": 142706691245,
+      "conclusion": "failure",
+      "audit": "skipped",
+      "failure": "CriticalJetClosure whnf deterministic timeout at maxHeartbeats1000000"
+    }
+  ],
+  "not_imported_in_stage5": true,
+  "source_reviews_are_not_compiler_success": true
+}

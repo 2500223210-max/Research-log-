@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-01T14:38:06.186923+00:00",
+  "integration_base": "008fba04520b622fb0605f61131f629e1751a63c",
+  "fixed_dependencies": {
+    "coordinator_commit": "289a7aaf26e0fe5b9e59b5456ba1221e4743fd4d",
+    "primary_jet_dependency": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
+    "alternative_jet_dependency": "854be95577608ffec3be1871f5e45bb92e232de8",
+    "exceptional_jet_dependency": "a897bc6968f0e4d8911031181109c26e014457fc"
+  },
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 140.63,
+      "project": "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/lean",
+      "log": "build-stage6.log",
+      "jobs": 6686
+    },
+    {
+      "command": [
+        "/workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean",
+        "-j1",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/audit-stage6.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 6.66,
+      "project": "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/lean",
+      "log": "axioms-stage6.log"
+    },
+    {
+      "command": [
+        "/workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean",
+        "-j1",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/signatures-stage6.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 2.96,
+      "project": "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/lean",
+      "log": "signatures-stage6.log"
+    }
+  ],
+  "entry_import_in_isolated_copy_only": false,
+  "root_entry_blob": "f09d5b51b8cf4d566ea4d09e6d5deaddd1e2e1b1",
+  "entry_owner": "unchanged coordinator289a7aaf root",
+  "ci": "Actual maintained default-entry build and complete own transitive audit; no unobserved remote CI success asserted.",
+  "own_source_count": 53,
+  "audited_public_declarations": 409,
+  "new_public_declarations": 65,
+  "axiom_free_declarations": 5,
+  "axiom_allowlist_passed": true,
+  "source_hashes_matched": true,
+  "placeholder_scan_passed": true,
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "whole_main_theorem_proved": false
+}

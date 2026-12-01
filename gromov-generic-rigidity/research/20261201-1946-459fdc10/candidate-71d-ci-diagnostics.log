@@ -1,0 +1,173 @@
+
+2026-12-01T14:00:56.6795290Z ✖ [6399/6508] Building GenericRigidity.Exceptional.CriticalJetSymbol (3.0s)
+2026-12-01T14:00:56.6854649Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:41: `if_true` has been deprecated: Use `ite_true` instead
+2026-12-01T14:00:56.6884140Z 
+2026-12-01T14:00:56.6914266Z Hint: Replace the deprecated name:
+2026-12-01T14:00:56.6944410Z   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+2026-12-01T14:00:56.6974543Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:00:56.7003893Z 
+2026-12-01T14:00:56.7034242Z Hint: Replace the deprecated name:
+2026-12-01T14:00:56.7064386Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:00:56.7095149Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:00:56.7123905Z 
+2026-12-01T14:00:56.7154191Z Hint: Replace the deprecated name:
+2026-12-01T14:00:56.7194806Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:00:56.7224394Z error: GenericRigidity/Exceptional/CriticalJetSymbol.lean:183:56: unsolved goals
+2026-12-01T14:00:56.7244531Z n q s : ℕ
+2026-12-01T14:00:56.7244835Z K : Type u_1
+2026-12-01T14:00:56.7274297Z inst✝¹ : Field K
+2026-12-01T14:00:56.7284309Z inst✝ : Algebra ℝ K
+2026-12-01T14:00:56.7314354Z R : MvPolynomial (Fin q × JetIndex n s) ℝ
+2026-12-01T14:00:56.7344313Z u : Fin q × JetIndex n (s + 1) → K
+2026-12-01T14:00:56.7374410Z z₀ : Fin q × JetIndex n s
+2026-12-01T14:00:56.7404186Z hz : z₀ ∈ R.vars
+2026-12-01T14:00:56.7424304Z h₀ : (aeval u) ((rename liftJetVariable) ((pderiv z₀) R)) ≠ 0
+2026-12-01T14:00:56.7464216Z r : ℕ := order ↑z₀.2
+2026-12-01T14:00:56.7484509Z a : Fin q := z₀.1
+2026-12-01T14:00:56.7524273Z T : Finset (Fin q × JetIndex n s) := {z ∈ R.vars | z.1 = a ∧ order ↑z.2 = r}
+2026-12-01T14:00:56.7554016Z hzT : z₀ ∈ T
+2026-12-01T14:00:56.7575477Z hT : ∀ z ∈ T, z.1 = a ∧ order ↑z.2 = r
+2026-12-01T14:00:56.7614302Z S : Finset (MultiIndex n) := Finset.image (fun z => ↑z.2) T
+2026-12-01T14:00:56.7644048Z c : MultiIndex n → K :=
+2026-12-01T14:00:56.7674774Z   fun β => if h : order β ≤ s then (aeval u) ((rename liftJetVariable) ((pderiv (a, ⟨β, h⟩)) R)) else 0
+2026-12-01T14:00:56.7700536Z hc : ∀ z ∈ T, c ↑z.2 = (aeval u) ((rename liftJetVariable) ((pderiv z) R))
+2026-12-01T14:00:56.7734166Z A : MvPolynomial (Fin n) K := symbolOfCoefficients S c
+2026-12-01T14:00:56.7775870Z hcoef : ∀ β ∈ S, A.coeff β = c β
+2026-12-01T14:00:56.7814375Z hA : A ≠ 0
+2026-12-01T14:00:56.7844513Z hsub : A.support ⊆ S
+2026-12-01T14:00:56.7894360Z hdeg : ∀ β ∈ S, Finsupp.degree β = r
+2026-12-01T14:00:56.7904284Z y : Fin n → K
+2026-12-01T14:00:56.7944257Z v : { γ // Finsupp.degree γ = r + 1 } → K
+2026-12-01T14:00:56.7965011Z hv : (orderSymbolContraction A (r + 1)) v = y
+2026-12-01T14:00:56.7994313Z i : Fin n
+2026-12-01T14:00:56.7994732Z z : Fin q × JetIndex n s
+2026-12-01T14:00:56.7995014Z hz' : z ∈ T
+2026-12-01T14:00:56.7995392Z hnext : order ↑(nextJetVariable i z).2 = r + 1
+2026-12-01T14:00:56.7995841Z hsum : Finsupp.degree (↑z.2 + Finsupp.single i 1) = r + 1
+2026-12-01T14:00:56.7996204Z hfirst : (nextJetVariable i z).1 = a
+2026-12-01T14:00:56.7997172Z ⊢ (aeval u) ((rename liftJetVariable) ((pderiv z) R)) * v ⟨↑z.2 + Finsupp.single i 1, hsum⟩ =
+2026-12-01T14:00:56.8028450Z     (aeval u) ((rename liftJetVariable) ((pderiv z) R)) * v ⟨↑(nextJetVariable i z).2, hnext⟩
+
+2026-12-01T14:01:06.5355587Z ✖ [6437/6508] Building GenericRigidity.Local.PivotRows (1.8s)
+2026-12-01T14:01:06.5414545Z warning: GenericRigidity/Local/PivotRows.lean:23:2: Try this: 
+2026-12-01T14:01:06.5454462Z   letI̵
+2026-12-01T14:01:06.5465161Z 
+2026-12-01T14:01:06.5514412Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:01:06.5515280Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:01:06.5544801Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:01:06.5545244Z 
+2026-12-01T14:01:06.5574522Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:01:06.5604367Z warning: GenericRigidity/Local/PivotRows.lean:24:2: Try this: 
+2026-12-01T14:01:06.5634435Z   letI̵
+2026-12-01T14:01:06.5634600Z 
+2026-12-01T14:01:06.5664486Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:01:06.5694443Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:01:06.5764572Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:01:06.5784048Z 
+2026-12-01T14:01:06.5794769Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:01:06.5814516Z error: GenericRigidity/Local/PivotRows.lean:47:20: Application type mismatch: The argument
+2026-12-01T14:01:06.5844484Z   Set.range ⇑pivot
+2026-12-01T14:01:06.5854078Z has type
+2026-12-01T14:01:06.5884138Z   Set r
+2026-12-01T14:01:06.5904260Z but is expected to have type
+2026-12-01T14:01:06.5934420Z   ?m.23 → Prop
+2026-12-01T14:01:06.5937277Z in the application
+2026-12-01T14:01:06.5964443Z   @Equiv.sumCompl ?m.23 (Set.range ⇑pivot)
+2026-12-01T14:01:06.5965148Z error: GenericRigidity/Local/PivotRows.lean:49:0: Not a definitional equality: the left-hand side
+2026-12-01T14:01:06.5965896Z   DFunLike.coe.{u_1 + 1, u_1 + 1, u_1 + 1} (pivotRowEnumeration pivot) (Sum.inl i)
+2026-12-01T14:01:06.5966415Z is not definitionally equal to the right-hand side
+2026-12-01T14:01:06.5966840Z   DFunLike.coe.{u_1 + 1, 1, u_1 + 1} pivot i
+2026-12-01T14:01:06.5967301Z error: GenericRigidity/Local/PivotRows.lean:50:52: Type mismatch
+2026-12-01T14:01:06.5967737Z   rfl
+2026-12-01T14:01:06.5967966Z has type
+2026-12-01T14:01:06.5968200Z   ?m.9 = ?m.9
+2026-12-01T14:01:06.5968460Z but is expected to have type
+2026-12-01T14:01:06.5968824Z   (pivotRowEnumeration pivot) (Sum.inl i) = pivot i
+
+2026-12-01T14:01:14.4705346Z ✖ [6462/6508] Building GenericRigidity.Local.SmoothResidual (3.1s)
+2026-12-01T14:01:14.4874955Z error: GenericRigidity/Local/SmoothResidual.lean:195:4: Type mismatch: After simplification, term
+2026-12-01T14:01:14.4934588Z   α.property
+2026-12-01T14:01:14.4994283Z  has type
+2026-12-01T14:01:14.5024508Z   @LE.le ℕ instLENat (order ↑α) e
+2026-12-01T14:01:14.5040667Z but is expected to have type
+2026-12-01T14:01:14.5064441Z   @LE.le ℕ instLENat (Finsupp.sum ↑α fun x => id) e
+2026-12-01T14:01:14.5137300Z error: GenericRigidity/Local/SmoothResidual.lean:208:4: Type mismatch: After simplification, term
+2026-12-01T14:01:14.5180717Z   Eq.trans (aeval_residualExpression v u i) hzero
+2026-12-01T14:01:14.5241398Z  has type
+2026-12-01T14:01:14.5281124Z   @Eq ℝ ((aeval (Sum.elim (Function.uncurry v) u)) (residualExpression i)) (0 i)
+2026-12-01T14:01:14.5314157Z but is expected to have type
+2026-12-01T14:01:14.5384685Z   @Eq ℝ ((eval (Sum.elim (Function.uncurry v) u)) (residualExpression i)) 0
+2026-12-01T14:01:14.5441501Z error: GenericRigidity/Local/SmoothResidual.lean:223:4: Type mismatch: After simplification, term
+2026-12-01T14:01:14.5522089Z   Eq.symm (comp_aeval_apply D φ (residualExpression i))
+2026-12-01T14:01:14.5573789Z  has type
+2026-12-01T14:01:14.5614989Z   @Eq ℝ ((aeval fun i => (aeval y) (D i)) (residualExpression i)) ((aeval y) ((aeval D) (residualExpression i)))
+2026-12-01T14:01:14.5655797Z but is expected to have type
+2026-12-01T14:01:14.5679108Z   @Eq ℝ ((eval fun z => (eval y) (D z)) (residualExpression i)) ((eval y) ((aeval D) (residualExpression i)))
+
+2026-12-01T14:01:19.5797271Z ✖ [6476/6508] Building GenericRigidity.Local.ScalarModelResidual (3.0s)
+2026-12-01T14:01:19.5865018Z error: GenericRigidity/Local/ScalarModelResidual.lean:134:4: Type mismatch: After simplification, term
+2026-12-01T14:01:19.5894329Z   hz
+2026-12-01T14:01:19.5924224Z  has type
+2026-12-01T14:01:19.5954470Z   @Eq (MvPolynomial (Fin (k + 2)) ℝ)
+2026-12-01T14:01:19.5984543Z     (∑ a₁, D i (inl a₁) * formalPartials (taylorPolynomial F a) (rows (inl a₁)) +
+2026-12-01T14:01:19.5997739Z       ∑ a₂, D i (inr a₂) * formalPartials (taylorPolynomial F a) (rows (inr a₂)))
+2026-12-01T14:01:19.6036455Z     0
+2026-12-01T14:01:19.6039793Z but is expected to have type
+2026-12-01T14:01:19.6040501Z   @Eq (MvPolynomial (Fin (k + 2)) ℝ)
+2026-12-01T14:01:19.6041152Z     (∑ j, D.submatrix id inl i j * formalPartials (taylorPolynomial F a) (rows (inl j)) +
+2026-12-01T14:01:19.6042065Z       ∑ j, D.submatrix id inr i j * formalPartials (taylorPolynomial F a) (rows (inr j)))
+2026-12-01T14:01:19.6043067Z     0
+2026-12-01T14:01:19.6043374Z 
+2026-12-01T14:01:19.6043978Z Note: The following definitions were not unfolded because their definition is not exposed:
+2026-12-01T14:01:19.6044767Z   AddMonoidAlgebra.mul' ↦ 16
+2026-12-01T14:01:19.6045539Z error: GenericRigidity/Local/ScalarModelResidual.lean:147:4: Type mismatch: After simplification, term
+2026-12-01T14:01:19.6046299Z   hv
+2026-12-01T14:01:19.6046682Z  has type
+2026-12-01T14:01:19.6047462Z   FormalVanishingThrough ((pderiv i) ((pderiv i) ((shift (-x)) ((rename ⇑e) (scalarJetTaylor u))))) x (k + 2)
+2026-12-01T14:01:19.6048235Z but is expected to have type
+2026-12-01T14:01:19.6049024Z   VanishesThrough ((pderiv i) ((pderiv i) ((shift (-x)) ((rename ⇑e) (scalarJetTaylor u))))) x (k + 2)
+2026-12-01T14:01:19.6050003Z error: GenericRigidity/Local/ScalarModelResidual.lean:154:4: Type mismatch: After simplification, term
+2026-12-01T14:01:19.6050770Z   hv
+2026-12-01T14:01:19.6051151Z  has type
+2026-12-01T14:01:19.6051863Z   FormalVanishingThrough (operator ((shift (-x)) ((rename ⇑e) (scalarJetTaylor u)))) x (k + 2)
+2026-12-01T14:01:19.6052619Z but is expected to have type
+2026-12-01T14:01:19.6053421Z   VanishesThrough (operator ((shift (-x)) ((rename ⇑e) (scalarJetTaylor u)))) x (k + 2)
+
+2026-12-01T14:01:22.8886293Z ✖ [6496/6508] Building GenericRigidity.Exceptional.PolynomialJetAvoidance (1.5s)
+2026-12-01T14:01:22.8900432Z warning: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:25:2: Try this: 
+2026-12-01T14:01:22.8900820Z   letI̵
+2026-12-01T14:01:22.8900933Z 
+2026-12-01T14:01:22.8901071Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:01:22.8901416Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:01:22.8901773Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:01:22.8901968Z 
+2026-12-01T14:01:22.8902149Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:01:22.8902669Z error: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:41:4: Type mismatch: After simplification, term
+2026-12-01T14:01:22.8903087Z   Nat.add_le_add_left (c.dim_le i) n
+2026-12-01T14:01:22.8903294Z  has type
+2026-12-01T14:01:22.8903486Z   n + c.dim i ≤ n + d
+2026-12-01T14:01:22.8904050Z but is expected to have type
+2026-12-01T14:01:22.8904313Z   ∑ i, finrank ℝ ℝ + ∑ i_1, finrank ℝ ℝ ≤ n + d
+2026-12-01T14:01:22.8904767Z error: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:50:0: Not a definitional equality: the left-hand side
+2026-12-01T14:01:22.8905203Z   curryJet u a α
+2026-12-01T14:01:22.8905410Z is not definitionally equal to the right-hand side
+2026-12-01T14:01:22.8905666Z   u (a, α)
+2026-12-01T14:01:22.8905763Z 
+2026-12-01T14:01:22.8906114Z Note: This theorem is exported from the current module. This requires that all definitions that need to be unfolded to prove this theorem must be exposed.
+2026-12-01T14:01:22.8906918Z error: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:60:2: Tactic `apply` failed: could not unify the conclusion of `(image curryJet c).restrict`
+2026-12-01T14:01:22.8907506Z   CountableDifferentiableCover.{0, u_1} (OrdinaryJet n q s) d ?m.29
+2026-12-01T14:01:22.8907796Z with the goal
+2026-12-01T14:01:22.8908164Z   CountableDifferentiableCover.{0, u_2} (OrdinaryJet n q s) d {z | Function.uncurry z ∈ B}
+2026-12-01T14:01:22.8908437Z 
+2026-12-01T14:01:22.8908563Z Note: The full type of `(image curryJet c).restrict` is
+2026-12-01T14:01:22.8908981Z   ?m.29 ⊆ ⇑curryJet '' B → CountableDifferentiableCover (OrdinaryJet n q s) d ?m.29
+2026-12-01T14:01:22.8909225Z 
+2026-12-01T14:01:22.8909306Z n q s d : ℕ
+2026-12-01T14:01:22.8909505Z B : Set (Fin q × JetIndex n s → ℝ)
+2026-12-01T14:01:22.8909815Z c : CountableDifferentiableCover (Fin q × JetIndex n s → ℝ) d B
+2026-12-01T14:01:22.8910248Z ⊢ CountableDifferentiableCover (OrdinaryJet n q s) d {z | Function.uncurry z ∈ B}
+2026-12-01T14:01:22.8911114Z error: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:53:0: type of theorem `GenericRigidity.Exceptional.CountableDifferentiableCover.of_uncurryJet` is not a proposition
+2026-12-01T14:01:22.8911748Z   {n q s d : ℕ} →
+2026-12-01T14:01:22.8911963Z     {B : Set (Fin q × JetIndex n s → ℝ)} →
+2026-12-01T14:01:22.8912330Z       CountableDifferentiableCover (Fin q × JetIndex n s → ℝ) d B →
+2026-12-01T14:01:22.8912775Z         CountableDifferentiableCover (OrdinaryJet n q s) d {z | Function.uncurry z ∈ B}

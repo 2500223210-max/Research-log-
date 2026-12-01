@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "lake",
+      "build"
+    ],
+    "exit": 0,
+    "jobs": 6510,
+    "log": "candidate-4b2-default-build.log"
+  },
+  {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j1",
+      "/workspace/scratch/c0caf1e2736d/polynomial-rank-459fdc10/DefaultMainAudit.lean"
+    ],
+    "exit": 0,
+    "seconds": 4.536,
+    "log": "candidate-4b2-default-root-axioms.log"
+  },
+  {
+    "command": [
+      "python3",
+      "scripts/audit_project.py"
+    ],
+    "exit": 0,
+    "seconds": 7.303,
+    "log": "candidate-4b2-default-project-axioms.log"
+  }
+]

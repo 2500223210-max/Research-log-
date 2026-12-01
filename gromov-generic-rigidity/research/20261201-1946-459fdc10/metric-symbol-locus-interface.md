@@ -1,0 +1,7 @@
+# From a nonzero formal metric partial to the actual symbol locus
+
+Root owns Local/MetricSymbolLocus.lean. Fixed inputs: our PolynomialRelationSymbol3c46bc0317eb9eb7efebf667c67a1911be9dec0c and SymmetricSymbol4a1cd13a3f5949f4992e4cbd79c8022a243d8c0b, published primary Jets/LocalSmoothJet at6b48a4bf (now preserved in merge00a43b9), and positive least-order relation in Jets/MetricZeroOrder at that same published checkpoint. Required source proofs and their dependencies are read before reuse.
+
+First extend euclideanMetricJet_eq_eval_metricJetFamily to genuine open-domain smooth maps, proving equality of the actual primary ordinary map jets under the cutoff germ and equality of all selected Gram derivatives. Then define metricSymbolCondition as the actual formal pullback `aeval (metricJetFamily q K) (pderiv v P)` on orderK+1 primary map coordinates, and prove that evaluating it at the actual coordinate jet gives the actual metric partial.
+
+A surviving top partial therefore yields an explicit nonzero covector polynomial on which symmetricMetricSymbol is a nonzero functional. The maximal-target positive least-relation theorem supplies a nonzero map-jet polynomial with this meaning for every n>=2. This does not assert nonvanishing at every map jet or at the scalar model, and does not assume such different witnesses coincide. FiniteJetLoci separately raises orders and combines the nonzero polynomials; strong-topology generic avoidance remains separate.

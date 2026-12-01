@@ -5,9 +5,12 @@ are added only after compilation and review. Statements without links are tasks.
 The comparison map is always arbitrary, not assumed generic.
 The named Lean proposition \texttt{GenericMetricRigidity} specifies the complete
 statement. It is not a proof of that statement. The empty-source case and the
-infrastructure explicitly linked below have been implemented. The local motion
-criterion and the closed exceptional-fiber dimension bounds still have unproved
-dependencies. A conditional avoidance theorem does not establish those bounds.
+infrastructure explicitly linked below have been implemented. A finite
+high-contact construction now gives closed fibers with actual countable
+low-dimensional parametrizations and proves strong open dense genericity for
+every nonzero ordinary-jet polynomial. The remaining main dependency is the
+concrete local polynomial motion criterion. The manuscript's separate critical
+closure route is retained as an alternative and is not needed by this new route.
 
 \section{The metric condition}
 
@@ -100,6 +103,7 @@ of a relation and differentiate an occurring highest-order variable.
 \begin{lemma}[Universal metric relation]
 \label{lem:relation}
 \uses{def:jets}
+\lean{GenericRigidity.Jets.exists_positive_least_metricRelation_top_partial,GenericRigidity.Jets.SymbolNonvanishing.exists_metricRelation_open_dense_symbol}
 Put $p=n(n+1)/2$ and $N=p-1$. For some $K\geq1$ there is a nonzero
 polynomial $P$ in the metric jet coordinates of order at most $K$
 which vanishes on all $j^K(f^*\delta)$ for maps to $\R^N$.
@@ -111,11 +115,47 @@ to $J^{K+1}(n,N)$.
 The jet map is quadratic; for large $K$ it has fewer input coordinates than
 output coordinates. Count formal monomials to obtain a relation. Minimize its
 order, then its degree in the highest-order block.
+Order zero is excluded because Gram matrices contain the positive definite cone.
+The surviving highest partial gives a nonzero polynomial in the covector
+variables; hence the actual principal symbol is nonzero on an open dense set
+of covectors whenever the corresponding jet polynomial does not vanish.
+\end{proof}
+
+\begin{lemma}[Polynomial normal Hessian numerators]
+\label{lem:normal-numerator}
+\uses{def:jets,lem:smooth-jets}
+\lean{GenericRigidity.Jets.NormalPolynomial.gramDeterminantPolynomial_ne_zero,GenericRigidity.Jets.NormalPolynomial.eval_gramDeterminantPolynomial_ne_zero_iff,GenericRigidity.Jets.NormalPolynomial.eval_componentHessianNumerator_eq_covariantHessian}
+For $n\leq q$ and jet order at least two, let $J=df$ and
+$D=\det(J^{\mathsf T}J)$. The polynomial $D$ is nonzero, and $D\ne0$
+at an actual jet is exactly the immersion condition. The entries of
+$(DI-J\operatorname{adj}(J^{\mathsf T}J)J^{\mathsf T})f_{ij}$ are polynomial
+jet expressions equal to $D$ times the component covariant Hessians.
+\end{lemma}
+\begin{proof}
+The Gram system determines the tangential correction. Multiply its inverse by
+the determinant and use the adjugate identity. A linear inclusion supplies a
+nonzero witness for $D$. Smoothness is required only on the open chart domain.
+\end{proof}
+
+\begin{lemma}[Polynomial determinant from the common symbol]
+\label{lem:symbol-determinant}
+\uses{lem:relation}
+\lean{GenericRigidity.Local.PencilColumns.det_eq_zero_of_metricPrincipalSymbol,GenericRigidity.Local.PencilColumns.det_scale_left_block}
+If the actual metric principal symbol annihilates every specialized column of
+a square covector-polynomial matrix and one highest metric partial survives,
+the determinant polynomial is zero. Multiplying $r$ designated columns by $D$
+multiplies its determinant by $D^r$.
+\end{lemma}
+\begin{proof}
+A nonzero common annihilator makes the specialized matrix singular on an open
+dense set of covectors. Polynomial continuity gives identical vanishing. No
+constant-rank assumption on the specialized columns is used.
 \end{proof}
 
 \begin{lemma}[Common metric symbol]
 \label{lem:symbol}
 \uses{lem:relation}
+\lean{GenericRigidity.Jets.metricPrincipalSymbol_tangent_on,GenericRigidity.Local.CommonHessian.metricPrincipalSymbol_common_covariantHessian,GenericRigidity.Local.CommonHessian.metricPrincipalSymbol_common_covariantHessian_ordinaryChartMap}
 At an immersion point of $f$ with $f^*\delta=g^*\delta=m$, the principal
 symbol $T_m(\xi)$ of the linearized relation annihilates
 $\xi\odot\eta$ and the covariant Hessian of every component of $f$ and $g$.
@@ -380,22 +420,91 @@ derivatives of $R_j$ zero. Independence in the highest derivative variables
 follows by multiplication of polynomials. The manuscript invokes
 semialgebraic dimension and smooth decomposition for the closures.
 The rank-deficient locus is determinantal.
+This original critical-closure statement is retained for the alternative
+route; its complete closed-fiber bound is not claimed by the linked code.
 \end{proof}
+
+\begin{lemma}[Closed high-contact fibers]
+\label{lem:high-contact}
+\uses{def:jets,lem:realization,lem:smooth-jets}
+\lean{GenericRigidity.Exceptional.HighContact.isClosed_badFiber,GenericRigidity.Exceptional.HighContact.exists_parametrized_highContact_badFiber,GenericRigidity.Exceptional.HighContact.subset_closure_nonzero_of_avoids_badFiber}
+For $n>0$ and any nonzero polynomial $R$ on $J^s(n,q)$, there is one finite
+order $S$ and $n+1$ repeated total derivatives of $R$, viewed on $J^S(n,q)$,
+whose simultaneous zero fiber is closed and covered by countably many
+differentiable images of open domains of codimension greater than $n$.
+Avoiding this fiber on an open source domain makes $R(j^sf)$ nonzero densely.
+There is no prescribed upper bound on $S$. Nonzero constant polynomials use
+an empty fiber and empty cover, including when $q=0$.
+\end{lemma}
+\begin{proof}
+Choose polynomial variations with zero sufficiently long jets at the origin
+and prescribed jets at a second point on one coordinate axis. The top
+homogeneous part of $R$ detects a repeated total derivative for each variation.
+Later variations vanish on all earlier jet layers. The selected equations
+therefore have a triangular directional derivative structure. At any common
+zero, choose in each row the last vanishing directional derivative before a
+nonzero one. Their Jacobian is triangular with nonzero diagonal. Countable
+regular-level charts give codimension $n+1$. Vanishing of $R(j^sf)$ on an
+open set would force every selected source derivative to vanish there.
+\end{proof}
+
+\begin{lemma}[Regular covers of triangular polynomial systems]
+\label{lem:triangular-cover}
+\lean{GenericRigidity.Exceptional.exists_countable_cover_of_directional_zeros,GenericRigidity.Exceptional.exists_countable_cover_of_triangular_polynomials,GenericRigidity.Exceptional.HighContact.exists_countable_cover_badFiber_of_truncation}
+A finite system of degree-at-most-$d$ polynomials has a countable regular-level
+cover of codimension $k$ when each row has a nonzero degree-$d$ coefficient in
+its designated direction and is invariant under every later direction.
+The directions are proved independent from these hypotheses. The identity
+$D_v^dP=d!H_d(v)$ supplies the nonvanishing last derivatives.
+\end{lemma}
+
+\begin{lemma}[Actual avoidance on compact chart blocks]
+\label{lem:block-avoidance}
+\uses{lem:taylor-family,lem:parametric-avoidance,lem:local-approximation}
+\lean{GenericRigidity.Whitney.dense_taylorParameters_avoiding,GenericRigidity.Whitney.CompactChartCover.mem_closure_avoiding_block,GenericRigidity.Whitney.CompactChartCover.isOpen_dense_avoiding_parametrized_fibers}
+Closed ordinary-jet fibers with countable differentiable covers of codimension
+greater than $n$ can be avoided everywhere on a locally finite compact chart
+cover by a strongly open dense set of maps. The one-block perturbations are
+constructed using the inverse translated-jet incidence map.
+\end{lemma}
+
+\begin{lemma}[Generic first and second derivative span]
+\label{lem:generic-rank}
+\uses{def:jets,lem:block-avoidance}
+\lean{GenericRigidity.Whitney.rankDeficientJets_cover,GenericRigidity.Whitney.CompactChartCover.isOpen_dense_derivativeColumns_spanning}
+For $q\leq n(n+1)/2$, the first and second chart derivative columns span
+$\R^q$ everywhere on a strongly open dense set of maps. Explicit polynomial
+charts cover the rank-deficient matrices; their unused jet coordinates are free.
+For $q=N$, their codimension is $n+2$.
+\end{lemma}
 
 \begin{proposition}[Open dense avoidance]
 \label{prop:avoid}
-\uses{def:topology,lem:bad}
-For $q=N$ there is an open dense set of smooth maps for which good points
+\uses{def:topology,lem:high-contact,lem:generic-rank}
+\lean{GenericRigidity.Whitney.CompactChartCover.exists_isOpen_dense_jetPolynomial_nonzero,GenericRigidity.Whitney.CompactChartCover.isOpen_dense_derivativeColumns_spanning}
+For any nonzero ordinary-jet polynomial $R$ and $q=N$ there is an open dense set of smooth maps for which good points
 are dense and the first and second derivative vectors span the target
 everywhere.
 \end{proposition}
 \begin{proof}
-\uses{lem:cover,lem:taylor-family,lem:parametric-avoidance,lem:local-approximation,lem:bad}
-The finite-parameter route now has strongly continuous supported Taylor families
-and a proved locally finite approximation theorem. It still requires the actual
-small-dimensional covers of the closed bad fibers and the resulting local
-successful-perturbation premise. Thus this proposition remains unproved.
+\uses{lem:cover,lem:block-avoidance,lem:high-contact,lem:generic-rank}
+Apply actual closed high-contact avoidance and transport density through each
+source chart. Intersect this strongly open dense set with the strongly open
+dense full-rank set. This step needs no semialgebraic closure theorem.
 \end{proof}
+
+\begin{lemma}[Assembly from a local polynomial criterion]
+\label{lem:assembly}
+\uses{prop:avoid,lem:glue}
+\lean{GenericRigidity.genericMetricRigidity_of_polynomial_local_criterion,GenericRigidity.genericMetricRigidity_of_euclidean_local_criterion}
+A concrete nonzero jet polynomial implying actual local motion on its
+nonvanishing locus suffices for the fixed full generic rigidity proposition.
+The open dense set, derivative spanning and global motion are proved in this
+implication. Constructing the local polynomial criterion remains its sole
+mathematical input beyond the manifold and dimension hypotheses.
+The Euclidean version chooses the compact chart cover and transports smoothness,
+metric equality and motion germs internally from ordinary open coordinate domains.
+\end{lemma}
 
 \begin{lemma}[Global motion]
 \label{lem:glue}
@@ -456,6 +565,22 @@ $g=Qf+b$ for some $Q\in O(q)$ and $b\in\R^q$.
 First apply the local and global results for $q=N$ and then reduce the target.
 \end{proof}
 
+\begin{theorem}[Complete range at or below the source dimension]
+\label{thm:square-target}
+\lean{GenericRigidity.LocalRigidity.exists_motion_germ_of_square_immersion,GenericRigidity.genericMetricRigidity_squareTarget,GenericRigidity.genericMetricRigidity_of_target_le_source}
+\uses{lem:normal-numerator,lem:assembly,lem:padding}
+The full generic metric rigidity proposition is proved for $1\leq q\leq n$.
+In particular every admissible target dimension is covered when $n=2$.
+The comparison map remains arbitrary, and the source may be noncompact or empty.
+\end{theorem}
+\begin{proof}
+For equal source and target dimensions, the nonzero Gram determinant supplies
+the local criterion. On a small immersion neighborhood define
+$A=dg\circ(df)^{-1}$. Metric equality makes $A$ orthogonal. Differentiating
+the common metric gives $d^2g=A\,d^2f$, so differentiating $dg=A\,df$ gives
+$dA\,df=0$. Since $df$ is onto, $dA=0$. Thus $g=Af+b$ locally. Apply the
+proved genericity and globalization, then reduce the target dimension.
+\end{proof}
 
 \begin{lemma}[Empty source]
 \label{lem:empty-source}

@@ -1,0 +1,560 @@
+ℹ [5841/6003] Replayed GenericRigidity.Reuse
+info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+  (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+  {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+  iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+  {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+  [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+  (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+  iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+  {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+  ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+  {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+  [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+  {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+  {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+  ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+  [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+  (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+  [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+  {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+  ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+  {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+  [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+  (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+⚠ [6146/6257] Replayed GenericRigidity.Jets.Coordinates
+warning: GenericRigidity/Jets/Coordinates.lean:131:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6219/6269] Replayed GenericRigidity.Jets.ChartMetricEvaluation
+warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:62: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:66: Unused tactic linter: `exact WithTop.coe_le_coe.mpr le_top` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:66: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+✔ [6227/6297] Built GenericRigidity.GlobalGluing (2.5s)
+⚠ [6245/6297] Replayed GenericRigidity.Local.JetMatching
+warning: GenericRigidity/Local/JetMatching.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [6259/6297] Replayed GenericRigidity.Local.AffineMotion
+warning: GenericRigidity/Local/AffineMotion.lean:79:9: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/AffineMotion.lean:79:13: Unused tactic linter: `exact WithTop.coe_le_coe.mpr (show (2 : ℕ∞) ≤ ⊤ from le_top)` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/AffineMotion.lean:79:13: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GenericRigidity/Local/AffineMotion.lean:207:28: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+warning: GenericRigidity/Local/AffineMotion.lean:233:6: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+warning: GenericRigidity/Local/AffineMotion.lean:246:14: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+⚠ [6260/6297] Replayed GenericRigidity.Local.MetricSymbol
+warning: GenericRigidity/Local/MetricSymbol.lean:202:30: This simp argument is unused:
+  MvPolynomial.coeff_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialCoordinate, mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Local/MetricSymbol.lean:307:30: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: GenericRigidity/Local/MetricSymbol.lean:307:30: This simp argument is unused:
+  MvPolynomial.coeff_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polynomialCoordinate, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6261/6297] Replayed GenericRigidity.Local.HessianSymbol
+warning: GenericRigidity/Local/HessianSymbol.lean:88:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Local/HessianSymbol.lean:89:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Local/HessianSymbol.lean:328:29: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [6266/6297] Replayed GenericRigidity.Exceptional.RankCharts
+warning: GenericRigidity/Exceptional/RankCharts.lean:52:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Exceptional/RankCharts.lean:91:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/RankCharts.lean:100:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: GenericRigidity/Exceptional/RankCharts.lean:124:26: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6268/6297] Replayed GenericRigidity.Exceptional.CountableCover
+warning: GenericRigidity/Exceptional/CountableCover.lean:131:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6274/6339] Replayed GenericRigidity.Local.Coefficient
+warning: GenericRigidity/Local/Coefficient.lean:36:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/Coefficient.lean:105:67: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [6276/6339] Replayed GenericRigidity.Local.JetMotion
+warning: GenericRigidity/Local/JetMotion.lean:192:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Local/JetMotion.lean:213:10: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6285/6339] Replayed GenericRigidity.Jets.OrderZero
+warning: GenericRigidity/Jets/OrderZero.lean:114:4: Unused tactic linter: `change (Metric.ball (a i) r).Infinite` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6287/6339] Built GenericRigidity.Jets.ParametricJet (2.3s)
+⚠ [6289/6339] Replayed GenericRigidity.Exceptional.ChartPerturbation
+warning: GenericRigidity/Exceptional/ChartPerturbation.lean:52:8: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.liftChartFamily_apply`:
+  [IsManifold 𝓘(ℝ, E) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold 𝓘(ℝ, E) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/ChartPerturbation.lean:70:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6293/6339] Replayed GenericRigidity.Jets.ChartMetric
+warning: GenericRigidity/Jets/ChartMetric.lean:26:0: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.inducedMetricCoeff_eqOn_of_pullbackMetric_eq`:
+  [IsManifold 𝓘(ℝ, Eₙ) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsManifold 𝓘(ℝ, Eₙ) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6295/6339] Replayed GenericRigidity.Exceptional.RankDimensionCharts
+warning: GenericRigidity/Exceptional/RankDimensionCharts.lean:60:15: This simp argument is unused:
+  Nat.succ_eq_add_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_sub_cancel, Nat.mul_add, Nat.mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6379/6497] Replayed GenericRigidity.Local.HessianModelDimension
+warning: GenericRigidity/Local/HessianModelDimension.lean:81:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [6382/6497] Replayed GenericRigidity.Local.EliminatedRows
+warning: GenericRigidity/Local/EliminatedRows.lean:180:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Local/EliminatedRows.lean:180:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [6383/6497] Replayed GenericRigidity.Local.RankMinor
+warning: GenericRigidity/Local/RankMinor.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [6385/6497] Built GenericRigidity.Local.JetRowOperations (2.4s)
+⚠ [6386/6497] Replayed GenericRigidity.Exceptional.ChartTrdeg
+warning: GenericRigidity/Exceptional/ChartTrdeg.lean:331:24: `Matrix.linearIndependent_cols_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_col_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_cols̵_iff_isUnit
+⚠ [6387/6497] Replayed GenericRigidity.Exceptional.RankPerturbations
+warning: GenericRigidity/Exceptional/RankPerturbations.lean:110:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: GenericRigidity/Exceptional/RankPerturbations.lean:102:12: This simp argument is unused:
+  Module.finrank_pi_fintype
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6388/6497] Replayed GenericRigidity.Exceptional.CriticalJetSymbol
+warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:41: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:79: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6402/6510] Built GenericRigidity.Exceptional.LocalizedJetCoordinates (2.1s)
+warning: GenericRigidity/Exceptional/LocalizedJetCoordinates.lean:6:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+⚠ [6413/6510] Replayed GenericRigidity.Exceptional.AlgebraicCoverInduction
+warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:16:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.AlgebraicCoverInduction.0.GenericRigidity.Exceptional.mem_zeroLocus_add_equation`:
+  [Fintype σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype σ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:28:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.AlgebraicCoverInduction.0.GenericRigidity.Exceptional.lt_add_equation`:
+  [Fintype σ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype σ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:62:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hv
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:75:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [6414/6510] Replayed GenericRigidity.Exceptional.VanishingIdeal
+warning: GenericRigidity/Exceptional/VanishingIdeal.lean:25:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [6422/6510] Replayed GenericRigidity.Local.PrescribedSecondJet
+warning: GenericRigidity/Local/PrescribedSecondJet.lean:56:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Local/PrescribedSecondJet.lean:66:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Local/PrescribedSecondJet.lean:81:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Local/PrescribedSecondJet.lean:89:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [6424/6510] Replayed GenericRigidity.Local.GraphPencil
+warning: GenericRigidity/Local/GraphPencil.lean:311:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/GraphPencil.lean:312:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/GraphPencil.lean:313:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/GraphPencil.lean:315:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/GraphPencil.lean:318:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6432/6510] Replayed GenericRigidity.Local.RankMinorWitness
+warning: GenericRigidity/Local/RankMinorWitness.lean:18:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/RankMinorWitness.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6436/6510] Replayed GenericRigidity.Local.PolynomialResidualAnnihilation
+warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:92: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:96: Unused tactic linter: `rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:96: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [6446/6510] Replayed GenericRigidity.Local.ScalarModelRank
+warning: GenericRigidity/Local/ScalarModelRank.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6452/6510] Replayed GenericRigidity.Exceptional.JetRankCodimension
+warning: GenericRigidity/Exceptional/JetRankCodimension.lean:125:6: `ContDiff.dimH_range_le` has been deprecated: Use `Differentiable.dimH_range_le` instead
+
+Note: The updated constant has a different type:
+  ∀ {E : Type u_5} {F : Type u_6} [inst : NormedAddCommGroup E] [inst_1 : NormedAddCommGroup F] {f : E → F}
+    [inst_2 : NormedSpace ℝ E] [inst_3 : NormedSpace ℝ F] [FiniteDimensional ℝ E],
+    Differentiable ℝ f → dimH (range f) ≤ ↑(finrank ℝ E)
+instead of
+  ∀ {E : Type u_5} {F : Type u_6} [inst : NormedAddCommGroup E] [inst_1 : NormedAddCommGroup F] {f : E → F}
+    [inst_2 : NormedSpace ℝ E] [inst_3 : NormedSpace ℝ F] [FiniteDimensional ℝ E],
+    ContDiff ℝ 1 f → dimH (range f) ≤ ↑(finrank ℝ E)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.dimH_range_le` to `Differentiable.dimH_range_le x`).
+⚠ [6454/6510] Replayed GenericRigidity.Exceptional.RankGenericity
+warning: GenericRigidity/Exceptional/RankGenericity.lean:204:0: automatically included section variable(s) unused in theorem `GenericRigidity.Whitney.rankOrdinaryJetReadout_eq_jetAt`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/RankGenericity.lean:222:0: automatically included section variable(s) unused in theorem `GenericRigidity.Whitney.rankOrdinaryJetReadout_derivativesInChart_eq_jetAt`:
+  [T2Space M]
+  [SecondCountableTopology M]
+  [IsManifold 𝓘(ℝ, E) ∞ M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space M] [SecondCountableTopology M] [IsManifold 𝓘(ℝ, E) ∞ M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/RankGenericity.lean:230:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.RankGenericity.0.GenericRigidity.Whitney.rankOrdinaryJetReadout_taylorValue`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/RankGenericity.lean:353:15: `ContinuousMultilinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵u̵l̵t̵i̵l̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+⚠ [6457/6510] Replayed GenericRigidity.Exceptional.PrimeTrdeg
+warning: GenericRigidity/Exceptional/PrimeTrdeg.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6463/6510] Replayed GenericRigidity.Local.GraphOperatorEvaluation
+warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:25:35: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:33:55: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:33:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [6465/6510] Replayed GenericRigidity.Local.GraphPolynomialModel
+warning: GenericRigidity/Local/GraphPolynomialModel.lean:83:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [Q, map_prod] at he
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [6468/6510] Replayed GenericRigidity.Local.PivotRows
+warning: GenericRigidity/Local/PivotRows.lean:23:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Local/PivotRows.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6485/6510] Replayed GenericRigidity.Local.DenseLocalMotionChart
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:105:38: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_rows̵_iff_isUnit
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:44: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:40: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:44: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:43: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:47: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6487/6510] Built GenericRigidity.Exceptional.ProjectionDimension (1.9s)
+⚠ [6490/6510] Replayed GenericRigidity.Exceptional.ClosedPolynomialCover
+warning: GenericRigidity/Exceptional/ClosedPolynomialCover.lean:23:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6496/6510] Replayed GenericRigidity.Exceptional.PolynomialJetAvoidance
+warning: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6498/6510] Replayed GenericRigidity.Exceptional.PolynomialJetGenericity
+warning: GenericRigidity/Exceptional/PolynomialJetGenericity.lean:31:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.PolynomialJetGenericity.0.GenericRigidity.Exceptional.dense_chartPolynomialGood_of_avoids`:
+  [T2Space M]
+  [SecondCountableTopology M]
+  [Countable ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space M] [SecondCountableTopology M] [Countable ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [6500/6510] Built GenericRigidity.Exceptional.CriticalJetClosure (4.5s)
+warning: GenericRigidity/Exceptional/CriticalJetClosure.lean:124:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [6502/6510] Built GenericRigidity.GenericRigidityAssembly (3.0s)
+warning: GenericRigidity/GenericRigidityAssembly.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/GenericRigidityAssembly.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/GenericRigidityAssembly.lean:79:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [6504/6510] Built GenericRigidity.GenericMetricRigidity (2.4s)
+✔ [6506/6510] Built GenericRigidity.BridgeLocalRigidity (1.7s)
+✔ [6508/6510] Built GenericRigidity (1.6s)
+Build completed successfully (6510 jobs).

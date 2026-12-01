@@ -1,0 +1,31 @@
+✔ [6058/6061] Built GenericRigidity.Exceptional.AlgebraicProjectionRelations (3.5s)
+⚠ [6060/6061] Built GenericRigidity.Exceptional.JetEliminationChart (3.3s)
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:69:40: This simp argument is unused:
+  pderiv_C
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [eliminationSpecialize]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:77:67: This simp argument is unused:
+  pderiv_X_of_ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [eliminationCoordinate, eliminationSpecialize]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:78:79: This simp argument is unused:
+  pderiv_X_of_ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [eliminationCoordinate, eliminationSpecialize]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:101:71: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [eliminationEval, eliminationCoordinate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (6061 jobs).

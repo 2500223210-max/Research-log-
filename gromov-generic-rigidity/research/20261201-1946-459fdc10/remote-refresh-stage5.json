@@ -1,0 +1,48 @@
+{
+  "observed_at_utc": "2026-12-01T14:24:01.979248+00:00",
+  "refs": {
+    "origin": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/lean-blueprint-setup-20261201": "db0515bf4eda610879e0cdcd49bb1c55b3eb3db6",
+    "origin/lean-check-core-20261201-2029-4f0f24f0": "a0a6dad13e7cdfc7435cb250d8c2191d700a0ca2",
+    "origin/lean-check-integrated-local-20261201-2029-4f0f24f0": "4b2e22a52b59afe77c7981680db37ac854abbcd5",
+    "origin/lean-check-jet-bridges-20261201-1946-1b6d799e": "ab35a7b4997d235443388b44ccbf192d0db94753",
+    "origin/lean-check-local-proof-20261201-2029-4f0f24f0": "a56679fdf4ee5c73f8b66d765d418bd36b127163",
+    "origin/lean-ci-smoke-20261201": "fb958d070556a6d2506dc618a54aee8d8e42aea5",
+    "origin/lean-dense-globalization-20261201-1946-459fdc10": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+    "origin/lean-formalization-20261201": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/lean-global-gluing-20261201-1946-e4cbbadd": "2c32fceb7a1cd876d5e9d72279df28459353be9d",
+    "origin/lean-jet-algebra-20261201-1941-58c705c4": "806d42023de9cb5c217f64bd001cd0e51cc83744",
+    "origin/lean-jet-bridges-20261201-1946-1b6d799e": "c0cf2c154bf8318e8a81e0071f6318ae727faf2d",
+    "origin/lean-jet-kernel-gluing-20261201-1945-36fe445b": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+    "origin/lean-topology-reduction-20261201-2019-bf24bf23": "289a7aaf26e0fe5b9e59b5456ba1221e4743fd4d",
+    "origin/main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/research/2113-product-identities-28de537c": "dd92ed5b8cdec348c1870bfed5d0b41667556563"
+  },
+  "compiled_snapshot_stays_fixed_at": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+  "latest_coordinator_observed_not_imported": "289a7aaf26e0fe5b9e59b5456ba1221e4743fd4d",
+  "latest_complete_candidate_observed_not_imported": "4b2e22a52b59afe77c7981680db37ac854abbcd5",
+  "candidate_71d_ci": {
+    "run": 46662129177,
+    "conclusion": "failure",
+    "axiom_audit": "skipped"
+  },
+  "candidate_9cca_ci": {
+    "run": 46663908442,
+    "conclusion": "failure",
+    "axiom_audit": "skipped"
+  },
+  "read_records": [
+    "latest coordinator/primary/alternate/exceptional SESSION TASK HANDOFF and classified events",
+    "candidate worker20261201-2029-4f0f24f0 live HANDOFF, actual candidate source and exact failed CI diagnostics",
+    "legacy revocation_log.jsonl",
+    "Refreshed primary806d420,exceptional2c32fce,bridgec0cf2c1 and candidate4b2e22a actual SESSION/HANDOFF/classified events; unchanged historical revocations reread"
+  ],
+  "revocation_result": "The three historical citation-endpoint revocations are unchanged. No relevant new mathematical withdrawal observed. Full candidate source is unverified and has failed its pinned proof build.",
+  "source_edits_to_foreign_modules": false,
+  "candidate_4b2_ci": {
+    "run": 46665638874,
+    "conclusion": "failure",
+    "axiom_audit": "skipped",
+    "failure": "CriticalJetClosure elaboration heartbeat limit1000000"
+  }
+}

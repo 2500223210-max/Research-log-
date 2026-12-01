@@ -1,0 +1,11 @@
+{
+  "command": [
+    "lake",
+    "build"
+  ],
+  "exit_code": 0,
+  "seconds": 140.63,
+  "project": "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/lean",
+  "log": "build-stage6.log",
+  "jobs": 6686
+}

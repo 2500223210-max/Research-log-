@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean",
+    "-j1",
+    "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/signatures-stage6.lean"
+  ],
+  "exit_code": 0,
+  "seconds": 2.96,
+  "project": "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/lean",
+  "log": "signatures-stage6.log"
+}

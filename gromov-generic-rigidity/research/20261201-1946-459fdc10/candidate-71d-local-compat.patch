@@ -1,0 +1,82 @@
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Local/PivotRows.lean b/gromov-generic-rigidity/lean/GenericRigidity/Local/PivotRows.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Local/PivotRows.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Local/PivotRows.lean
+@@ -44,9 +44,11 @@
+     (Fin q ⊕ {j : r // j ∉ Set.range pivot}) ≃ r := by
+   classical
+   exact (Equiv.sumCongr (Equiv.ofInjective pivot pivot.injective) (Equiv.refl _)).trans
+-    (Equiv.sumCompl (Set.range pivot))
++    (Equiv.Set.sumCompl (Set.range pivot))
+ 
+ @[simp] theorem pivotRowEnumeration_inl {r : Type*} {q : ℕ} (pivot : Fin q ↪ r) (i : Fin q) :
+-    pivotRowEnumeration pivot (.inl i) = pivot i := rfl
++    pivotRowEnumeration pivot (.inl i) = pivot i := by
++  classical
++  simp [pivotRowEnumeration, Equiv.sumCongr]
+ 
+ end GenericRigidity.Local
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothResidual.lean b/gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothResidual.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothResidual.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothResidual.lean
+@@ -192,7 +192,10 @@
+   obtain ⟨i, α⟩ := i
+   let l := α.val.toMultiset.toList
+   have hl : l.length ≤ e := by
+-    simpa only [l, ← Multiset.coe_card, Multiset.coe_toList, Finsupp.card_toMultiset] using α.property
++    simpa only [l, Multiset.length_toList, Finsupp.card_toMultiset, Function.id_def, order] using α.property
++  have aeval_real_apply {σ : Type*} (z : σ → ℝ) (p : MvPolynomial σ ℝ) :
++      aeval z p = eval z p :=
++    congrFun (MvPolynomial.aeval_eq_eval z) p
+   have he : (fun y => eval (fun z => A z y) (residualExpression (q := q) i)) =ᶠ[𝓝 0]
+       (fun _ => 0) := by
+     filter_upwards [h] with y hy
+@@ -205,7 +208,7 @@
+     rw [hA]
+     have hzero := congrFun (eliminatedRowsNumerator_kills_columnCombo v u c
+       (fun j => by simpa [v, u, mul_comm] using hc j)) i
+-    simpa only [coe_aeval_eq_eval] using (aeval_residualExpression v u i).trans hzero
++    simpa only [aeval_real_apply, Pi.zero_apply] using (aeval_residualExpression v u i).trans hzero
+   have hc := (coordinatePartials_eventuallyEq he l).eq_of_nhds
+   have hB : (fun y => eval (fun z => B z y) (residualExpression (q := q) i)) =
+       fun y => eval y (polynomialResidual rows F G i) := by
+@@ -220,7 +223,7 @@
+       cases z <;> simp [B, D, Function.uncurry, coordinatePartials_eval_formalPartials]
+     rw [hA, ← hD]
+     let φ : MvPolynomial (Fin n) ℝ →ₐ[ℝ] ℝ := aeval y
+-    simpa only [φ, coe_aeval_eq_eval] using
++    simpa only [φ, aeval_real_apply] using
+       (MvPolynomial.comp_aeval_apply (f := D) φ (residualExpression (q := q) i)).symm
+   have hzero : coordinatePartials (fun y => eval y (polynomialResidual rows F G i)) l 0 = 0 := by
+     rw [← hB, ← coordinatePartials_eval_congr_through _ hAs hBs l 0
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelResidual.lean b/gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelResidual.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelResidual.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelResidual.lean
+@@ -132,7 +132,8 @@
+       | inl i => exact he.1 i
+       | inr i => exact he.2
+     simpa only [D₀, D₁, modelPivotRows, modelComplementaryRows, Matrix.add_apply,
+-      Matrix.zero_apply, Matrix.mul_apply, Matrix.mulVec, dotProduct, Fintype.sum_sum_type] using hz
++      Matrix.zero_apply, Matrix.mul_apply, Matrix.mulVec, dotProduct, Fintype.sum_sum_type,
++      Matrix.submatrix_apply, id_eq] using hz
+   apply finrank_modelKernel_le_of_prolonged_equations _ e x
+   intro u hu
+   have hf (i : Var k ⊕ Unit) := formalVanishingThrough_modelRows_of_prolongedResidualAt_eq_zero
+@@ -144,14 +145,14 @@
+       (uncenterModelPolynomial e x (D.mulVec (fun j => formalPartials (scalarJetTaylor u) (rows j)) (inl i)))
+       x (k + 2) at hv
+     rw [scalarModelRowMatrix_apply e x pick rows hpick] at hv
+-    simpa only [uncenterModelPolynomial, modelScalarJetTaylor, AlgHom.comp_apply,
+-      renameEquiv_apply] using hv
++    simpa only [FormalVanishingThrough, VanishesThrough, uncenterModelPolynomial,
++      modelScalarJetTaylor, AlgHom.comp_apply, renameEquiv_apply] using hv
+   · have hv := ((hsplit ▸ hf (inr ()))).shift_neg_rename e x
+     change FormalVanishingThrough
+       (uncenterModelPolynomial e x (D.mulVec (fun j => formalPartials (scalarJetTaylor u) (rows j)) (inr ())))
+       x (k + 2) at hv
+     rw [scalarModelRowMatrix_apply e x pick rows hpick] at hv
+-    simpa only [uncenterModelPolynomial, modelScalarJetTaylor, AlgHom.comp_apply,
+-      renameEquiv_apply] using hv
++    simpa only [FormalVanishingThrough, VanishesThrough, uncenterModelPolynomial,
++      modelScalarJetTaylor, AlgHom.comp_apply, renameEquiv_apply] using hv
+ 
+ end GenericRigidity.Local

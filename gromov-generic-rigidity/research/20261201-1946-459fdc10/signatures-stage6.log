@@ -1,0 +1,506 @@
+GenericRigidity.LocalRigidity.graphTargetIsometry (k : ℕ) :
+  GenericRigidity.Graph.Ambient k ≃ₗᵢ[ℝ] EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))
+GenericRigidity.LocalRigidity.euclideanGraphModel (k : ℕ) :
+  EuclideanSpace ℝ (Fin (k + 2)) → EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))
+GenericRigidity.LocalRigidity.graphOne (k : ℕ) : EuclideanSpace ℝ (Fin (k + 2))
+GenericRigidity.LocalRigidity.contDiff_euclideanGraphModel (k : ℕ) :
+  ContDiff ℝ (↑⊤) (GenericRigidity.LocalRigidity.euclideanGraphModel k)
+GenericRigidity.LocalRigidity.euclideanGraphModel_fderiv_injective {k : ℕ} (x : EuclideanSpace ℝ (Fin (k + 2))) :
+  Function.Injective ⇑(fderiv ℝ (GenericRigidity.LocalRigidity.euclideanGraphModel k) x)
+GenericRigidity.LocalRigidity.rawEuclideanJet_euclideanGraphModel (k : ℕ) :
+  GenericRigidity.LocalRigidity.rawEuclideanJet (k + 4) (GenericRigidity.LocalRigidity.euclideanGraphModel k)
+      (GenericRigidity.LocalRigidity.graphOne k) =
+    GenericRigidity.LocalRigidity.GraphRows.primaryModelJet k
+GenericRigidity.LocalRigidity.coordinateNormalHessianSpace_euclideanGraphModel (k : ℕ) :
+  GenericRigidity.LocalRigidity.coordinateNormalHessianSpace (GenericRigidity.LocalRigidity.euclideanGraphModel k)
+      (GenericRigidity.LocalRigidity.graphOne k) =
+    Submodule.comap (GenericRigidity.LocalRigidity.graphHessianReadback k) (GenericRigidity.Graph.HessianSpace k)
+GenericRigidity.LocalRigidity.hasSeparatingHessianPencils_euclideanGraphModel (k : ℕ)
+  (Δ :
+    (GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ) →
+      MvPolynomial (GenericRigidity.ScalarModel.Var k) ℝ)
+  (hker :
+    ∀ (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ),
+      (∀ (i j : GenericRigidity.ScalarModel.Var k), b i j = b j i) → Δ b = 0 → b ∈ GenericRigidity.Graph.HessianSpace k)
+  (hvan :
+    ∀ (ξ : GenericRigidity.ScalarModel.Var k → ℝ),
+      ∀ b ∈ GenericRigidity.Graph.pencil ξ, (MvPolynomial.eval ξ) (Δ b) = 0) :
+  GenericRigidity.LocalRigidity.HasSeparatingHessianPencils (GenericRigidity.LocalRigidity.euclideanGraphModel k)
+    (GenericRigidity.LocalRigidity.graphOne k)
+GenericRigidity.LocalRigidity.normalMinorFirst {n q r s : ℕ} (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  Matrix (Fin n ⊕ Fin r) (Fin n) (MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ)
+GenericRigidity.LocalRigidity.normalMinorSecond {n q r s : ℕ} (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  Matrix (Fin n ⊕ Fin r) (Sym2 (Fin n)) (MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ)
+GenericRigidity.LocalRigidity.normalMinorHessianRows {n q r s : ℕ} (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  Matrix (Fin r) (Sym2 (Fin n)) (MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ)
+GenericRigidity.LocalRigidity.eval_normalMinorFirst {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (a : Fin n ⊕ Fin r) (i : Fin n) :
+  GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorFirst hs e)
+      (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)) a i =
+    ((fderiv ℝ f x) ((GenericRigidity.LocalRigidity.symbolCoordinateBasis n) i)).ofLp (e a)
+GenericRigidity.LocalRigidity.eval_normalMinorSecond {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (a : Fin n ⊕ Fin r) (i j : Fin n) :
+  GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorSecond hs e)
+      (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)) a s(i, j) =
+    (((fderiv ℝ (fderiv ℝ f) x) ((GenericRigidity.LocalRigidity.symbolCoordinateBasis n) i))
+          ((GenericRigidity.LocalRigidity.symbolCoordinateBasis n) j)).ofLp
+      (e a)
+GenericRigidity.LocalRigidity.rowResidualNumerator_mul_fromRows {n r : ℕ} (B : Matrix (Fin n) (Fin n) ℝ)
+  (C : Matrix (Fin r) (Fin n) ℝ) : GenericRigidity.LocalRigidity.rowResidualNumerator B C * B.fromRows C = 0
+GenericRigidity.LocalRigidity.range_rowResidualNumerator_eq_conormal {n r : ℕ} (B : Matrix (Fin n) (Fin n) ℝ)
+  (C : Matrix (Fin r) (Fin n) ℝ) (hB : B.det ≠ 0) :
+  (GenericRigidity.LocalRigidity.rowResidualNumerator B C).vecMulLinear.range = (B.fromRows C).vecMulLinear.ker
+GenericRigidity.LocalRigidity.basisJacobianRows {n q r : ℕ} (e : Fin n ⊕ Fin r ≃ Fin q)
+  (f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)) (x : EuclideanSpace ℝ (Fin n)) :
+  Matrix (Fin n ⊕ Fin r) (Fin n) ℝ
+GenericRigidity.LocalRigidity.basisHessianRows {n q r : ℕ} (e : Fin n ⊕ Fin r ≃ Fin q)
+  (f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)) (x : EuclideanSpace ℝ (Fin n)) :
+  Matrix (Fin n ⊕ Fin r) (Sym2 (Fin n)) ℝ
+GenericRigidity.LocalRigidity.eval_normalMinorHessianRows {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorHessianRows hs e)
+      (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)) =
+    GenericRigidity.LocalRigidity.rowResidualNumerator
+        ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id)
+        ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inr id) *
+      GenericRigidity.LocalRigidity.basisHessianRows e f x
+GenericRigidity.LocalRigidity.coordinateNormalHessianSpace_eq_conormal_image {n q r : ℕ} (e : Fin n ⊕ Fin r ≃ Fin q)
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {x : EuclideanSpace ℝ (Fin n)}
+  (hi : Function.Injective ⇑(fderiv ℝ f x)) :
+  GenericRigidity.LocalRigidity.coordinateNormalHessianSpace f x =
+    Submodule.map (GenericRigidity.LocalRigidity.basisHessianRows e f x).vecMulLinear
+      (GenericRigidity.LocalRigidity.basisJacobianRows e f x).vecMulLinear.ker
+GenericRigidity.LocalRigidity.fderiv_injective_of_tangent_minor {n q r : ℕ} (e : Fin n ⊕ Fin r ≃ Fin q)
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {x : EuclideanSpace ℝ (Fin n)}
+  (hB : ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id).det ≠ 0) :
+  Function.Injective ⇑(fderiv ℝ f x)
+GenericRigidity.LocalRigidity.span_eval_normalMinorHessianRows {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (hB : ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id).det ≠ 0) :
+  Submodule.span ℝ
+      (Set.range
+        (GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorHessianRows hs e)
+            (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x))).row) =
+    GenericRigidity.LocalRigidity.coordinateNormalHessianSpace f x
+GenericRigidity.LocalRigidity.range_normalProjector_eq_conormal {n q : ℕ} (J : Matrix (Fin q) (Fin n) ℝ)
+  (hJ : (J.transpose * J).det ≠ 0) : (GenericRigidity.Jets.normalProjector J).vecMulLinear.range = J.vecMulLinear.ker
+GenericRigidity.LocalRigidity.primarySecondRows {n q : ℕ} (F : (Fin n → ℝ) → Fin q → ℝ) (y : Fin n → ℝ) :
+  Matrix (Fin q) (Sym2 (Fin n)) ℝ
+GenericRigidity.LocalRigidity.componentHessianSpan_eq_conormal_image {n q : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ}
+  {V : Set (Fin n → ℝ)} (hV : IsOpen V) (hF : ContDiffOn ℝ (↑⊤) F V) {y : Fin n → ℝ} (hy : y ∈ V)
+  (hJ :
+    ((GenericRigidity.Jets.coordinateJacobian F y).transpose * GenericRigidity.Jets.coordinateJacobian F y).det ≠ 0) :
+  GenericRigidity.Jets.componentHessianSpan F y =
+    Submodule.map (GenericRigidity.LocalRigidity.primarySecondRows F y).vecMulLinear
+      (GenericRigidity.Jets.coordinateJacobian F y).vecMulLinear.ker
+GenericRigidity.LocalRigidity.coordinateNormalHessianSpace_eq_componentHessianSpan {n q r : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (hB : ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id).det ≠ 0) :
+  GenericRigidity.LocalRigidity.coordinateNormalHessianSpace f x =
+    GenericRigidity.Jets.componentHessianSpan
+      (⇑(GenericRigidity.LocalRigidity.euclideanTuple q) ∘ f ∘ ⇑(GenericRigidity.LocalRigidity.euclideanTuple n).symm)
+      ((GenericRigidity.LocalRigidity.euclideanTuple n) x)
+GenericRigidity.LocalRigidity.span_eval_normalMinorHessianRows_eq_componentHessianSpan {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (hB : ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id).det ≠ 0) :
+  Submodule.span ℝ
+      (Set.range
+        (GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorHessianRows hs e)
+            (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x))).row) =
+    GenericRigidity.Jets.componentHessianSpan
+      (⇑(GenericRigidity.LocalRigidity.euclideanTuple q) ∘ f ∘ ⇑(GenericRigidity.LocalRigidity.euclideanTuple n).symm)
+      ((GenericRigidity.LocalRigidity.euclideanTuple n) x)
+GenericRigidity.LocalRigidity.normalMinorTangentDet {n q r s : ℕ} (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ
+GenericRigidity.LocalRigidity.eval_normalMinorTangentDet {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q) :
+  (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)))
+      (GenericRigidity.LocalRigidity.normalMinorTangentDet hs e) =
+    ((GenericRigidity.LocalRigidity.basisJacobianRows e f x).submatrix Sum.inl id).det
+GenericRigidity.LocalRigidity.normalMinorHessianRows_spans_of_jet {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (hB :
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)))
+        (GenericRigidity.LocalRigidity.normalMinorTangentDet hs e) ≠
+      0) :
+  have H :=
+    Submodule.span ℝ
+      (Set.range
+        (GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorHessianRows hs e)
+            (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x))).row);
+  Function.Injective ⇑(fderiv ℝ f x) ∧
+    H = GenericRigidity.LocalRigidity.coordinateNormalHessianSpace f x ∧
+      H =
+        GenericRigidity.Jets.componentHessianSpan
+          (⇑(GenericRigidity.LocalRigidity.euclideanTuple q) ∘
+            f ∘ ⇑(GenericRigidity.LocalRigidity.euclideanTuple n).symm)
+          ((GenericRigidity.LocalRigidity.euclideanTuple n) x)
+GenericRigidity.LocalRigidity.eval_normalMinorRows_of_horizontal_graph {n q r s : ℕ}
+  {f : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) {x : EuclideanSpace ℝ (Fin n)} (hx : x ∈ U) (hs : 2 ≤ s) (e : Fin n ⊕ Fin r ≃ Fin q)
+  (hhor : ∀ y ∈ U, ∀ (i : Fin n), (f y).ofLp (e (Sum.inl i)) = y.ofLp i) :
+  (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)))
+        (GenericRigidity.LocalRigidity.normalMinorTangentDet hs e) =
+      1 ∧
+    GenericRigidity.LocalRigidity.evalMatrix (GenericRigidity.LocalRigidity.normalMinorHessianRows hs e)
+        (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet s f x)) =
+      (GenericRigidity.LocalRigidity.basisHessianRows e f x).submatrix Sum.inr id
+GenericRigidity.LocalRigidity.graphNormalMinorEquiv (k : ℕ) :
+  Fin (k + 2) ⊕ Fin (Fintype.card (GenericRigidity.Graph.Vertical k)) ≃
+    Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k)
+GenericRigidity.LocalRigidity.euclideanGraphModel_horizontal_minor (k : ℕ) (x : EuclideanSpace ℝ (Fin (k + 2)))
+  (i : Fin (k + 2)) :
+  (GenericRigidity.LocalRigidity.euclideanGraphModel k x).ofLp
+      ((GenericRigidity.LocalRigidity.graphNormalMinorEquiv k) (Sum.inl i)) =
+    x.ofLp i
+GenericRigidity.LocalRigidity.normalMinorRows_at_primaryModelJet (k : ℕ) :
+  (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.GraphRows.primaryModelJet k)))
+        (GenericRigidity.LocalRigidity.normalMinorTangentDet ⋯
+          (GenericRigidity.LocalRigidity.graphNormalMinorEquiv k)) =
+      1 ∧
+    GenericRigidity.LocalRigidity.evalMatrix
+        (GenericRigidity.LocalRigidity.normalMinorHessianRows ⋯ (GenericRigidity.LocalRigidity.graphNormalMinorEquiv k))
+        (Function.uncurry (GenericRigidity.LocalRigidity.GraphRows.primaryModelJet k)) =
+      (GenericRigidity.LocalRigidity.basisHessianRows (GenericRigidity.LocalRigidity.graphNormalMinorEquiv k)
+            (GenericRigidity.LocalRigidity.euclideanGraphModel k) (GenericRigidity.LocalRigidity.graphOne k)).submatrix
+        Sum.inr id
+GenericRigidity.LocalRigidity.graph_normalMinorTangentDet_ne_zero (k : ℕ) :
+  GenericRigidity.LocalRigidity.normalMinorTangentDet ⋯ (GenericRigidity.LocalRigidity.graphNormalMinorEquiv k) ≠ 0
+GenericRigidity.LocalRigidity.markedNormalMinorRows (k : ℕ) :
+  Matrix (Fin (Fintype.card (GenericRigidity.Graph.Vertical k))) (Sym2 (Fin (k + 2))) ℝ
+GenericRigidity.LocalRigidity.graphHessianReadback_markedNormalMinorRow (k : ℕ) (v : GenericRigidity.Graph.Vertical k) :
+  (GenericRigidity.LocalRigidity.graphHessianReadback k)
+      ((GenericRigidity.LocalRigidity.markedNormalMinorRows k).row
+        ((Fintype.equivFin (GenericRigidity.Graph.Vertical k)) v)) =
+    GenericRigidity.Graph.hessianAt 1 (GenericRigidity.Graph.verticalPolynomial v)
+GenericRigidity.LocalRigidity.span_markedNormalMinorRows (k : ℕ) :
+  Submodule.span ℝ (Set.range (GenericRigidity.LocalRigidity.markedNormalMinorRows k).row) =
+    Submodule.comap (GenericRigidity.LocalRigidity.graphHessianReadback k) (GenericRigidity.Graph.HessianSpace k)
+GenericRigidity.LocalRigidity.graphWeightedPolynomial {k : ℕ}
+  (H : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Poly k) :
+  GenericRigidity.ScalarModel.Poly k
+GenericRigidity.LocalRigidity.graphClearedSymProduct {k : ℕ}
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ)
+  (i j : GenericRigidity.ScalarModel.Var k) : GenericRigidity.ScalarModel.Poly k
+GenericRigidity.LocalRigidity.graphPencilSeparator {k : ℕ}
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ) : GenericRigidity.ScalarModel.Poly k
+GenericRigidity.LocalRigidity.eval_graphPencilSeparator_of_ne_zero {k : ℕ} (ξ : GenericRigidity.ScalarModel.Var k → ℝ)
+  (hξ : ∀ (i : GenericRigidity.ScalarModel.Var k), ξ i ≠ 0)
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ) :
+  (MvPolynomial.eval ξ) (GenericRigidity.LocalRigidity.graphPencilSeparator b) =
+    (∏ i, ξ i) ^ 2 * GenericRigidity.Graph.pencilEquation ξ b
+GenericRigidity.LocalRigidity.eval_graphPencilSeparator_of_coordinate_zero {k : ℕ}
+  (ξ : GenericRigidity.ScalarModel.Var k → ℝ) (i : GenericRigidity.ScalarModel.Var k) (hi : ξ i = 0)
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ) :
+  (MvPolynomial.eval ξ) (GenericRigidity.LocalRigidity.graphPencilSeparator b) = 0
+GenericRigidity.LocalRigidity.mem_graphHessianSpace_of_separator_eq_zero {k : ℕ}
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ)
+  (hs : ∀ (i j : GenericRigidity.ScalarModel.Var k), b i j = b j i)
+  (hb : GenericRigidity.LocalRigidity.graphPencilSeparator b = 0) : b ∈ GenericRigidity.Graph.HessianSpace k
+GenericRigidity.LocalRigidity.eval_graphPencilSeparator_of_mem_pencil {k : ℕ}
+  (ξ : GenericRigidity.ScalarModel.Var k → ℝ)
+  (b : GenericRigidity.ScalarModel.Var k → GenericRigidity.ScalarModel.Var k → ℝ)
+  (hb : b ∈ GenericRigidity.Graph.pencil ξ) :
+  (MvPolynomial.eval ξ) (GenericRigidity.LocalRigidity.graphPencilSeparator b) = 0
+GenericRigidity.LocalRigidity.hasSeparatingHessianPencils_graphOne (k : ℕ) :
+  GenericRigidity.LocalRigidity.HasSeparatingHessianPencils (GenericRigidity.LocalRigidity.euclideanGraphModel k)
+    (GenericRigidity.LocalRigidity.graphOne k)
+GenericRigidity.LocalRigidity.partitionPivot.{u_1} {n q : ℕ} {t : Type u_1}
+  (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) : Fin q ↪ GenericRigidity.Local.DerivativeRow n
+GenericRigidity.LocalRigidity.partitionComplement.{u_1} {n q : ℕ} {t : Type u_1}
+  (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (i : t) :
+  { r // r ∉ Set.range ⇑(GenericRigidity.LocalRigidity.partitionPivot e) }
+GenericRigidity.LocalRigidity.clearedCoordinateResidual.{u_1} {n q : ℕ} {t : Type u_1} [Fintype t] [DecidableEq t]
+  (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (J : GenericRigidity.Jets.OrdinaryJet n q 2)
+  (u : GenericRigidity.Jets.JetIndex n 2 → ℝ) : t → ℝ
+GenericRigidity.LocalRigidity.evalForm_cleared_eq_coordinateResidual.{u_1} {n q : ℕ} {t : Type u_1} [Fintype t]
+  [DecidableEq t] (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (J : GenericRigidity.Jets.OrdinaryJet n q 2)
+  (u : GenericRigidity.Jets.JetIndex n 2 → ℝ) (i : t) :
+  GenericRigidity.Local.evalForm
+      (GenericRigidity.Local.clearedForm (GenericRigidity.LocalRigidity.partitionPivot e) (e (Sum.inr i))) J u =
+    GenericRigidity.LocalRigidity.clearedCoordinateResidual e J u i
+GenericRigidity.LocalRigidity.polynomialResidual.{u_1} {n q : ℕ} {t : Type u_1} [Fintype t] [DecidableEq t]
+  (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (H : Fin q → MvPolynomial (Fin n) ℝ)
+  (P : MvPolynomial (Fin n) ℝ) : t → MvPolynomial (Fin n) ℝ
+GenericRigidity.LocalRigidity.eval_polynomialResidual_eq_formOnMaps.{u_1} {n q : ℕ} {t : Type u_1} [Fintype t]
+  [DecidableEq t] (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (H : Fin q → MvPolynomial (Fin n) ℝ)
+  (P : MvPolynomial (Fin n) ℝ) (i : t) :
+  (fun x => (MvPolynomial.eval x) (GenericRigidity.LocalRigidity.polynomialResidual e H P i)) =
+    GenericRigidity.Local.formOnMaps
+      (GenericRigidity.Local.clearedForm (GenericRigidity.LocalRigidity.partitionPivot e) (e (Sum.inr i)))
+      (fun z a => (MvPolynomial.eval z) (H a)) fun z => (MvPolynomial.eval z) P
+GenericRigidity.LocalRigidity.commuteProlongationOrder {n s : ℕ} (α : GenericRigidity.Jets.JetIndex n (2 + s)) :
+  GenericRigidity.Jets.JetIndex n (s + 2)
+GenericRigidity.LocalRigidity.primaryProlongation_mulVec_eq_evaluatedProlongation.{u_1} {n q s : ℕ} {t : Type u_1}
+  [Fintype t] [DecidableEq t] (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n)
+  (J : GenericRigidity.Jets.OrdinaryJet n q (s + 2)) (u : GenericRigidity.Jets.JetIndex n (s + 2) → ℝ) (i : t)
+  (β : GenericRigidity.Jets.JetIndex n s) :
+  (GenericRigidity.LocalRigidity.evalMatrix
+          (GenericRigidity.LocalRigidity.primaryProlongation s
+            (GenericRigidity.LocalRigidity.GraphRows.unpackDerivativeRow ∘ ⇑e))
+          (Function.uncurry J)).mulVec
+      u (i, β) =
+    (GenericRigidity.Local.evaluatedProlongation (GenericRigidity.LocalRigidity.partitionPivot e) s fun a α =>
+          J a (GenericRigidity.LocalRigidity.commuteProlongationOrder α)).mulVec
+      (u ∘ GenericRigidity.LocalRigidity.commuteProlongationOrder)
+      (GenericRigidity.LocalRigidity.partitionComplement e i, β)
+GenericRigidity.LocalRigidity.component_mem_primaryProlongation_ker_of_evaluatedProlongation.{u_1} {n q : ℕ}
+  {t : Type u_1} [Fintype t] [DecidableEq t] {r : ℕ} (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (s : ℕ)
+  (F : (Fin n → ℝ) → Fin q → ℝ) (G : (Fin n → ℝ) → Fin r → ℝ) (x : Fin n → ℝ) (a : Fin r)
+  (hker :
+    (GenericRigidity.Local.evaluatedProlongation (GenericRigidity.LocalRigidity.partitionPivot e) s
+            (GenericRigidity.Jets.jetAt (2 + s) F x)).mulVec
+        (GenericRigidity.Jets.jetAt (2 + s) G x a) =
+      0) :
+  GenericRigidity.Jets.jetAt (s + 2) G x a ∈
+    (GenericRigidity.LocalRigidity.evalMatrix
+          (GenericRigidity.LocalRigidity.primaryProlongation s
+            (GenericRigidity.LocalRigidity.GraphRows.unpackDerivativeRow ∘ ⇑e))
+          (Function.uncurry (GenericRigidity.Jets.jetAt (s + 2) F x))).mulVecLin.ker
+GenericRigidity.LocalRigidity.primaryProlongation_component_apply_on.{u_1} {n q : ℕ} {t : Type u_1} [Fintype t]
+  [DecidableEq t] {r : ℕ} (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (s : ℕ) {F : (Fin n → ℝ) → Fin q → ℝ}
+  {G : (Fin n → ℝ) → Fin r → ℝ} {U : Set (Fin n → ℝ)} (hU : IsOpen U) (hF : ContDiffOn ℝ (↑⊤) F U)
+  (hG : ContDiffOn ℝ (↑⊤) G U) {x : Fin n → ℝ} (hx : x ∈ U) (a : Fin r) (i : t)
+  (β : GenericRigidity.Jets.JetIndex n s) :
+  (GenericRigidity.LocalRigidity.evalMatrix
+          (GenericRigidity.LocalRigidity.primaryProlongation s
+            (GenericRigidity.LocalRigidity.GraphRows.unpackDerivativeRow ∘ ⇑e))
+          (Function.uncurry (GenericRigidity.Jets.jetAt (s + 2) F x))).mulVec
+      (GenericRigidity.Jets.jetAt (s + 2) G x a) (i, β) =
+    GenericRigidity.Jets.smoothCoordinate
+      (fun z =>
+        GenericRigidity.LocalRigidity.clearedCoordinateResidual e (GenericRigidity.Jets.jetAt 2 F z)
+          (GenericRigidity.Jets.jetAt 2 G z a) i)
+      x ↑β
+GenericRigidity.LocalRigidity.component_mem_primaryProlongation_ker_of_cleared_eqOn.{u_1} {n q : ℕ} {t : Type u_1}
+  [Fintype t] [DecidableEq t] {r : ℕ} (e : Fin q ⊕ t ≃ GenericRigidity.Local.DerivativeRow n) (s : ℕ)
+  {F : (Fin n → ℝ) → Fin q → ℝ} {G : (Fin n → ℝ) → Fin r → ℝ} {U : Set (Fin n → ℝ)} (hU : IsOpen U)
+  (hF : ContDiffOn ℝ (↑⊤) F U) (hG : ContDiffOn ℝ (↑⊤) G U) {x : Fin n → ℝ} (hx : x ∈ U) (a : Fin r)
+  (hzero :
+    Set.EqOn
+      (fun z =>
+        GenericRigidity.LocalRigidity.clearedCoordinateResidual e (GenericRigidity.Jets.jetAt 2 F z)
+          (GenericRigidity.Jets.jetAt 2 G z a))
+      0 U) :
+  GenericRigidity.Jets.jetAt (s + 2) G x a ∈
+    (GenericRigidity.LocalRigidity.evalMatrix
+          (GenericRigidity.LocalRigidity.primaryProlongation s
+            (GenericRigidity.LocalRigidity.GraphRows.unpackDerivativeRow ∘ ⇑e))
+          (Function.uncurry (GenericRigidity.Jets.jetAt (s + 2) F x))).mulVecLin.ker
+GenericRigidity.LocalRigidity.GraphRows.component_mem_scalarChartOperator_ker_of_evaluatedProlongation {k r : ℕ}
+  (F : (Fin (k + 2) → ℝ) → Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) → ℝ)
+  (G : (Fin (k + 2) → ℝ) → Fin r → ℝ) (x : Fin (k + 2) → ℝ) (a : Fin r)
+  (hker :
+    (GenericRigidity.Local.evaluatedProlongation
+            (GenericRigidity.LocalRigidity.partitionPivot
+              (GenericRigidity.LocalRigidity.GraphRows.scalarKernelChart k).partition)
+            (k + 2) (GenericRigidity.Jets.jetAt (2 + (k + 2)) F x)).mulVec
+        (GenericRigidity.Jets.jetAt (2 + (k + 2)) G x a) =
+      0) :
+  GenericRigidity.Jets.jetAt (k + 4) G x a ∈
+    (GenericRigidity.LocalRigidity.GraphRows.scalarChartOperator k (GenericRigidity.Jets.jetAt (k + 4) F x)).ker
+GenericRigidity.LocalRigidity.primary_prolongation_eq_zero_of_eliminated_eqOn {n q : ℕ}
+  (I : Fin q ↪ GenericRigidity.Local.DerivativeRow n) (d : ℕ) {F : (Fin n → ℝ) → Fin q → ℝ} {u : (Fin n → ℝ) → ℝ}
+  {U : Set (Fin n → ℝ)} (hU : IsOpen U) (hF : ContDiffOn ℝ (↑⊤) F U) (hu : ContDiffOn ℝ (↑⊤) u U)
+  (hdet : ∀ y ∈ U, GenericRigidity.Local.selectedDet I F y ≠ 0)
+  (hzero : ∀ (r : { r // r ∉ Set.range ⇑I }), Set.EqOn (GenericRigidity.Local.eliminatedOnMaps I F u r) 0 U)
+  (x : Fin n → ℝ) :
+  x ∈ U →
+    ((GenericRigidity.Local.evaluatedProlongation I d (GenericRigidity.Jets.jetAt (2 + d) F x)).mulVec fun β =>
+        GenericRigidity.Jets.smoothCoordinate u x ↑β) =
+      0
+GenericRigidity.LocalRigidity.primary_prolongation_eq_zero_of_common_symbol_on {n q K : ℕ}
+  {f g : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))}
+  {P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ}
+  (hP : (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily q K)) P = 0) (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) (hg : ContDiffOn ℝ (↑⊤) g U) (hi : ∀ y ∈ U, Function.Injective ⇑(fderiv ℝ f y))
+  (hm :
+    ∀ (a b : EuclideanSpace ℝ (Fin n)),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  (htop :
+    ∀ x ∈ U,
+      ∃ d α,
+        GenericRigidity.Jets.order ↑α = K ∧
+          (MvPolynomial.eval (GenericRigidity.LocalRigidity.euclideanMetricJet K f x))
+              ((MvPolynomial.pderiv (d, α)) P) ≠
+            0)
+  (hpencil : ∀ x ∈ U, GenericRigidity.LocalRigidity.HasSeparatingHessianPencils f x)
+  (I : Fin q ↪ GenericRigidity.Local.DerivativeRow n)
+  (hI :
+    ∀ x ∈ U,
+      ((GenericRigidity.Local.derivativeMatrix
+                GenericRigidity.LocalRigidity.primary_prolongation_eq_zero_of_common_symbol_on._proof_1
+                (GenericRigidity.LocalRigidity.rawEuclideanJet 2 f x)).submatrix
+            (⇑I) id).det ≠
+        0)
+  (d : ℕ) (x : EuclideanSpace ℝ (Fin n)) :
+  x ∈ U →
+    ∀ (a : Fin q),
+      (GenericRigidity.Local.evaluatedProlongation I d
+              (GenericRigidity.LocalRigidity.rawEuclideanJet (2 + d) f x)).mulVec
+          (GenericRigidity.LocalRigidity.rawEuclideanJet (2 + d) g x a) =
+        0
+GenericRigidity.LocalRigidity.primary_prolongation_eq_zero_of_metricSymbolCondition_on {n q K : ℕ}
+  {f g : EuclideanSpace ℝ (Fin n) → EuclideanSpace ℝ (Fin q)} {U : Set (EuclideanSpace ℝ (Fin n))}
+  {P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ}
+  (hP : (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily q K)) P = 0)
+  (v : GenericRigidity.Jets.MetricVariable n K) (hv : GenericRigidity.Jets.order ↑v.2 = K) (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) (hg : ContDiffOn ℝ (↑⊤) g U) (hi : ∀ y ∈ U, Function.Injective ⇑(fderiv ℝ f y))
+  (hm :
+    ∀ (a b : EuclideanSpace ℝ (Fin n)),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  (hcondition :
+    ∀ x ∈ U,
+      (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet (K + 1) f x)))
+          (GenericRigidity.LocalRigidity.metricSymbolCondition q P v) ≠
+        0)
+  (hpencil : ∀ x ∈ U, GenericRigidity.LocalRigidity.HasSeparatingHessianPencils f x)
+  (I : Fin q ↪ GenericRigidity.Local.DerivativeRow n)
+  (hI :
+    ∀ x ∈ U,
+      ((GenericRigidity.Local.derivativeMatrix
+                GenericRigidity.LocalRigidity.primary_prolongation_eq_zero_of_common_symbol_on._proof_1
+                (GenericRigidity.LocalRigidity.rawEuclideanJet 2 f x)).submatrix
+            (⇑I) id).det ≠
+        0)
+  (d : ℕ) (x : EuclideanSpace ℝ (Fin n)) :
+  x ∈ U →
+    ∀ (a : Fin q),
+      (GenericRigidity.Local.evaluatedProlongation I d
+              (GenericRigidity.LocalRigidity.rawEuclideanJet (2 + d) f x)).mulVec
+          (GenericRigidity.LocalRigidity.rawEuclideanJet (2 + d) g x a) =
+        0
+GenericRigidity.LocalRigidity.GraphRows.scalarChart_kernel_of_common_symbol_on {k K : ℕ}
+  {f g :
+    EuclideanSpace ℝ (Fin (k + 2)) → EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))}
+  {U : Set (EuclideanSpace ℝ (Fin (k + 2)))} {P : MvPolynomial (GenericRigidity.Jets.MetricVariable (k + 2) K) ℝ}
+  (hP :
+    (MvPolynomial.aeval
+          (GenericRigidity.Jets.metricJetFamily (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) K))
+        P =
+      0)
+  (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U) (hg : ContDiffOn ℝ (↑⊤) g U)
+  (hi : ∀ y ∈ U, Function.Injective ⇑(fderiv ℝ f y))
+  (hm :
+    ∀ (a b : EuclideanSpace ℝ (Fin (k + 2))),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  (htop :
+    ∀ x ∈ U,
+      ∃ d α,
+        GenericRigidity.Jets.order ↑α = K ∧
+          (MvPolynomial.eval (GenericRigidity.LocalRigidity.euclideanMetricJet K f x))
+              ((MvPolynomial.pderiv (d, α)) P) ≠
+            0)
+  (hpencil : ∀ x ∈ U, GenericRigidity.LocalRigidity.HasSeparatingHessianPencils f x)
+  (x : EuclideanSpace ℝ (Fin (k + 2))) :
+  x ∈ U →
+    ∀ (a : Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k)),
+      GenericRigidity.LocalRigidity.rawEuclideanJet (k + 4) g x a ∈
+        (GenericRigidity.LocalRigidity.GraphRows.scalarChartOperator k
+            (GenericRigidity.LocalRigidity.rawEuclideanJet (k + 4) f x)).ker
+GenericRigidity.LocalRigidity.GraphRows.exists_local_motion_of_common_symbol {k K : ℕ}
+  {f g :
+    EuclideanSpace ℝ (Fin (k + 2)) → EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))}
+  {U : Set (EuclideanSpace ℝ (Fin (k + 2)))} {P : MvPolynomial (GenericRigidity.Jets.MetricVariable (k + 2) K) ℝ}
+  (hP :
+    (MvPolynomial.aeval
+          (GenericRigidity.Jets.metricJetFamily (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) K))
+        P =
+      0)
+  (hU : IsOpen U) (hf : ContDiffOn ℝ (↑⊤) f U) (hg : ContDiffOn ℝ (↑⊤) g U)
+  (hi : ∀ y ∈ U, Function.Injective ⇑(fderiv ℝ f y))
+  (hm :
+    ∀ (a b : EuclideanSpace ℝ (Fin (k + 2))),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  (htop :
+    ∀ x ∈ U,
+      ∃ d α,
+        GenericRigidity.Jets.order ↑α = K ∧
+          (MvPolynomial.eval (GenericRigidity.LocalRigidity.euclideanMetricJet K f x))
+              ((MvPolynomial.pderiv (d, α)) P) ≠
+            0)
+  (hpencil : ∀ x ∈ U, GenericRigidity.LocalRigidity.HasSeparatingHessianPencils f x)
+  {x : EuclideanSpace ℝ (Fin (k + 2))} (hx : x ∈ U)
+  (hchart :
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet (k + 4) f x)))
+        (GenericRigidity.LocalRigidity.GraphRows.scalarKernelChart k).polynomial ≠
+      0) :
+  ∃ Q v, g =ᶠ[nhds x] fun y => Q (f y) + v
+GenericRigidity.LocalRigidity.GraphRows.exists_local_motion_of_metricSymbolCondition {k K : ℕ}
+  {f g :
+    EuclideanSpace ℝ (Fin (k + 2)) → EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))}
+  {U : Set (EuclideanSpace ℝ (Fin (k + 2)))} {P : MvPolynomial (GenericRigidity.Jets.MetricVariable (k + 2) K) ℝ}
+  (hP :
+    (MvPolynomial.aeval
+          (GenericRigidity.Jets.metricJetFamily (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) K))
+        P =
+      0)
+  (v : GenericRigidity.Jets.MetricVariable (k + 2) K) (hv : GenericRigidity.Jets.order ↑v.2 = K) (hU : IsOpen U)
+  (hf : ContDiffOn ℝ (↑⊤) f U) (hg : ContDiffOn ℝ (↑⊤) g U) (hi : ∀ y ∈ U, Function.Injective ⇑(fderiv ℝ f y))
+  (hm :
+    ∀ (a b : EuclideanSpace ℝ (Fin (k + 2))),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  (hcondition :
+    ∀ x ∈ U,
+      (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet (K + 1) f x)))
+          (GenericRigidity.LocalRigidity.metricSymbolCondition (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) P
+            v) ≠
+        0)
+  (hpencil : ∀ x ∈ U, GenericRigidity.LocalRigidity.HasSeparatingHessianPencils f x)
+  {x : EuclideanSpace ℝ (Fin (k + 2))} (hx : x ∈ U)
+  (hchart :
+    (MvPolynomial.eval (Function.uncurry (GenericRigidity.LocalRigidity.rawEuclideanJet (k + 4) f x)))
+        (GenericRigidity.LocalRigidity.GraphRows.scalarKernelChart k).polynomial ≠
+      0) :
+  ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b
+GenericRigidity.LocalRigidity.GraphRows.commonSymbolChartPoints.{u_1} {k K : ℕ} {M : Type u_1} [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin (k + 2))) M] (P : MvPolynomial (GenericRigidity.Jets.MetricVariable (k + 2) K) ℝ)
+  (v : GenericRigidity.Jets.MetricVariable (k + 2) K)
+  (f :
+    ContMDiffMap (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (k + 2))))
+      (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k)))) M
+      (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))) ↑⊤) :
+  Set M
+GenericRigidity.LocalRigidity.GraphRows.exists_global_motion_of_full_rank_and_common_symbol.{u_1} {k K s : ℕ}
+  {M : Type u_1} [TopologicalSpace M] [ChartedSpace (EuclideanSpace ℝ (Fin (k + 2))) M]
+  [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (k + 2)))) (↑⊤) M] [PreconnectedSpace M] (hs : 2 ≤ s)
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable (k + 2) K) ℝ)
+  (v : GenericRigidity.Jets.MetricVariable (k + 2) K)
+  (hP :
+    (MvPolynomial.aeval
+          (GenericRigidity.Jets.metricJetFamily (GenericRigidity.LocalRigidity.GraphRows.modelTarget k) K))
+        P =
+      0)
+  (hv : GenericRigidity.Jets.order ↑v.2 = K)
+  (f :
+    ContMDiffMap (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (k + 2))))
+      (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k)))) M
+      (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))) ↑⊤)
+  (hrank :
+    ∀ (x : M),
+      ∃ e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (k + 2)))) (↑⊤) M,
+        x ∈ e.source ∧
+          ¬(GenericRigidity.Local.derivativeMatrix hs
+                  (GenericRigidity.LocalRigidity.rawEuclideanJet s (⇑f ∘ ↑e.symm) (↑e x))).rank <
+              GenericRigidity.LocalRigidity.GraphRows.modelTarget k)
+  (hd : Dense (GenericRigidity.LocalRigidity.GraphRows.commonSymbolChartPoints P v f))
+  (g :
+    ContMDiffMap (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (k + 2))))
+      (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k)))) M
+      (EuclideanSpace ℝ (Fin (GenericRigidity.LocalRigidity.GraphRows.modelTarget k))) ↑⊤) :
+  GenericRigidity.pullbackMetric g = GenericRigidity.pullbackMetric f → ∃ Q b, ∀ (x : M), g x = Q (f x) + b

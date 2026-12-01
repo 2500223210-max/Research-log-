@@ -1,0 +1,56 @@
+GenericRigidity/Jets/JetCongruence.lean:54:4: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+GenericRigidity/Jets/JetCongruence.lean:62:20: warning: `ContinuousLinearMap.neg_apply` has been deprecated: Use `neg_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.neg_apply` to `neg_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵n̵e̵g̵_̵a̵p̵p̵l̵y̵n̲e̲g̲_̲a̲p̲p̲l̲y̲
+GenericRigidity/Jets/JetCongruence.lean:72:13: warning: `ContinuousLinearMap.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+GenericRigidity/Jets/JetCongruence.lean:72:44: warning: `ContinuousLinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+GenericRigidity/Jets/JetCongruence.lean:100:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  partialWord w f c
+in the target expression
+  (fun x => partialWord w f x + partialWord w h x) c = (fun x => partialWord w g x + partialWord w k x) c
+
+n s : ℕ
+c : Fin n → ℝ
+f g h k : (Fin n → ℝ) → ℝ
+hfg : SameDerivatives s c f g
+hhk : SameDerivatives s c h k
+hf : ContDiff ℝ ∞ f
+hg : ContDiff ℝ ∞ g
+hh : ContDiff ℝ ∞ h
+hk : ContDiff ℝ ∞ k
+w : List (Fin n)
+hw : w.length ≤ s
+⊢ (fun x => partialWord w f x + partialWord w h x) c = (fun x => partialWord w g x + partialWord w k x) c
+GenericRigidity/Jets/JetCongruence.lean:106:74: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  partialWord w f c
+in the target expression
+  (fun x => -partialWord w f x) c = (fun x => -partialWord w g x) c
+
+n s : ℕ
+c : Fin n → ℝ
+f g : (Fin n → ℝ) → ℝ
+hfg : SameDerivatives s c f g
+hf : ContDiff ℝ ∞ f
+hg : ContDiff ℝ ∞ g
+w : List (Fin n)
+hw : w.length ≤ s
+⊢ (fun x => -partialWord w f x) c = (fun x => -partialWord w g x) c
+GenericRigidity/Jets/JetCongruence.lean:123:25: error(lean.unknownIdentifier): Unknown constant `List.length_eq_zero.mp`

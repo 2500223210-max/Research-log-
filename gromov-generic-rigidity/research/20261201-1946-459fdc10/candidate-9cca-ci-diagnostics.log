@@ -1,0 +1,80 @@
+
+2026-12-01T14:11:15.1561686Z ✖ [6484/6510] Building GenericRigidity.Exceptional.CriticalJetClosure (6.3s)
+2026-12-01T14:11:15.1694889Z error: GenericRigidity/Exceptional/CriticalJetClosure.lean:82:22: Type mismatch
+2026-12-01T14:11:15.1700576Z   P
+2026-12-01T14:11:15.1740427Z has type
+2026-12-01T14:11:15.1770804Z   MvPolynomial (Fin q × JetIndex n (s + 1)) ℝ
+2026-12-01T14:11:15.1820669Z but is expected to have type
+2026-12-01T14:11:15.1851865Z   Ideal A
+2026-12-01T14:11:15.1910848Z error: GenericRigidity/Exceptional/CriticalJetClosure.lean:83:23: Type mismatch
+2026-12-01T14:11:15.1950419Z   hP
+2026-12-01T14:11:15.1980443Z has type
+2026-12-01T14:11:15.2030503Z   Type
+2026-12-01T14:11:15.2070523Z of sort `Type 1` but is expected to have type
+2026-12-01T14:11:15.2120547Z   P'.IsPrime
+2026-12-01T14:11:15.2160454Z of sort `Prop`
+2026-12-01T14:11:15.2210815Z warning: GenericRigidity/Exceptional/CriticalJetClosure.lean:83:2: Try this: 
+2026-12-01T14:11:15.2250643Z   letI̵
+2026-12-01T14:11:15.2280406Z 
+2026-12-01T14:11:15.2300627Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:11:15.2330674Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:11:15.2340968Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:11:15.2370365Z 
+2026-12-01T14:11:15.2380829Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:11:15.2410916Z error: GenericRigidity/Exceptional/CriticalJetClosure.lean:85:34: Application type mismatch: The argument
+2026-12-01T14:11:15.2430669Z   ψ
+2026-12-01T14:11:15.2448625Z has type
+2026-12-01T14:11:15.2471124Z   @AlgHom ℝ L (A ⧸ P') Real.instCommSemiring OreLocalization.instSemiring (Ideal.Quotient.semiring P')
+2026-12-01T14:11:15.2490970Z     OreLocalization.instAlgebra (Ideal.instAlgebraQuotient ℝ P')
+2026-12-01T14:11:15.2520628Z but is expected to have type
+2026-12-01T14:11:15.2521643Z   @AlgHom ℝ (Localization.Away M) ?m.166 Real.instCommSemiring OreLocalization.instSemiring
+2026-12-01T14:11:15.2560713Z     CommRing.toCommSemiring.toSemiring OreLocalization.instAlgebra ?m.168
+2026-12-01T14:11:15.2580562Z in the application
+2026-12-01T14:11:15.2590563Z   localizedCoordinates M ψ
+2026-12-01T14:11:15.2640238Z 
+2026-12-01T14:11:15.2640961Z Note: The following definitions were not unfolded because their definition is not exposed:
+2026-12-01T14:11:15.2670693Z   OreLocalization.instAdd ↦ 1440
+
+2026-12-01T14:11:19.8821815Z ✖ [6496/6510] Building GenericRigidity.Exceptional.PolynomialJetGenericity (2.4s)
+2026-12-01T14:11:19.8859278Z error: GenericRigidity/Exceptional/PolynomialJetGenericity.lean:54:17: Failed to infer type of binder `hj`
+2026-12-01T14:11:19.8880861Z error: GenericRigidity/Exceptional/PolynomialJetGenericity.lean:38:45: unsolved goals
+2026-12-01T14:11:19.8910585Z n q s : ℕ
+2026-12-01T14:11:19.8940416Z M : Type u_1
+2026-12-01T14:11:19.8943736Z ι : Type u_2
+2026-12-01T14:11:19.8944208Z inst✝⁵ : TopologicalSpace M
+2026-12-01T14:11:19.8944711Z inst✝⁴ : ChartedSpace E M
+2026-12-01T14:11:19.8971038Z inst✝³ : IsManifold 𝓘(ℝ, E) ∞ M
+2026-12-01T14:11:19.8971540Z inst✝² : T2Space M
+2026-12-01T14:11:19.8972013Z inst✝¹ : SecondCountableTopology M
+2026-12-01T14:11:19.8972509Z inst✝ : Countable ι
+2026-12-01T14:11:19.8972932Z C : CompactChartCover ι E M
+2026-12-01T14:11:19.8973443Z f : C^∞⟮𝓘(ℝ, E), M; 𝓘(ℝ, F), F⟯
+2026-12-01T14:11:19.8974004Z r : ℕ → MvPolynomial (Fin q × JetIndex n s) ℝ
+2026-12-01T14:11:19.8974500Z m : ℕ
+2026-12-01T14:11:19.8974806Z a : ℝ
+2026-12-01T14:11:19.8975137Z ha : a ≠ 0
+2026-12-01T14:11:19.8975467Z hend : r m = MvPolynomial.C a
+2026-12-01T14:11:19.8975869Z havoid :
+2026-12-01T14:11:19.8976210Z   ∀ j < m,
+2026-12-01T14:11:19.8976547Z     ∀ (i : ι),
+2026-12-01T14:11:19.8976913Z       ∀ x ∈ C.block i,
+2026-12-01T14:11:19.8977282Z         Function.uncurry
+2026-12-01T14:11:19.8977787Z             (jetAt (s + 1) (euclideanChartCoordinates (C.chart i) f)
+2026-12-01T14:11:19.8978694Z               ((PiLp.continuousLinearEquiv 2 ℝ fun x => ℝ) (↑(C.chart i) x))) ∉
+2026-12-01T14:11:19.8979400Z           criticalBadFiber (r j) (r (j + 1))
+2026-12-01T14:11:19.8980471Z W : Set M
+2026-12-01T14:11:19.9005194Z hW : IsOpen[inst✝⁵] W
+2026-12-01T14:11:19.9005703Z x : M
+2026-12-01T14:11:19.9006131Z hx : x ∈ W
+2026-12-01T14:11:19.9006569Z hxc : x ∈ ⋃ i, interior (C.block i)
+2026-12-01T14:11:19.9007066Z i : ι
+2026-12-01T14:11:19.9007493Z hxi : x ∈ interior (C.block i)
+2026-12-01T14:11:19.9007987Z e : OpenPartialHomeomorph M E := C.chart i
+2026-12-01T14:11:19.9008745Z X : E ≃L[ℝ] Fin n → ℝ := PiLp.continuousLinearEquiv 2 ℝ fun x => ℝ
+2026-12-01T14:11:19.9009489Z U : Set (Fin n → ℝ) := ⇑X '' ↑e '' interior (C.block i)
+2026-12-01T14:11:19.9010288Z hs : interior (C.block i) ⊆ e.source
+2026-12-01T14:11:19.9010754Z hU : IsOpen U
+2026-12-01T14:11:19.9011228Z hsub : U ⊆ euclideanChartTarget e
+2026-12-01T14:11:19.9011949Z hf : ContDiffOn ℝ ∞ (euclideanChartCoordinates e f) U
+2026-12-01T14:11:19.9012670Z ⊢ (W ∩ chartPolynomialGood C f (r 0)).Nonempty
+2026-12-01T14:11:19.9013639Z error: GenericRigidity/Exceptional/PolynomialJetGenericity.lean:84:80: unexpected token ':'; expected ')'

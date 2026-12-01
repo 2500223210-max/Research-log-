@@ -1,0 +1,69 @@
+'GenericRigidity.Algebra.ModelElimination.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.splitRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selected_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selectedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_eq_scaled_eliminated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawPolynomial_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiff_rawPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.isOpen_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.one_mem_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.lastProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.undoWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiffOn_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.undoWeight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated_eq_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial_eq_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial_vanishes_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.finrank_eliminatedJetKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.smoothData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_smoothData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiff_rawSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_vanishes_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_vanishes_iff_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

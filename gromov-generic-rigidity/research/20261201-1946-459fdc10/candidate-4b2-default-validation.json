@@ -1,0 +1,2439 @@
+{
+  "actual_source_differences": {
+    "GenericRigidity/Exceptional/CriticalJetClosure.lean": [
+      "054b6fd901491284346224c3578e5ab10e7066d9",
+      "fd93b3f1a94cbf35b6ad87452c67a45dd6b70b23"
+    ],
+    "GenericRigidity/GenericRigidityAssembly.lean": [
+      "436195c51b81701d8c91f3f68066ca2c5fc70ffe",
+      "a2efbe287973c4b3ca8c17259ef453049be768f6"
+    ]
+  },
+  "audit_declarations": 2448,
+  "audit_modules": 152,
+  "axiom_free": 112,
+  "cached_project_modules": 149,
+  "cached_project_output_hashes": {
+    "GenericRigidity.Algebra.FiniteJetKernel": {
+      "lake_source_hash": "4ce7cc3e182a14a5",
+      "project_blob": "466da779d218e52121a6c0317fed1fa6e83b6179",
+      "verified_outputs": {
+        "ir": "c006fbd9f1fbd259",
+        "ir.sig": "ffee78b277b72868",
+        "olean": "1cf065fee091b7d9",
+        "olean.private": "515990fc13acd35a",
+        "olean.server": "2bd7481463ce4e9a"
+      }
+    },
+    "GenericRigidity.Algebra.ScalarDimension": {
+      "lake_source_hash": "d1d26c0fa036f195",
+      "project_blob": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926",
+      "verified_outputs": {
+        "ir": "4d7b4c2cd100fbbe",
+        "ir.sig": "0e38edeac73f7380",
+        "olean": "ae7b7cdd77b00bfd",
+        "olean.private": "32327c1c48b7cb4c",
+        "olean.server": "ad3fa0ecb6ba1d15"
+      }
+    },
+    "GenericRigidity.Algebra.ScalarModel": {
+      "lake_source_hash": "3ffa7d6fd9849a95",
+      "project_blob": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1",
+      "verified_outputs": {
+        "ir": "71f8fdd13f7926f3",
+        "ir.sig": "912f26896be1f196",
+        "olean": "aec1e5f36c8f6e69",
+        "olean.private": "8be9ae479ae25e4a",
+        "olean.server": "146ee549a14c0e51"
+      }
+    },
+    "GenericRigidity.Complementary": {
+      "lake_source_hash": "c68c8f1daecf8a97",
+      "project_blob": "026f804cec8b344c037e0f83796759c19f90da4f",
+      "verified_outputs": {
+        "ir": "7aa9455784e851ba",
+        "ir.sig": "bf9e622b6b30782d",
+        "olean": "503c19c0c7f23290",
+        "olean.private": "33df9b0fd3658e43",
+        "olean.server": "eb6967cc59b88250"
+      }
+    },
+    "GenericRigidity.Congruence": {
+      "lake_source_hash": "3b781a4f9988aa20",
+      "project_blob": "2f19d03fdcb8b8b4f5bc864eacacac70bb02701d",
+      "verified_outputs": {
+        "ir": "5e338455cd47c4e6",
+        "ir.sig": "3deea09b9f78fcf9",
+        "olean": "107d6aa264a58ddc",
+        "olean.private": "af252de798218b95",
+        "olean.server": "c541ba293f744ef9"
+      }
+    },
+    "GenericRigidity.Exceptional.AlgebraicCoverInduction": {
+      "lake_source_hash": "985be5adce89ccf4",
+      "project_blob": "d27c9991240a634c9cc9fe9ea8219454471c151e",
+      "verified_outputs": {
+        "ir": "81668ddc873d49ef",
+        "ir.sig": "53f9397339d9a1cd",
+        "olean": "940c600e925af0c4",
+        "olean.private": "d4748992573b43df",
+        "olean.server": "6c14bc26f7ead2af"
+      }
+    },
+    "GenericRigidity.Exceptional.AugmentedSymbol": {
+      "lake_source_hash": "3aef6dac30676203",
+      "project_blob": "73f5db69822143528371cacaabb35a3a6fdf0e37",
+      "verified_outputs": {
+        "ir": "a2f40b01b522d5ff",
+        "ir.sig": "a41d2f7e1fb0d8e2",
+        "olean": "270147e64d8c1cb4",
+        "olean.private": "72f7fd94fbaa9242",
+        "olean.server": "d6bd4f5d2cf8fcde"
+      }
+    },
+    "GenericRigidity.Exceptional.AvoidanceOpenness": {
+      "lake_source_hash": "22817d83ef9c9425",
+      "project_blob": "227087f26062a8de0749ae7c3916778ff36a6f53",
+      "verified_outputs": {
+        "ir": "f1b063688a9689f0",
+        "ir.sig": "7d6d29ad11ec72e8",
+        "olean": "daee594575fab6b7",
+        "olean.private": "d4b9bdf0804274f3",
+        "olean.server": "1cac09db9574ed9c"
+      }
+    },
+    "GenericRigidity.Exceptional.ChartPerturbation": {
+      "lake_source_hash": "4b92075505f10ab1",
+      "project_blob": "d202d9e149d00e066b2ec9af7e78366cb1692249",
+      "verified_outputs": {
+        "ir": "38bc359f178e72b8",
+        "ir.sig": "fff2c3eb8dba755d",
+        "olean": "1272c8c3b51c2db2",
+        "olean.private": "81173cad513caf2c",
+        "olean.server": "0ea964aabc3ddb76"
+      }
+    },
+    "GenericRigidity.Exceptional.ChartTrdeg": {
+      "lake_source_hash": "807fe2bfd3432ac1",
+      "project_blob": "905221fce5239588c9c59d71851b45fa1e9d675d",
+      "verified_outputs": {
+        "ir": "81bc62c98018350b",
+        "ir.sig": "17d90213735ae6a7",
+        "olean": "937171668046afea",
+        "olean.private": "546121ed21199e4a",
+        "olean.server": "ffb83998200b2ccc"
+      }
+    },
+    "GenericRigidity.Exceptional.ClosedPolynomialCover": {
+      "lake_source_hash": "f2436f73d09b2479",
+      "project_blob": "40e72517b7e8b08d83b545185b21bdf3fe7adf50",
+      "verified_outputs": {
+        "ir": "7419c9569cf611b2",
+        "ir.sig": "fedf0ee9638e7db6",
+        "olean": "3885f64053a003a8",
+        "olean.private": "0822c5f6bc0d2d08",
+        "olean.server": "152b18bb8a1585c3"
+      }
+    },
+    "GenericRigidity.Exceptional.CountableCover": {
+      "lake_source_hash": "f4933289ca577def",
+      "project_blob": "620a3053c82ab7d232063e4ba1fa79060dd5846e",
+      "verified_outputs": {
+        "ir": "3afa973cad6bcc7b",
+        "ir.sig": "7adadcdf1bfd4d5e",
+        "olean": "d345a49aa83c733d",
+        "olean.private": "f0e8772be4cf6b9f",
+        "olean.server": "1c8c197b95e01f2e"
+      }
+    },
+    "GenericRigidity.Exceptional.CriticalJetAffine": {
+      "lake_source_hash": "b0953f25d937f13e",
+      "project_blob": "76325e6188d1a69bb480df3e40882e470e23e563",
+      "verified_outputs": {
+        "ir": "f999e80e08b9a8f9",
+        "ir.sig": "0c79fb95dd582dc8",
+        "olean": "8507f64be30eda97",
+        "olean.private": "d203186cd12433c1",
+        "olean.server": "ae55ff939dd282a2"
+      }
+    },
+    "GenericRigidity.Exceptional.CriticalJetSymbol": {
+      "lake_source_hash": "f1ee8441e514e517",
+      "project_blob": "649acb081570d72986b52c5533a3abcbedb00fe5",
+      "verified_outputs": {
+        "ir": "0d7cddc2a41df7eb",
+        "ir.sig": "c281e99f755a1e9c",
+        "olean": "f40ef69c98f68e31",
+        "olean.private": "06def5a10409bd4d",
+        "olean.server": "87b783873a1d7a0c"
+      }
+    },
+    "GenericRigidity.Exceptional.DenseNonvanishing": {
+      "lake_source_hash": "9e1ed19cd1ad8253",
+      "project_blob": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c",
+      "verified_outputs": {
+        "ir": "3b54b509ce6f7cb4",
+        "ir.sig": "bfe54aac902abb68",
+        "olean": "ee3a9916fbf1f407",
+        "olean.private": "cb1c102bb4b2fa59",
+        "olean.server": "c909143dea9b09e6"
+      }
+    },
+    "GenericRigidity.Exceptional.JetRankCodimension": {
+      "lake_source_hash": "264e5b53df1169f6",
+      "project_blob": "9161fb179482bd7f00f0fd051004205889e47196",
+      "verified_outputs": {
+        "ir": "fd99363fcbc303c4",
+        "ir.sig": "f313d3c488f01cfe",
+        "olean": "fa12e1dc4b2c6280",
+        "olean.private": "15cb0cd6a64d11fe",
+        "olean.server": "7139f00a47d6127c"
+      }
+    },
+    "GenericRigidity.Exceptional.JetRankProjection": {
+      "lake_source_hash": "97569abb1760d804",
+      "project_blob": "491899678f552c41f78a4d871972dbb4887443be",
+      "verified_outputs": {
+        "ir": "2711776b780860bb",
+        "ir.sig": "c9b266061a8eed93",
+        "olean": "6a42bce982d404ec",
+        "olean.private": "36d71d4227337b60",
+        "olean.server": "9ad477209118c8b8"
+      }
+    },
+    "GenericRigidity.Exceptional.PolynomialBadSet": {
+      "lake_source_hash": "d124528b5a7e2a76",
+      "project_blob": "3fce5a54c48adb2d9a8d3d9e02ad2347e2393a71",
+      "verified_outputs": {
+        "ir": "647100b063759d17",
+        "ir.sig": "269c3268a700e323",
+        "olean": "fec4749743cf2310",
+        "olean.private": "f3808953d5fae711",
+        "olean.server": "9b9519a58a01bede"
+      }
+    },
+    "GenericRigidity.Exceptional.PolynomialDescent": {
+      "lake_source_hash": "c8755b9170c3e072",
+      "project_blob": "2d2fa55389323e9d69d8698fbfde5b2930082a8c",
+      "verified_outputs": {
+        "ir": "4f9ee7dec7bfff19",
+        "ir.sig": "bf792fa0ac66c035",
+        "olean": "9b5d5a94aec236ee",
+        "olean.private": "9d7553bb95d36fff",
+        "olean.server": "b326ea964594012c"
+      }
+    },
+    "GenericRigidity.Exceptional.PolynomialJetAvoidance": {
+      "lake_source_hash": "c058489efc1adba8",
+      "project_blob": "5cea998a284a01aad5f0b6da06e806f9bcbe2f3b",
+      "verified_outputs": {
+        "ir": "4c82f45629b65405",
+        "ir.sig": "3c4e2ba7a9f16a24",
+        "olean": "535c2573de244a00",
+        "olean.private": "85e44dab4789783e",
+        "olean.server": "8f3bd21e60aab4aa"
+      }
+    },
+    "GenericRigidity.Exceptional.PolynomialJetGenericity": {
+      "lake_source_hash": "5e6a387f1b8ee5f3",
+      "project_blob": "42739342be871bd0ff6fcc45090da0c009cb529f",
+      "verified_outputs": {
+        "ir": "de4d3cabded42930",
+        "ir.sig": "f9d164647e52c17f",
+        "olean": "21b6164cab55dfef",
+        "olean.private": "f21c46b3e5191633",
+        "olean.server": "450474ca330a715b"
+      }
+    },
+    "GenericRigidity.Exceptional.PolynomialSymbol": {
+      "lake_source_hash": "bf140f6ff970ae82",
+      "project_blob": "30e3c648e89fe2cb07237f5d735dd55abca670c4",
+      "verified_outputs": {
+        "ir": "ca8bb1381c2a666c",
+        "ir.sig": "38822c2632532fb9",
+        "olean": "977a09a14ba00e10",
+        "olean.private": "39d01d08031b536c",
+        "olean.server": "0f2d5820c6528fbd"
+      }
+    },
+    "GenericRigidity.Exceptional.PrimeCoordinates": {
+      "lake_source_hash": "aedaa3f311a160e2",
+      "project_blob": "2ed7c7759d1d1db349fdf71b3437fa36105f59b5",
+      "verified_outputs": {
+        "ir": "5a9f31fca89aebed",
+        "ir.sig": "c52b5f9a6df549a7",
+        "olean": "1cdce433326e53a3",
+        "olean.private": "0896fe9481463f35",
+        "olean.server": "fba6e454a5ead0bb"
+      }
+    },
+    "GenericRigidity.Exceptional.PrimeTrdeg": {
+      "lake_source_hash": "05b97bd8bdb3ecda",
+      "project_blob": "2abbb709a7ce42d230462877c7f094ac53afbb58",
+      "verified_outputs": {
+        "ir": "916a9fc4e31a17f5",
+        "ir.sig": "13dfda1b55dfa5a3",
+        "olean": "1e5d01a8265f3564",
+        "olean.private": "7b1ea9a60e6f43db",
+        "olean.server": "62b601a767203211"
+      }
+    },
+    "GenericRigidity.Exceptional.PrimeTriangularCover": {
+      "lake_source_hash": "515b4ea3e0da9d77",
+      "project_blob": "55b8b56eaea4c252aecb864902865301d2b65200",
+      "verified_outputs": {
+        "ir": "fa0fb31ee7d55d1a",
+        "ir.sig": "75b01148bb4a7618",
+        "olean": "e5a53ef6eaf13c0e",
+        "olean.private": "df755d96c36359c4",
+        "olean.server": "0491eea7894fa905"
+      }
+    },
+    "GenericRigidity.Exceptional.Rank": {
+      "lake_source_hash": "2b83f79570468a8c",
+      "project_blob": "5b94b333cb6708ab676bb56fa3afb5d07f4f69a4",
+      "verified_outputs": {
+        "ir": "84f77ade44ef4974",
+        "ir.sig": "52143ad2796edc02",
+        "olean": "c1624e103b27f0a4",
+        "olean.private": "23c4e92e9a14468a",
+        "olean.server": "028c37839307d120"
+      }
+    },
+    "GenericRigidity.Exceptional.RankCharts": {
+      "lake_source_hash": "2a2a6b92d34dd6b3",
+      "project_blob": "3062724e0bf2d7450f00b7e26420c6060f5a630d",
+      "verified_outputs": {
+        "ir": "e3678696e71b01f6",
+        "ir.sig": "95d16a60d884686c",
+        "olean": "dfdc20c03a8b94c3",
+        "olean.private": "b49e38cb842b6142",
+        "olean.server": "a54084bcc533c02f"
+      }
+    },
+    "GenericRigidity.Exceptional.RankDimension": {
+      "lake_source_hash": "7786001776b4da64",
+      "project_blob": "82dde7474ce83d994a2c42ddf89bc54bdefc8a2a",
+      "verified_outputs": {
+        "ir": "5fc403d04d7f31c2",
+        "ir.sig": "b2e3692a8c3218cd",
+        "olean": "69cd1330913f9d2c",
+        "olean.private": "79d3bea907567a94",
+        "olean.server": "9bbf15ceb0de506b"
+      }
+    },
+    "GenericRigidity.Exceptional.RankDimensionCharts": {
+      "lake_source_hash": "eee90e24c84e95cb",
+      "project_blob": "04f0a6b9bfde0d878b0f37191a73a4e229a7bf77",
+      "verified_outputs": {
+        "ir": "bc6fbbbe9c5e6eab",
+        "ir.sig": "501df7141280187e",
+        "olean": "88388a7dfe4567cb",
+        "olean.private": "d35b12964c09b0d6",
+        "olean.server": "c94fa3f335f0b887"
+      }
+    },
+    "GenericRigidity.Exceptional.RankGenericity": {
+      "lake_source_hash": "7c60a43e6f3cda0b",
+      "project_blob": "0b0feb18d0e42785cf93f11d445afb4baea3f15c",
+      "verified_outputs": {
+        "ir": "5d668b1d005abde6",
+        "ir.sig": "87d71de437036702",
+        "olean": "bb4d5d9b209535be",
+        "olean.private": "d43e31be764d7c0a",
+        "olean.server": "c2bab783023b58f7"
+      }
+    },
+    "GenericRigidity.Exceptional.RankPerturbations": {
+      "lake_source_hash": "38bbdb91592f47de",
+      "project_blob": "bcd5613c02840822849a48f4e7d1806282d3b06d",
+      "verified_outputs": {
+        "ir": "631855c14cdebcee",
+        "ir.sig": "9654e2b619477f59",
+        "olean": "fd6b04497d81cebd",
+        "olean.private": "8f4badf3b1cf6eda",
+        "olean.server": "c29f186fcbcc53c1"
+      }
+    },
+    "GenericRigidity.Exceptional.RegularLevel": {
+      "lake_source_hash": "ffe50b2dd03ff283",
+      "project_blob": "b90182c055508baad92973114f51818eefeeeba5",
+      "verified_outputs": {
+        "ir": "b096ee8b3c7740b7",
+        "ir.sig": "90df39d8241b50fc",
+        "olean": "6e13f4da541c326b",
+        "olean.private": "b1b5abdf155dd185",
+        "olean.server": "1c81035669ca0079"
+      }
+    },
+    "GenericRigidity.Exceptional.TaylorChartPerturbation": {
+      "lake_source_hash": "f4ca6f9d11153b3c",
+      "project_blob": "e80f6f6468e2ec8408b7ec3640dfb2ba28747051",
+      "verified_outputs": {
+        "ir": "535125978fe6520b",
+        "ir.sig": "a28910c8822d23fa",
+        "olean": "5a272d2ff07a1e99",
+        "olean.private": "12c192d6cd4e6a37",
+        "olean.server": "42654a09cf7511bc"
+      }
+    },
+    "GenericRigidity.Exceptional.TotalDerivative": {
+      "lake_source_hash": "636c35f4092ccf05",
+      "project_blob": "2bfe998ef77fba3d97dea9d02f717d093ce538bf",
+      "verified_outputs": {
+        "ir": "7e8cf87ac213a4ec",
+        "ir.sig": "5a192c08d997e50c",
+        "olean": "dff68390260dd00b",
+        "olean.private": "04db32f5275d0f84",
+        "olean.server": "bf8e84cae69d08a4"
+      }
+    },
+    "GenericRigidity.Exceptional.TriangularStrata": {
+      "lake_source_hash": "f58d16cd9c17fd69",
+      "project_blob": "64c478c02b3da97030149041c4b1628a5342165b",
+      "verified_outputs": {
+        "ir": "bcce032cb00941c4",
+        "ir.sig": "69e3fefe16cab101",
+        "olean": "c50df2c497fd1f84",
+        "olean.private": "156955ccf009df5b",
+        "olean.server": "28f67b0d60829e03"
+      }
+    },
+    "GenericRigidity.Exceptional.VanishingIdeal": {
+      "lake_source_hash": "579dbcab1a3b94e6",
+      "project_blob": "89cc70d808d978d136a465c81680c3404a530622",
+      "verified_outputs": {
+        "ir": "1de2a90bdc4b69f6",
+        "ir.sig": "85c520fa02977e8e",
+        "olean": "013368671a339b98",
+        "olean.private": "e4a05699f9bd14b5",
+        "olean.server": "329d8584d0b450d2"
+      }
+    },
+    "GenericRigidity.Global.DenseGluing": {
+      "lake_source_hash": "6174d52e5c181226",
+      "project_blob": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7",
+      "verified_outputs": {
+        "ir": "ce18eee601aa2b6d",
+        "ir.sig": "5dcbded084bc3b42",
+        "olean": "376b660986ed2af5",
+        "olean.private": "e49a2d36b828f56e",
+        "olean.server": "2f4d53633228fb24"
+      }
+    },
+    "GenericRigidity.Global.FrameFields": {
+      "lake_source_hash": "57ab7b3f8277f0b0",
+      "project_blob": "ddcef02fbb367447743edb41a2eddfe93c50fc0a",
+      "verified_outputs": {
+        "ir": "5dc403b2e9547286",
+        "ir.sig": "17c933e1448abac2",
+        "olean": "b5099096960486b7",
+        "olean.private": "32ba75ab046f6d58",
+        "olean.server": "a4c4a4f6201f95f7"
+      }
+    },
+    "GenericRigidity.Global.LocalMotionFields": {
+      "lake_source_hash": "4ba232e1500d0b35",
+      "project_blob": "dd9ea926a6e12098f610107312add15355b70ed5",
+      "verified_outputs": {
+        "ir": "c21c34addc7f1e63",
+        "ir.sig": "a590ddb7577e2079",
+        "olean": "4ea3ba44f43c3ef6",
+        "olean.private": "daf1aa3501be514b",
+        "olean.server": "cd8f9285cdb6acda"
+      }
+    },
+    "GenericRigidity.Globalization": {
+      "lake_source_hash": "51a7d1d071f47b4e",
+      "project_blob": "48231e3996756e8947ed474a226209b74971ae94",
+      "verified_outputs": {
+        "ir": "e8cac87b15507fa5",
+        "ir.sig": "e869f0af595a9ed4",
+        "olean": "9818205c92d216ec",
+        "olean.private": "d1320ed251f38b6b",
+        "olean.server": "61d9c7b5dc169e2b"
+      }
+    },
+    "GenericRigidity.Globalization.ChartGluing": {
+      "lake_source_hash": "ad493d2cc5af884e",
+      "project_blob": "e40275a08c66f883ca6d77e7a8d13950df6cddba",
+      "verified_outputs": {
+        "ir": "2294b294b340d363",
+        "ir.sig": "409bad5d45e4409b",
+        "olean": "8e8e3991d5a846d4",
+        "olean.private": "ad4afee449434796",
+        "olean.server": "384f2546b124fc78"
+      }
+    },
+    "GenericRigidity.Globalization.DenseConstancy": {
+      "lake_source_hash": "0b8b37f2b87ea807",
+      "project_blob": "c7b2652a0b451fd96202c57db025ae31a92c0138",
+      "verified_outputs": {
+        "ir": "63797d70becb3000",
+        "ir.sig": "5e8072468b75816e",
+        "olean": "0de226d04e955a62",
+        "olean.private": "7e9245a165d7c5ed",
+        "olean.server": "670b8ec14c43987c"
+      }
+    },
+    "GenericRigidity.Globalization.Frames": {
+      "lake_source_hash": "4888b4b4efa294bc",
+      "project_blob": "6c8678a6d0e7c2a4b1e8ae650463775cc498b781",
+      "verified_outputs": {
+        "ir": "4936350f544bbcb4",
+        "ir.sig": "ccb25006b1b110c4",
+        "olean": "19986064a1573818",
+        "olean.private": "c81a15e4788f02a2",
+        "olean.server": "861dbcf67833a9b6"
+      }
+    },
+    "GenericRigidity.Globalization.GlobalMotion": {
+      "lake_source_hash": "66afeb84852b0433",
+      "project_blob": "c326bf0ac2909acba522ae58c80a99ded13d3f13",
+      "verified_outputs": {
+        "ir": "8c9a8999aed01e04",
+        "ir.sig": "f32eb8e0739f909f",
+        "olean": "e038c717bb77ddd7",
+        "olean.private": "ee0f3f65eb096932",
+        "olean.server": "8ff4fc6177122ac7"
+      }
+    },
+    "GenericRigidity.Globalization.MotionDerivatives": {
+      "lake_source_hash": "c7f2893455c16284",
+      "project_blob": "e44650eab850b950ccf6363515d52db2904d8fd0",
+      "verified_outputs": {
+        "ir": "7aae242d478009c5",
+        "ir.sig": "72b62c014451ec92",
+        "olean": "956e04e741ced072",
+        "olean.private": "916dd98f7773244b",
+        "olean.server": "6c30715231b5a1de"
+      }
+    },
+    "GenericRigidity.Glue.Frames": {
+      "lake_source_hash": "05996c19420c5fe4",
+      "project_blob": "a0042df0aee6fc462768f7603d9be92df6ce0a1d",
+      "verified_outputs": {
+        "ir": "6a8b42e4311cff61",
+        "ir.sig": "472cea8b4c091172",
+        "olean": "7a5bf81cf62d0233",
+        "olean.private": "ec83d13c53f2b120",
+        "olean.server": "e72af4fe09f97d19"
+      }
+    },
+    "GenericRigidity.Gluing.DenseDerivative": {
+      "lake_source_hash": "306456448531b24c",
+      "project_blob": "802cf88e85863bdb49a16837195f864f4e29be2c",
+      "verified_outputs": {
+        "ir": "062b4ea31d2d7967",
+        "ir.sig": "16de6a4d8d1bf552",
+        "olean": "afd59dbf546970a5",
+        "olean.private": "62a84157de47dbac",
+        "olean.server": "da947a1aaf2784e9"
+      }
+    },
+    "GenericRigidity.Gluing.DerivativeTransport": {
+      "lake_source_hash": "347c9bcf37de339f",
+      "project_blob": "e446c3c3d7d80b82aef803c4d2448815811e3f4c",
+      "verified_outputs": {
+        "ir": "fc27858379d7228c",
+        "ir.sig": "75c10a2d9a59b296",
+        "olean": "b412e089dc103d9b",
+        "olean.private": "b9f1b1946f4ff20a",
+        "olean.server": "0fbd492ce1680f7e"
+      }
+    },
+    "GenericRigidity.Gluing.Frames": {
+      "lake_source_hash": "850c83ba5ccf29d7",
+      "project_blob": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa",
+      "verified_outputs": {
+        "ir": "6312401ba3f70f1d",
+        "ir.sig": "5fbb5ef94e62d260",
+        "olean": "cf1e5b7a8381cda0",
+        "olean.private": "c8acbe4f80c2ad0b",
+        "olean.server": "51917dabad0e5b7e"
+      }
+    },
+    "GenericRigidity.Gluing.GlobalMotion": {
+      "lake_source_hash": "ade2d52cb65e9e96",
+      "project_blob": "826a497a4b18e9cd045c4801e83d39949885b314",
+      "verified_outputs": {
+        "ir": "9414ee85d2d98e49",
+        "ir.sig": "d078a87bc0f41f1c",
+        "olean": "ab5ad9153cfd0137",
+        "olean.private": "7f3f16d22f18045c",
+        "olean.server": "106e67e059cc5900"
+      }
+    },
+    "GenericRigidity.Gluing.LocalToGlobal": {
+      "lake_source_hash": "480a4ea658e76f14",
+      "project_blob": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60",
+      "verified_outputs": {
+        "ir": "9158deca4364a133",
+        "ir.sig": "dbd07832954f7eb4",
+        "olean": "360b7683ed7e2eb8",
+        "olean.private": "1736db748a4c8156",
+        "olean.server": "36ed9c12ec0667a5"
+      }
+    },
+    "GenericRigidity.Gluing.ManifoldFrames": {
+      "lake_source_hash": "cef8ed5de698f1fb",
+      "project_blob": "775608442eea8dde365bef03f72a37ecdb5b41fc",
+      "verified_outputs": {
+        "ir": "efc60ebc1e8a8684",
+        "ir.sig": "1d2282ab84cd75ff",
+        "olean": "0f78e0225f36eae0",
+        "olean.private": "99f204d8700e9e78",
+        "olean.server": "0cac67134ee8a708"
+      }
+    },
+    "GenericRigidity.GraphDerivatives": {
+      "lake_source_hash": "522c6d1680175546",
+      "project_blob": "cbefcfd5316ed434754ded17ae8e606187d23c96",
+      "verified_outputs": {
+        "ir": "b540e4bc8b3b0aa5",
+        "ir.sig": "398b9ddb6444559b",
+        "olean": "e126323b0fb3eea7",
+        "olean.private": "726ceef632300019",
+        "olean.server": "f5a3c0407dabaa52"
+      }
+    },
+    "GenericRigidity.JetAlgebra": {
+      "lake_source_hash": "dafc40b242e1d1fe",
+      "project_blob": "855006675dd8cc1d1af445d5a9acfc73441fdb18",
+      "verified_outputs": {
+        "ir": "d40cf6fa4e8fb7cc",
+        "ir.sig": "68fd0c15284214ae",
+        "olean": "5452b4ba089efd25",
+        "olean.private": "7bb541c19098da0d",
+        "olean.server": "03f1dd2cdaa8b13b"
+      }
+    },
+    "GenericRigidity.JetBridges": {
+      "lake_source_hash": "0da6fe575c61d83c",
+      "project_blob": "8221ce4834f62f7e768e39d52eb04d5161bd0244",
+      "verified_outputs": {
+        "ir": "7650c6317a80cb13",
+        "ir.sig": "91d71588745f4a62",
+        "olean": "4df705a20ceeb816",
+        "olean.private": "eb89072834b04083",
+        "olean.server": "c5c5bba1ec602d60"
+      }
+    },
+    "GenericRigidity.Jets.Basic": {
+      "lake_source_hash": "5d69c7d8c13481d2",
+      "project_blob": "a3f92886e01930d941024dcdd94ed2e1181cb58d",
+      "verified_outputs": {
+        "ir": "cc8bdc4c7794dee6",
+        "ir.sig": "962d7ed8e260e0cb",
+        "olean": "49826ac3bddd2d26",
+        "olean.private": "27d73d3f698b2574",
+        "olean.server": "84dfc095ecbcf09d"
+      }
+    },
+    "GenericRigidity.Jets.ChartMetric": {
+      "lake_source_hash": "91b236eed549f39c",
+      "project_blob": "c7143927fd43924963b1c96b95f8550fba567c98",
+      "verified_outputs": {
+        "ir": "a49137ca9f1faa87",
+        "ir.sig": "3448454691002905",
+        "olean": "2c633ff55c61c957",
+        "olean.private": "abf912afedb88ffa",
+        "olean.server": "033462944c9f7510"
+      }
+    },
+    "GenericRigidity.Jets.ChartMetricEvaluation": {
+      "lake_source_hash": "26ba980ac6836cf4",
+      "project_blob": "c9b7fc845c9d1474d1a3ec71a9b28c3e08e413d6",
+      "verified_outputs": {
+        "ir": "d1067bc0c0bc70bc",
+        "ir.sig": "007c7d879968be5a",
+        "olean": "760ca2cf0145732e",
+        "olean.private": "e76b2b3b3fbbf3b2",
+        "olean.server": "dcd8fe5bc69baf51"
+      }
+    },
+    "GenericRigidity.Jets.Coordinates": {
+      "lake_source_hash": "61b966a467205839",
+      "project_blob": "d91ef8c99d27ddc2c7b4f487d8acbfac714e5097",
+      "verified_outputs": {
+        "ir": "ead49dbf54588fc6",
+        "ir.sig": "fc78b7eb22eb407e",
+        "olean": "bde3658bfaaa6020",
+        "olean.private": "dfe247e4f0352222",
+        "olean.server": "45b758dc48dc17f6"
+      }
+    },
+    "GenericRigidity.Jets.Dimension": {
+      "lake_source_hash": "bc86a6c10e139c0a",
+      "project_blob": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f",
+      "verified_outputs": {
+        "ir": "becdeee0d99fa1f8",
+        "ir.sig": "c37d2d2b1e866c46",
+        "olean": "b66f4e02f1753b87",
+        "olean.private": "a78b3a4354b91965",
+        "olean.server": "78abe494158f660e"
+      }
+    },
+    "GenericRigidity.Jets.FiniteDeterminacy": {
+      "lake_source_hash": "5d00a4ced9fbe1e3",
+      "project_blob": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8",
+      "verified_outputs": {
+        "ir": "b5a11aea98ebdbb0",
+        "ir.sig": "64946c51f3bb6776",
+        "olean": "64d79aea2f9ce92d",
+        "olean.private": "6ea95b8121d0d6af",
+        "olean.server": "4eddc1ba397ec81e"
+      }
+    },
+    "GenericRigidity.Jets.HighestRelation": {
+      "lake_source_hash": "fbb0beeda342be24",
+      "project_blob": "8af99da03fc59c10060c68c6728c81998db1b294",
+      "verified_outputs": {
+        "ir": "1ebdd688b878d2b7",
+        "ir.sig": "b5a51312a0d9f1b9",
+        "olean": "8e3cf32959378b48",
+        "olean.private": "601ba09209279fd4",
+        "olean.server": "6fbf2a47b6dc2a20"
+      }
+    },
+    "GenericRigidity.Jets.LocalMetric": {
+      "lake_source_hash": "3bbf387d6edc9945",
+      "project_blob": "93212c3454d2ce1a7c16743f63143ebb1216a3cb",
+      "verified_outputs": {
+        "ir": "73415c6ba34ec230",
+        "ir.sig": "29519cfd70dadf4b",
+        "olean": "bb7b43a843c58c4a",
+        "olean.private": "a2bc705640ca6b21",
+        "olean.server": "32730c2186d0b562"
+      }
+    },
+    "GenericRigidity.Jets.Metric": {
+      "lake_source_hash": "64e2a348d5931064",
+      "project_blob": "1791c2a56c410770b4356f6760c0483c4acd5dc3",
+      "verified_outputs": {
+        "ir": "6d3609fc27eec8c0",
+        "ir.sig": "03f454a97b1cfbce",
+        "olean": "4c4f8171e658c704",
+        "olean.private": "0a0e79cea4ff7d45",
+        "olean.server": "e4a929daf6bd1b57"
+      }
+    },
+    "GenericRigidity.Jets.MetricJet": {
+      "lake_source_hash": "50c81752fd81f4d9",
+      "project_blob": "54ef9f866d2105575870f113a21573e9cd8b6bb1",
+      "verified_outputs": {
+        "ir": "39e336ae7f8fcb87",
+        "ir.sig": "b9de59acd2337195",
+        "olean": "e7ab271fa4cef0db",
+        "olean.private": "598b66e093a03a8c",
+        "olean.server": "fad45a32aaf1496f"
+      }
+    },
+    "GenericRigidity.Jets.MetricLeibniz": {
+      "lake_source_hash": "07705613ec20c27b",
+      "project_blob": "538dd196dbd4fead25e629fd2a5ed98875151242",
+      "verified_outputs": {
+        "ir": "bd599b15de92c13c",
+        "ir.sig": "354d12674db62b83",
+        "olean": "a06cf26d0ef2d83e",
+        "olean.private": "b6197ebd39e50682",
+        "olean.server": "e64bb28fb2d087f7"
+      }
+    },
+    "GenericRigidity.Jets.MetricPolynomial": {
+      "lake_source_hash": "3fb915a4322cd4e7",
+      "project_blob": "15c439caf4ef88d68427310fe70db3948f41e6a6",
+      "verified_outputs": {
+        "ir": "6ff4099483fee1f1",
+        "ir.sig": "423b09f8f05cd5e1",
+        "olean": "fdc650937ff7f30d",
+        "olean.private": "d9266e5f602ec1eb",
+        "olean.server": "39a6da2529794f3a"
+      }
+    },
+    "GenericRigidity.Jets.OrderZero": {
+      "lake_source_hash": "f6706adc115b144c",
+      "project_blob": "736a71954081c41891ed1191321aadcd3b698e99",
+      "verified_outputs": {
+        "ir": "ce01b7f7b6fd7a24",
+        "ir.sig": "859e3b25badd1991",
+        "olean": "32425cb42185415c",
+        "olean.private": "318b8abd215b9009",
+        "olean.server": "0ae1d26b5bf64492"
+      }
+    },
+    "GenericRigidity.Jets.Ordinary": {
+      "lake_source_hash": "c6126435011f91f4",
+      "project_blob": "37a7f08d7838531001e02b42a16f01e1d01c742d",
+      "verified_outputs": {
+        "ir": "5d719a1a19f0c1d5",
+        "ir.sig": "e0059b70aa0362a8",
+        "olean": "e907e8bd6e43afa1",
+        "olean.private": "2c6e22242211496f",
+        "olean.server": "9c79f666aafbd301"
+      }
+    },
+    "GenericRigidity.Jets.PolynomialAvoidance": {
+      "lake_source_hash": "d6aa2aa2361aab0f",
+      "project_blob": "7f18dd4605553617b512fda7fc95a1eb60794266",
+      "verified_outputs": {
+        "ir": "92f5a0fab6a95a1d",
+        "ir.sig": "1927c068ffb4e6f6",
+        "olean": "b11ecdd90a0f6e0e",
+        "olean.private": "9b7f61a91f5aefd7",
+        "olean.server": "01b439950652486d"
+      }
+    },
+    "GenericRigidity.Jets.PolynomialDescent": {
+      "lake_source_hash": "67cc687f24f8c20a",
+      "project_blob": "f8472ad6f6d21fc9d335f1199aab4ec9edda59da",
+      "verified_outputs": {
+        "ir": "d6c6dd9974fb530b",
+        "ir.sig": "d3224889ad413542",
+        "olean": "130da02108e6e043",
+        "olean.private": "6065160be23eaec4",
+        "olean.server": "6157f2774376c97a"
+      }
+    },
+    "GenericRigidity.Jets.PolynomialDetermination": {
+      "lake_source_hash": "455f7df8d47fe0a0",
+      "project_blob": "08be07c2c668d8368b0232bf6b45cb155219b467",
+      "verified_outputs": {
+        "ir": "4feeb8b86acf892b",
+        "ir.sig": "cd91bcb2871f6a97",
+        "olean": "bbe0d81c66df83ca",
+        "olean.private": "256913887aafc10d",
+        "olean.server": "3a60b60933f5161b"
+      }
+    },
+    "GenericRigidity.Jets.PolynomialRelation": {
+      "lake_source_hash": "29f3254a20777f6e",
+      "project_blob": "c257294b80a96039997cf21d8699987f0d2eacbe",
+      "verified_outputs": {
+        "ir": "042c8fab27afb185",
+        "ir.sig": "4fc8428e08796d13",
+        "olean": "32ea1f1d295accab",
+        "olean.private": "947a8985b5ba47ca",
+        "olean.server": "11df3d3b9373a264"
+      }
+    },
+    "GenericRigidity.Jets.RelationDerivative": {
+      "lake_source_hash": "fb8bed8f3d7f80f9",
+      "project_blob": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25",
+      "verified_outputs": {
+        "ir": "2097ff17f27862a7",
+        "ir.sig": "68bb649cdd56285b",
+        "olean": "42eaff3b9fac86e5",
+        "olean.private": "d3296540120bf9ac",
+        "olean.server": "f57d8e2685f19e4f"
+      }
+    },
+    "GenericRigidity.Jets.RelationDimension": {
+      "lake_source_hash": "bb21a431f921f657",
+      "project_blob": "4204cf1e2ed94e863f93cb92177abe7f5ccafb98",
+      "verified_outputs": {
+        "ir": "766111c4c0330410",
+        "ir.sig": "15e9ffdfd649d277",
+        "olean": "ebb5faf6dd98de7c",
+        "olean.private": "b4434a81bc505e9f",
+        "olean.server": "34fff60cca80eb80"
+      }
+    },
+    "GenericRigidity.Jets.RelationGoodSet": {
+      "lake_source_hash": "d2556962cb6afe36",
+      "project_blob": "3e4d70664f18e310946f17563994cd6a3740e3ee",
+      "verified_outputs": {
+        "ir": "ad1e4d57fd7aa30c",
+        "ir.sig": "8c0b66cbb41b5c6f",
+        "olean": "4b05c0bc5432b632",
+        "olean.private": "a8f3168a596a0bd0",
+        "olean.server": "51a04cd417dc8f5b"
+      }
+    },
+    "GenericRigidity.Jets.SmoothJet": {
+      "lake_source_hash": "c48d9510e4d178e5",
+      "project_blob": "62015ab851f578f5e62d3b57633cd57e475c2027",
+      "verified_outputs": {
+        "ir": "9cb8764c66c25dac",
+        "ir.sig": "086ff01d6472daaa",
+        "olean": "28de2a9ccb4080b4",
+        "olean.private": "606f73af24262fc2",
+        "olean.server": "b51ff85a7dd69c5a"
+      }
+    },
+    "GenericRigidity.Jets.SmoothMetric": {
+      "lake_source_hash": "d480dbf309f36508",
+      "project_blob": "0e2b13d191c68b352b76b9f8782d7df586e7511c",
+      "verified_outputs": {
+        "ir": "c6817191e5d1f674",
+        "ir.sig": "6f3f0a3a2f214228",
+        "olean": "d62c868ac902cca1",
+        "olean.private": "3d63c0bf5325b37d",
+        "olean.server": "56a4b1a3d4124415"
+      }
+    },
+    "GenericRigidity.Jets.Taylor": {
+      "lake_source_hash": "1459566eba8a5b4e",
+      "project_blob": "9cccd070cd09b31dce4a2196c78b13b85812469a",
+      "verified_outputs": {
+        "ir": "bc69be9bcaa20218",
+        "ir.sig": "b5931502bcbb75f8",
+        "olean": "843dec6e488cd8c4",
+        "olean.private": "2f521e0388b43e81",
+        "olean.server": "c9f5165a696a2dfb"
+      }
+    },
+    "GenericRigidity.Jets.TaylorLinearFamily": {
+      "lake_source_hash": "01a61bf85fd3d4e7",
+      "project_blob": "59c14cb5bac0f88de5614127544b7bb8593b1b7c",
+      "verified_outputs": {
+        "ir": "3aaaa79c54fa014a",
+        "ir.sig": "3943344a6199ba78",
+        "olean": "9df4b5eb79cb8eee",
+        "olean.private": "266bb89448de1a4c",
+        "olean.server": "c1bc375451187620"
+      }
+    },
+    "GenericRigidity.Jets.TaylorParameters": {
+      "lake_source_hash": "c1396de7b9b59b5c",
+      "project_blob": "ff4cdc19ae39e040dcffc4a8d1bd81748fc1c336",
+      "verified_outputs": {
+        "ir": "f706424d50876662",
+        "ir.sig": "fe525904c8491b21",
+        "olean": "6d13961c3e7ccfbc",
+        "olean.private": "c533ccb3d26f7cb6",
+        "olean.server": "8e8ddadfdb341255"
+      }
+    },
+    "GenericRigidity.Jets.TopOrderRelation": {
+      "lake_source_hash": "06001e549d5187e3",
+      "project_blob": "94554d5c91fd660f496b86e165a909d17bc78bc1",
+      "verified_outputs": {
+        "ir": "eed30a2369f1428d",
+        "ir.sig": "673767552b09e864",
+        "olean": "cdc0b4b825aa1041",
+        "olean.private": "5fdbca295a4e1574",
+        "olean.server": "67bd42da2321ac18"
+      }
+    },
+    "GenericRigidity.Jets.TotalDerivative": {
+      "lake_source_hash": "b35c345876d39780",
+      "project_blob": "1532a2f5e3cefcffcb3e2f0dd6461284590193b4",
+      "verified_outputs": {
+        "ir": "e4f1d58e6a03eade",
+        "ir.sig": "0c40b75f9552b2b8",
+        "olean": "81da0a8bc4e060f8",
+        "olean.private": "d3afaecf340d28ac",
+        "olean.server": "916626a9220fe198"
+      }
+    },
+    "GenericRigidity.Jets.Truncation": {
+      "lake_source_hash": "2a7cbbae30c9d0f8",
+      "project_blob": "95ebcc64f6ec7be5eadf7f570b49946ad04d8340",
+      "verified_outputs": {
+        "ir": "58c8c637a7ad37a5",
+        "ir.sig": "147a71f7da8adea1",
+        "olean": "440add4936a8a749",
+        "olean.private": "b4a8a2ab7d50a5cd",
+        "olean.server": "023dc2f260a9a365"
+      }
+    },
+    "GenericRigidity.Local.AffineMotion": {
+      "lake_source_hash": "97791a6db1399f38",
+      "project_blob": "e978b4c7bccb8f0cf9c15d9a6aaa9c1001141299",
+      "verified_outputs": {
+        "ir": "1215e63122a297c0",
+        "ir.sig": "f5629bb6cf73d8a7",
+        "olean": "68e70621eca9906c",
+        "olean.private": "2d3d8be868ddf692",
+        "olean.server": "f7736376f8336328"
+      }
+    },
+    "GenericRigidity.Local.ClearedRowOperations": {
+      "lake_source_hash": "f0496c186a429d3e",
+      "project_blob": "3762a5b7e1abd1451849e3dd0926624b7ac338e9",
+      "verified_outputs": {
+        "ir": "208b42f09cbdfe1c",
+        "ir.sig": "6fdd97ae2e7a10dc",
+        "olean": "340a3b180379b483",
+        "olean.private": "12b7bb8db386e4ef",
+        "olean.server": "0e1bb3f16928b2ad"
+      }
+    },
+    "GenericRigidity.Local.Coefficient": {
+      "lake_source_hash": "fa20891e31478ea2",
+      "project_blob": "1fa8abb7d2480ba063e331dc4a03370694685b33",
+      "verified_outputs": {
+        "ir": "7c84b60c22ad2eac",
+        "ir.sig": "3f828b30ecf41e72",
+        "olean": "e47a48ba4764d7ad",
+        "olean.private": "e9e33556bc8e122f",
+        "olean.server": "9ebaa380e5436ab4"
+      }
+    },
+    "GenericRigidity.Local.DenseLocalMotionChart": {
+      "lake_source_hash": "75ca34aa37859d91",
+      "project_blob": "5dfac00a4f22d5497be8588ad4e8aaf306bd6daf",
+      "verified_outputs": {
+        "ir": "61110ef08583f281",
+        "ir.sig": "594e4272415b45b3",
+        "olean": "7034c35028a080e7",
+        "olean.private": "359ba88129c6399f",
+        "olean.server": "0c93b4aa1f6c45ef"
+      }
+    },
+    "GenericRigidity.Local.EliminatedRows": {
+      "lake_source_hash": "db4dffb08332dac1",
+      "project_blob": "475219c8f4f8a23f87a89690632e7162ffdcca0e",
+      "verified_outputs": {
+        "ir": "829618f6846508e7",
+        "ir.sig": "852d2238a907ea1b",
+        "olean": "0eaef1ee176c5cd3",
+        "olean.private": "bcb19ca420832a03",
+        "olean.server": "e2f86b269b96deff"
+      }
+    },
+    "GenericRigidity.Local.FormalRowJets": {
+      "lake_source_hash": "2275c7cd976cf04b",
+      "project_blob": "437b1fea7d41c12e4e07eb09ab7e62156e2bbc07",
+      "verified_outputs": {
+        "ir": "9b58627adffc741d",
+        "ir.sig": "fafebe508dec4a4d",
+        "olean": "a19de6cfea7fbac5",
+        "olean.private": "0d5b0073be79b813",
+        "olean.server": "1ce01580615520b4"
+      }
+    },
+    "GenericRigidity.Local.GraphOperatorEvaluation": {
+      "lake_source_hash": "0e7d1d102bc41ddb",
+      "project_blob": "08b34012803f947be9723fe2c60f8ff5c197a540",
+      "verified_outputs": {
+        "ir": "8e88ad6ebc103071",
+        "ir.sig": "28ee3e2f0bc8f475",
+        "olean": "d7df19d9c7faf729",
+        "olean.private": "bd0a067f41032bf0",
+        "olean.server": "5ce221d7ad849bf1"
+      }
+    },
+    "GenericRigidity.Local.GraphPencil": {
+      "lake_source_hash": "f2abc86d5b7712f5",
+      "project_blob": "666226671055712fc115617ab8953edd70e64de9",
+      "verified_outputs": {
+        "ir": "d6f2b379820b6a68",
+        "ir.sig": "80d8e29531e0c3c3",
+        "olean": "b8a3477b4df79894",
+        "olean.private": "7f377ec4e03f7a41",
+        "olean.server": "67c466f67da1e2bc"
+      }
+    },
+    "GenericRigidity.Local.GraphPolynomialModel": {
+      "lake_source_hash": "17b99ce3fbf8c92a",
+      "project_blob": "af7e162ac7b4bf2d6b28a4baee88adb494860a37",
+      "verified_outputs": {
+        "ir": "90e57bbe6c11077c",
+        "ir.sig": "f162e213790ce87f",
+        "olean": "3aa473a82712a337",
+        "olean.private": "c25a665ada9950ff",
+        "olean.server": "3cedec2d07c93d6d"
+      }
+    },
+    "GenericRigidity.Local.GraphResidualWitness": {
+      "lake_source_hash": "59db023926c109ba",
+      "project_blob": "1e5138b48085b32cb5e053640f8858a4f463e1ab",
+      "verified_outputs": {
+        "ir": "c546af6695cacc6b",
+        "ir.sig": "8cbbf9de09dae25f",
+        "olean": "342621aa0e5078dd",
+        "olean.private": "582e0a07cbf3e84e",
+        "olean.server": "619debdc44266d2e"
+      }
+    },
+    "GenericRigidity.Local.HessianGraphPolynomial": {
+      "lake_source_hash": "27b6b32117f11b15",
+      "project_blob": "3f9a3ac6b06fb1fdb209b9eaa94b108c9cf561b7",
+      "verified_outputs": {
+        "ir": "232ee39bd9c9819c",
+        "ir.sig": "7b5ea6989217faf6",
+        "olean": "4c4860b0464e5294",
+        "olean.private": "b026f462a73aca87",
+        "olean.server": "dc09fde1b0e55160"
+      }
+    },
+    "GenericRigidity.Local.HessianGraphScaling": {
+      "lake_source_hash": "049969cd40222ff3",
+      "project_blob": "24c1159e57f1a8fa3340213d7e155457ed5de47b",
+      "verified_outputs": {
+        "ir": "1ab59924bbaf2298",
+        "ir.sig": "9b41b47f240403e9",
+        "olean": "31455020e351ff9e",
+        "olean.private": "314c5110ec1389a6",
+        "olean.server": "7fa181b9f584fb8e"
+      }
+    },
+    "GenericRigidity.Local.HessianModelDimension": {
+      "lake_source_hash": "ad2c052c12d83958",
+      "project_blob": "89fd1c5f2bc953ffe5dc260d02250fc3496e74b6",
+      "verified_outputs": {
+        "ir": "2625efb1d1aeca89",
+        "ir.sig": "6b74b49e65b96c80",
+        "olean": "f5f4c482ea3da26d",
+        "olean.private": "e7d853ee5cdbed5c",
+        "olean.server": "f439be329986faa4"
+      }
+    },
+    "GenericRigidity.Local.HessianPencil": {
+      "lake_source_hash": "f2f7e0bbbbb77f17",
+      "project_blob": "2793d800d3f89be5e2cf72e640b07219a551eba6",
+      "verified_outputs": {
+        "ir": "82b740b1bdc8aa60",
+        "ir.sig": "0c2bcee3b99e5e00",
+        "olean": "6b02e42af2ba1f53",
+        "olean.private": "7cd3a9be964d1402",
+        "olean.server": "6398841a8c4f4ecf"
+      }
+    },
+    "GenericRigidity.Local.HessianSymbol": {
+      "lake_source_hash": "7857dc3f39121ac1",
+      "project_blob": "01726d0fa55d0c8e7f54d11f2297181823b51774",
+      "verified_outputs": {
+        "ir": "7389996b01d0a6c3",
+        "ir.sig": "916405eb48555e17",
+        "olean": "a62049fd81e9c701",
+        "olean.private": "ce95bb8e5ea22275",
+        "olean.server": "966c2e0da91e6aac"
+      }
+    },
+    "GenericRigidity.Local.JetMatching": {
+      "lake_source_hash": "192a3d91914e9ed6",
+      "project_blob": "73cc4128babe89445f3da7c367636d023fdb7667",
+      "verified_outputs": {
+        "ir": "1c82eb92a193f390",
+        "ir.sig": "a93932069a74d32d",
+        "olean": "c95d1d4a09fedbce",
+        "olean.private": "0a0dd0d08796d39c",
+        "olean.server": "31789a0f0ed335b6"
+      }
+    },
+    "GenericRigidity.Local.JetMotion": {
+      "lake_source_hash": "b9771bfc14bcebcf",
+      "project_blob": "a685b7f3200d22de653b3426e980dbab6b687c6a",
+      "verified_outputs": {
+        "ir": "6fb48dc9cac07dda",
+        "ir.sig": "9d0970e7a8714575",
+        "olean": "c864c7a2f908f6bc",
+        "olean.private": "656a2102f3d96b2d",
+        "olean.server": "a3937dacde589758"
+      }
+    },
+    "GenericRigidity.Local.JetPivot": {
+      "lake_source_hash": "1a3f6d1028733db2",
+      "project_blob": "e115da2a782fcd2515cbcc72bc5ee86cbb3b8877",
+      "verified_outputs": {
+        "ir": "a6826c2f0248eac3",
+        "ir.sig": "118e3367a7f79186",
+        "olean": "bf964189559ad8a7",
+        "olean.private": "327a55bf003f4539",
+        "olean.server": "e5ac66477806f215"
+      }
+    },
+    "GenericRigidity.Local.JetPivotPolynomial": {
+      "lake_source_hash": "c02eaddedf18a530",
+      "project_blob": "a31b63f142a89d495b11042566796c0d20757c91",
+      "verified_outputs": {
+        "ir": "462a3a8002af3666",
+        "ir.sig": "4bd18857d8c49b09",
+        "olean": "fbae764a5bf1b5bc",
+        "olean.private": "7d9c140a841dbc5b",
+        "olean.server": "e513789105170648"
+      }
+    },
+    "GenericRigidity.Local.LocalMotionPolynomial": {
+      "lake_source_hash": "071807de63a40435",
+      "project_blob": "c7650f18b0c06ad3758470e62dcfdf98e4d6108d",
+      "verified_outputs": {
+        "ir": "736c9855b0327385",
+        "ir.sig": "ee373e92376c8f8c",
+        "olean": "abacb1d75a949604",
+        "olean.private": "4c6f64aed8e0bc22",
+        "olean.server": "820fd133cedeb09d"
+      }
+    },
+    "GenericRigidity.Local.MetricHessianRecovery": {
+      "lake_source_hash": "20617db75056b149",
+      "project_blob": "76b6c0061df4a42f4dc4f0bfedf3681492ad3d60",
+      "verified_outputs": {
+        "ir": "ecbc9d5c40aba527",
+        "ir.sig": "b94ff7f8fc6b2c89",
+        "olean": "9532dde40836397d",
+        "olean.private": "c32c5eb4d471b01b",
+        "olean.server": "0dd5d5f0b4dd5c97"
+      }
+    },
+    "GenericRigidity.Local.MetricJetSymbol": {
+      "lake_source_hash": "0b72f3685ad4decc",
+      "project_blob": "1c57b017aab8a7aed243a61f2fe9afa0615a131d",
+      "verified_outputs": {
+        "ir": "55383fd27bd159a4",
+        "ir.sig": "f61034354262af5e",
+        "olean": "87b69a3fbd55e1c1",
+        "olean.private": "8c78e6de7eb92853",
+        "olean.server": "6045fbbc53e8ebb6"
+      }
+    },
+    "GenericRigidity.Local.MetricPencil": {
+      "lake_source_hash": "fd1de38283a9f7a4",
+      "project_blob": "3ad2f66715ff5b2b39914da4592d5eba42f2846a",
+      "verified_outputs": {
+        "ir": "3f2196fbe22dbdf4",
+        "ir.sig": "b83704b5dcdd9a26",
+        "olean": "79ecfb9814f40b33",
+        "olean.private": "5194e0b4c9850219",
+        "olean.server": "54137993c56192b5"
+      }
+    },
+    "GenericRigidity.Local.MetricSymbol": {
+      "lake_source_hash": "a3aace776a7ab023",
+      "project_blob": "31a443eb9e141b4b5d4f86009ed8b83077f3d409",
+      "verified_outputs": {
+        "ir": "6ebe375741763e20",
+        "ir.sig": "0294a10d1c6f6196",
+        "olean": "a2a8fa9be9b1e120",
+        "olean.private": "c9ed975fe69abf0d",
+        "olean.server": "6e746a196253adab"
+      }
+    },
+    "GenericRigidity.Local.MetricVariation": {
+      "lake_source_hash": "482bebbed591e287",
+      "project_blob": "23d2f33fca876497ef73552f44fc9de9118fb17a",
+      "verified_outputs": {
+        "ir": "00c5a8d601567bc9",
+        "ir.sig": "c4fea36bf9cabf12",
+        "olean": "8fd60858c58ca3c0",
+        "olean.private": "62445d7322ccae53",
+        "olean.server": "fb31f1af109e8a9a"
+      }
+    },
+    "GenericRigidity.Local.OrdinaryRecoveryChart": {
+      "lake_source_hash": "258b02e3c4fca6dd",
+      "project_blob": "1a7cb72a5a45e942f2e9d0ce474440deb4b7d5fc",
+      "verified_outputs": {
+        "ir": "514769c83d1e86ee",
+        "ir.sig": "2ed486f3364e2a1b",
+        "olean": "b642c9a4a6916830",
+        "olean.private": "d68dab3af8abbfc1",
+        "olean.server": "2474fc635bcb11db"
+      }
+    },
+    "GenericRigidity.Local.PivotRows": {
+      "lake_source_hash": "7077f1beefd8a0b5",
+      "project_blob": "c352f08d72ca15ef6b1ea32b2c661b61844d2a3e",
+      "verified_outputs": {
+        "ir": "03576cb71b4d5b7d",
+        "ir.sig": "0e249f9ef8d026a4",
+        "olean": "0a3719760654fa91",
+        "olean.private": "32c6ab941e4652f8",
+        "olean.server": "1e30cae474c7dd37"
+      }
+    },
+    "GenericRigidity.Local.PolynomialResidual": {
+      "lake_source_hash": "1e2f28d77dc4e2cf",
+      "project_blob": "dcfcd5401b892d82434883fcd298bfa4c17732e4",
+      "verified_outputs": {
+        "ir": "74f7c146639e54f5",
+        "ir.sig": "41adf0daa2433da0",
+        "olean": "d1ebdd622f9af81a",
+        "olean.private": "2be2dd2d91be6c18",
+        "olean.server": "fd19f8566c45cca1"
+      }
+    },
+    "GenericRigidity.Local.PolynomialResidualAnnihilation": {
+      "lake_source_hash": "2b6ba1675911b041",
+      "project_blob": "a1f1a36683ffe0dfb68ce83e4f73ca4b4205c56a",
+      "verified_outputs": {
+        "ir": "c12bf356880d5bb9",
+        "ir.sig": "e3e40240f348d536",
+        "olean": "81292f0a6578f067",
+        "olean.private": "66ab1bd1946ea816",
+        "olean.server": "6237b30ccb9690e9"
+      }
+    },
+    "GenericRigidity.Local.PrescribedSecondJet": {
+      "lake_source_hash": "0c6d46236cff1420",
+      "project_blob": "6152014326b119c04da0af121bd89ce8ba48d9ee",
+      "verified_outputs": {
+        "ir": "b02220bf506b2792",
+        "ir.sig": "feb2dfc8be4683b3",
+        "olean": "4265df3bf98faf99",
+        "olean.private": "e8d2b41dec81050c",
+        "olean.server": "0e8672012fc14d2b"
+      }
+    },
+    "GenericRigidity.Local.ProlongedModelRows": {
+      "lake_source_hash": "3b7f945d933de4d5",
+      "project_blob": "c267a455565f1a0c63ef6fcfb681b41089522573",
+      "verified_outputs": {
+        "ir": "417b2763e2617972",
+        "ir.sig": "ffc564e68c8b89bd",
+        "olean": "1f8b62f4a1e8aff7",
+        "olean.private": "444b5322ba3c1d7b",
+        "olean.server": "f90c5dde6e70f5a9"
+      }
+    },
+    "GenericRigidity.Local.RankMinor": {
+      "lake_source_hash": "2a6524a6a051f1fc",
+      "project_blob": "f61001956188b43088d5ce0b53bb4cc3c1bd65f9",
+      "verified_outputs": {
+        "ir": "7a342289f870f0cb",
+        "ir.sig": "298bd825a3d923ef",
+        "olean": "fa5aab87d81ea99c",
+        "olean.private": "3704c9120d8de839",
+        "olean.server": "2cd3f8c1a18ebb2f"
+      }
+    },
+    "GenericRigidity.Local.RankMinorWitness": {
+      "lake_source_hash": "60631b6f54875ccd",
+      "project_blob": "aab4ba3aa2b164f819ae3a61cf2530949a149587",
+      "verified_outputs": {
+        "ir": "bc41d31f871e98aa",
+        "ir.sig": "a39bad6947d609bd",
+        "olean": "dcf84756ef1f75ff",
+        "olean.private": "2210ce54f83b539d",
+        "olean.server": "5013c5728dfc2c7e"
+      }
+    },
+    "GenericRigidity.Local.ResidualRankChart": {
+      "lake_source_hash": "97c4581b8a4f1935",
+      "project_blob": "3802624ef6563a1a877695cacfc0ef7328a7909d",
+      "verified_outputs": {
+        "ir": "dd06f88f19ebb6b1",
+        "ir.sig": "1be20a39f9b6402c",
+        "olean": "ef60164d46eee584",
+        "olean.private": "1cd448ca3fb9281b",
+        "olean.server": "76aa7991c5bfc847"
+      }
+    },
+    "GenericRigidity.Local.ScalarModelRank": {
+      "lake_source_hash": "8830ae1d97233bf5",
+      "project_blob": "181139b7f8de7675fc98f826bbf6f1064fee0453",
+      "verified_outputs": {
+        "ir": "9573b33e3e2fbd21",
+        "ir.sig": "a3c25a4f49111841",
+        "olean": "1558a526d10f9a0e",
+        "olean.private": "581df2227505186b",
+        "olean.server": "fc29a61b3cb3db97"
+      }
+    },
+    "GenericRigidity.Local.ScalarModelResidual": {
+      "lake_source_hash": "ada70e9005c04d0c",
+      "project_blob": "06e32777ed0f03a295cacabe97c449f6db5c8dc7",
+      "verified_outputs": {
+        "ir": "53c30715ef6e1f7b",
+        "ir.sig": "8963016c53a78490",
+        "olean": "de488a55e2c91fe2",
+        "olean.private": "09d1da7b02883f5c",
+        "olean.server": "404b65b9dbf3d009"
+      }
+    },
+    "GenericRigidity.Local.SmoothJetRecovery": {
+      "lake_source_hash": "bf97e7b89c6699b0",
+      "project_blob": "4fe0b5caddf448b9417f449c5e4c7677984ab801",
+      "verified_outputs": {
+        "ir": "a23566b601f53f2f",
+        "ir.sig": "401fb255076bb15a",
+        "olean": "b91903649bb7a876",
+        "olean.private": "64cb450d1deb1655",
+        "olean.server": "f41a1c61ed3433be"
+      }
+    },
+    "GenericRigidity.Local.SmoothLocalMotion": {
+      "lake_source_hash": "8a65a144dbf3b9ba",
+      "project_blob": "d89ec0dd6146dab0ad6f726a172b997455603731",
+      "verified_outputs": {
+        "ir": "f5bc3db0b1a2f002",
+        "ir.sig": "9024931a6b993c4e",
+        "olean": "7941c5ad29205760",
+        "olean.private": "589dd2d127ca7428",
+        "olean.server": "b989dc35c232b4ff"
+      }
+    },
+    "GenericRigidity.Local.SmoothResidual": {
+      "lake_source_hash": "bab7e1050dec38ae",
+      "project_blob": "4c621726c010b71f9d1a7cb9ee32a345c156af99",
+      "verified_outputs": {
+        "ir": "e098dcec14832479",
+        "ir.sig": "30479c01c3c16982",
+        "olean": "0b5c59d3ca4e07dd",
+        "olean.private": "67384e9929a23487",
+        "olean.server": "87633dc761f7a1fb"
+      }
+    },
+    "GenericRigidity.Local.TaylorKernelRank": {
+      "lake_source_hash": "cf36b642bbeb3fdb",
+      "project_blob": "10490f5ab8c5df5e6aedc5387191cf5e4a587910",
+      "verified_outputs": {
+        "ir": "286604789fa2dde9",
+        "ir.sig": "a3d889bc0140a8f0",
+        "olean": "5a77b77fdd4e40ed",
+        "olean.private": "6018943ef1a49131",
+        "olean.server": "c549d155899fb9be"
+      }
+    },
+    "GenericRigidity.Padding": {
+      "lake_source_hash": "34a4db73fb2c3f68",
+      "project_blob": "f18bddb85dcb019474fc6c1d53a12378f70c2c4f",
+      "verified_outputs": {
+        "ir": "7e90a29dd5a70eb4",
+        "ir.sig": "1dc0e51cea4463bf",
+        "olean": "f9d6f0ef17c5fd24",
+        "olean.private": "6b50d362c099f56a",
+        "olean.server": "1cac51a6e107064a"
+      }
+    },
+    "GenericRigidity.Pullback": {
+      "lake_source_hash": "7490960325ed7f79",
+      "project_blob": "ca1796c3f7ffc4f4b43797c81b6950af7b3af4ae",
+      "verified_outputs": {
+        "ir": "4f15a96876a97a10",
+        "ir.sig": "36e34559996dd826",
+        "olean": "0e88156fc833b173",
+        "olean.private": "d5d2010947658fbe",
+        "olean.server": "671456fddd39f667"
+      }
+    },
+    "GenericRigidity.Pullback.Coordinates": {
+      "lake_source_hash": "4dfa6dee8122b17c",
+      "project_blob": "3a3b9d2e1d839dd1ca30af54a27ca41ab0abd710",
+      "verified_outputs": {
+        "ir": "19a268690cf14caf",
+        "ir.sig": "b38016ce2fbc0dc3",
+        "olean": "5d100f1e8dd165af",
+        "olean.private": "cb5e3cee217f3b37",
+        "olean.server": "f27dac3bc6cf9d5e"
+      }
+    },
+    "GenericRigidity.Pullback.Products": {
+      "lake_source_hash": "6a47be01c4bddd22",
+      "project_blob": "f7eb122b8aa53a2911ce9c03a63b9b82235a42ad",
+      "verified_outputs": {
+        "ir": "9b650b45e2297582",
+        "ir.sig": "7126cac35d25f317",
+        "olean": "4dc2b7f35ac0a193",
+        "olean.private": "9170d8482888d690",
+        "olean.server": "b789cf8763f7b408"
+      }
+    },
+    "GenericRigidity.Pullback.Projection": {
+      "lake_source_hash": "019282705f2596a0",
+      "project_blob": "bbc9ced549c1296be00fe7f809635141eb291991",
+      "verified_outputs": {
+        "ir": "954ee0eb89ca4c63",
+        "ir.sig": "add06dbd1a8e47b3",
+        "olean": "f24e13fec2dcb21a",
+        "olean.private": "5d7f1349912bb89f",
+        "olean.server": "a7dc791ea843c299"
+      }
+    },
+    "GenericRigidity.Reuse": {
+      "lake_source_hash": "5f6dd975e14b77c6",
+      "project_blob": "437c7b426f3caf3c8cff6c2196d2a6e4cc415751",
+      "verified_outputs": {
+        "ir": "d37dc15ac1a4ac29",
+        "ir.sig": "0abfb4714b71df3e",
+        "olean": "fdcb4177c6093fe6",
+        "olean.private": "d6299b562b137699",
+        "olean.server": "150f80be76ad134b"
+      }
+    },
+    "GenericRigidity.ScalarJet": {
+      "lake_source_hash": "ffe22ff1f82d3750",
+      "project_blob": "5d43b02783a058def5e5e40e65ccec09d3bfdd47",
+      "verified_outputs": {
+        "ir": "f92ad868da3b5751",
+        "ir.sig": "cba7d5ff531a4db7",
+        "olean": "9ecb38eb0758e804",
+        "olean.private": "bf8322b83f55ab5e",
+        "olean.server": "f2a27fc60d971963"
+      }
+    },
+    "GenericRigidity.ScalarKernel": {
+      "lake_source_hash": "6ff266d78b77c69a",
+      "project_blob": "fcb20707ba486bb1b01295d4183353beb340b2e1",
+      "verified_outputs": {
+        "ir": "2316267494b4317e",
+        "ir.sig": "2d4e8551631d81a0",
+        "olean": "21ff3750572dd0b0",
+        "olean.private": "5780c142cb1735c1",
+        "olean.server": "29c7ccb4349807e7"
+      }
+    },
+    "GenericRigidity.ScalarModel": {
+      "lake_source_hash": "19a85ada3a9c2d9e",
+      "project_blob": "645f03b60645b022349460a841a194d347940329",
+      "verified_outputs": {
+        "ir": "cb740fe0be882372",
+        "ir.sig": "f1be4837c087ca47",
+        "olean": "a917f7b9b4d724db",
+        "olean.private": "671173dce22d0e4d",
+        "olean.server": "5ab99138e92a803f"
+      }
+    },
+    "GenericRigidity.ScalarWeights": {
+      "lake_source_hash": "cdf253faea68ae03",
+      "project_blob": "97c1c6efd70efec8e49f83c22bbfa7c2ceed0b1d",
+      "verified_outputs": {
+        "ir": "9f66bfd1e5f773d2",
+        "ir.sig": "dea30a0910f05255",
+        "olean": "ccee6fe577f6104e",
+        "olean.private": "803ed1ca8196b118",
+        "olean.server": "bd1f7e98afd30b8c"
+      }
+    },
+    "GenericRigidity.Statement": {
+      "lake_source_hash": "f805f05489a59872",
+      "project_blob": "0156580830ed833621c9f3d50cea21e72ab02276",
+      "verified_outputs": {
+        "ir": "79cc00d27ca65632",
+        "ir.sig": "813600426022f121",
+        "olean": "20926e4c0c3e9d8f",
+        "olean.private": "20da079a61123b3e",
+        "olean.server": "60b4c05d699a63b1"
+      }
+    },
+    "GenericRigidity.TargetReduction": {
+      "lake_source_hash": "fd3c22b5cd820c26",
+      "project_blob": "59d619c56b61d2c60931e01ad4a409b94842942d",
+      "verified_outputs": {
+        "ir": "6750579cae75bf21",
+        "ir.sig": "13361de3a51129df",
+        "olean": "6a3afc9fe9762d53",
+        "olean.private": "520d307e0c9eba19",
+        "olean.server": "fece9b66d3774f85"
+      }
+    },
+    "GenericRigidity.Topology.Basic": {
+      "lake_source_hash": "6df270e7befeea30",
+      "project_blob": "5725d731604051ffac451937cf8b25c9897b905a",
+      "verified_outputs": {
+        "ir": "23aa9382802c9414",
+        "ir.sig": "b6d76c36c9f1f6ce",
+        "olean": "dde5817e0848930f",
+        "olean.private": "02fb18664b842707",
+        "olean.server": "c26c7df2f25727fd"
+      }
+    },
+    "GenericRigidity.Topology.ChartCover": {
+      "lake_source_hash": "7efc598e75fcf575",
+      "project_blob": "3d294cc32cc1ab22bf004e22d7a0eca981b0f4ee",
+      "verified_outputs": {
+        "ir": "7922fac381e572b7",
+        "ir.sig": "46d5c6c09709ad2d",
+        "olean": "4e2aa4240fbe38de",
+        "olean.private": "3d330fbdb6e3ddc7",
+        "olean.server": "7af02fa459f0971d"
+      }
+    },
+    "GenericRigidity.Topology.CompactPerturbation": {
+      "lake_source_hash": "58be984ee9cf36e5",
+      "project_blob": "1e8ebefa0dd0054b5ce6f4c16e7ea23b94494c09",
+      "verified_outputs": {
+        "ir": "286e8cd853a3c4c2",
+        "ir.sig": "35f9839c5c5d56b5",
+        "olean": "86ef48b38749f100",
+        "olean.private": "cc7df927907d6b90",
+        "olean.server": "1bb2b09de6ded942"
+      }
+    },
+    "GenericRigidity.Topology.Defs": {
+      "lake_source_hash": "3c72ea3f7f32e78f",
+      "project_blob": "56822542010665689524ed7d4cbdbde5a1fb90fc",
+      "verified_outputs": {
+        "ir": "50455d24c8a8d7bc",
+        "ir.sig": "6261ca895b51a9fd",
+        "olean": "953d75f5d31d7ae1",
+        "olean.private": "f6ea6bec522b0c3f",
+        "olean.server": "a3b447de624ba7a1"
+      }
+    },
+    "GenericRigidity.Topology.JetConditions": {
+      "lake_source_hash": "7b3b6f2a7495cf65",
+      "project_blob": "421bd7b55ff45595b0449d61ac177161f0576fd8",
+      "verified_outputs": {
+        "ir": "4c5a409f0ed81726",
+        "ir.sig": "5497174acbcb3afb",
+        "olean": "3fda809d4884496b",
+        "olean.private": "eba2a916c2e4ca2b",
+        "olean.server": "8587c9389e96b5d2"
+      }
+    },
+    "GenericRigidity.Topology.LocallyFiniteApproximation": {
+      "lake_source_hash": "0da28344370e5d0d",
+      "project_blob": "8eccd57a9083ff78afe5891ea433049b26b5e316",
+      "verified_outputs": {
+        "ir": "b903a8c8a27c2268",
+        "ir.sig": "d72c9b75cf695f57",
+        "olean": "54147f33a6d0edaa",
+        "olean.private": "5446c69fd3b55c5c",
+        "olean.server": "395adb5d2c00bf27"
+      }
+    },
+    "GenericRigidity.Topology.Neighborhoods": {
+      "lake_source_hash": "2be8a7c7b3f13b65",
+      "project_blob": "a122911f87646009de94ccd3697af40c85d83657",
+      "verified_outputs": {
+        "ir": "c005e6b2c0f57cd4",
+        "ir.sig": "f8b711ebe1613585",
+        "olean": "44431aca9f65e6b2",
+        "olean.private": "72f7313ff0f7e8fd",
+        "olean.server": "a4807337f6b74848"
+      }
+    },
+    "GenericRigidity.Topology.OrdinaryJets": {
+      "lake_source_hash": "ea8c8285ae520139",
+      "project_blob": "15833749634049b71bcdd9fd9e2029076ceebbea",
+      "verified_outputs": {
+        "ir": "1b0094b58ddb0ab9",
+        "ir.sig": "cc8a6b260f684437",
+        "olean": "6b2f286bf285b1f7",
+        "olean.private": "5027eeb821a390de",
+        "olean.server": "108c8d507ae59979"
+      }
+    },
+    "GenericRigidity.Topology.ParametricAvoidance": {
+      "lake_source_hash": "df42fa4accbdfacc",
+      "project_blob": "c5f76112d40691137efc7ea1d47ff91eeea311fb",
+      "verified_outputs": {
+        "ir": "97911b7de45fd9d4",
+        "ir.sig": "f3e4a98d19d30bfd",
+        "olean": "46cdf20298a44bd4",
+        "olean.private": "562220e42fe1ac0d",
+        "olean.server": "077822464e5f50f1"
+      }
+    },
+    "GenericRigidity.Topology.Postcompose": {
+      "lake_source_hash": "c5aa8234a19710d0",
+      "project_blob": "1f235f3bc8406792ed39abfb74e5e840b7722204",
+      "verified_outputs": {
+        "ir": "9bd65fd1d2d307be",
+        "ir.sig": "fdb8b59a1b29b4cd",
+        "olean": "a35e9152836cac53",
+        "olean.private": "52448516bfacec4a",
+        "olean.server": "f03b50902441cb5e"
+      }
+    },
+    "GenericRigidity.Topology.Projection": {
+      "lake_source_hash": "e0b2c8718b9e8899",
+      "project_blob": "dde4d7b0d243622932d6955fd27788854a41e330",
+      "verified_outputs": {
+        "ir": "063286a815e11471",
+        "ir.sig": "2e5ebfe02b2fbc3d",
+        "olean": "086195c41e6d393c",
+        "olean.private": "f0058265c64dea2f",
+        "olean.server": "686fb2ed8762d550"
+      }
+    },
+    "GenericRigidity.Topology.TaylorPerturbation": {
+      "lake_source_hash": "625128b57bd7c6dd",
+      "project_blob": "8a128b8ae1f4f5a2235e46c2ad920bfaf32b6073",
+      "verified_outputs": {
+        "ir": "8c87095876774070",
+        "ir.sig": "fffb792645778910",
+        "olean": "3cc07f333392aa3e",
+        "olean.private": "11d3d556780a4e43",
+        "olean.server": "320e5a339248130e"
+      }
+    },
+    "GenericRigidity.Topology.TaylorTranslation": {
+      "lake_source_hash": "364fa28a87751364",
+      "project_blob": "78233f9fb803837854336b751761a1775a15a19e",
+      "verified_outputs": {
+        "ir": "4a828a236ed1b965",
+        "ir.sig": "6a69e5e3b3a7c879",
+        "olean": "6311202bccbb4afb",
+        "olean.private": "743136bf35c4f78a",
+        "olean.server": "5a5d32c7058fad0a"
+      }
+    }
+  },
+  "candidate": "4b2e22a52b59afe77c7981680db37ac854abbcd5",
+  "candidate_tracked_files": 179,
+  "default_root": "GenericRigidity",
+  "extra_files_outside_lake_directory": [],
+  "final_name_record": {
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "module": "GenericRigidity.GenericMetricRigidity",
+    "name": "GenericRigidity.genericMetricRigidity"
+  },
+  "lean": "leanprover/lean4:v4.36.0",
+  "sandbox": "Read-only host root and pinned external dependency packages, writable isolated project, separate tmpfs. No foreign project build directory linked.",
+  "scope": "Local pinned default project and whole-project axiom gate, no remote CI success claimed.",
+  "source_patches": {
+    "candidate-4b2-assembly-notation.patch": "e0d843cb71e45bffd16305b8f186c9d9e9d33006",
+    "candidate-4b2-closure-compat.patch": "4da4569e4274166730821ca69a6f9d1ec573f4f4"
+  },
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit": 0,
+      "jobs": 6510,
+      "log": "candidate-4b2-default-build.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "/workspace/scratch/c0caf1e2736d/polynomial-rank-459fdc10/DefaultMainAudit.lean"
+      ],
+      "exit": 0,
+      "log": "candidate-4b2-default-root-axioms.log",
+      "seconds": 4.536
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/audit_project.py"
+      ],
+      "exit": 0,
+      "log": "candidate-4b2-default-project-axioms.log",
+      "seconds": 7.303
+    }
+  ],
+  "tracked_source_fingerprints": {
+    ".gitignore": {
+      "base": "78cbd167e4e1768f2eff49f8d59ed1974d563d25",
+      "checked": "78cbd167e4e1768f2eff49f8d59ed1974d563d25"
+    },
+    "AGENTS.md": {
+      "base": "f00f1d4ad5fae1dbf06d9468d59d5b1ba66ae136",
+      "checked": "f00f1d4ad5fae1dbf06d9468d59d5b1ba66ae136"
+    },
+    "COORDINATION.md": {
+      "base": "4a8ec442d440d1e2021be14d235ab550a99f6c75",
+      "checked": "4a8ec442d440d1e2021be14d235ab550a99f6c75"
+    },
+    "GenericRigidity.lean": {
+      "base": "260d47e03c7c3e2c1b24e0b8ea4f4ea2d3cecbba",
+      "checked": "260d47e03c7c3e2c1b24e0b8ea4f4ea2d3cecbba"
+    },
+    "GenericRigidity/Algebra/FiniteJetKernel.lean": {
+      "base": "466da779d218e52121a6c0317fed1fa6e83b6179",
+      "checked": "466da779d218e52121a6c0317fed1fa6e83b6179"
+    },
+    "GenericRigidity/Algebra/ScalarDimension.lean": {
+      "base": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926",
+      "checked": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926"
+    },
+    "GenericRigidity/Algebra/ScalarModel.lean": {
+      "base": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1",
+      "checked": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1"
+    },
+    "GenericRigidity/BridgeLocalRigidity.lean": {
+      "base": "f38405c1d6084971c57dc6619e8bbd01e8e78d2e",
+      "checked": "f38405c1d6084971c57dc6619e8bbd01e8e78d2e"
+    },
+    "GenericRigidity/Complementary.lean": {
+      "base": "026f804cec8b344c037e0f83796759c19f90da4f",
+      "checked": "026f804cec8b344c037e0f83796759c19f90da4f"
+    },
+    "GenericRigidity/Congruence.lean": {
+      "base": "2f19d03fdcb8b8b4f5bc864eacacac70bb02701d",
+      "checked": "2f19d03fdcb8b8b4f5bc864eacacac70bb02701d"
+    },
+    "GenericRigidity/Exceptional/AlgebraicCoverInduction.lean": {
+      "base": "d27c9991240a634c9cc9fe9ea8219454471c151e",
+      "checked": "d27c9991240a634c9cc9fe9ea8219454471c151e"
+    },
+    "GenericRigidity/Exceptional/AugmentedSymbol.lean": {
+      "base": "73f5db69822143528371cacaabb35a3a6fdf0e37",
+      "checked": "73f5db69822143528371cacaabb35a3a6fdf0e37"
+    },
+    "GenericRigidity/Exceptional/AvoidanceOpenness.lean": {
+      "base": "227087f26062a8de0749ae7c3916778ff36a6f53",
+      "checked": "227087f26062a8de0749ae7c3916778ff36a6f53"
+    },
+    "GenericRigidity/Exceptional/ChartPerturbation.lean": {
+      "base": "d202d9e149d00e066b2ec9af7e78366cb1692249",
+      "checked": "d202d9e149d00e066b2ec9af7e78366cb1692249"
+    },
+    "GenericRigidity/Exceptional/ChartTrdeg.lean": {
+      "base": "905221fce5239588c9c59d71851b45fa1e9d675d",
+      "checked": "905221fce5239588c9c59d71851b45fa1e9d675d"
+    },
+    "GenericRigidity/Exceptional/ClosedPolynomialCover.lean": {
+      "base": "40e72517b7e8b08d83b545185b21bdf3fe7adf50",
+      "checked": "40e72517b7e8b08d83b545185b21bdf3fe7adf50"
+    },
+    "GenericRigidity/Exceptional/CountableCover.lean": {
+      "base": "620a3053c82ab7d232063e4ba1fa79060dd5846e",
+      "checked": "620a3053c82ab7d232063e4ba1fa79060dd5846e"
+    },
+    "GenericRigidity/Exceptional/CriticalJetAffine.lean": {
+      "base": "76325e6188d1a69bb480df3e40882e470e23e563",
+      "checked": "76325e6188d1a69bb480df3e40882e470e23e563"
+    },
+    "GenericRigidity/Exceptional/CriticalJetClosure.lean": {
+      "base": "054b6fd901491284346224c3578e5ab10e7066d9",
+      "checked": "fd93b3f1a94cbf35b6ad87452c67a45dd6b70b23"
+    },
+    "GenericRigidity/Exceptional/CriticalJetSymbol.lean": {
+      "base": "649acb081570d72986b52c5533a3abcbedb00fe5",
+      "checked": "649acb081570d72986b52c5533a3abcbedb00fe5"
+    },
+    "GenericRigidity/Exceptional/DenseNonvanishing.lean": {
+      "base": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c",
+      "checked": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c"
+    },
+    "GenericRigidity/Exceptional/JetRankCodimension.lean": {
+      "base": "9161fb179482bd7f00f0fd051004205889e47196",
+      "checked": "9161fb179482bd7f00f0fd051004205889e47196"
+    },
+    "GenericRigidity/Exceptional/JetRankProjection.lean": {
+      "base": "491899678f552c41f78a4d871972dbb4887443be",
+      "checked": "491899678f552c41f78a4d871972dbb4887443be"
+    },
+    "GenericRigidity/Exceptional/LocalizedJetCoordinates.lean": {
+      "base": "2c11d02fa1da7f2b04746d0fa5a5236597c63db2",
+      "checked": "2c11d02fa1da7f2b04746d0fa5a5236597c63db2"
+    },
+    "GenericRigidity/Exceptional/PolynomialBadSet.lean": {
+      "base": "3fce5a54c48adb2d9a8d3d9e02ad2347e2393a71",
+      "checked": "3fce5a54c48adb2d9a8d3d9e02ad2347e2393a71"
+    },
+    "GenericRigidity/Exceptional/PolynomialDescent.lean": {
+      "base": "2d2fa55389323e9d69d8698fbfde5b2930082a8c",
+      "checked": "2d2fa55389323e9d69d8698fbfde5b2930082a8c"
+    },
+    "GenericRigidity/Exceptional/PolynomialJetAvoidance.lean": {
+      "base": "5cea998a284a01aad5f0b6da06e806f9bcbe2f3b",
+      "checked": "5cea998a284a01aad5f0b6da06e806f9bcbe2f3b"
+    },
+    "GenericRigidity/Exceptional/PolynomialJetGenericity.lean": {
+      "base": "42739342be871bd0ff6fcc45090da0c009cb529f",
+      "checked": "42739342be871bd0ff6fcc45090da0c009cb529f"
+    },
+    "GenericRigidity/Exceptional/PolynomialSymbol.lean": {
+      "base": "30e3c648e89fe2cb07237f5d735dd55abca670c4",
+      "checked": "30e3c648e89fe2cb07237f5d735dd55abca670c4"
+    },
+    "GenericRigidity/Exceptional/PrimeCoordinates.lean": {
+      "base": "2ed7c7759d1d1db349fdf71b3437fa36105f59b5",
+      "checked": "2ed7c7759d1d1db349fdf71b3437fa36105f59b5"
+    },
+    "GenericRigidity/Exceptional/PrimeTrdeg.lean": {
+      "base": "2abbb709a7ce42d230462877c7f094ac53afbb58",
+      "checked": "2abbb709a7ce42d230462877c7f094ac53afbb58"
+    },
+    "GenericRigidity/Exceptional/PrimeTriangularCover.lean": {
+      "base": "55b8b56eaea4c252aecb864902865301d2b65200",
+      "checked": "55b8b56eaea4c252aecb864902865301d2b65200"
+    },
+    "GenericRigidity/Exceptional/ProjectionDimension.lean": {
+      "base": "44838f765bca3a124aa63db65d1d0f240795130a",
+      "checked": "44838f765bca3a124aa63db65d1d0f240795130a"
+    },
+    "GenericRigidity/Exceptional/Rank.lean": {
+      "base": "5b94b333cb6708ab676bb56fa3afb5d07f4f69a4",
+      "checked": "5b94b333cb6708ab676bb56fa3afb5d07f4f69a4"
+    },
+    "GenericRigidity/Exceptional/RankCharts.lean": {
+      "base": "3062724e0bf2d7450f00b7e26420c6060f5a630d",
+      "checked": "3062724e0bf2d7450f00b7e26420c6060f5a630d"
+    },
+    "GenericRigidity/Exceptional/RankDimension.lean": {
+      "base": "82dde7474ce83d994a2c42ddf89bc54bdefc8a2a",
+      "checked": "82dde7474ce83d994a2c42ddf89bc54bdefc8a2a"
+    },
+    "GenericRigidity/Exceptional/RankDimensionCharts.lean": {
+      "base": "04f0a6b9bfde0d878b0f37191a73a4e229a7bf77",
+      "checked": "04f0a6b9bfde0d878b0f37191a73a4e229a7bf77"
+    },
+    "GenericRigidity/Exceptional/RankGenericity.lean": {
+      "base": "0b0feb18d0e42785cf93f11d445afb4baea3f15c",
+      "checked": "0b0feb18d0e42785cf93f11d445afb4baea3f15c"
+    },
+    "GenericRigidity/Exceptional/RankPerturbations.lean": {
+      "base": "bcd5613c02840822849a48f4e7d1806282d3b06d",
+      "checked": "bcd5613c02840822849a48f4e7d1806282d3b06d"
+    },
+    "GenericRigidity/Exceptional/RegularLevel.lean": {
+      "base": "b90182c055508baad92973114f51818eefeeeba5",
+      "checked": "b90182c055508baad92973114f51818eefeeeba5"
+    },
+    "GenericRigidity/Exceptional/TaylorChartPerturbation.lean": {
+      "base": "e80f6f6468e2ec8408b7ec3640dfb2ba28747051",
+      "checked": "e80f6f6468e2ec8408b7ec3640dfb2ba28747051"
+    },
+    "GenericRigidity/Exceptional/TotalDerivative.lean": {
+      "base": "2bfe998ef77fba3d97dea9d02f717d093ce538bf",
+      "checked": "2bfe998ef77fba3d97dea9d02f717d093ce538bf"
+    },
+    "GenericRigidity/Exceptional/TriangularStrata.lean": {
+      "base": "64c478c02b3da97030149041c4b1628a5342165b",
+      "checked": "64c478c02b3da97030149041c4b1628a5342165b"
+    },
+    "GenericRigidity/Exceptional/VanishingIdeal.lean": {
+      "base": "89cc70d808d978d136a465c81680c3404a530622",
+      "checked": "89cc70d808d978d136a465c81680c3404a530622"
+    },
+    "GenericRigidity/GenericMetricRigidity.lean": {
+      "base": "e6ec66075cc48281e632e1fc48a30c806d21a402",
+      "checked": "e6ec66075cc48281e632e1fc48a30c806d21a402"
+    },
+    "GenericRigidity/GenericRigidityAssembly.lean": {
+      "base": "436195c51b81701d8c91f3f68066ca2c5fc70ffe",
+      "checked": "a2efbe287973c4b3ca8c17259ef453049be768f6"
+    },
+    "GenericRigidity/Global/DenseGluing.lean": {
+      "base": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7",
+      "checked": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7"
+    },
+    "GenericRigidity/Global/FrameFields.lean": {
+      "base": "ddcef02fbb367447743edb41a2eddfe93c50fc0a",
+      "checked": "ddcef02fbb367447743edb41a2eddfe93c50fc0a"
+    },
+    "GenericRigidity/Global/LocalMotionFields.lean": {
+      "base": "dd9ea926a6e12098f610107312add15355b70ed5",
+      "checked": "dd9ea926a6e12098f610107312add15355b70ed5"
+    },
+    "GenericRigidity/GlobalGluing.lean": {
+      "base": "89595adbf71c2b1963dd441c0d7e34b7980bfcd0",
+      "checked": "89595adbf71c2b1963dd441c0d7e34b7980bfcd0"
+    },
+    "GenericRigidity/Globalization.lean": {
+      "base": "48231e3996756e8947ed474a226209b74971ae94",
+      "checked": "48231e3996756e8947ed474a226209b74971ae94"
+    },
+    "GenericRigidity/Globalization/ChartGluing.lean": {
+      "base": "e40275a08c66f883ca6d77e7a8d13950df6cddba",
+      "checked": "e40275a08c66f883ca6d77e7a8d13950df6cddba"
+    },
+    "GenericRigidity/Globalization/DenseConstancy.lean": {
+      "base": "c7b2652a0b451fd96202c57db025ae31a92c0138",
+      "checked": "c7b2652a0b451fd96202c57db025ae31a92c0138"
+    },
+    "GenericRigidity/Globalization/Frames.lean": {
+      "base": "6c8678a6d0e7c2a4b1e8ae650463775cc498b781",
+      "checked": "6c8678a6d0e7c2a4b1e8ae650463775cc498b781"
+    },
+    "GenericRigidity/Globalization/GlobalMotion.lean": {
+      "base": "c326bf0ac2909acba522ae58c80a99ded13d3f13",
+      "checked": "c326bf0ac2909acba522ae58c80a99ded13d3f13"
+    },
+    "GenericRigidity/Globalization/MotionDerivatives.lean": {
+      "base": "e44650eab850b950ccf6363515d52db2904d8fd0",
+      "checked": "e44650eab850b950ccf6363515d52db2904d8fd0"
+    },
+    "GenericRigidity/Glue/Frames.lean": {
+      "base": "a0042df0aee6fc462768f7603d9be92df6ce0a1d",
+      "checked": "a0042df0aee6fc462768f7603d9be92df6ce0a1d"
+    },
+    "GenericRigidity/Gluing/DenseDerivative.lean": {
+      "base": "802cf88e85863bdb49a16837195f864f4e29be2c",
+      "checked": "802cf88e85863bdb49a16837195f864f4e29be2c"
+    },
+    "GenericRigidity/Gluing/DerivativeTransport.lean": {
+      "base": "e446c3c3d7d80b82aef803c4d2448815811e3f4c",
+      "checked": "e446c3c3d7d80b82aef803c4d2448815811e3f4c"
+    },
+    "GenericRigidity/Gluing/Frames.lean": {
+      "base": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa",
+      "checked": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa"
+    },
+    "GenericRigidity/Gluing/GlobalMotion.lean": {
+      "base": "826a497a4b18e9cd045c4801e83d39949885b314",
+      "checked": "826a497a4b18e9cd045c4801e83d39949885b314"
+    },
+    "GenericRigidity/Gluing/LocalToGlobal.lean": {
+      "base": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60",
+      "checked": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60"
+    },
+    "GenericRigidity/Gluing/ManifoldFrames.lean": {
+      "base": "775608442eea8dde365bef03f72a37ecdb5b41fc",
+      "checked": "775608442eea8dde365bef03f72a37ecdb5b41fc"
+    },
+    "GenericRigidity/GraphDerivatives.lean": {
+      "base": "cbefcfd5316ed434754ded17ae8e606187d23c96",
+      "checked": "cbefcfd5316ed434754ded17ae8e606187d23c96"
+    },
+    "GenericRigidity/JetAlgebra.lean": {
+      "base": "855006675dd8cc1d1af445d5a9acfc73441fdb18",
+      "checked": "855006675dd8cc1d1af445d5a9acfc73441fdb18"
+    },
+    "GenericRigidity/JetBridges.lean": {
+      "base": "8221ce4834f62f7e768e39d52eb04d5161bd0244",
+      "checked": "8221ce4834f62f7e768e39d52eb04d5161bd0244"
+    },
+    "GenericRigidity/Jets/Basic.lean": {
+      "base": "a3f92886e01930d941024dcdd94ed2e1181cb58d",
+      "checked": "a3f92886e01930d941024dcdd94ed2e1181cb58d"
+    },
+    "GenericRigidity/Jets/ChartMetric.lean": {
+      "base": "c7143927fd43924963b1c96b95f8550fba567c98",
+      "checked": "c7143927fd43924963b1c96b95f8550fba567c98"
+    },
+    "GenericRigidity/Jets/ChartMetricEvaluation.lean": {
+      "base": "c9b7fc845c9d1474d1a3ec71a9b28c3e08e413d6",
+      "checked": "c9b7fc845c9d1474d1a3ec71a9b28c3e08e413d6"
+    },
+    "GenericRigidity/Jets/Coordinates.lean": {
+      "base": "d91ef8c99d27ddc2c7b4f487d8acbfac714e5097",
+      "checked": "d91ef8c99d27ddc2c7b4f487d8acbfac714e5097"
+    },
+    "GenericRigidity/Jets/Dimension.lean": {
+      "base": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f",
+      "checked": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f"
+    },
+    "GenericRigidity/Jets/FiniteDeterminacy.lean": {
+      "base": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8",
+      "checked": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8"
+    },
+    "GenericRigidity/Jets/HighestRelation.lean": {
+      "base": "8af99da03fc59c10060c68c6728c81998db1b294",
+      "checked": "8af99da03fc59c10060c68c6728c81998db1b294"
+    },
+    "GenericRigidity/Jets/LocalMetric.lean": {
+      "base": "93212c3454d2ce1a7c16743f63143ebb1216a3cb",
+      "checked": "93212c3454d2ce1a7c16743f63143ebb1216a3cb"
+    },
+    "GenericRigidity/Jets/Metric.lean": {
+      "base": "1791c2a56c410770b4356f6760c0483c4acd5dc3",
+      "checked": "1791c2a56c410770b4356f6760c0483c4acd5dc3"
+    },
+    "GenericRigidity/Jets/MetricJet.lean": {
+      "base": "54ef9f866d2105575870f113a21573e9cd8b6bb1",
+      "checked": "54ef9f866d2105575870f113a21573e9cd8b6bb1"
+    },
+    "GenericRigidity/Jets/MetricLeibniz.lean": {
+      "base": "538dd196dbd4fead25e629fd2a5ed98875151242",
+      "checked": "538dd196dbd4fead25e629fd2a5ed98875151242"
+    },
+    "GenericRigidity/Jets/MetricPolynomial.lean": {
+      "base": "15c439caf4ef88d68427310fe70db3948f41e6a6",
+      "checked": "15c439caf4ef88d68427310fe70db3948f41e6a6"
+    },
+    "GenericRigidity/Jets/OrderZero.lean": {
+      "base": "736a71954081c41891ed1191321aadcd3b698e99",
+      "checked": "736a71954081c41891ed1191321aadcd3b698e99"
+    },
+    "GenericRigidity/Jets/Ordinary.lean": {
+      "base": "37a7f08d7838531001e02b42a16f01e1d01c742d",
+      "checked": "37a7f08d7838531001e02b42a16f01e1d01c742d"
+    },
+    "GenericRigidity/Jets/ParametricJet.lean": {
+      "base": "7ee534bd28a857fdc96a6207aed34bbbed1567a1",
+      "checked": "7ee534bd28a857fdc96a6207aed34bbbed1567a1"
+    },
+    "GenericRigidity/Jets/PolynomialAvoidance.lean": {
+      "base": "7f18dd4605553617b512fda7fc95a1eb60794266",
+      "checked": "7f18dd4605553617b512fda7fc95a1eb60794266"
+    },
+    "GenericRigidity/Jets/PolynomialDescent.lean": {
+      "base": "f8472ad6f6d21fc9d335f1199aab4ec9edda59da",
+      "checked": "f8472ad6f6d21fc9d335f1199aab4ec9edda59da"
+    },
+    "GenericRigidity/Jets/PolynomialDetermination.lean": {
+      "base": "08be07c2c668d8368b0232bf6b45cb155219b467",
+      "checked": "08be07c2c668d8368b0232bf6b45cb155219b467"
+    },
+    "GenericRigidity/Jets/PolynomialRelation.lean": {
+      "base": "c257294b80a96039997cf21d8699987f0d2eacbe",
+      "checked": "c257294b80a96039997cf21d8699987f0d2eacbe"
+    },
+    "GenericRigidity/Jets/RelationDerivative.lean": {
+      "base": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25",
+      "checked": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25"
+    },
+    "GenericRigidity/Jets/RelationDimension.lean": {
+      "base": "4204cf1e2ed94e863f93cb92177abe7f5ccafb98",
+      "checked": "4204cf1e2ed94e863f93cb92177abe7f5ccafb98"
+    },
+    "GenericRigidity/Jets/RelationGoodSet.lean": {
+      "base": "3e4d70664f18e310946f17563994cd6a3740e3ee",
+      "checked": "3e4d70664f18e310946f17563994cd6a3740e3ee"
+    },
+    "GenericRigidity/Jets/SmoothJet.lean": {
+      "base": "62015ab851f578f5e62d3b57633cd57e475c2027",
+      "checked": "62015ab851f578f5e62d3b57633cd57e475c2027"
+    },
+    "GenericRigidity/Jets/SmoothMetric.lean": {
+      "base": "0e2b13d191c68b352b76b9f8782d7df586e7511c",
+      "checked": "0e2b13d191c68b352b76b9f8782d7df586e7511c"
+    },
+    "GenericRigidity/Jets/Taylor.lean": {
+      "base": "9cccd070cd09b31dce4a2196c78b13b85812469a",
+      "checked": "9cccd070cd09b31dce4a2196c78b13b85812469a"
+    },
+    "GenericRigidity/Jets/TaylorLinearFamily.lean": {
+      "base": "59c14cb5bac0f88de5614127544b7bb8593b1b7c",
+      "checked": "59c14cb5bac0f88de5614127544b7bb8593b1b7c"
+    },
+    "GenericRigidity/Jets/TaylorParameters.lean": {
+      "base": "ff4cdc19ae39e040dcffc4a8d1bd81748fc1c336",
+      "checked": "ff4cdc19ae39e040dcffc4a8d1bd81748fc1c336"
+    },
+    "GenericRigidity/Jets/TopOrderRelation.lean": {
+      "base": "94554d5c91fd660f496b86e165a909d17bc78bc1",
+      "checked": "94554d5c91fd660f496b86e165a909d17bc78bc1"
+    },
+    "GenericRigidity/Jets/TotalDerivative.lean": {
+      "base": "1532a2f5e3cefcffcb3e2f0dd6461284590193b4",
+      "checked": "1532a2f5e3cefcffcb3e2f0dd6461284590193b4"
+    },
+    "GenericRigidity/Jets/Truncation.lean": {
+      "base": "95ebcc64f6ec7be5eadf7f570b49946ad04d8340",
+      "checked": "95ebcc64f6ec7be5eadf7f570b49946ad04d8340"
+    },
+    "GenericRigidity/Local/AffineMotion.lean": {
+      "base": "e978b4c7bccb8f0cf9c15d9a6aaa9c1001141299",
+      "checked": "e978b4c7bccb8f0cf9c15d9a6aaa9c1001141299"
+    },
+    "GenericRigidity/Local/ClearedRowOperations.lean": {
+      "base": "3762a5b7e1abd1451849e3dd0926624b7ac338e9",
+      "checked": "3762a5b7e1abd1451849e3dd0926624b7ac338e9"
+    },
+    "GenericRigidity/Local/Coefficient.lean": {
+      "base": "1fa8abb7d2480ba063e331dc4a03370694685b33",
+      "checked": "1fa8abb7d2480ba063e331dc4a03370694685b33"
+    },
+    "GenericRigidity/Local/DenseLocalMotionChart.lean": {
+      "base": "5dfac00a4f22d5497be8588ad4e8aaf306bd6daf",
+      "checked": "5dfac00a4f22d5497be8588ad4e8aaf306bd6daf"
+    },
+    "GenericRigidity/Local/DiagonalPolynomialKernel.lean": {
+      "base": "e96a19265ac6cf3f95c9b9f113533d4b67f35e87",
+      "checked": "e96a19265ac6cf3f95c9b9f113533d4b67f35e87"
+    },
+    "GenericRigidity/Local/EliminatedRows.lean": {
+      "base": "475219c8f4f8a23f87a89690632e7162ffdcca0e",
+      "checked": "475219c8f4f8a23f87a89690632e7162ffdcca0e"
+    },
+    "GenericRigidity/Local/FormalRowJets.lean": {
+      "base": "437b1fea7d41c12e4e07eb09ab7e62156e2bbc07",
+      "checked": "437b1fea7d41c12e4e07eb09ab7e62156e2bbc07"
+    },
+    "GenericRigidity/Local/GraphOperatorEvaluation.lean": {
+      "base": "08b34012803f947be9723fe2c60f8ff5c197a540",
+      "checked": "08b34012803f947be9723fe2c60f8ff5c197a540"
+    },
+    "GenericRigidity/Local/GraphPencil.lean": {
+      "base": "666226671055712fc115617ab8953edd70e64de9",
+      "checked": "666226671055712fc115617ab8953edd70e64de9"
+    },
+    "GenericRigidity/Local/GraphPolynomialModel.lean": {
+      "base": "af7e162ac7b4bf2d6b28a4baee88adb494860a37",
+      "checked": "af7e162ac7b4bf2d6b28a4baee88adb494860a37"
+    },
+    "GenericRigidity/Local/GraphResidualWitness.lean": {
+      "base": "1e5138b48085b32cb5e053640f8858a4f463e1ab",
+      "checked": "1e5138b48085b32cb5e053640f8858a4f463e1ab"
+    },
+    "GenericRigidity/Local/HessianGraphPolynomial.lean": {
+      "base": "3f9a3ac6b06fb1fdb209b9eaa94b108c9cf561b7",
+      "checked": "3f9a3ac6b06fb1fdb209b9eaa94b108c9cf561b7"
+    },
+    "GenericRigidity/Local/HessianGraphScaling.lean": {
+      "base": "24c1159e57f1a8fa3340213d7e155457ed5de47b",
+      "checked": "24c1159e57f1a8fa3340213d7e155457ed5de47b"
+    },
+    "GenericRigidity/Local/HessianModelDimension.lean": {
+      "base": "89fd1c5f2bc953ffe5dc260d02250fc3496e74b6",
+      "checked": "89fd1c5f2bc953ffe5dc260d02250fc3496e74b6"
+    },
+    "GenericRigidity/Local/HessianPencil.lean": {
+      "base": "2793d800d3f89be5e2cf72e640b07219a551eba6",
+      "checked": "2793d800d3f89be5e2cf72e640b07219a551eba6"
+    },
+    "GenericRigidity/Local/HessianSymbol.lean": {
+      "base": "01726d0fa55d0c8e7f54d11f2297181823b51774",
+      "checked": "01726d0fa55d0c8e7f54d11f2297181823b51774"
+    },
+    "GenericRigidity/Local/JetMatching.lean": {
+      "base": "73cc4128babe89445f3da7c367636d023fdb7667",
+      "checked": "73cc4128babe89445f3da7c367636d023fdb7667"
+    },
+    "GenericRigidity/Local/JetMotion.lean": {
+      "base": "a685b7f3200d22de653b3426e980dbab6b687c6a",
+      "checked": "a685b7f3200d22de653b3426e980dbab6b687c6a"
+    },
+    "GenericRigidity/Local/JetPivot.lean": {
+      "base": "e115da2a782fcd2515cbcc72bc5ee86cbb3b8877",
+      "checked": "e115da2a782fcd2515cbcc72bc5ee86cbb3b8877"
+    },
+    "GenericRigidity/Local/JetPivotPolynomial.lean": {
+      "base": "a31b63f142a89d495b11042566796c0d20757c91",
+      "checked": "a31b63f142a89d495b11042566796c0d20757c91"
+    },
+    "GenericRigidity/Local/JetRowOperations.lean": {
+      "base": "30a4abf937af32df140bb594f56bda9a6b01f1d4",
+      "checked": "30a4abf937af32df140bb594f56bda9a6b01f1d4"
+    },
+    "GenericRigidity/Local/LocalMotionPolynomial.lean": {
+      "base": "c7650f18b0c06ad3758470e62dcfdf98e4d6108d",
+      "checked": "c7650f18b0c06ad3758470e62dcfdf98e4d6108d"
+    },
+    "GenericRigidity/Local/MetricHessianRecovery.lean": {
+      "base": "76b6c0061df4a42f4dc4f0bfedf3681492ad3d60",
+      "checked": "76b6c0061df4a42f4dc4f0bfedf3681492ad3d60"
+    },
+    "GenericRigidity/Local/MetricJetSymbol.lean": {
+      "base": "1c57b017aab8a7aed243a61f2fe9afa0615a131d",
+      "checked": "1c57b017aab8a7aed243a61f2fe9afa0615a131d"
+    },
+    "GenericRigidity/Local/MetricPencil.lean": {
+      "base": "3ad2f66715ff5b2b39914da4592d5eba42f2846a",
+      "checked": "3ad2f66715ff5b2b39914da4592d5eba42f2846a"
+    },
+    "GenericRigidity/Local/MetricSymbol.lean": {
+      "base": "31a443eb9e141b4b5d4f86009ed8b83077f3d409",
+      "checked": "31a443eb9e141b4b5d4f86009ed8b83077f3d409"
+    },
+    "GenericRigidity/Local/MetricVariation.lean": {
+      "base": "23d2f33fca876497ef73552f44fc9de9118fb17a",
+      "checked": "23d2f33fca876497ef73552f44fc9de9118fb17a"
+    },
+    "GenericRigidity/Local/OrdinaryRecoveryChart.lean": {
+      "base": "1a7cb72a5a45e942f2e9d0ce474440deb4b7d5fc",
+      "checked": "1a7cb72a5a45e942f2e9d0ce474440deb4b7d5fc"
+    },
+    "GenericRigidity/Local/PivotRows.lean": {
+      "base": "c352f08d72ca15ef6b1ea32b2c661b61844d2a3e",
+      "checked": "c352f08d72ca15ef6b1ea32b2c661b61844d2a3e"
+    },
+    "GenericRigidity/Local/PolynomialResidual.lean": {
+      "base": "dcfcd5401b892d82434883fcd298bfa4c17732e4",
+      "checked": "dcfcd5401b892d82434883fcd298bfa4c17732e4"
+    },
+    "GenericRigidity/Local/PolynomialResidualAnnihilation.lean": {
+      "base": "a1f1a36683ffe0dfb68ce83e4f73ca4b4205c56a",
+      "checked": "a1f1a36683ffe0dfb68ce83e4f73ca4b4205c56a"
+    },
+    "GenericRigidity/Local/PrescribedSecondJet.lean": {
+      "base": "6152014326b119c04da0af121bd89ce8ba48d9ee",
+      "checked": "6152014326b119c04da0af121bd89ce8ba48d9ee"
+    },
+    "GenericRigidity/Local/ProlongedModelRows.lean": {
+      "base": "c267a455565f1a0c63ef6fcfb681b41089522573",
+      "checked": "c267a455565f1a0c63ef6fcfb681b41089522573"
+    },
+    "GenericRigidity/Local/RankMinor.lean": {
+      "base": "f61001956188b43088d5ce0b53bb4cc3c1bd65f9",
+      "checked": "f61001956188b43088d5ce0b53bb4cc3c1bd65f9"
+    },
+    "GenericRigidity/Local/RankMinorWitness.lean": {
+      "base": "aab4ba3aa2b164f819ae3a61cf2530949a149587",
+      "checked": "aab4ba3aa2b164f819ae3a61cf2530949a149587"
+    },
+    "GenericRigidity/Local/ResidualRankChart.lean": {
+      "base": "3802624ef6563a1a877695cacfc0ef7328a7909d",
+      "checked": "3802624ef6563a1a877695cacfc0ef7328a7909d"
+    },
+    "GenericRigidity/Local/ScalarModelRank.lean": {
+      "base": "181139b7f8de7675fc98f826bbf6f1064fee0453",
+      "checked": "181139b7f8de7675fc98f826bbf6f1064fee0453"
+    },
+    "GenericRigidity/Local/ScalarModelResidual.lean": {
+      "base": "06e32777ed0f03a295cacabe97c449f6db5c8dc7",
+      "checked": "06e32777ed0f03a295cacabe97c449f6db5c8dc7"
+    },
+    "GenericRigidity/Local/SmoothJetRecovery.lean": {
+      "base": "4fe0b5caddf448b9417f449c5e4c7677984ab801",
+      "checked": "4fe0b5caddf448b9417f449c5e4c7677984ab801"
+    },
+    "GenericRigidity/Local/SmoothLocalMotion.lean": {
+      "base": "d89ec0dd6146dab0ad6f726a172b997455603731",
+      "checked": "d89ec0dd6146dab0ad6f726a172b997455603731"
+    },
+    "GenericRigidity/Local/SmoothResidual.lean": {
+      "base": "4c621726c010b71f9d1a7cb9ee32a345c156af99",
+      "checked": "4c621726c010b71f9d1a7cb9ee32a345c156af99"
+    },
+    "GenericRigidity/Local/TaylorKernelRank.lean": {
+      "base": "10490f5ab8c5df5e6aedc5387191cf5e4a587910",
+      "checked": "10490f5ab8c5df5e6aedc5387191cf5e4a587910"
+    },
+    "GenericRigidity/Local/WeightedPolynomialKernel.lean": {
+      "base": "948036aee67b05c9e243e0e8fe9c2272c1140ddc",
+      "checked": "948036aee67b05c9e243e0e8fe9c2272c1140ddc"
+    },
+    "GenericRigidity/Padding.lean": {
+      "base": "f18bddb85dcb019474fc6c1d53a12378f70c2c4f",
+      "checked": "f18bddb85dcb019474fc6c1d53a12378f70c2c4f"
+    },
+    "GenericRigidity/Pullback.lean": {
+      "base": "ca1796c3f7ffc4f4b43797c81b6950af7b3af4ae",
+      "checked": "ca1796c3f7ffc4f4b43797c81b6950af7b3af4ae"
+    },
+    "GenericRigidity/Pullback/Coordinates.lean": {
+      "base": "3a3b9d2e1d839dd1ca30af54a27ca41ab0abd710",
+      "checked": "3a3b9d2e1d839dd1ca30af54a27ca41ab0abd710"
+    },
+    "GenericRigidity/Pullback/Products.lean": {
+      "base": "f7eb122b8aa53a2911ce9c03a63b9b82235a42ad",
+      "checked": "f7eb122b8aa53a2911ce9c03a63b9b82235a42ad"
+    },
+    "GenericRigidity/Pullback/Projection.lean": {
+      "base": "bbc9ced549c1296be00fe7f809635141eb291991",
+      "checked": "bbc9ced549c1296be00fe7f809635141eb291991"
+    },
+    "GenericRigidity/Reuse.lean": {
+      "base": "437c7b426f3caf3c8cff6c2196d2a6e4cc415751",
+      "checked": "437c7b426f3caf3c8cff6c2196d2a6e4cc415751"
+    },
+    "GenericRigidity/ScalarJet.lean": {
+      "base": "5d43b02783a058def5e5e40e65ccec09d3bfdd47",
+      "checked": "5d43b02783a058def5e5e40e65ccec09d3bfdd47"
+    },
+    "GenericRigidity/ScalarKernel.lean": {
+      "base": "fcb20707ba486bb1b01295d4183353beb340b2e1",
+      "checked": "fcb20707ba486bb1b01295d4183353beb340b2e1"
+    },
+    "GenericRigidity/ScalarModel.lean": {
+      "base": "645f03b60645b022349460a841a194d347940329",
+      "checked": "645f03b60645b022349460a841a194d347940329"
+    },
+    "GenericRigidity/ScalarWeights.lean": {
+      "base": "97c1c6efd70efec8e49f83c22bbfa7c2ceed0b1d",
+      "checked": "97c1c6efd70efec8e49f83c22bbfa7c2ceed0b1d"
+    },
+    "GenericRigidity/Statement.lean": {
+      "base": "0156580830ed833621c9f3d50cea21e72ab02276",
+      "checked": "0156580830ed833621c9f3d50cea21e72ab02276"
+    },
+    "GenericRigidity/TargetReduction.lean": {
+      "base": "59d619c56b61d2c60931e01ad4a409b94842942d",
+      "checked": "59d619c56b61d2c60931e01ad4a409b94842942d"
+    },
+    "GenericRigidity/Topology/Basic.lean": {
+      "base": "5725d731604051ffac451937cf8b25c9897b905a",
+      "checked": "5725d731604051ffac451937cf8b25c9897b905a"
+    },
+    "GenericRigidity/Topology/ChartCover.lean": {
+      "base": "3d294cc32cc1ab22bf004e22d7a0eca981b0f4ee",
+      "checked": "3d294cc32cc1ab22bf004e22d7a0eca981b0f4ee"
+    },
+    "GenericRigidity/Topology/CompactPerturbation.lean": {
+      "base": "1e8ebefa0dd0054b5ce6f4c16e7ea23b94494c09",
+      "checked": "1e8ebefa0dd0054b5ce6f4c16e7ea23b94494c09"
+    },
+    "GenericRigidity/Topology/Defs.lean": {
+      "base": "56822542010665689524ed7d4cbdbde5a1fb90fc",
+      "checked": "56822542010665689524ed7d4cbdbde5a1fb90fc"
+    },
+    "GenericRigidity/Topology/JetConditions.lean": {
+      "base": "421bd7b55ff45595b0449d61ac177161f0576fd8",
+      "checked": "421bd7b55ff45595b0449d61ac177161f0576fd8"
+    },
+    "GenericRigidity/Topology/LocallyFiniteApproximation.lean": {
+      "base": "8eccd57a9083ff78afe5891ea433049b26b5e316",
+      "checked": "8eccd57a9083ff78afe5891ea433049b26b5e316"
+    },
+    "GenericRigidity/Topology/Neighborhoods.lean": {
+      "base": "a122911f87646009de94ccd3697af40c85d83657",
+      "checked": "a122911f87646009de94ccd3697af40c85d83657"
+    },
+    "GenericRigidity/Topology/OrdinaryJets.lean": {
+      "base": "15833749634049b71bcdd9fd9e2029076ceebbea",
+      "checked": "15833749634049b71bcdd9fd9e2029076ceebbea"
+    },
+    "GenericRigidity/Topology/ParametricAvoidance.lean": {
+      "base": "c5f76112d40691137efc7ea1d47ff91eeea311fb",
+      "checked": "c5f76112d40691137efc7ea1d47ff91eeea311fb"
+    },
+    "GenericRigidity/Topology/Postcompose.lean": {
+      "base": "1f235f3bc8406792ed39abfb74e5e840b7722204",
+      "checked": "1f235f3bc8406792ed39abfb74e5e840b7722204"
+    },
+    "GenericRigidity/Topology/Projection.lean": {
+      "base": "dde4d7b0d243622932d6955fd27788854a41e330",
+      "checked": "dde4d7b0d243622932d6955fd27788854a41e330"
+    },
+    "GenericRigidity/Topology/TaylorPerturbation.lean": {
+      "base": "8a128b8ae1f4f5a2235e46c2ad920bfaf32b6073",
+      "checked": "8a128b8ae1f4f5a2235e46c2ad920bfaf32b6073"
+    },
+    "GenericRigidity/Topology/TaylorTranslation.lean": {
+      "base": "78233f9fb803837854336b751761a1775a15a19e",
+      "checked": "78233f9fb803837854336b751761a1775a15a19e"
+    },
+    "README.md": {
+      "base": "aad64d30d6b2eb47bb776999b5b3ef0412445ba4",
+      "checked": "aad64d30d6b2eb47bb776999b5b3ef0412445ba4"
+    },
+    "REUSE.md": {
+      "base": "7ba18cc743e63bf215063832fad3b24bbed0cf11",
+      "checked": "7ba18cc743e63bf215063832fad3b24bbed0cf11"
+    },
+    "blueprint/requirements.txt": {
+      "base": "70b9a9590fb0549395f9d42087201d4e93ad19b3",
+      "checked": "70b9a9590fb0549395f9d42087201d4e93ad19b3"
+    },
+    "blueprint/src/content.tex": {
+      "base": "6a834d169207625f4a2c17b75607742c618d8105",
+      "checked": "6a834d169207625f4a2c17b75607742c618d8105"
+    },
+    "blueprint/src/macros/common.tex": {
+      "base": "3536565483dde12eca272c0b838297aa08c0c27e",
+      "checked": "3536565483dde12eca272c0b838297aa08c0c27e"
+    },
+    "blueprint/src/plastex.cfg": {
+      "base": "2d623f75b838059683f50d517d79b84f4ce684d0",
+      "checked": "2d623f75b838059683f50d517d79b84f4ce684d0"
+    },
+    "blueprint/src/print.tex": {
+      "base": "1319fb36bd0d78e71552d8223cbab1c59c217a88",
+      "checked": "1319fb36bd0d78e71552d8223cbab1c59c217a88"
+    },
+    "blueprint/src/web.tex": {
+      "base": "801158427ee457620a510749dc41cb874908eed0",
+      "checked": "801158427ee457620a510749dc41cb874908eed0"
+    },
+    "lake-manifest.json": {
+      "base": "d07fb3458df668290cd638097136bb361c8a2078",
+      "checked": "d07fb3458df668290cd638097136bb361c8a2078"
+    },
+    "lakefile.toml": {
+      "base": "002c2e3f6be99350a93ecdaf48a6548186dff8cd",
+      "checked": "002c2e3f6be99350a93ecdaf48a6548186dff8cd"
+    },
+    "lean-toolchain": {
+      "base": "00f848359b1cdaf7c12cd6b7acc5b4364752e154",
+      "checked": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "scripts/audit_project.py": {
+      "base": "0d328001a7fa1d12a801ca233402c9efe407d29f",
+      "checked": "0d328001a7fa1d12a801ca233402c9efe407d29f"
+    },
+    "scripts/check_blueprint.py": {
+      "base": "3aa3e39cb6d10c9bc23296c72eaa5fa5ba034ee0",
+      "checked": "3aa3e39cb6d10c9bc23296c72eaa5fa5ba034ee0"
+    },
+    "scripts/get_mathlib_cache.py": {
+      "base": "bb395de1d6fda18c51aff425d7764c46fd98327e",
+      "checked": "bb395de1d6fda18c51aff425d7764c46fd98327e"
+    },
+    "scripts/link_blueprint_sources.py": {
+      "base": "57febdc22b8d1f78ee1eb49c1d3419fca48824ff",
+      "checked": "57febdc22b8d1f78ee1eb49c1d3419fca48824ff"
+    }
+  },
+  "verified_dependency_heads": {
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+  },
+  "verified_project_cache_output_count": 745
+}

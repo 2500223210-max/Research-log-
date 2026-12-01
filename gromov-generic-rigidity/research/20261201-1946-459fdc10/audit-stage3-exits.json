@@ -1,0 +1,16 @@
+[
+  {
+    "input": "audit-stage3.lean",
+    "exit_code": 0,
+    "log": "axioms-stage3.log",
+    "seconds": 45.35,
+    "module_system": true
+  },
+  {
+    "input": "signatures-stage3.lean",
+    "exit_code": 0,
+    "log": "signatures-stage3.log",
+    "seconds": 32.08,
+    "module_system": true
+  }
+]

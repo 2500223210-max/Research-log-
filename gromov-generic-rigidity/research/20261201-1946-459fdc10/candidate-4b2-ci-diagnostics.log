@@ -1,0 +1,32 @@
+2026-12-01T14:20:16.4432061Z 
+2026-12-01T14:20:16.4432486Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:21:09.3979864Z ✖ [6500/6510] Building GenericRigidity.Exceptional.CriticalJetClosure (58s)
+2026-12-01T14:21:09.3994560Z warning: GenericRigidity/Exceptional/CriticalJetClosure.lean:85:2: Try this: 
+2026-12-01T14:21:09.3995247Z   letI̵
+2026-12-01T14:21:09.3995836Z 
+2026-12-01T14:21:09.3996085Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:21:09.3996681Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:21:09.3997370Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:21:09.3997706Z 
+2026-12-01T14:21:09.3998033Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:21:09.3999053Z error: GenericRigidity/Exceptional/CriticalJetClosure.lean:93:10: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+2026-12-01T14:21:09.3999719Z 
+2026-12-01T14:21:09.3999943Z Note: Use `set_option maxHeartbeats <num>` to set the limit.
+2026-12-01T14:21:09.4000275Z 
+2026-12-01T14:21:09.4000787Z Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+2026-12-01T14:21:09.4001938Z error: GenericRigidity/Exceptional/CriticalJetClosure.lean:65:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (1000000) has been reached
+2026-12-01T14:21:09.4002633Z 
+2026-12-01T14:21:09.4002914Z Note: Use `set_option maxHeartbeats <num>` to set the limit.
+2026-12-01T14:21:09.4003196Z 
+2026-12-01T14:21:09.4003561Z Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+2026-12-01T14:21:09.4983093Z Some required targets logged failures:
+2026-12-01T14:21:09.4983782Z - GenericRigidity.Exceptional.CriticalJetClosure
+2026-12-01T14:21:09.4986494Z error: build failed
+2026-12-01T14:21:09.5306509Z ##[error]Process completed with exit code 1.
+2026-12-01T14:21:09.5604920Z Post job cleanup.
+2026-12-01T14:21:09.6445191Z [command]/usr/bin/git version
+2026-12-01T14:21:09.6484080Z git version 2.56.1
+2026-12-01T14:21:09.6517905Z Temporarily overriding HOME='/home/runner/work/_temp/5eb99f5c-2bbb-44e2-aca3-8bb090a1b229' before making global git config changes
+2026-12-01T14:21:09.6519139Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:21:09.6523744Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:21:09.6562997Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand

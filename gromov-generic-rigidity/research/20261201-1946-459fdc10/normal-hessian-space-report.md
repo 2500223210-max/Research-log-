@@ -1,0 +1,11 @@
+# Normal-space membership from actual component Hessians
+
+Local/NormalHessianSpace.lean is frozen at Git blobc585dcf8c2e89c8db24dcb3c65e6b711a0ce1416. Its11 public definitions and theorems have a successful named5229-job pinned build; the independent module-mode audit/review in normal-hessian-space-review.md checked every name with only the standard three axioms.
+
+The canonicalNormalPart is v minus the genuine Gram-inverse tangent lift of the one-form pairing v with df. Its pairing with each tangent vector is zero. Every canonical second-derivative residual is normal by the imported correction theorem, so subtracting the tangent lift does not change the residual pairing. Thus the actual LinearMap.range of normalHessianPairing is representable by normal vectors, with the complete direction quantifiers retained.
+
+For every ambient basis, the range equals the span of the pairings of its basis vectors by the standard image-of-span identity. C² regularity of f transports both ordinary derivative orders through a fixed inner-product functional. Subtracting the same canonical correction identifies these pairings with the actual scalarCovariantHessian of the ambient components. Membership in that concrete span therefore supplies the normal vector required by HessianRecovery. Both the positive-order and full affine-two-jet consumers are proved. No symbol, pencil, genericity or positive-definite pullback assumption is introduced.
+
+Proof-engineering failures were library/module issues: the first script omitted `open Module` for Basis; `Set.image_range` and a guessed multilinear apply lemma were not the pinned names, replaced by range_comp and compContinuousMultilinearMap_coe. Simplification of innerSLFlip across the continuous linear/semilinear coercions required an explicit pointwise equality and exact two-vector evaluations. These failures were fixed without changing the mathematical contract. The published stage4 source files remained unchanged.
+
+The source uses a double-function readout for all direction pairs, backed by actual fderiv and the canonical residual. The downstream CommonSymbolRecovery module proves bilinearity, symmetry and recovery from independent Sym2 basis entries before using finite-dimensional symbol rank. This boundary is explicit; no codimension claim is made in the redundant array space.

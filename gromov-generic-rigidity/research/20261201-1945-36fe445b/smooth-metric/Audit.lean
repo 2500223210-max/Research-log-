@@ -1,0 +1,14 @@
+import GenericRigidity.Jets.Ordinary.SmoothMetric
+
+open GenericRigidity.Jets.Ordinary
+
+#print axioms smoothCoordinates
+#print axioms coordinatePartial_smoothCoordinates
+#print axioms contDiff_eval_smoothCoordinates
+#print axioms coordinatePartial_eval_smoothCoordinates
+#print axioms eval_iteratedTotalDerivative_smoothCoordinates
+#print axioms smoothMetricCoefficient
+#print axioms eval_metricCoefficient_smoothCoordinates
+#print axioms contDiff_smoothMetricCoefficient
+#print axioms smoothMetricCoefficient_eq_fderiv
+#print axioms formalMetricJet_smoothJetAt

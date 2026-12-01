@@ -1,0 +1,11 @@
+'GenericRigidity.Jets.Ordinary.primaryIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryJetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryIndex_multiFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exponent_primaryIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.taylorPolynomial_primaryJetEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartials_eq_partialWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryJetEquiv_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]

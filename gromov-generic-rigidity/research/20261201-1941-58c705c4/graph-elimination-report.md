@@ -1,0 +1,19 @@
+# The model’s eliminated finite-order kernel
+
+Reviewed TeX source 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1, paragraphs “The scalar equations on the graph” and “How many derivatives suffice.” The input model has n=k+2, N=n(n+1)/2−1, D=n+2, includes k=0, and uses real ordinary derivatives. The construction works at any center with nonzero coordinates. Such centers include an open neighborhood of one.
+
+pivotCoefficients uses the actual inverse of the selected mixed Hessian rows (zero off the coordinate torus). matchingCoefficients fills the horizontal coefficients after subtracting the vertical gradient contribution. matchingCoefficients_column and matchingCoefficients_unique show that this is precisely the unique coefficient vector that matches all gradients and selected Hessians. The complement consists of the pure diagonal entries and the AB entry, counting mixed pairs once. eliminated is the initial Hessian minus its reconstruction. eliminated_diagonal and eliminated_AB show the exact relation between its complement rows and the scalar system. The change multiplies the residual AB row by x_A*x_B and leaves the diagonal rows equal.
+
+prolonged_elimination_iff transports this identity to ordinary derivatives of every finite order. On the torus the reciprocal of x_A*x_B is smooth and nonzero. Multiplication by this coefficient preserves finite-order vanishing by the open-domain prolongation theorem. No smoothness assumption on a selected matrix inverse is required. For genuine smooth functions model_eliminated_jet_iff proves the equivalence between vanishing of these residuals through order D−2 and agreeing through order D with a polynomial in graphSpace. This uses the separate worker’s ScalarSmoothJet theorem and establishes symmetry and smoothness from local smoothness of the scalar function. Domains can be arbitrary open neighborhoods of the center.
+
+Intermediate package build before the ScalarSmoothJet specialization completed successfully (5881 jobs) and fresh print-axioms checks on the matching uniqueness, AB identity and prolonged elimination returned propext, Classical.choice, Quot.sound. A failed application of the residual identity under composition was corrected by specifying the center map explicitly. A second failed simplification split inverses of products; direct cancellation on the nonzero product fixes it.
+
+Generic map-jet minor transfer and codimension, chart covariance, normal Hessian pencil and symbol, and global gluing are not supplied by this model calculation.
+
+## Final public interface and fixed source
+
+Final module source blob 7fec8101b453d8ae7a67dd1fb0d96b401affc164. lake build GenericRigidity.GraphElimination completed successfully without diagnostics (5883 jobs). graphSpace_eq_span_coordinates directly identifies the subspace used in model_eliminated_jet_iff with the span of 1 and the actual family coordinatePolynomial: every graphExponent label is either the constant or a horizontal/vertical coordinate label, and these monomial representatives agree with the corresponding coordinate polynomials. Thus this model kernel uses the same family as the actual derivative-column elimination.
+
+The 23 public names in GenericRigidity.Graph are pivotCoefficients, pivotCoefficients_spec, matchedHessian, eliminated, matchedHessian_pivots, eliminated_diagonal, eliminated_AB, horizontalContribution, matchingCoefficients, graphCombination, graphCombination_fst, graphCombination_snd, matchingCoefficients_column, matchingCoefficients_unique, coordinateTorus, isOpen_coordinateTorus, prolonged_elimination_iff, model_eliminated_jet_iff, emptySelection, constantIndex, horizontalIndex, coordinateIndex and graphSpace_eq_span_coordinates.
+
+Fresh import print-axioms queries for all 23 public names completed, with the union of dependencies exactly propext, Classical.choice and Quot.sound. No additional axioms were reported.
