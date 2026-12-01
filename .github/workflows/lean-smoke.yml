@@ -1,0 +1,55 @@
+name: Lean infrastructure smoke test
+
+on:
+  push:
+    branches:
+      - lean-ci-smoke-20261201
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: gromov-generic-rigidity/lean
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-mathlib-cache: false
+          use-github-cache: false
+      - name: Fetch necessary mathlib cache
+        working-directory: gromov-generic-rigidity/lean
+        run: |
+          lean --version
+          lake --version
+          lake exe cache get Mathlib.Data.Real.Basic Mathlib.Tactic.Ring
+      - name: Build valid proof
+        working-directory: gromov-generic-rigidity/lean
+        run: lake build
+      - name: Print axiom dependencies
+        working-directory: gromov-generic-rigidity/lean
+        run: lake env lean tests/Audit.lean
+      - name: Confirm invalid proof is rejected
+        working-directory: gromov-generic-rigidity/lean
+        shell: bash
+        run: |
+          set +e
+          lake env lean tests/Rejected.lean > rejected.log 2>&1
+          code=$?
+          set -e
+          cat rejected.log
+          if [ "$code" -eq 0 ]; then
+            echo "::error::Invalid proof unexpectedly accepted"
+            exit 1
+          fi
+          grep -qi 'type mismatch' rejected.log
+          echo "PASS: compiler rejected the intentionally invalid proof (exit $code)."
