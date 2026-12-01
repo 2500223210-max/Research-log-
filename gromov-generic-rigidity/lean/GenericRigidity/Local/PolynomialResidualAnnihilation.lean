@@ -65,8 +65,7 @@ theorem polynomialResidual_one
 
 theorem scalarJetTaylor_component (u : OrdinaryJet n q d) (a : Fin q) :
     scalarJetTaylor (u a) = taylorPolynomial u a := by
-  simp only [scalarJetTaylor, taylorPolynomial, smul_monomial, smul_eq_mul, div_eq_mul_inv]
-  rfl
+  simp only [scalarJetTaylor, taylorPolynomial, smul_monomial, smul_eq_mul, div_eq_mul_inv] <;> rfl
 
 theorem scalarJetTaylor_constantOneJet :
     scalarJetTaylor (constantOneJet n d) = 1 := by

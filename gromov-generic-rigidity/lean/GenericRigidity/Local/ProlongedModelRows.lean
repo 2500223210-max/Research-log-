@@ -13,7 +13,7 @@ namespace GenericRigidity.Local
 
 variable {n q d e : ℕ} {r t : Type*} [Fintype r] [DecidableEq r]
 
-private theorem formalPartials_eq_derivativeWord (P : MvPolynomial (Fin n) ℝ)
+theorem formalPartials_eq_derivativeWord (P : MvPolynomial (Fin n) ℝ)
     (l : List (Fin n)) : formalPartials P l = derivativeWord P l := by
   induction l generalizing P with
   | nil => rfl

@@ -63,3 +63,17 @@ public import GenericRigidity.Exceptional.RankPerturbations
 public import GenericRigidity.Exceptional.PrimeTrdeg
 public import GenericRigidity.Local.ProlongedModelRows
 public import GenericRigidity.Local.SmoothLocalMotion
+public import GenericRigidity.Local.GraphOperatorEvaluation
+public import GenericRigidity.Local.GraphPolynomialModel
+public import GenericRigidity.Local.GraphResidualWitness
+public import GenericRigidity.Local.PivotRows
+public import GenericRigidity.Local.ScalarModelResidual
+public import GenericRigidity.Local.DenseLocalMotionChart
+public import GenericRigidity.Exceptional.CriticalJetAffine
+public import GenericRigidity.Jets.TaylorParameters
+public import GenericRigidity.Jets.RelationGoodSet
+public import GenericRigidity.Global.LocalMotionFields
+public import GenericRigidity.Local.LocalMotionPolynomial
+public import GenericRigidity.Exceptional.CriticalJetClosure
+public import GenericRigidity.GenericRigidityAssembly
+public import GenericRigidity.GenericMetricRigidity

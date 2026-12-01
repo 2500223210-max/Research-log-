@@ -328,7 +328,7 @@ private theorem CompactChartCover.isOpen_dense_avoidsClosedOrdinaryJets_of_polyn
       X.symm.toContinuousLinearMap.differentiableAt
     have hd' : DifferentiableAt ℝ
         (fun z => iteratedFDeriv ℝ (order α.val) fchart (X.symm z)) (X (C.chart i x)) := by
-      simpa only [X.symm_apply_apply, ContinuousLinearEquiv.coe_coe, Function.comp_apply] using hd
+      simpa only [ContinuousLinearEquiv.coe_coe, Function.comp_def] using hd
     exact ((L a).differentiableAt.comp _ ((ContinuousMultilinearMap.apply ℝ
       (fun _ : Fin (order α.val) => E) F (v α)).differentiableAt.comp _ hd')).differentiableWithinAt
   · intro u x hx

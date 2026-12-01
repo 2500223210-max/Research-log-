@@ -105,7 +105,7 @@ theorem pderiv_rename_of_equiv {κ : Type*}
     · have he : e j ≠ e i := fun hh => hj (e.injective hh)
       simp [h, pderiv_X_of_ne hj, pderiv_X_of_ne he]
 
-private theorem derivativeWord_rename {κ : Type*}
+theorem derivativeWord_rename {κ : Type*}
     (e : ι ≃ κ) (P : MvPolynomial ι ℝ) (l : List κ) :
     derivativeWord (rename e P) l = rename e (derivativeWord P (l.map e.symm)) := by
   induction l generalizing P with

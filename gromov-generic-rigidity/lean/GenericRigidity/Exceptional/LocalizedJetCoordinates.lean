@@ -67,4 +67,23 @@ theorem adjoin_localizedCoordinates_eq_top
   rw [hmul]
   exact B.mul_mem hmem (B.pow_mem ht k)
 
+/-- Split the generators of a localization chart according to any
+partition of its ordinary coordinates. -/
+theorem adjoin_localizedCoordinates_partition_eq_top
+    (ψ : Localization.Away M →ₐ[ℝ] A) (hψ : Function.Surjective ψ) (S : Set V) :
+    Algebra.adjoin ℝ
+      (range (fun i : {i : V // i ∉ S} => localizedCoordinates M ψ i.val) ∪
+       range (fun j : Option S => j.elim
+         (ψ (IsLocalization.Away.invSelf (S := Localization.Away M) M))
+         (fun i => localizedCoordinates M ψ i.val))) = ⊤ := by
+  classical
+  apply top_unique
+  rw [← adjoin_localizedCoordinates_eq_top M ψ hψ]
+  apply Algebra.adjoin_mono
+  rintro _ (rfl | ⟨i, rfl⟩)
+  · exact Or.inr ⟨none, rfl⟩
+  · by_cases hi : i ∈ S
+    · exact Or.inr ⟨some ⟨i, hi⟩, rfl⟩
+    · exact Or.inl ⟨⟨i, hi⟩, rfl⟩
+
 end GenericRigidity.Exceptional

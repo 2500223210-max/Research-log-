@@ -50,7 +50,7 @@ theorem exists_countable_differentiable_cover_zeroLocus_of_prime_steps
       Nonempty (CountableDifferentiableCover.{u,u} (σ → ℝ) d (zeroLocus ℝ J)) := by
     intro J
     refine wellFounded_gt.induction
-      (motive := fun J => I ≤ J →
+      (C := fun J => I ≤ J →
         Nonempty (CountableDifferentiableCover.{u,u} (σ → ℝ) d (zeroLocus ℝ J))) J ?_
     intro J ih hIJ
     by_cases htop : J = ⊤

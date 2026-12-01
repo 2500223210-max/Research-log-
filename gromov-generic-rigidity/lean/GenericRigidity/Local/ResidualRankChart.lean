@@ -43,9 +43,9 @@ theorem exists_prolongedResidualRankChart
     exact mul_ne_zero hQ hminor
   have hcard : Fintype.card (JetIndex n d) - M.rank ≤ k := by
     have he := LinearMap.finrank_range_add_finrank_ker M.mulVecLin
-    have hd : M.rank + Module.finrank ℝ (prolongedResidualAt (e := e) rows model).ker =
-        Fintype.card (JetIndex n d) := by
-      simpa [Matrix.rank, M, A, prolongedResidualAt, evalPolynomialMatrix] using he
+    change M.rank + Module.finrank ℝ M.mulVecLin.ker = Module.finrank ℝ (JetIndex n d → ℝ) at he
+    rw [Module.finrank_pi] at he
+    have hmodel' : Module.finrank ℝ M.mulVecLin.ker ≤ k := hmodel
     omega
   refine ⟨P, fun he => hP (by rw [he, map_zero]), hP, ?_⟩
   intro u hu

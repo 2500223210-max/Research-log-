@@ -35,10 +35,11 @@ private theorem order_nextJetVariable (i : Fin n) (z : Fin q × JetIndex n s) :
   change (z.2.val + Finsupp.single i 1).degree = z.2.val.degree + 1
   simp [Finsupp.degree_single]
 
-private theorem liftJetVariable_injective :
+theorem liftJetVariable_injective :
     Function.Injective (liftJetVariable (n := n) (q := q) (s := s)) := by
   intro x y h
-  exact Prod.ext (congrArg Prod.fst h) (Subtype.ext (congrArg (fun z => z.2.val) h))
+  exact Prod.ext (congrArg (fun z : Fin q × JetIndex n (s + 1) => z.1) h)
+    (Subtype.ext (congrArg (fun z : Fin q × JetIndex n (s + 1) => z.2.val) h))
 
 private theorem vars_pderiv_subset {V : Type*} (R : MvPolynomial V ℝ) (z : V) :
     (pderiv z R).vars ⊆ R.vars := by
@@ -149,7 +150,7 @@ theorem totalDerivativeBlock_surjective (R : MvPolynomial (Fin q × JetIndex n s
   have hA : A ≠ 0 := by
     intro he
     have he' := hcoef z₀.2.val (Finset.mem_image_of_mem _ hzT)
-    rw [he, MvPolynomial.coeff_zero, hc z₀ hzT] at he'
+    rw [he, AddMonoidAlgebra.coeff_zero, hc z₀ hzT] at he'
     exact h₀ he'.symm
   have hsub : A.support ⊆ S := by
     intro β hb
@@ -183,8 +184,11 @@ theorem totalDerivativeBlock_surjective (R : MvPolynomial (Fin q × JetIndex n s
       apply Finset.sum_congr rfl
       intro z hz'
       rw [hcoef _ (Finset.mem_image_of_mem _ hz'), hc z hz']
-      simp [blockVariation, nextJetVariable, (hT z hz').1, map_add,
-        Finsupp.degree_single]
+      have hnext : order (nextJetVariable i z).2.val = r + 1 := by
+        rw [order_nextJetVariable, (hT z hz').2]
+      have hsum : (z.2.val + Finsupp.single i 1).degree = r + 1 := hnext
+      have hfirst : (nextJetVariable i z).1 = a := (hT z hz').1
+      simp only [blockVariation, hfirst, if_true, dif_pos hsum, dif_pos hnext]
     _ = _ := by
       unfold totalDerivativeBlock
       apply Finset.sum_subset (Finset.subset_univ T)

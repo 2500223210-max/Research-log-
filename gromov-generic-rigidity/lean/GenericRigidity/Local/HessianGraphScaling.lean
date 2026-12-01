@@ -149,7 +149,7 @@ theorem polynomial_graph_hessian_span_iff_at_nonzero [NeZero (2 : K)] {k : ℕ}
 noncomputable def polynomialGraphHorizontal [Fintype ι] (a : ι → K) : MvPolynomial ι K :=
   ∑ i, C (a i) * X i
 
-private theorem pderiv_polynomialGraphHorizontal [Fintype ι] [DecidableEq ι]
+theorem pderiv_polynomialGraphHorizontal [Fintype ι] [DecidableEq ι]
     (a : ι → K) (i : ι) :
     pderiv i (polynomialGraphHorizontal a) = C (a i) := by
   simp only [polynomialGraphHorizontal, map_sum]

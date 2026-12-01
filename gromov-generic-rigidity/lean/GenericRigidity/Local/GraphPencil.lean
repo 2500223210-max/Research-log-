@@ -123,7 +123,7 @@ private theorem graph_pencilRow_span
       refine ⟨B.repr vN, ?_⟩
       have hrepr := congrArg
         (hessianGraphNormalSpace (K := ℝ) k).subtype (B.sum_repr vN)
-      simpa only [map_sum, map_smul] using hrepr
+      simpa only [map_sum, map_smul, Submodule.subtype_apply] using hrepr
   have hCovector : Submodule.span ℝ (Set.range fun t : Fin n => T (Pi.single (e t) 1)) =
       T.range := by
     let Q : Basis (HessianGraphCoord k) ℝ (HessianGraphCoord k → ℝ) :=
@@ -318,7 +318,7 @@ theorem exists_maximalTarget_pivotPencilChart (n K : ℕ) (hn : 2 ≤ n) (hK : 1
   letI graphFinite : @Module.Finite ℝ N _ graphAdd.toAddCommMonoid graphModule :=
     FiniteDimensional.finiteDimensional_submodule N
   let B : Basis (Fin r) ℝ N :=
-    @Module.finBasis ℝ N _ _ graphAdd.toAddCommMonoid graphModule graphFree graphFinite
+    @Module.finBasis ℝ N _ graphAdd.toAddCommMonoid graphModule graphFree _ graphFinite
   obtain ⟨d, R, hR, hchart⟩ := exists_graph_pivotPencilChart e B rows columns target hK
   exact ⟨r, rows, columns, (fun i => target.symm (.inl i)),
     (fun j => target.symm (.inr j)), d, R, hR, hchart⟩
