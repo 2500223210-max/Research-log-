@@ -49,7 +49,26 @@ names = [
     "GenericRigidity.isOpen_dense_compl_of_countable_differentiable_cover",
     "GenericRigidity.dimH_image_snd_le_of_countable_differentiable_cover",
     "GenericRigidity.dimH_le_of_countable_differentiableOn_cover",
-    "GenericRigidity.dense_avoiding_of_parameter_recovery"
+    "GenericRigidity.dense_avoiding_of_parameter_recovery",
+    "GenericRigidity.rank_lt_iff_exists_rankChart",
+    "GenericRigidity.rankDeficient_eq_iUnion_range_rankChart",
+    "GenericRigidity.contDiff_rankChart",
+    "GenericRigidity.finrank_rankChartParameters",
+    "GenericRigidity.eq_zero_of_eval_eq_zero_on_basicOpen",
+    "GenericRigidity.laurent_ratio_coefficients_eq_zero",
+    "GenericRigidity.hessianCovectorProduct_diag",
+    "GenericRigidity.weightedHessianEntries_covectorProduct",
+    "GenericRigidity.weighted_hessian_decomposition_iff",
+    "GenericRigidity.weighted_hessian_recovery",
+    "GenericRigidity.hessianGraphWeight_symm",
+    "GenericRigidity.hessianGraphWeight_diag",
+    "GenericRigidity.hessianGraphWeight_neighbor",
+    "GenericRigidity.hessian_graph_recovery",
+    "GenericRigidity.Jets.exists_relation_pderiv_ne_zero_in_block",
+    "GenericRigidity.Jets.exists_metricJet_highest_relation",
+    "GenericRigidity.dimH_prod_univ_le_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_rankDeficient_rows_le",
+    "GenericRigidity.rankChart_dimension_sub"
 ]
 if not names:
     raise SystemExit("No worker Lean declarations were listed")
