@@ -7,8 +7,14 @@
   "branch": "lean-jet-bridges-20261201-1946-1b6d799e",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/research/20261201-1946-1b6d799e",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_key": "lean-jet-bridges-and-global-padding",
   "task_type": "research",
-  "task_path": "gromov-generic-rigidity/danus/workers/20261201-1946-1b6d799e/TASK.md"
+  "task_path": "gromov-generic-rigidity/danus/workers/20261201-1946-1b6d799e/TASK.md",
+  "updated_at_utc": "2026-12-01T12:17:48.753Z",
+  "completion_scope": "Seven pinned-built bridge modules; main rigidity theorem and coordinator import remain open.",
+  "last_code_commit": "bab8edf480a9b6d63337bd2b1eeff009d3eab960",
+  "last_validation_commit": "b2d8f72fa4969dd8af21984c82b605708c89bb38",
+  "latest_main_observed": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "latest_coordination_observed": "1010705ba72f34279b16ed3fb4cb489eb26f80db"
 }

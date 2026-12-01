@@ -10,13 +10,15 @@ Six Sol-6.2 collaborators share this session. Their proposed declaration interfa
 | Path | Proposed interface |
 | --- | --- |
 | GenericRigidity/Jets/Coordinates.lean | Bounded multi-indices and real-valued ordinary jet coordinates, truncation, factorial-normalized Taylor polynomial |
-| GenericRigidity/Jets/Metric.lean | Component-independent multi-index Leibniz formula for metric jets and its polynomial expression |
+| GenericRigidity/Jets/MetricLeibniz.lean | Component-independent multi-index Leibniz formula for metric jets and its polynomial expression |
 | GenericRigidity/ScalarKernel.lean | Classification of squarefree monomials with scalar graph weight zero |
 | GenericRigidity/Glue/Frames.lean | Uniqueness of linear maps agreeing on a spanning frame and dense-set continuation |
 | GenericRigidity/Exceptional/Rank.lean | Closedness of rank-deficient rectangular matrices and continuous preimages |
 | GenericRigidity/Jets/RelationDimension.lean | Strict inequality between input and output jet dimensions for sufficiently large order |
 | GenericRigidity/Padding.lean | Topological projection of the good set and cancellation of a common Euclidean padding in chord lengths |
 
-The team also owns this worker directory and its own classified event directory. The coordinator retains ownership of the shared project entry, blueprint, CI, topology, metric interface, and congruence. Test imports privately or on the worker branch when needed, and present an explicit module import list to the coordinator. The full rigidity Prop and all its geometric quantifiers are unchanged. Milestones explicitly identify the remaining analytic and algebraic links.
+The team also owns its import bundle GenericRigidity/JetBridges.lean, this worker directory and its own classified event directory. The coordinator retains ownership of the shared project entry, blueprint, CI, topology, metric interface, and congruence. Test imports privately or on the worker branch when needed, and present an explicit module import list to the coordinator. The full rigidity Prop and all its geometric quantifiers are unchanged. Milestones explicitly identify the remaining analytic and algebraic links.
 
 Build with the pinned project and audit each newly claimed declaration. Local direct git fetch and Elan installation encountered a DNS failure; the GitHub project workflow is the pinned-build fallback. Keep non-pinned checks marked separately.
+
+The checked validation commit, exact source blobs and overlapping peer work are listed in HANDOFF.md and SOURCE_EVIDENCE.json.
