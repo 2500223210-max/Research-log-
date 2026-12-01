@@ -1,0 +1,599 @@
+{
+  "base_commit": "9d26a4e704ec726d140f9ba49c6787352cdd5aaf",
+  "base_tree": "2eb787a85f8ae8838cb3ea0161f559811d532c90",
+  "additional_parents": [
+    "a0db9dac09ea6ec01172ec5395abc9c8d91689c9",
+    "87df046f42e62460684752d3eba177b4ca66ab14"
+  ],
+  "authored_paths": [
+    "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/conclusion.jsonl",
+    "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/direction.jsonl",
+    "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/obstacle.jsonl",
+    "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/plan.jsonl",
+    "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/verification.jsonl",
+    "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/HANDOFF.md",
+    "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/SESSION.json",
+    "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/TASK.md",
+    "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/local_memory/events.jsonl",
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/GraphGeometry.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelElimination.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/RowElimination.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/SmoothResidual.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Complementary.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetCongruence.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalGerms.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MatrixVanishing.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary/SmoothMetric.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryAdapter.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PullbackCoordinates.lean",
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothCoordinates.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/AllAxiomsStage3.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/REVIEW_STAGE3.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/STAGE3.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-audited-names.json",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axiom-summary.json",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axioms-initial.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axioms.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-checked.json",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-entry-build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-renamed-build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/euclidean-model/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Neighborhood.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_PRIMARY_ADAPTER.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_ROOT_MODEL.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_ROW_ELIMINATION.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/direct-build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/helper-rebuild.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-evaluation/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/axioms.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/LocalTest.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/metric-compatibility/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/REVIEW_MATRIX_VANISHING.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/axioms.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-kernel-span/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/polynomial-parameters/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/build-primary.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-model-kernel/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-model-span/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-pullback/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/PRIMARY_ADAPTER.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/Audit.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/INTERFACE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/REVIEW_JET_CONGRUENCE.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/build.log",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/Audit.lean",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/HANDOFF.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/REVIEW_SMOOTH_METRIC.md",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/axioms.txt",
+    "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-publication-files.json"
+  ],
+  "unchanged_upstream_merge_entries": [
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1941-58c705c4/conclusion.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "793a88731cd83995c1975b7ca12e2c38906dff29",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1941-58c705c4/plan.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e22c52eb38b9cdffa9ab998bd2738cde5566cd2c",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1941-58c705c4/verification.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4204e87cf1a757250504d4a4abf6807aaf7ee1ae",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-2019-bf24bf23/plan.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c21a4ac3af3d25818a4378aae61e1532bee88e39",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1941-58c705c4/HANDOFF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25c9d302f9458ef523d971a8e8df74a8e25c9d31",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1941-58c705c4/SESSION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2121077425b91bbc83354bd0e9188e109073b24c",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1941-58c705c4/TASK.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8d819413e8395e58feffe25514a7cc06676b1e3",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1941-58c705c4/local_memory/events.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1ff756775b63d3bc6850749d8fd150e52d7dba6",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-2019-bf24bf23/HANDOFF.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee8e6986fb660a2473a4ff28fabeecaf699b1958",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-2019-bf24bf23/SESSION.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de5d4b21baf903f1b8c2757f8731344254a34815",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-2019-bf24bf23/TASK.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2e4b3acb0c133c2924004a80a4ca6b6aa6cd01a",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-2019-bf24bf23/local_memory/events.jsonl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0358bc8fa9891416b35be2765e5cc564b16acae2",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/COORDINATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "583eb2449eaf505725c068eb0a38068929408bdc",
+      "provenance_parents": [
+        "a0db9dac09ea6ec01172ec5395abc9c8d91689c9"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/JetAlgebra.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81beea1d1725006bd5b25b59bcbbb74533a14275",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Basic.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3f92886e01930d941024dcdd94ed2e1181cb58d",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Dimension.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Metric.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1791c2a56c410770b4356f6760c0483c4acd5dc3",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialDetermination.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08be07c2c668d8368b0232bf6b45cb155219b467",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialRelation.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c257294b80a96039997cf21d8699987f0d2eacbe",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationDerivative.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Taylor.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cccd070cd09b31dce4a2196c78b13b85812469a",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarJet.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d43b02783a058def5e5e40e65ccec09d3bfdd47",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarModel.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "645f03b60645b022349460a841a194d347940329",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/INTEGRATION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61f2fd536657380e9bdc1ba161d9d4975183c1e4",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/PHASE1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b18cef06312e869b2e17b4f0674ba5ae82e7683",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/PHASE2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd840d7c957ec15a4b41488aedee6d42432cfdb6",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/axiom-commands.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3ac56a6c7a9b963196bd18ee4934feccb1ef824",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/axioms.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2ead0d84e7f81eba0335d9110a685f349c6e5c8",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/bundle-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be34a779cf83fe715fbc7ceae22737adc8a4641e",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/entry-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df6e679a121ae4d5e8daff23ddf416bcc2320d8e",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/entry-import.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c813984af7109d2e665c7b01230b06a6c2399ae",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acd2b141435f6023f69fae9e3dc31a5d85f7f365",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/axiom-commands.lean",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c950865ae88f3a7bfd3a77ecd8934a45968f16e",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/axioms.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64e4a2db57811ffc37616c560b180f30da52a97d",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/bundle-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dffc3c96087010b93bb094154ea004a4981359b",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/cache-modules.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f63e6981412ccf76cbbfe491600509b22a7de088",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/ci-observation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ae56b55f4c5795cf61ba325d4299c8e10d2f736",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/entry-build.log",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76e77bb42a332e7a014bf8fc7dd117f32219d179",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/entry-import.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "432e71b448746fd37d00e72586178fdf8d573523",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/checks2/manifest.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37f8ddcf047aa3e1b4b448f652dbe6d456658597",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/dimension-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcb0267f68e546dda8398615fdfd0ce5b33638ca",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/metric-jets-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6249636a6bd7d6c02b8ffd3b767e2f21d2dbf13",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/metric-jets-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c89eae8367acb365c64ecb39b37b34d68ea1feb6",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/ordinary-jets-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39e7baa368314a644ef71d44541f381857a99d16",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/ordinary-jets-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6412e99d1ab6ab587b4bf5b7bcf784c3faea7a20",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/polynomial-determination-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bea221be991cb537b9e2706894d87742df513a24",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/polynomial-determination-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b18963904f58dea12c18844389a69214f6e42f18",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/polynomial-relation-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c06b798164b85e0012fe8b5962191682bf0a2c2",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/relation-derivative-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "864569236fc357a8f17c190b5e9d7a093e251f60",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/relation-derivative-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e55997efc2b17452fd325b6ad5bd6adf6205b7f4",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/scalar-jet-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8c9bc19f32698d5e6e084cb6f19c722eb1420cb",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/scalar-jet-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1761e9366406557a9e2cd4bf44958c5ae4470e34",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/scalar-model-interface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bd037a0d29858b1c09a9ab6ad33255967858df5",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1941-58c705c4/scalar-model-report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "271b8742dc0332d88f04c1793b0e814a421a7f29",
+      "provenance_parents": [
+        "87df046f42e62460684752d3eba177b4ca66ab14"
+      ]
+    }
+  ],
+  "reviewed_at_utc": "2026-12-01T13:11:32.491295+00:00"
+}

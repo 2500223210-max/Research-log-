@@ -1,0 +1,11 @@
+# Finite derivative congruence
+
+Source Jets/JetCongruence.lean, SHA256 409786b0770e0daf20f65e5b7ab6821095f2f64f24ac8479c0b7e4279e4b620d. Input SmoothCoordinates6289cab6 uses real mathlib Fréchet differentiation and Schwarz symmetry, with fixed Lean4.36/mathlibfc4f59e and manuscript00f80f4c.
+
+SameDerivatives is equality of every actual partialWord through one common finite order at a point. Smoothness is explicit in operations, separate from its definition. The checked rules include restriction in order, one and two derivative shifts, sum, negation, subtraction, products and multiplication by a fixed smooth variable coefficient. Product congruence is a finite-order induction using the true product rule at each step, then addition and the lower-order congruences. There is no neighborhood-equality assumption. This is exactly the variable-coefficient algebra needed for the smooth graph residual, and is the forward part of preservation under a smooth row change.
+
+Actual pinned target build passed cleanly (4565 jobs), including SmoothCoordinates. Nineteen named public declarations have a current Audit.lean/Audit.txt. All dependencies are among the three standard axioms. Different-author semantic review and a compiled variable-coefficient row example are recorded in smooth-metric/REVIEW_JET_CONGRUENCE.md. The source has no placeholder or new axiom.
+
+Proof repairs: rewriting a function equality under evaluation left beta-redexes; explicit change before pointwise rewriting closed those goals. The pinned list lemma is length_eq_zero_iff, and deprecated continuous-linear-map operation names were replaced by the current generic apply lemmas. A first audit-generation script used the wrong working-directory prefix; the current script and audit were then actually run. Several redundant overlapping compiler invocations were interrupted during host I/O contention (exit130); none was counted as a pass. A frozen helper rebuild with pinned Lean -j1 succeeded, followed by the standard pinned Lake target build above.
+
+Scope: globally smooth functions for the product algebra. LocalGerms now supplies an actual smooth cutoff representative for a function smooth on an open coordinate neighborhood, permitting the local applications. Bare ContDiffAt∞ does not by itself assert a single smooth neighborhood in the pinned definitions.

@@ -1,0 +1,25 @@
+'GenericRigidity.Jets.Ordinary.SameDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.partial_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_add_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_neg_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_mul_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_add_of_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_neg_of_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.sum' depends on axioms: [propext, Classical.choice, Quot.sound]

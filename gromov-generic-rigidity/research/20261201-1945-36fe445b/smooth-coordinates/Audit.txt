@@ -1,0 +1,11 @@
+'GenericRigidity.Jets.Ordinary.coordinatePartial_eq_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_coordinatePartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_partialWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eq_smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.indexOfWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eq_smoothJetAt_indexOfWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
