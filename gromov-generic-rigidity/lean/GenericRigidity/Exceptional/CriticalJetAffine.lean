@@ -286,9 +286,10 @@ theorem criticalChart_trdeg_lt_card {A : Type} [CommRing A] [IsDomain A] [Algebr
       MvPolynomial.comp_aeval_apply u φ _
     rw [← hh]
     intro hz
-    apply hD
-    apply IsFractionRing.injective A F
-    simpa only [map_zero] using hz
+    have hφ : Function.Injective φ := by
+      change Function.Injective (algebraMap A F)
+      exact IsFractionRing.injective A F
+    exact hD (hφ (hz.trans (map_zero φ).symm))
   have hMap : (C.map (aeval lower)).map (algebraMap A F) =
       C.map (aeval (uF ∘ Subtype.val)) := by
     ext i j
@@ -313,6 +314,7 @@ theorem criticalChart_trdeg_lt_card {A : Type} [CommRing A] [IsDomain A] [Algebr
   simpa only [hCount] using ht
 
 end GenericRigidity.Exceptional
+
 
 
 

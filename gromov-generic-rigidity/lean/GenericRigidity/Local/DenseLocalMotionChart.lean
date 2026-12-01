@@ -40,8 +40,8 @@ pivot rows of the prolonged residual. -/
 noncomputable def residualPivotMinorPolynomial {q : ℕ} (rows : Fin q ⊕ r → List (Fin n))
     (hrows : ∀ j, (rows j).length ≤ 2) (hd : 2 ≤ d) :
     MvPolynomial (JetVariable n q d) ℝ :=
-  Matrix.det ((fun i a => X (a, derivativeListIndex (rows (.inl i)) ((hrows _).trans hd))) :
-    Matrix (Fin q) (Fin q) (MvPolynomial (JetVariable n q d) ℝ))
+  Matrix.det (Matrix.of fun i : Fin q => fun a : Fin q =>
+    X (a, derivativeListIndex (rows (.inl i)) ((hrows _).trans hd)))
 
 private theorem formalPartials_eq_partials (P : MvPolynomial (Fin n) ℝ) (l : List (Fin n)) :
     formalPartials P l = partials P l := by
@@ -58,7 +58,7 @@ theorem eval_residualPivotMinorPolynomial_model {q : ℕ}
   rw [residualPivotMinorPolynomial, RingHom.map_det, RingHom.map_det]
   congr 1
   ext i a
-  simp only [RingHom.mapMatrix_apply, Matrix.map_apply, eval_X, Function.uncurry,
+  simp only [RingHom.mapMatrix_apply, Matrix.map_apply, Matrix.of_apply, eval_X, Function.uncurry,
     modelPivotRows, formalPartials_eq_partials]
   exact (partials_taylorPolynomial_at_zero u a _ (derivativeListIndex _ ((hrows _).trans hd)).property).symm
 
@@ -88,11 +88,12 @@ theorem span_firstSecond_of_residualPivotMinor {q : ℕ}
   rw [← jetAt_eventuallyEq heq] at hdet
   let E := euclideanCoordinates q
   let w (i : Fin q) := vectorCoordinatePartials (euclideanMap F) (rows (.inl i)) x
-  let M : Matrix (Fin q) (Fin q) ℝ := fun i a => E (w i) a
+  let M : Matrix (Fin q) (Fin q) ℝ := Matrix.of fun i a => E (w i) a
   have hentries : (eval (Function.uncurry (jetAt d F x))).mapMatrix
-      (fun i a => X (a, derivativeListIndex (rows (.inl i)) ((hrows _).trans hd))) = M := by
+      (Matrix.of fun i : Fin q => fun a : Fin q =>
+        X (a, derivativeListIndex (rows (.inl i)) ((hrows _).trans hd))) = M := by
     ext i a
-    simp only [RingHom.mapMatrix_apply, Matrix.map_apply, eval_X, Function.uncurry]
+    simp only [RingHom.mapMatrix_apply, Matrix.map_apply, Matrix.of_apply, eval_X, Function.uncurry]
     rw [show (jetAt d F x) a (derivativeListIndex (rows (.inl i)) ((hrows _).trans hd)) =
         coordinatePartials (fun y => F y a) (rows (.inl i)) x from
       jetAt_eq_coordinatePartials hF x a _ (derivativeListIndex _ ((hrows _).trans hd)).property]
@@ -124,7 +125,7 @@ theorem span_firstSecond_of_residualPivotMinor {q : ℕ}
       | cons b l =>
         cases l with
         | nil => exact ⟨Sum.inr (a,b), rfl⟩
-        | cons c l => simp [hj] at hlen; omega
+        | cons c l => simp [hj] at hlen <;> omega
   let L := E.toLinearEquiv.toLinearMap
   have hs : Submodule.span ℝ (Set.range M) ≤ S.map L := by
     rw [Submodule.span_le]
@@ -225,7 +226,7 @@ theorem exists_denseLocalMotionChart_of_residual
       | cons k rest =>
         cases rest with
         | nil => exact (hsecond i k).symm
-        | cons l more => simp [hj] at hlen; omega
+        | cons l more => simp [hj] at hlen <;> omega
 
 /-- A single scalar model with invertible pivot block and the model nullity
 bound supplies the dense local-motion polynomial. -/

@@ -14,6 +14,7 @@ open scoped ContDiff
 variable {n q s : ℕ}
 universe v
 
+set_option maxHeartbeats 1000000 in
 /-- Countable differentiable covers of ordinary jet fibers give density of
 cutoff Taylor parameters by explicit recovery at the center. -/
 theorem CountableDifferentiableCover.dense_taylorParameters_avoid
@@ -25,26 +26,24 @@ theorem CountableDifferentiableCover.dense_taylorParameters_avoid
     Dense {u | ∀ x ∈ K, base x + translateJet x u ∉ B} := by
   letI := c.countable
   let jet (x : Fin n → ℝ) (u : OrdinaryJet n q s) := base x + translateJet x u
-  let recover (p : (Fin n → ℝ) × OrdinaryJet n q s) :=
-    translateJet (-p.1) (p.2 - base p.1)
-  refine dense_avoiding_of_parameter_recovery jet recover K B ?_ ?_
+  let V := K ×ˢ B
+  let shift (z : (Fin n → ℝ) × OrdinaryJet n q s) := translateJet z.1 z.2
+  let input (z : (Fin n → ℝ) × OrdinaryJet n q s) := (-z.1, z.2 - base z.1)
+  let recover := shift ∘ input
+  have hshift : Differentiable ℝ shift := (contDiff_translateJet n q s).differentiable (by simp)
+  have hbase' : DifferentiableOn ℝ (base ∘ Prod.fst) V :=
+    hbase.comp differentiable_fst.differentiableOn (fun _ hz => hz.1)
+  have hinput : DifferentiableOn ℝ input V :=
+    differentiable_fst.neg.differentiableOn.prodMk (differentiable_snd.differentiableOn.sub hbase')
+  have hreg : DifferentiableOn ℝ recover V := hshift.comp_differentiableOn hinput
+  refine dense_avoiding_of_parameter_recovery jet recover K B ?_ hreg
     c.chart c.domain c.differentiableOn_chart c.mapsTo c.covers ?_ hcodim
   · intro x hx u
-    simp only [jet, recover, add_sub_cancel_left, translateJet_neg_translateJet]
-  · let shift (z : (Fin n → ℝ) × OrdinaryJet n q s) := translateJet z.1 z.2
-    let input (z : (Fin n → ℝ) × OrdinaryJet n q s) :=
-      (-z.1, z.2 - base z.1)
-    have hshift : Differentiable ℝ shift :=
-      (contDiff_translateJet n q s).differentiable (by simp)
-    have hbase' : DifferentiableOn ℝ
-        (fun z : (Fin n → ℝ) × OrdinaryJet n q s => base z.1) (K ×ˢ B) :=
-      hbase.comp differentiable_fst.differentiableOn fun _ hz => hz.1
-    have hinput : DifferentiableOn ℝ input (K ×ˢ B) :=
-      differentiable_fst.neg.differentiableOn.prodMk (differentiable_snd.differentiableOn.sub hbase')
-    exact hshift.comp_differentiableOn hinput
+    change translateJet (-x) (base x + translateJet x u - base x) = u
+    rw [add_sub_cancel_left, translateJet_neg_translateJet]
   · intro i
-    rw [Module.finrank_pi ℝ, Module.finrank_pi ℝ, Fintype.card_fin, Fintype.card_fin]
-    exact Nat.add_le_add_left (c.dim_le i) n
+    rw [Module.finrank_pi ℝ, Module.finrank_pi ℝ]
+    simpa only [Fintype.card_fin] using Nat.add_le_add_left (c.dim_le i) n
 
 /-- Flattened jet indices and the componentwise notation represent the same
 finite vector space. -/
