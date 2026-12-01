@@ -77,3 +77,4 @@ public import GenericRigidity.Local.LocalMotionPolynomial
 public import GenericRigidity.Exceptional.CriticalJetClosure
 public import GenericRigidity.GenericRigidityAssembly
 public import GenericRigidity.GenericMetricRigidity
+public import GenericRigidity.Global.PolynomialMotion

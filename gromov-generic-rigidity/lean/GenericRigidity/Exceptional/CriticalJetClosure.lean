@@ -85,9 +85,7 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
   classical
   let V := Fin q × JetIndex n (s + 1)
   let M : MvPolynomial V ℝ := rename liftJetVariable (pderiv z₀ R)
-  let L := Localization.Away M
-  let I : Ideal L := (criticalJetIdeal R).map (algebraMap (MvPolynomial V ℝ) L)
-  let A := L ⧸ I
+  let A := localizedIdealQuotient M (criticalJetIdeal R)
   apply exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
   change ∀ P : Ideal A, P.IsPrime → Algebra.trdeg ℝ (A ⧸ P) ≤
     ((Fintype.card V - (n + 1) : ℕ) : Cardinal)
