@@ -13,6 +13,20 @@ public import GenericRigidity.Exceptional.TotalDerivative
 public import GenericRigidity.Exceptional.AugmentedSymbol
 public import GenericRigidity.Exceptional.AvoidanceOpenness
 public import GenericRigidity.Exceptional.PolynomialBadSet
+public import GenericRigidity.Exceptional.JetTower
+public import GenericRigidity.Exceptional.HighestOrderBlock
+public import GenericRigidity.Exceptional.ChartBadSet
+public import GenericRigidity.Exceptional.ChartAvoidanceSet
+public import GenericRigidity.Exceptional.RegularFiberDimension
+public import GenericRigidity.Exceptional.RawCriticalDimension
+public import GenericRigidity.Exceptional.MatrixRankDimension
+public import GenericRigidity.Exceptional.RankJet
+public import GenericRigidity.Exceptional.RankFrameBridge
+public import GenericRigidity.Gluing.FromOrdinaryJets
+public import GenericRigidity.Exceptional.AlgebraicClosureDimension
+public import GenericRigidity.Exceptional.AlgebraicProjectionRelations
+public import GenericRigidity.Exceptional.AlgebraicChartDimension
+public import GenericRigidity.Exceptional.CoordinateRelationProducts
 
 /-! Public entry point for the dense-motion and exceptional-symbol contribution.
 The generic avoidance theorem and the main generic rigidity theorem remain separate.

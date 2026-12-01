@@ -21,7 +21,7 @@ audit = root / ".lake" / "BlueprintAudit.lean"
 audit.parent.mkdir(exist_ok=True)
 audit.write_text("import GenericRigidity\n" +
                  "\n".join(f"#check {n}\n#print axioms {n}" for n in names) + "\n")
-run = subprocess.run(["lake", "env", "lean", str(audit)], cwd=root,
+run = subprocess.run(["lake", "env", "lean", "-j", "1", str(audit)], cwd=root,
                      text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
 print(run.stdout, end="")
 run.check_returncode()
