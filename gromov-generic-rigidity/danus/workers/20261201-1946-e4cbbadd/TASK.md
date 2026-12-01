@@ -61,3 +61,22 @@ New owned files and contracts:
 - root: Exceptional/AvoidanceOpenness.lean. For a fixed finite order, closed-fiber avoidance over a locally finite family of compact compatible chart blocks is open in the existing strong Whitney topology. This is an application of the fixed topology, not a redefinition. A derivative-tower representation is to be linked to ordinary finite jets explicitly.
 
 All three are the same actual gpt-6.2-astra collaborators. Exact declaration types are frozen in module-specific interface notes before cross-use. Shared root, CI, topology, blueprint and other workers' modules remain untouched. Compiler checking, mathematical correspondence, final genericity, and pending coordinator import remain distinct.
+
+### Continuation scopes after first new proofs compiled
+
+- root additionally owns Exceptional/PolynomialBadSet.lean and ChartBadSet.lean: actual closed ordinary-jet fibers, density of the good locus from their avoidance on arbitrary open chart pieces, and the direct strong-open ordinary-jet version.
+- exceptional_symbol additionally owns Exceptional/HighestOrderBlock.lean: identify derivatives of the actual total-derivative polynomial with the highest-order symbol, not a supplied block identity.
+- derivative_frames additionally owns Exceptional/JetTower.lean: continuous linear ordinary-coordinate projection from genuine Fréchet derivative towers and its holonomic equality.
+- dense_derivative additionally owns Exceptional/RegularLevel.lean: local finite-dimensional regular-level parametrization from the existing analysis implicit function theorem. Mathlib's manifold surjective-derivative-to-submersion implication remains a TODO; no such theorem is assumed.
+
+All prior ownership is preserved. PolynomialSymbol gained only the compatible orderSymbolContraction_apply theorem, with author authorization; its previous definitions and statement types are unchanged.
+
+### Refreshed coordination and next dimension modules
+
+Refreshed main a0db9da (coordinator continuation), bridge695866c, dense-globalization6fb1fe4 and jet-kernel9d26a4e. Main changes were merged unchanged and consist of coordination/worker records. New coordinator Topology/JetConditions and OrdinaryJets mathematically overlap our already implemented AvoidanceOpenness/JetTower. The scopes are explicitly independent fixed-interface applications; neither worker changes the other's file. Our projection is identified with actual Jets.jetAt and transports arbitrary normed source/target coordinates. Reuse/consolidation belongs to the coordinator after publication.
+
+- exceptional_symbol additionally owns Exceptional/RawCriticalDimension.lean: instantiate actual prolonged rank and regular-level Hausdorff dimension on the raw nonclosed critical locus. Closure is not silently substituted.
+- dense_derivative additionally owns Exceptional/AlgebraicClosureDimension.lean: investigate the sufficient condition that every d+1-coordinate projection satisfies a nonzero polynomial relation; derive a Hausdorff bound for the closure if proved. The actual exceptional locus meeting that sufficient condition remains a separate algebraic dependence task.
+- derivative_frames additionally owns Exceptional/RankDimension.lean: polynomial parametrizations of rank-deficient rectangular matrices by all other columns plus dependence coefficients, followed by a concrete Hausdorff upper bound; retain other workers' Rank closedness file untouched.
+
+Build resource issue: an extra full JetAlgebra bundle build was interrupted with exit130 during unused field-theory dependencies, as concurrent default-thread Lean processes consumed resources. The required default library plus GlobalGluing target was then rebuilt successfully using LEAN_NUM_THREADS=2 (5916 jobs). The complete98-export axiom audit passed with direct pinned Lean -j1 and explicit package LEAN_PATH. All interrupted aggregate/audit invocations are distinguished from the successful checks; no Lean or mathlib version changed.

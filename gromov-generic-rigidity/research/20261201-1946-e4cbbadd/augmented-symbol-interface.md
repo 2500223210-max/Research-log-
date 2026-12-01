@@ -1,0 +1,5 @@
+# Rank of the augmented exceptional differential
+
+For a finite direction index ι, any field K, and tangent module J, use `r : J →ₗ[K] K`, `D : J →ₗ[K] (ι → K)` and the degree-(t+1) insertion `I : ({γ : ι →₀ ℕ // γ.degree = t + 1} → K) →ₗ[K] J`. For a nonzero homogeneous symbol A of degree t, r ∘ I = 0, D ∘ I = orderSymbolContraction A (t+1), and w with r(w) ≠ 0, `augmentedSymbol_surjective` proves surjectivity of r.prod D. The rank corollary computes finrank of its range as card ι + 1. A coefficient-specialized variant uses r(w) = A.coeff β ≠ 0, matching the selected nonzero partial derivative. The jet-coordinate identities r ∘ I and D ∘ I are explicit analytic inputs.
+
+The downstream finite coefficient-table adapter must identify the actual contraction with its coordinate sum. The defining module's public operator is not exposed for reduction in downstream public modules in Lean 4.36. A direct change to the explicit formula failed elaboration. With the coordinator's explicit approval, PolynomialSymbol receives a single new public theorem, `orderSymbolContraction_apply A k v i`, exposing this formula by equality. No existing declaration or type changes.
