@@ -1,0 +1,807 @@
+import GenericRigidity.JetAlgebra
+import GenericRigidity.GlobalGluing
+
+#check GenericRigidity.Jets.MultiIndex
+#print axioms GenericRigidity.Jets.MultiIndex
+#check GenericRigidity.Jets.order
+#print axioms GenericRigidity.Jets.order
+#check GenericRigidity.Jets.JetIndex
+#print axioms GenericRigidity.Jets.JetIndex
+#check GenericRigidity.Jets.OrdinaryJet
+#print axioms GenericRigidity.Jets.OrdinaryJet
+#check GenericRigidity.Jets.indexByOrder
+#print axioms GenericRigidity.Jets.indexByOrder
+#check GenericRigidity.Jets.card_jetIndex
+#print axioms GenericRigidity.Jets.card_jetIndex
+#check GenericRigidity.Jets.finrank_ordinaryJet
+#print axioms GenericRigidity.Jets.finrank_ordinaryJet
+#check GenericRigidity.Jets.multiFactorial
+#print axioms GenericRigidity.Jets.multiFactorial
+#check GenericRigidity.Jets.multiFactorial_pos
+#print axioms GenericRigidity.Jets.multiFactorial_pos
+#check GenericRigidity.Jets.multiFactorial_add_single
+#print axioms GenericRigidity.Jets.multiFactorial_add_single
+#check GenericRigidity.Jets.polynomialCoordinate
+#print axioms GenericRigidity.Jets.polynomialCoordinate
+#check GenericRigidity.Jets.polynomialCoordinate_pderiv
+#print axioms GenericRigidity.Jets.polynomialCoordinate_pderiv
+#check GenericRigidity.Jets.partials
+#print axioms GenericRigidity.Jets.partials
+#check GenericRigidity.Jets.partials_at_zero
+#print axioms GenericRigidity.Jets.partials_at_zero
+#check GenericRigidity.Jets.taylorPolynomial
+#print axioms GenericRigidity.Jets.taylorPolynomial
+#check GenericRigidity.Jets.totalDegree_taylorPolynomial
+#print axioms GenericRigidity.Jets.totalDegree_taylorPolynomial
+#check GenericRigidity.Jets.coeff_taylorPolynomial
+#print axioms GenericRigidity.Jets.coeff_taylorPolynomial
+#check GenericRigidity.Jets.polynomialCoordinate_taylorPolynomial
+#print axioms GenericRigidity.Jets.polynomialCoordinate_taylorPolynomial
+#check GenericRigidity.Jets.partials_taylorPolynomial_at_zero
+#print axioms GenericRigidity.Jets.partials_taylorPolynomial_at_zero
+#check GenericRigidity.Jets.contDiff_eval
+#print axioms GenericRigidity.Jets.contDiff_eval
+#check GenericRigidity.Jets.fderiv_eval_single
+#print axioms GenericRigidity.Jets.fderiv_eval_single
+#check GenericRigidity.Jets.coordinatePartials
+#print axioms GenericRigidity.Jets.coordinatePartials
+#check GenericRigidity.Jets.coordinatePartials_eval
+#print axioms GenericRigidity.Jets.coordinatePartials_eval
+#check GenericRigidity.Jets.coordinatePartials_taylorPolynomial_at_zero
+#print axioms GenericRigidity.Jets.coordinatePartials_taylorPolynomial_at_zero
+#check GenericRigidity.Jets.jetAt
+#print axioms GenericRigidity.Jets.jetAt
+#check GenericRigidity.Jets.jetAt_taylorPolynomial
+#print axioms GenericRigidity.Jets.jetAt_taylorPolynomial
+#check GenericRigidity.Jets.exists_contDiff_jetAt_eq
+#print axioms GenericRigidity.Jets.exists_contDiff_jetAt_eq
+#check GenericRigidity.Jets.JetVariable
+#print axioms GenericRigidity.Jets.JetVariable
+#check GenericRigidity.Jets.splitWeight
+#print axioms GenericRigidity.Jets.splitWeight
+#check GenericRigidity.Jets.splitWeight_comm
+#print axioms GenericRigidity.Jets.splitWeight_comm
+#check GenericRigidity.Jets.metricSplit_order_le
+#print axioms GenericRigidity.Jets.metricSplit_order_le
+#check GenericRigidity.Jets.jetCoord
+#print axioms GenericRigidity.Jets.jetCoord
+#check GenericRigidity.Jets.metricJetPoly
+#print axioms GenericRigidity.Jets.metricJetPoly
+#check GenericRigidity.Jets.metricJet
+#print axioms GenericRigidity.Jets.metricJet
+#check GenericRigidity.Jets.eval_metricJetPoly
+#print axioms GenericRigidity.Jets.eval_metricJetPoly
+#check GenericRigidity.Jets.metricJetPoly_isHomogeneous
+#print axioms GenericRigidity.Jets.metricJetPoly_isHomogeneous
+#check GenericRigidity.Jets.metricJetPoly_totalDegree_le
+#print axioms GenericRigidity.Jets.metricJetPoly_totalDegree_le
+#check GenericRigidity.Jets.metricJetPoly_comm
+#print axioms GenericRigidity.Jets.metricJetPoly_comm
+#check GenericRigidity.Jets.metricJet_comm
+#print axioms GenericRigidity.Jets.metricJet_comm
+#check GenericRigidity.Jets.splitWeight_mul_multiFactorial
+#print axioms GenericRigidity.Jets.splitWeight_mul_multiFactorial
+#check GenericRigidity.Jets.polynomialCoordinate_mul
+#print axioms GenericRigidity.Jets.polynomialCoordinate_mul
+#check GenericRigidity.Jets.polynomialMapJet
+#print axioms GenericRigidity.Jets.polynomialMapJet
+#check GenericRigidity.Jets.polynomialMetric
+#print axioms GenericRigidity.Jets.polynomialMetric
+#check GenericRigidity.Jets.metricJet_polynomialMap
+#print axioms GenericRigidity.Jets.metricJet_polynomialMap
+#check GenericRigidity.Jets.metricJet_taylorPolynomial
+#print axioms GenericRigidity.Jets.metricJet_taylorPolynomial
+#check GenericRigidity.Jets.MetricVariable
+#print axioms GenericRigidity.Jets.MetricVariable
+#check GenericRigidity.Jets.metricJetFamily
+#print axioms GenericRigidity.Jets.metricJetFamily
+#check GenericRigidity.Jets.metricJetFamily_mk
+#print axioms GenericRigidity.Jets.metricJetFamily_mk
+#check GenericRigidity.Jets.card_metricVariable
+#print axioms GenericRigidity.Jets.card_metricVariable
+#check GenericRigidity.Jets.metric_dimension_gap_iff
+#print axioms GenericRigidity.Jets.metric_dimension_gap_iff
+#check GenericRigidity.Jets.metric_dimension_gap
+#print axioms GenericRigidity.Jets.metric_dimension_gap
+#check GenericRigidity.Jets.exists_polynomial_relation
+#print axioms GenericRigidity.Jets.exists_polynomial_relation
+#check GenericRigidity.Jets.eval_polynomial_relation
+#print axioms GenericRigidity.Jets.eval_polynomial_relation
+#check GenericRigidity.Jets.exists_metricJet_relation_of_dimension
+#print axioms GenericRigidity.Jets.exists_metricJet_relation_of_dimension
+#check GenericRigidity.Jets.exists_metricJet_relation
+#print axioms GenericRigidity.Jets.exists_metricJet_relation
+#check GenericRigidity.ScalarModel.Var
+#print axioms GenericRigidity.ScalarModel.Var
+#check GenericRigidity.ScalarModel.Poly
+#print axioms GenericRigidity.ScalarModel.Poly
+#check GenericRigidity.ScalarModel.Exp
+#print axioms GenericRigidity.ScalarModel.Exp
+#check GenericRigidity.ScalarModel.euler
+#print axioms GenericRigidity.ScalarModel.euler
+#check GenericRigidity.ScalarModel.euler_euler_of_ne
+#print axioms GenericRigidity.ScalarModel.euler_euler_of_ne
+#check GenericRigidity.ScalarModel.operator
+#print axioms GenericRigidity.ScalarModel.operator
+#check GenericRigidity.ScalarModel.ordinaryDegree
+#print axioms GenericRigidity.ScalarModel.ordinaryDegree
+#check GenericRigidity.ScalarModel.Squarefree
+#print axioms GenericRigidity.ScalarModel.Squarefree
+#check GenericRigidity.ScalarModel.Multiaffine
+#print axioms GenericRigidity.ScalarModel.Multiaffine
+#check GenericRigidity.ScalarModel.GraphMode
+#print axioms GenericRigidity.ScalarModel.GraphMode
+#check GenericRigidity.ScalarModel.weight
+#print axioms GenericRigidity.ScalarModel.weight
+#check GenericRigidity.ScalarModel.coeff_euler
+#print axioms GenericRigidity.ScalarModel.coeff_euler
+#check GenericRigidity.ScalarModel.coeff_operator
+#print axioms GenericRigidity.ScalarModel.coeff_operator
+#check GenericRigidity.ScalarModel.operator_monomial
+#print axioms GenericRigidity.ScalarModel.operator_monomial
+#check GenericRigidity.ScalarModel.weight_eq_zero_iff
+#print axioms GenericRigidity.ScalarModel.weight_eq_zero_iff
+#check GenericRigidity.ScalarModel.operator_eq_zero_iff
+#print axioms GenericRigidity.ScalarModel.operator_eq_zero_iff
+#check GenericRigidity.ScalarModel.graphMode_zero
+#print axioms GenericRigidity.ScalarModel.graphMode_zero
+#check GenericRigidity.ScalarModel.pure_second_eq_zero_iff
+#print axioms GenericRigidity.ScalarModel.pure_second_eq_zero_iff
+#check GenericRigidity.ScalarModel.scalar_equations_iff
+#print axioms GenericRigidity.ScalarModel.scalar_equations_iff
+#check GenericRigidity.ScalarModel.expOf
+#print axioms GenericRigidity.ScalarModel.expOf
+#check GenericRigidity.ScalarModel.Selection
+#print axioms GenericRigidity.ScalarModel.Selection
+#check GenericRigidity.ScalarModel.GraphIndex
+#print axioms GenericRigidity.ScalarModel.GraphIndex
+#check GenericRigidity.ScalarModel.graphExponent
+#print axioms GenericRigidity.ScalarModel.graphExponent
+#check GenericRigidity.ScalarModel.graphExponent_modes
+#print axioms GenericRigidity.ScalarModel.graphExponent_modes
+#check GenericRigidity.ScalarModel.graphExponent_injective
+#print axioms GenericRigidity.ScalarModel.graphExponent_injective
+#check GenericRigidity.ScalarModel.graphSpace
+#print axioms GenericRigidity.ScalarModel.graphSpace
+#check GenericRigidity.ScalarModel.scalar_equations_iff_mem_graphSpace
+#print axioms GenericRigidity.ScalarModel.scalar_equations_iff_mem_graphSpace
+#check GenericRigidity.ScalarModel.graphSpace_eq_span
+#print axioms GenericRigidity.ScalarModel.graphSpace_eq_span
+#check GenericRigidity.ScalarModel.graphSpace_finrank
+#print axioms GenericRigidity.ScalarModel.graphSpace_finrank
+#check GenericRigidity.ScalarModel.graphSpace_finrank_eq_metric_count
+#print axioms GenericRigidity.ScalarModel.graphSpace_finrank_eq_metric_count
+#check GenericRigidity.Jets.derivativeWord
+#print axioms GenericRigidity.Jets.derivativeWord
+#check GenericRigidity.Jets.derivativeWord_zero
+#print axioms GenericRigidity.Jets.derivativeWord_zero
+#check GenericRigidity.Jets.shift
+#print axioms GenericRigidity.Jets.shift
+#check GenericRigidity.Jets.shift_C
+#print axioms GenericRigidity.Jets.shift_C
+#check GenericRigidity.Jets.shift_X
+#print axioms GenericRigidity.Jets.shift_X
+#check GenericRigidity.Jets.shift_neg_shift
+#print axioms GenericRigidity.Jets.shift_neg_shift
+#check GenericRigidity.Jets.eval_zero_shift
+#print axioms GenericRigidity.Jets.eval_zero_shift
+#check GenericRigidity.Jets.pderiv_shift
+#print axioms GenericRigidity.Jets.pderiv_shift
+#check GenericRigidity.Jets.derivativeWord_shift
+#print axioms GenericRigidity.Jets.derivativeWord_shift
+#check GenericRigidity.Jets.totalDegree_shift_le
+#print axioms GenericRigidity.Jets.totalDegree_shift_le
+#check GenericRigidity.Jets.exponentFactorial
+#print axioms GenericRigidity.Jets.exponentFactorial
+#check GenericRigidity.Jets.eval_zero_derivativeWord
+#print axioms GenericRigidity.Jets.eval_zero_derivativeWord
+#check GenericRigidity.Jets.polynomial_eq_zero_of_derivativeWord
+#print axioms GenericRigidity.Jets.polynomial_eq_zero_of_derivativeWord
+#check GenericRigidity.Jets.coordinatePartials_eq_eval_derivativeWord
+#print axioms GenericRigidity.Jets.coordinatePartials_eq_eval_derivativeWord
+#check GenericRigidity.Jets.totalDegree_pderiv_lt
+#print axioms GenericRigidity.Jets.totalDegree_pderiv_lt
+#check GenericRigidity.Jets.eq_C_of_pderiv_eq_zero
+#print axioms GenericRigidity.Jets.eq_C_of_pderiv_eq_zero
+#check GenericRigidity.Jets.exists_relation_pderiv_ne_zero
+#print axioms GenericRigidity.Jets.exists_relation_pderiv_ne_zero
+#check GenericRigidity.ScalarModel.totalDegree_pure_second_le
+#print axioms GenericRigidity.ScalarModel.totalDegree_pure_second_le
+#check GenericRigidity.ScalarModel.totalDegree_multiaffine_le
+#print axioms GenericRigidity.ScalarModel.totalDegree_multiaffine_le
+#check GenericRigidity.ScalarModel.totalDegree_operator_le
+#print axioms GenericRigidity.ScalarModel.totalDegree_operator_le
+#check GenericRigidity.ScalarModel.VanishesThrough
+#print axioms GenericRigidity.ScalarModel.VanishesThrough
+#check GenericRigidity.ScalarModel.prolonged_scalar_equations_iff
+#print axioms GenericRigidity.ScalarModel.prolonged_scalar_equations_iff
+#check GenericRigidity.ScalarModel.prolonged_scalar_solution_set
+#print axioms GenericRigidity.ScalarModel.prolonged_scalar_solution_set
+#check GenericRigidity.Jets.coordDeriv
+#print axioms GenericRigidity.Jets.coordDeriv
+#check GenericRigidity.Jets.contDiff_coordDeriv
+#print axioms GenericRigidity.Jets.contDiff_coordDeriv
+#check GenericRigidity.Jets.contDiff_coordinatePartials
+#print axioms GenericRigidity.Jets.contDiff_coordinatePartials
+#check GenericRigidity.Jets.wordDirections
+#print axioms GenericRigidity.Jets.wordDirections
+#check GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv
+#print axioms GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv
+#check GenericRigidity.Jets.coordDeriv_comm
+#print axioms GenericRigidity.Jets.coordDeriv_comm
+#check GenericRigidity.Jets.coordinatePartials_perm
+#print axioms GenericRigidity.Jets.coordinatePartials_perm
+#check GenericRigidity.Jets.coordinatePartials_eq_jetAt
+#print axioms GenericRigidity.Jets.coordinatePartials_eq_jetAt
+#check GenericRigidity.Jets.coordinatePartials_append
+#print axioms GenericRigidity.Jets.coordinatePartials_append
+#check GenericRigidity.Jets.jetAt_coordinate_shift
+#print axioms GenericRigidity.Jets.jetAt_coordinate_shift
+#check GenericRigidity.Jets.MatchThrough
+#print axioms GenericRigidity.Jets.MatchThrough
+#check GenericRigidity.Jets.MatchThrough.mono
+#print axioms GenericRigidity.Jets.MatchThrough.mono
+#check GenericRigidity.Jets.MatchThrough.deriv
+#print axioms GenericRigidity.Jets.MatchThrough.deriv
+#check GenericRigidity.Jets.MatchThrough.add
+#print axioms GenericRigidity.Jets.MatchThrough.add
+#check GenericRigidity.Jets.MatchThrough.mul
+#print axioms GenericRigidity.Jets.MatchThrough.mul
+#check GenericRigidity.Jets.matchThrough_taylorPolynomial
+#print axioms GenericRigidity.Jets.matchThrough_taylorPolynomial
+#check GenericRigidity.Jets.MatchThrough.sum
+#print axioms GenericRigidity.Jets.MatchThrough.sum
+#check GenericRigidity.Jets.smoothMetric
+#print axioms GenericRigidity.Jets.smoothMetric
+#check GenericRigidity.Jets.matchThrough_smoothMetric
+#print axioms GenericRigidity.Jets.matchThrough_smoothMetric
+#check GenericRigidity.Jets.coordinatePartials_smoothMetric
+#print axioms GenericRigidity.Jets.coordinatePartials_smoothMetric
+#check GenericRigidity.Jets.smoothCoordinate
+#print axioms GenericRigidity.Jets.smoothCoordinate
+#check GenericRigidity.Jets.smoothCoordinate_smoothMetric
+#print axioms GenericRigidity.Jets.smoothCoordinate_smoothMetric
+#check GenericRigidity.Jets.smoothCoordinate_mul
+#print axioms GenericRigidity.Jets.smoothCoordinate_mul
+#check GenericRigidity.Jets.includeJetVariable
+#print axioms GenericRigidity.Jets.includeJetVariable
+#check GenericRigidity.Jets.includeJetVariable_injective
+#print axioms GenericRigidity.Jets.includeJetVariable_injective
+#check GenericRigidity.Jets.shiftJetVariable
+#print axioms GenericRigidity.Jets.shiftJetVariable
+#check GenericRigidity.Jets.jetAt_includeVariable
+#print axioms GenericRigidity.Jets.jetAt_includeVariable
+#check GenericRigidity.Jets.totalDerivative
+#print axioms GenericRigidity.Jets.totalDerivative
+#check GenericRigidity.Jets.totalDerivative_C
+#print axioms GenericRigidity.Jets.totalDerivative_C
+#check GenericRigidity.Jets.totalDerivative_X
+#print axioms GenericRigidity.Jets.totalDerivative_X
+#check GenericRigidity.Jets.totalDerivative_add
+#print axioms GenericRigidity.Jets.totalDerivative_add
+#check GenericRigidity.Jets.totalDerivative_mul
+#print axioms GenericRigidity.Jets.totalDerivative_mul
+#check GenericRigidity.Jets.eval_totalDerivative
+#print axioms GenericRigidity.Jets.eval_totalDerivative
+#check GenericRigidity.Jets.contDiff_eval_family
+#print axioms GenericRigidity.Jets.contDiff_eval_family
+#check GenericRigidity.Jets.differentiableAt_eval_family
+#print axioms GenericRigidity.Jets.differentiableAt_eval_family
+#check GenericRigidity.Jets.fderiv_eval_family
+#print axioms GenericRigidity.Jets.fderiv_eval_family
+#check GenericRigidity.Jets.contDiff_eval_jetAt
+#print axioms GenericRigidity.Jets.contDiff_eval_jetAt
+#check GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt
+#print axioms GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt
+#check GenericRigidity.Jets.isOpen_nonzero_eval_jetAt
+#print axioms GenericRigidity.Jets.isOpen_nonzero_eval_jetAt
+#check GenericRigidity.Jets.exists_maximal_pderiv
+#print axioms GenericRigidity.Jets.exists_maximal_pderiv
+#check GenericRigidity.Jets.exists_polynomial_descent
+#print axioms GenericRigidity.Jets.exists_polynomial_descent
+#check GenericRigidity.Jets.closedCriticalJetSet
+#print axioms GenericRigidity.Jets.closedCriticalJetSet
+#check GenericRigidity.Jets.isClosed_closedCriticalJetSet
+#print axioms GenericRigidity.Jets.isClosed_closedCriticalJetSet
+#check GenericRigidity.Jets.subset_closure_nonzero_of_jet_critical_chain
+#print axioms GenericRigidity.Jets.subset_closure_nonzero_of_jet_critical_chain
+#check GenericRigidity.Jets.exists_closed_critical_criterion
+#print axioms GenericRigidity.Jets.exists_closed_critical_criterion
+#check GenericRigidity.Jets.pderiv_ne_zero_of_mem_vars
+#print axioms GenericRigidity.Jets.pderiv_ne_zero_of_mem_vars
+#check GenericRigidity.Jets.exists_relation_pderiv_outside_range
+#print axioms GenericRigidity.Jets.exists_relation_pderiv_outside_range
+#check GenericRigidity.Jets.metricVariableLift
+#print axioms GenericRigidity.Jets.metricVariableLift
+#check GenericRigidity.Jets.metricVariableLift_injective
+#print axioms GenericRigidity.Jets.metricVariableLift_injective
+#check GenericRigidity.Jets.metricJetFamily_lift
+#print axioms GenericRigidity.Jets.metricJetFamily_lift
+#check GenericRigidity.Jets.HasMetricRelation
+#print axioms GenericRigidity.Jets.HasMetricRelation
+#check GenericRigidity.Jets.metric_low_independent
+#print axioms GenericRigidity.Jets.metric_low_independent
+#check GenericRigidity.Jets.exists_least_metricRelation_top_partial
+#print axioms GenericRigidity.Jets.exists_least_metricRelation_top_partial
+#check GenericRigidity.Graph.Vertical
+#print axioms GenericRigidity.Graph.Vertical
+#check GenericRigidity.Graph.singletonSelection
+#print axioms GenericRigidity.Graph.singletonSelection
+#check GenericRigidity.Graph.verticalIndex
+#print axioms GenericRigidity.Graph.verticalIndex
+#check GenericRigidity.Graph.verticalPolynomial
+#print axioms GenericRigidity.Graph.verticalPolynomial
+#check GenericRigidity.Graph.coordinatePolynomial
+#print axioms GenericRigidity.Graph.coordinatePolynomial
+#check GenericRigidity.Graph.hessian
+#print axioms GenericRigidity.Graph.hessian
+#check GenericRigidity.Graph.verticalHessian_linearIndependent
+#print axioms GenericRigidity.Graph.verticalHessian_linearIndependent
+#check GenericRigidity.Graph.gradient
+#print axioms GenericRigidity.Graph.gradient
+#check GenericRigidity.Graph.derivativeColumn
+#print axioms GenericRigidity.Graph.derivativeColumn
+#check GenericRigidity.Graph.graphColumns_linearIndependent
+#print axioms GenericRigidity.Graph.graphColumns_linearIndependent
+#check GenericRigidity.Graph.verticalPolynomial_mem_graphSpace
+#print axioms GenericRigidity.Graph.verticalPolynomial_mem_graphSpace
+#check GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin
+#print axioms GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin
+#check GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero
+#print axioms GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero
+#check GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero
+#print axioms GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero
+#check GenericRigidity.Gluing.mfderiv_zero_of_eventually_const
+#print axioms GenericRigidity.Gluing.mfderiv_zero_of_eventually_const
+#check GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const
+#print axioms GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const
+#check GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero
+#print axioms GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero
+#check GenericRigidity.Gluing.eq_of_dense_mfderiv_zero
+#print axioms GenericRigidity.Gluing.eq_of_dense_mfderiv_zero
+#check GenericRigidity.Gluing.fderiv_of_eventually_affine
+#print axioms GenericRigidity.Gluing.fderiv_of_eventually_affine
+#check GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine
+#print axioms GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine
+#check GenericRigidity.Gluing.contDiffAt_firstColumn
+#print axioms GenericRigidity.Gluing.contDiffAt_firstColumn
+#check GenericRigidity.Gluing.contDiffAt_secondColumn
+#print axioms GenericRigidity.Gluing.contDiffAt_secondColumn
+#check GenericRigidity.Gluing.frameMap
+#print axioms GenericRigidity.Gluing.frameMap
+#check GenericRigidity.Gluing.frameMap_comp
+#print axioms GenericRigidity.Gluing.frameMap_comp
+#check GenericRigidity.Gluing.frameMap_eq_of_comp
+#print axioms GenericRigidity.Gluing.frameMap_eq_of_comp
+#check GenericRigidity.Gluing.frameMap_eq_of_columns
+#print axioms GenericRigidity.Gluing.frameMap_eq_of_columns
+#check GenericRigidity.Gluing.contDiffAt_frameMap
+#print axioms GenericRigidity.Gluing.contDiffAt_frameMap
+#check GenericRigidity.Gluing.contMDiffAt_frameMap
+#print axioms GenericRigidity.Gluing.contMDiffAt_frameMap
+#check GenericRigidity.Gluing.contMDiffAt_constrL
+#print axioms GenericRigidity.Gluing.contMDiffAt_constrL
+#check GenericRigidity.Gluing.exists_frameMap_of_spanning_on
+#print axioms GenericRigidity.Gluing.exists_frameMap_of_spanning_on
+#check GenericRigidity.Gluing.exists_frameMap_of_spanning
+#print axioms GenericRigidity.Gluing.exists_frameMap_of_spanning
+#check GenericRigidity.Gluing.frameMap_overlap
+#print axioms GenericRigidity.Gluing.frameMap_overlap
+#check GenericRigidity.Gluing.comp_eq_of_dense
+#print axioms GenericRigidity.Gluing.comp_eq_of_dense
+#check GenericRigidity.Gluing.norm_eq_of_dense
+#print axioms GenericRigidity.Gluing.norm_eq_of_dense
+#check GenericRigidity.Gluing.orthogonalOfDense
+#print axioms GenericRigidity.Gluing.orthogonalOfDense
+#check GenericRigidity.Gluing.orthogonalOfDense_apply
+#print axioms GenericRigidity.Gluing.orthogonalOfDense_apply
+#check GenericRigidity.Gluing.derivativeColumnsInChart
+#print axioms GenericRigidity.Gluing.derivativeColumnsInChart
+#check GenericRigidity.Gluing.contDiffAt_atlasRepresentative
+#print axioms GenericRigidity.Gluing.contDiffAt_atlasRepresentative
+#check GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart
+#print axioms GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart
+#check GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine
+#print axioms GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine
+#check GenericRigidity.Gluing.exists_reconstruction_in_atlasChart
+#print axioms GenericRigidity.Gluing.exists_reconstruction_in_atlasChart
+#check GenericRigidity.Gluing.coordinateDerivativeColumns
+#print axioms GenericRigidity.Gluing.coordinateDerivativeColumns
+#check GenericRigidity.Gluing.contDiffAt_chartRepresentative
+#print axioms GenericRigidity.Gluing.contDiffAt_chartRepresentative
+#check GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns
+#print axioms GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns
+#check GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine
+#print axioms GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine
+#check GenericRigidity.Gluing.exists_reconstruction_in_chart
+#print axioms GenericRigidity.Gluing.exists_reconstruction_in_chart
+#check GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span
+#print axioms GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span
+#check GenericRigidity.Gluing.eqOn_open_of_dense
+#print axioms GenericRigidity.Gluing.eqOn_open_of_dense
+#check GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible
+#print axioms GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible
+#check GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction
+#check GenericRigidity.Gluing.derivative_span_of_sampled_span
+#print axioms GenericRigidity.Gluing.derivative_span_of_sampled_span
+#check GenericRigidity.Gluing.coordinate_span_of_sampled_span
+#print axioms GenericRigidity.Gluing.coordinate_span_of_sampled_span
+#check GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas
+#check GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas
+#check GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts
+#check GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion
+#check GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth
+#print axioms GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth
+#check GenericRigidity.Exceptional.symbolContraction
+#print axioms GenericRigidity.Exceptional.symbolContraction
+#check GenericRigidity.Exceptional.symbol_mul_linearForm_injective
+#print axioms GenericRigidity.Exceptional.symbol_mul_linearForm_injective
+#check GenericRigidity.Exceptional.symbolContraction_surjective
+#print axioms GenericRigidity.Exceptional.symbolContraction_surjective
+#check GenericRigidity.Exceptional.exists_order_succ_variation
+#print axioms GenericRigidity.Exceptional.exists_order_succ_variation
+#check GenericRigidity.Exceptional.orderSymbolContraction
+#print axioms GenericRigidity.Exceptional.orderSymbolContraction
+#check GenericRigidity.Exceptional.orderSymbolContraction_surjective
+#print axioms GenericRigidity.Exceptional.orderSymbolContraction_surjective
+#check GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain
+#print axioms GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain
+#check GenericRigidity.Exceptional.dense_nonzero_of_critical_chain
+#print axioms GenericRigidity.Exceptional.dense_nonzero_of_critical_chain
+#check GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain
+#print axioms GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain
+#check GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance
+#print axioms GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance
+#check GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains
+#print axioms GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains
+#check GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on
+#print axioms GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on
+#check GenericRigidity.Jets.exists_contDiff_eventuallyEq_of_contDiffOn
+#print axioms GenericRigidity.Jets.exists_contDiff_eventuallyEq_of_contDiffOn
+#check GenericRigidity.Jets.coordinatePartials_eventuallyEq
+#print axioms GenericRigidity.Jets.coordinatePartials_eventuallyEq
+#check GenericRigidity.Jets.smoothCoordinate_congr
+#print axioms GenericRigidity.Jets.smoothCoordinate_congr
+#check GenericRigidity.Jets.smoothCoordinate_smoothMetric_on
+#print axioms GenericRigidity.Jets.smoothCoordinate_smoothMetric_on
+#check GenericRigidity.Jets.VanishesToOrder
+#print axioms GenericRigidity.Jets.VanishesToOrder
+#check GenericRigidity.Jets.coordinatePartials_sum
+#print axioms GenericRigidity.Jets.coordinatePartials_sum
+#check GenericRigidity.Jets.smoothCoordinate_mul_of_lower_zero
+#print axioms GenericRigidity.Jets.smoothCoordinate_mul_of_lower_zero
+#check GenericRigidity.Jets.vanishesToOrder_rows_iff
+#print axioms GenericRigidity.Jets.vanishesToOrder_rows_iff
+#check GenericRigidity.Jets.vanishesToOrder_congr
+#print axioms GenericRigidity.Jets.vanishesToOrder_congr
+#check GenericRigidity.Jets.vanishesToOrder_rows_iff_on
+#print axioms GenericRigidity.Jets.vanishesToOrder_rows_iff_on
+#check GenericRigidity.Jets.exists_eval_metricJetFamily_gram
+#print axioms GenericRigidity.Jets.exists_eval_metricJetFamily_gram
+#check GenericRigidity.Jets.no_metricRelation_zero
+#print axioms GenericRigidity.Jets.no_metricRelation_zero
+#check GenericRigidity.Jets.exists_positive_least_metricRelation_top_partial
+#print axioms GenericRigidity.Jets.exists_positive_least_metricRelation_top_partial
+#check GenericRigidity.Jets.smoothMetric_swap
+#print axioms GenericRigidity.Jets.smoothMetric_swap
+#check GenericRigidity.Jets.smoothMetricJet
+#print axioms GenericRigidity.Jets.smoothMetricJet
+#check GenericRigidity.Jets.smoothMetricJet_eq_eval
+#print axioms GenericRigidity.Jets.smoothMetricJet_eq_eval
+#check GenericRigidity.Jets.eval_smoothMetricJet_relation
+#print axioms GenericRigidity.Jets.eval_smoothMetricJet_relation
+#check GenericRigidity.Jets.variedMap
+#print axioms GenericRigidity.Jets.variedMap
+#check GenericRigidity.Jets.contDiff_variedMap
+#print axioms GenericRigidity.Jets.contDiff_variedMap
+#check GenericRigidity.Jets.metricVariation
+#print axioms GenericRigidity.Jets.metricVariation
+#check GenericRigidity.Jets.metricVariation_swap
+#print axioms GenericRigidity.Jets.metricVariation_swap
+#check GenericRigidity.Jets.smoothVariationJet
+#print axioms GenericRigidity.Jets.smoothVariationJet
+#check GenericRigidity.Jets.smoothMetric_variedMap
+#print axioms GenericRigidity.Jets.smoothMetric_variedMap
+#check GenericRigidity.Jets.smoothMetricJet_variedMap
+#print axioms GenericRigidity.Jets.smoothMetricJet_variedMap
+#check GenericRigidity.Jets.metricRelation_linearization
+#print axioms GenericRigidity.Jets.metricRelation_linearization
+#check GenericRigidity.Jets.SymmetricField
+#print axioms GenericRigidity.Jets.SymmetricField
+#check GenericRigidity.Jets.metricLinearization
+#print axioms GenericRigidity.Jets.metricLinearization
+#check GenericRigidity.Jets.metricVariationField
+#print axioms GenericRigidity.Jets.metricVariationField
+#check GenericRigidity.Jets.metricLinearization_variation
+#print axioms GenericRigidity.Jets.metricLinearization_variation
+#check GenericRigidity.Jets.componentVariation
+#print axioms GenericRigidity.Jets.componentVariation
+#check GenericRigidity.Jets.symDifferentials
+#print axioms GenericRigidity.Jets.symDifferentials
+#check GenericRigidity.Jets.metricVariationField_component
+#print axioms GenericRigidity.Jets.metricVariationField_component
+#check GenericRigidity.Jets.metricLinearization_component
+#print axioms GenericRigidity.Jets.metricLinearization_component
+#check GenericRigidity.Jets.smoothMetricJet_of_eq
+#print axioms GenericRigidity.Jets.smoothMetricJet_of_eq
+#check GenericRigidity.Jets.metricLinearization_common_component
+#print axioms GenericRigidity.Jets.metricLinearization_common_component
+#check GenericRigidity.Jets.smoothMetricJet_eq_eval_on
+#print axioms GenericRigidity.Jets.smoothMetricJet_eq_eval_on
+#check GenericRigidity.Jets.eval_smoothMetricJet_relation_on
+#print axioms GenericRigidity.Jets.eval_smoothMetricJet_relation_on
+#check GenericRigidity.Jets.metricLinearization_variation_on
+#print axioms GenericRigidity.Jets.metricLinearization_variation_on
+#check GenericRigidity.Jets.smoothMetricJet_of_eqOn
+#print axioms GenericRigidity.Jets.smoothMetricJet_of_eqOn
+#check GenericRigidity.Jets.metricLinearization_common_component_on
+#print axioms GenericRigidity.Jets.metricLinearization_common_component_on
+#check GenericRigidity.Graph.pair_exists
+#print axioms GenericRigidity.Graph.pair_exists
+#check GenericRigidity.Graph.orient
+#print axioms GenericRigidity.Graph.orient
+#check GenericRigidity.Graph.orient_spec
+#print axioms GenericRigidity.Graph.orient_spec
+#check GenericRigidity.Graph.pivotRow
+#print axioms GenericRigidity.Graph.pivotRow
+#check GenericRigidity.Graph.pivotHessian
+#print axioms GenericRigidity.Graph.pivotHessian
+#check GenericRigidity.Graph.pivotMap
+#print axioms GenericRigidity.Graph.pivotMap
+#check GenericRigidity.Graph.hessianAt
+#print axioms GenericRigidity.Graph.hessianAt
+#check GenericRigidity.Graph.weighted
+#print axioms GenericRigidity.Graph.weighted
+#check GenericRigidity.Graph.eval_operator
+#print axioms GenericRigidity.Graph.eval_operator
+#check GenericRigidity.Graph.hessianAt_symmetric
+#print axioms GenericRigidity.Graph.hessianAt_symmetric
+#check GenericRigidity.Graph.vertical_scalar_constraints
+#print axioms GenericRigidity.Graph.vertical_scalar_constraints
+#check GenericRigidity.Graph.symmetric_form_determined
+#print axioms GenericRigidity.Graph.symmetric_form_determined
+#check GenericRigidity.Graph.pivotMap_bijective
+#print axioms GenericRigidity.Graph.pivotMap_bijective
+#check GenericRigidity.Graph.pivotMapAt
+#print axioms GenericRigidity.Graph.pivotMapAt
+#check GenericRigidity.Graph.pivotMapAt_bijective
+#print axioms GenericRigidity.Graph.pivotMapAt_bijective
+#check GenericRigidity.Graph.hessian_span_iff
+#print axioms GenericRigidity.Graph.hessian_span_iff
+#check GenericRigidity.Graph.gradientAt
+#print axioms GenericRigidity.Graph.gradientAt
+#check GenericRigidity.Graph.columnAt
+#print axioms GenericRigidity.Graph.columnAt
+#check GenericRigidity.Graph.graphColumn_span_iff
+#print axioms GenericRigidity.Graph.graphColumn_span_iff
+#check GenericRigidity.Graph.scalar_column_mem_iff
+#print axioms GenericRigidity.Graph.scalar_column_mem_iff
+#check GenericRigidity.Jets.eval_shift_at
+#print axioms GenericRigidity.Jets.eval_shift_at
+#check GenericRigidity.Jets.exists_polynomial_matchThrough_on
+#print axioms GenericRigidity.Jets.exists_polynomial_matchThrough_on
+#check GenericRigidity.ScalarModel.chartEval
+#print axioms GenericRigidity.ScalarModel.chartEval
+#check GenericRigidity.ScalarModel.chartEval_eq
+#print axioms GenericRigidity.ScalarModel.chartEval_eq
+#check GenericRigidity.ScalarModel.coordDeriv_chartEval
+#print axioms GenericRigidity.ScalarModel.coordDeriv_chartEval
+#check GenericRigidity.ScalarModel.chartWord_eval
+#print axioms GenericRigidity.ScalarModel.chartWord_eval
+#check GenericRigidity.ScalarModel.exists_chartPolynomial_matchThrough_on
+#print axioms GenericRigidity.ScalarModel.exists_chartPolynomial_matchThrough_on
+#check GenericRigidity.ScalarModel.smoothHessian
+#print axioms GenericRigidity.ScalarModel.smoothHessian
+#check GenericRigidity.ScalarModel.smoothOperator
+#print axioms GenericRigidity.ScalarModel.smoothOperator
+#check GenericRigidity.ScalarModel.smoothHessian_chartEval
+#print axioms GenericRigidity.ScalarModel.smoothHessian_chartEval
+#check GenericRigidity.ScalarModel.smoothOperator_chartEval
+#print axioms GenericRigidity.ScalarModel.smoothOperator_chartEval
+#check GenericRigidity.ScalarModel.matchThrough_smoothOperator
+#print axioms GenericRigidity.ScalarModel.matchThrough_smoothOperator
+#check GenericRigidity.ScalarModel.matchThrough_smoothOperator_on
+#print axioms GenericRigidity.ScalarModel.matchThrough_smoothOperator_on
+#check GenericRigidity.ScalarModel.smooth_prolonged_scalar_equations_iff
+#print axioms GenericRigidity.ScalarModel.smooth_prolonged_scalar_equations_iff
+#check GenericRigidity.Graph.pivotCoefficients
+#print axioms GenericRigidity.Graph.pivotCoefficients
+#check GenericRigidity.Graph.pivotCoefficients_spec
+#print axioms GenericRigidity.Graph.pivotCoefficients_spec
+#check GenericRigidity.Graph.matchedHessian
+#print axioms GenericRigidity.Graph.matchedHessian
+#check GenericRigidity.Graph.eliminated
+#print axioms GenericRigidity.Graph.eliminated
+#check GenericRigidity.Graph.matchedHessian_pivots
+#print axioms GenericRigidity.Graph.matchedHessian_pivots
+#check GenericRigidity.Graph.eliminated_diagonal
+#print axioms GenericRigidity.Graph.eliminated_diagonal
+#check GenericRigidity.Graph.eliminated_AB
+#print axioms GenericRigidity.Graph.eliminated_AB
+#check GenericRigidity.Graph.horizontalContribution
+#print axioms GenericRigidity.Graph.horizontalContribution
+#check GenericRigidity.Graph.matchingCoefficients
+#print axioms GenericRigidity.Graph.matchingCoefficients
+#check GenericRigidity.Graph.graphCombination
+#print axioms GenericRigidity.Graph.graphCombination
+#check GenericRigidity.Graph.graphCombination_fst
+#print axioms GenericRigidity.Graph.graphCombination_fst
+#check GenericRigidity.Graph.graphCombination_snd
+#print axioms GenericRigidity.Graph.graphCombination_snd
+#check GenericRigidity.Graph.matchingCoefficients_column
+#print axioms GenericRigidity.Graph.matchingCoefficients_column
+#check GenericRigidity.Graph.matchingCoefficients_unique
+#print axioms GenericRigidity.Graph.matchingCoefficients_unique
+#check GenericRigidity.Graph.coordinateTorus
+#print axioms GenericRigidity.Graph.coordinateTorus
+#check GenericRigidity.Graph.isOpen_coordinateTorus
+#print axioms GenericRigidity.Graph.isOpen_coordinateTorus
+#check GenericRigidity.Graph.prolonged_elimination_iff
+#print axioms GenericRigidity.Graph.prolonged_elimination_iff
+#check GenericRigidity.Graph.model_eliminated_jet_iff
+#print axioms GenericRigidity.Graph.model_eliminated_jet_iff
+#check GenericRigidity.Graph.emptySelection
+#print axioms GenericRigidity.Graph.emptySelection
+#check GenericRigidity.Graph.constantIndex
+#print axioms GenericRigidity.Graph.constantIndex
+#check GenericRigidity.Graph.horizontalIndex
+#print axioms GenericRigidity.Graph.horizontalIndex
+#check GenericRigidity.Graph.coordinateIndex
+#print axioms GenericRigidity.Graph.coordinateIndex
+#check GenericRigidity.Graph.graphSpace_eq_span_coordinates
+#print axioms GenericRigidity.Graph.graphSpace_eq_span_coordinates
+#check GenericRigidity.Jets.totalDerivative_include
+#print axioms GenericRigidity.Jets.totalDerivative_include
+#check GenericRigidity.Jets.criticalTopSymbol
+#print axioms GenericRigidity.Jets.criticalTopSymbol
+#check GenericRigidity.Jets.coeff_criticalTopSymbol
+#print axioms GenericRigidity.Jets.coeff_criticalTopSymbol
+#check GenericRigidity.Jets.criticalTopSymbol_homogeneous
+#print axioms GenericRigidity.Jets.criticalTopSymbol_homogeneous
+#check GenericRigidity.Jets.criticalTopSymbol_ne_zero
+#print axioms GenericRigidity.Jets.criticalTopSymbol_ne_zero
+#check GenericRigidity.Jets.criticalTopSymbol_contraction_surjective
+#print axioms GenericRigidity.Jets.criticalTopSymbol_contraction_surjective
+#check GenericRigidity.Jets.addComponentVariation
+#print axioms GenericRigidity.Jets.addComponentVariation
+#check GenericRigidity.Jets.addComponentVariation_include
+#print axioms GenericRigidity.Jets.addComponentVariation_include
+#check GenericRigidity.Jets.eval_totalDerivative_addComponentVariation
+#print axioms GenericRigidity.Jets.eval_totalDerivative_addComponentVariation
+#check GenericRigidity.Jets.criticalSymbolPairing
+#print axioms GenericRigidity.Jets.criticalSymbolPairing
+#check GenericRigidity.Jets.criticalSymbolPairing_eq
+#print axioms GenericRigidity.Jets.criticalSymbolPairing_eq
+#check GenericRigidity.Jets.criticalSymbolPairing_surjective
+#print axioms GenericRigidity.Jets.criticalSymbolPairing_surjective
+#check GenericRigidity.Jets.exists_criticalSymbolPairing_variation
+#print axioms GenericRigidity.Jets.exists_criticalSymbolPairing_variation
+#check GenericRigidity.Jets.criticalSymbolPairing_monomial
+#print axioms GenericRigidity.Jets.criticalSymbolPairing_monomial
+#check GenericRigidity.Jets.criticalSymbolPairing_topSymbol
+#print axioms GenericRigidity.Jets.criticalSymbolPairing_topSymbol
+#check GenericRigidity.Jets.eval_totalDerivative_fresh_variation
+#print axioms GenericRigidity.Jets.eval_totalDerivative_fresh_variation
+#check GenericRigidity.Jets.exists_fresh_variation_totalDerivative
+#print axioms GenericRigidity.Jets.exists_fresh_variation_totalDerivative
+#check GenericRigidity.Jets.covectorPower
+#print axioms GenericRigidity.Jets.covectorPower
+#check GenericRigidity.Jets.symbolMultiplierData
+#print axioms GenericRigidity.Jets.symbolMultiplierData
+#check GenericRigidity.Jets.symbolMultiplier
+#print axioms GenericRigidity.Jets.symbolMultiplier
+#check GenericRigidity.Jets.contDiff_symbolMultiplier
+#print axioms GenericRigidity.Jets.contDiff_symbolMultiplier
+#check GenericRigidity.Jets.smoothCoordinate_symbolMultiplier
+#print axioms GenericRigidity.Jets.smoothCoordinate_symbolMultiplier
+#check GenericRigidity.Jets.smoothCoordinate_zeroIndex
+#print axioms GenericRigidity.Jets.smoothCoordinate_zeroIndex
+#check GenericRigidity.Jets.smoothCoordinate_topJet_mul
+#print axioms GenericRigidity.Jets.smoothCoordinate_topJet_mul
+#check GenericRigidity.Jets.smoothCoordinate_multiplier_mul
+#print axioms GenericRigidity.Jets.smoothCoordinate_multiplier_mul
+#check GenericRigidity.Jets.metricPrincipalSymbol
+#print axioms GenericRigidity.Jets.metricPrincipalSymbol
+#check GenericRigidity.Jets.metricLinearization_multiplier_on
+#print axioms GenericRigidity.Jets.metricLinearization_multiplier_on
+#check GenericRigidity.Jets.smoothCoordinate_deriv_symbolMultiplier
+#print axioms GenericRigidity.Jets.smoothCoordinate_deriv_symbolMultiplier
+#check GenericRigidity.Jets.symCovectors
+#print axioms GenericRigidity.Jets.symCovectors
+#check GenericRigidity.Jets.metricPrincipalSymbol_component
+#print axioms GenericRigidity.Jets.metricPrincipalSymbol_component
+#check GenericRigidity.Jets.metricPrincipalSymbol_component_on
+#print axioms GenericRigidity.Jets.metricPrincipalSymbol_component_on
+#check GenericRigidity.Jets.tangentSymbolFunctional
+#print axioms GenericRigidity.Jets.tangentSymbolFunctional
+#check GenericRigidity.Jets.metricPrincipalSymbol_tangent_on
+#print axioms GenericRigidity.Jets.metricPrincipalSymbol_tangent_on
+#check GenericRigidity.Local.selectedCoeffs
+#print axioms GenericRigidity.Local.selectedCoeffs
+#check GenericRigidity.Local.rowResidual
+#print axioms GenericRigidity.Local.rowResidual
+#check GenericRigidity.Local.selectedCoeffs_mulVec
+#print axioms GenericRigidity.Local.selectedCoeffs_mulVec
+#check GenericRigidity.Local.selectedRows_fit
+#print axioms GenericRigidity.Local.selectedRows_fit
+#check GenericRigidity.Local.rowResidual_eq_zero_iff
+#print axioms GenericRigidity.Local.rowResidual_eq_zero_iff
+#check GenericRigidity.Local.rowResidual_eq_zero_iff_existsUnique
+#print axioms GenericRigidity.Local.rowResidual_eq_zero_iff_existsUnique
+#check GenericRigidity.Local.det_smul_selectedCoeffs
+#print axioms GenericRigidity.Local.det_smul_selectedCoeffs
+#check GenericRigidity.Local.rowResidualLin
+#print axioms GenericRigidity.Local.rowResidualLin
+#check GenericRigidity.Local.ker_rowResidualLin
+#print axioms GenericRigidity.Local.ker_rowResidualLin
+#check GenericRigidity.Local.DerivativeRow
+#print axioms GenericRigidity.Local.DerivativeRow
+#check GenericRigidity.Local.rowExponent
+#print axioms GenericRigidity.Local.rowExponent
+#check GenericRigidity.Local.order_rowExponent_le_two
+#print axioms GenericRigidity.Local.order_rowExponent_le_two
+#check GenericRigidity.Local.rowIndex
+#print axioms GenericRigidity.Local.rowIndex
+#check GenericRigidity.Local.derivativeMatrix
+#print axioms GenericRigidity.Local.derivativeMatrix
+#check GenericRigidity.Local.derivativeColumn
+#print axioms GenericRigidity.Local.derivativeColumn
+#check GenericRigidity.Local.eliminatedJet
+#print axioms GenericRigidity.Local.eliminatedJet
+#check GenericRigidity.Local.eliminatedJet_eq_zero_iff
+#print axioms GenericRigidity.Local.eliminatedJet_eq_zero_iff
+#check GenericRigidity.Local.ker_eq_of_minor
+#print axioms GenericRigidity.Local.ker_eq_of_minor
+#check GenericRigidity.Local.ker_eq_span_of_minor
+#print axioms GenericRigidity.Local.ker_eq_span_of_minor
+#check GenericRigidity.Local.constantOneJet
+#print axioms GenericRigidity.Local.constantOneJet
+#check GenericRigidity.Local.affineJetFamily
+#print axioms GenericRigidity.Local.affineJetFamily
+#check GenericRigidity.Local.rowExponent_ne_zero
+#print axioms GenericRigidity.Local.rowExponent_ne_zero
+#check GenericRigidity.Local.affineJetFamily_linearIndependent
+#print axioms GenericRigidity.Local.affineJetFamily_linearIndependent
+#check GenericRigidity.Local.ker_eq_affineJetSpan_of_minor
+#print axioms GenericRigidity.Local.ker_eq_affineJetSpan_of_minor
+#check GenericRigidity.Graph.HessianSpace
+#print axioms GenericRigidity.Graph.HessianSpace
+#check GenericRigidity.Graph.symProduct
+#print axioms GenericRigidity.Graph.symProduct
+#check GenericRigidity.Graph.model_pencil_intersection
+#print axioms GenericRigidity.Graph.model_pencil_intersection
+#check GenericRigidity.Graph.model_pencil_intersection_of_dense
+#print axioms GenericRigidity.Graph.model_pencil_intersection_of_dense
+#check GenericRigidity.Graph.tangentMap
+#print axioms GenericRigidity.Graph.tangentMap
+#check GenericRigidity.Graph.pencil
+#print axioms GenericRigidity.Graph.pencil
+#check GenericRigidity.Graph.tangentMap_injective
+#print axioms GenericRigidity.Graph.tangentMap_injective
+#check GenericRigidity.Graph.hessianSpace_disjoint_tangent
+#print axioms GenericRigidity.Graph.hessianSpace_disjoint_tangent
+#check GenericRigidity.Graph.pencil_finrank
+#print axioms GenericRigidity.Graph.pencil_finrank
+#check GenericRigidity.Graph.dense_polynomial_nonzero
+#print axioms GenericRigidity.Graph.dense_polynomial_nonzero
+#check GenericRigidity.Graph.model_pencil_intersection_on_polynomial_nonzero
+#print axioms GenericRigidity.Graph.model_pencil_intersection_on_polynomial_nonzero
+#check GenericRigidity.Graph.mem_pencil_iff
+#print axioms GenericRigidity.Graph.mem_pencil_iff
+#check GenericRigidity.Graph.hessianSpace_symmetric
+#print axioms GenericRigidity.Graph.hessianSpace_symmetric
+#check GenericRigidity.Graph.pencil_symmetric
+#print axioms GenericRigidity.Graph.pencil_symmetric
+#check GenericRigidity.Graph.iInf_pencil_eq
+#print axioms GenericRigidity.Graph.iInf_pencil_eq
+#check GenericRigidity.Graph.hessianSpace_finrank
+#print axioms GenericRigidity.Graph.hessianSpace_finrank
+#check GenericRigidity.Graph.pencilEquation
+#print axioms GenericRigidity.Graph.pencilEquation
+#check GenericRigidity.Graph.mem_pencil_iff_equation
+#print axioms GenericRigidity.Graph.mem_pencil_iff_equation

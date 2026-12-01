@@ -1,0 +1,19 @@
+# The finite scalar kernel on actual smooth jets
+
+Pinned Lean 4.36.0 and mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The comparison point is manuscript 98f2a08c, text blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1, “How many derivatives suffice.” The new source is GenericRigidity/ScalarSmoothJet.lean at blob e2ec4d42950ec828f68a9dff041c014091f710b7. It imports Prolongation and GraphConstraints without edits to their files.
+
+## Mathematical correspondence
+
+For a globally or locally smooth scalar function at any interior point x, exists_polynomial_matchThrough_on gives a polynomial of total degree at most d whose actual partial derivatives through d agree with the function right at x. Starting from a global germ extension, construct its stage-one Taylor polynomial centered at zero and translate by −x. Commutation of formal derivatives with translation, local congruence, and the evaluation/Frechet bridge identify every word at x. For model variables Var k, an arbitrary equivalence e : Var k ≃ Fin n reindexes the polynomial and provides agreement via chartEval. This equivalence forces n=k+2 and allows any consistent order of the distinguished variables.
+
+The functions smoothHessian and smoothOperator use actual derivatives of the scalar unknown and exactly the previously defined Graph.weighted expression. Finite-order equivalence of two smooth functions through d+2 gives agreement of the two resulting operators through d: their Hessians agree through d; multiplying by the two coordinate functions and forming the signed finite sums preserves that agreement. A germ argument yields the same statement when the inputs are smooth only on an open neighborhood U of x. For a chart polynomial, smoothOperator_chartEval identifies the actual operator with the chart evaluation of the algebraic operator.
+
+The theorem smooth_prolonged_scalar_equations_iff states that all derivatives through k+2 of the diagonal second derivatives and the weighted scalar operator vanish at x iff there is a polynomial in graphSpace k matching every actual derivative of f through k+4 at x. The proof extracts the bounded Taylor representative; the reindexed derivative-word theorem and permutation invariance transfer vanishing between actual derivatives and formal prolongations; the stage-two polynomial kernel theorem then applies. The converse uses the degree bound satisfied by every member of graphSpace. This is an equivalence at the level of the entire jet, not a claim that f agrees with its polynomial in a neighborhood. The model-space dimension N+1 has been computed previously; the new theorem does not construct a linear equivalence of quotient jet types or recalculate its finrank.
+
+## Dependence and scope
+
+The theorem applies to all open Euclidean chart domains, any center including the all-ones model point, and all k including zero. Smoothness is assumed only on U, and the derivatives are ordinary real coordinate derivatives at interior points. The computation does not require a torus condition. To connect to geometric elimination, the chart where the chosen pivot is invertible and the residual-row change must still be provided, and away from the model one still needs the generic nonzero minor to transfer the finite kernel statement. The theorem does not assert the main rigidity result. During proof development two definitionally equal presentations of the partially evaluated weighted Hessian required an explicit reflexivity step. No extra regularity or invertibility hypotheses were added.
+
+## Verification
+
+The single-threaded pinned project build `lake build GenericRigidity.ScalarSmoothJet` completed cleanly, including all 5881 cached and built jobs. Individual queries of the 14 explicit public declarations, including the final equivalence, reported only propext, Classical.choice and Quot.sound. These are author checks, pending independent mathematical review.
