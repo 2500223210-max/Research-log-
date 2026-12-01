@@ -1,0 +1,17 @@
+# Frame reconstruction and dense extension
+
+Session `20261201-1946-e4cbbadd`. Work item in blueprint `lem:glue`. Source is the complete English article at `98f2a08cd9771f65dffec2af562e912dc3ec6385`, TeX blob `00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1`, especially “Extending the motion” and the preceding derivation of local Euclidean motions. Session baseline `b52eb4c8b694dd35e5acd546be7b85e9e52b7b56`, registration checkout `278775d8f0e04f8ef6f572d5245985cd879b52a5`. Lean 4.36.0, mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`.
+
+## Checked argument
+
+For full column span at a single point, mathlib's indexed independent subfamily theorem produces a basis of the target consisting of selected columns. Its index type is finite by finite dimensionality. Keeping these indices fixed, assemble operators F and G using Basis.constrL on the basepoint basis. The assembly is a continuous linear function of the tuple of columns, hence preserves their Cⁿ regularity. At the basepoint F is the identity. The invertible operators form an open set, so F stays invertible near the basepoint. Smooth inversion and smooth composition give a Cⁿ field G ∘ F⁻¹ there. The operator is unique among all maps realizing the selected columns. In particular arbitrary continuous linear maps which agree on the full column family must agree with the reconstruction. No independence assumption on the comparison columns is necessary.
+
+For two frames on an overlap, a common good-point intertwiner gives equality there by uniqueness. The target operator space is Hausdorff, so continuity and density extend equality. The same closed-equality argument extends compatibility of a field with other columns and norm preservation. A norm-preserving linear endomorphism of a finite-dimensional real normed space is packaged as a linear isometric equivalence.
+
+## Scope and dependencies
+
+These are local and dense-extension results for fixed real normed targets. They apply to the manuscript’s largest q = n(n+1)/2 − 1 and to other finite-dimensional targets, with no dimension bound on the column family and no compactness or connectedness required for the frame results. The declarations accept abstract vector columns. Identifying them with coordinate derivatives of maps, transporting those derivatives under an affine-motion germ, proving constancy on a connected source, and producing the dense good locus are separate proof obligations. The hypotheses concern a fixed map and comparison columns; they assert no generality in a mapping-space topology and impose no proximity or reparametrization condition. No independent mathematical review is claimed.
+
+## Kernel and build checks
+
+`lake build GenericRigidity.Gluing.Frames` completed successfully with 5025 jobs and no diagnostics for the final module. After importing the built module, `#print axioms` on all 14 declarations listed in the interface (including frameMap) returned exactly `[propext, Classical.choice, Quot.sound]` for each. No custom axiom or proof placeholder occurs in the module. All project changes in this subtask are the one Lean source and the two session notes. Mathlib supplies continuous inversion, basis construction, smooth calculus, closed equality on dense sets and finite-dimensional extension of isometries. An intermediate module-mode build exposed a missing exported reduction rule in the final application lemma; exposing its constructed equivalence resolved that failure.

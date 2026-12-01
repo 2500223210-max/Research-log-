@@ -1,0 +1,1429 @@
+{
+  "checked_at_utc": "2026-12-01T12:43:16.634063+00:00",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "coordination_input": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "external_reuse_input": "e643240e522e821929661ec245832ed259c046ac",
+  "module_git_blobs": {
+    "GenericRigidity/Jets/Basic.lean": "a3f92886e01930d941024dcdd94ed2e1181cb58d",
+    "GenericRigidity/Jets/Taylor.lean": "9cccd070cd09b31dce4a2196c78b13b85812469a",
+    "GenericRigidity/Jets/Metric.lean": "1791c2a56c410770b4356f6760c0483c4acd5dc3",
+    "GenericRigidity/Jets/Dimension.lean": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f",
+    "GenericRigidity/Jets/PolynomialRelation.lean": "c257294b80a96039997cf21d8699987f0d2eacbe",
+    "GenericRigidity/ScalarModel.lean": "645f03b60645b022349460a841a194d347940329",
+    "GenericRigidity/JetAlgebra.lean": "855006675dd8cc1d1af445d5a9acfc73441fdb18",
+    "GenericRigidity/Jets/PolynomialDetermination.lean": "08be07c2c668d8368b0232bf6b45cb155219b467",
+    "GenericRigidity/Jets/RelationDerivative.lean": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25",
+    "GenericRigidity/ScalarJet.lean": "5d43b02783a058def5e5e40e65ccec09d3bfdd47",
+    "GenericRigidity/Jets/SmoothJet.lean": "62015ab851f578f5e62d3b57633cd57e475c2027",
+    "GenericRigidity/Jets/SmoothMetric.lean": "0e2b13d191c68b352b76b9f8782d7df586e7511c",
+    "GenericRigidity/Jets/Truncation.lean": "95ebcc64f6ec7be5eadf7f570b49946ad04d8340",
+    "GenericRigidity/Jets/TotalDerivative.lean": "1532a2f5e3cefcffcb3e2f0dd6461284590193b4",
+    "GenericRigidity/Jets/PolynomialDescent.lean": "f8472ad6f6d21fc9d335f1199aab4ec9edda59da",
+    "GenericRigidity/Jets/PolynomialAvoidance.lean": "7f18dd4605553617b512fda7fc95a1eb60794266",
+    "GenericRigidity/Jets/TopOrderRelation.lean": "94554d5c91fd660f496b86e165a909d17bc78bc1",
+    "GenericRigidity/GraphDerivatives.lean": "cbefcfd5316ed434754ded17ae8e606187d23c96"
+  },
+  "declarations": [
+    "GenericRigidity.Jets.MultiIndex",
+    "GenericRigidity.Jets.order",
+    "GenericRigidity.Jets.JetIndex",
+    "GenericRigidity.Jets.OrdinaryJet",
+    "GenericRigidity.Jets.indexByOrder",
+    "GenericRigidity.Jets.card_jetIndex",
+    "GenericRigidity.Jets.finrank_ordinaryJet",
+    "GenericRigidity.Jets.multiFactorial",
+    "GenericRigidity.Jets.multiFactorial_pos",
+    "GenericRigidity.Jets.multiFactorial_add_single",
+    "GenericRigidity.Jets.polynomialCoordinate",
+    "GenericRigidity.Jets.polynomialCoordinate_pderiv",
+    "GenericRigidity.Jets.partials",
+    "GenericRigidity.Jets.partials_at_zero",
+    "GenericRigidity.Jets.taylorPolynomial",
+    "GenericRigidity.Jets.totalDegree_taylorPolynomial",
+    "GenericRigidity.Jets.coeff_taylorPolynomial",
+    "GenericRigidity.Jets.polynomialCoordinate_taylorPolynomial",
+    "GenericRigidity.Jets.partials_taylorPolynomial_at_zero",
+    "GenericRigidity.Jets.contDiff_eval",
+    "GenericRigidity.Jets.fderiv_eval_single",
+    "GenericRigidity.Jets.coordinatePartials",
+    "GenericRigidity.Jets.coordinatePartials_eval",
+    "GenericRigidity.Jets.coordinatePartials_taylorPolynomial_at_zero",
+    "GenericRigidity.Jets.jetAt",
+    "GenericRigidity.Jets.jetAt_taylorPolynomial",
+    "GenericRigidity.Jets.exists_contDiff_jetAt_eq",
+    "GenericRigidity.Jets.JetVariable",
+    "GenericRigidity.Jets.splitWeight",
+    "GenericRigidity.Jets.splitWeight_comm",
+    "GenericRigidity.Jets.metricSplit_order_le",
+    "GenericRigidity.Jets.jetCoord",
+    "GenericRigidity.Jets.metricJetPoly",
+    "GenericRigidity.Jets.metricJet",
+    "GenericRigidity.Jets.eval_metricJetPoly",
+    "GenericRigidity.Jets.metricJetPoly_isHomogeneous",
+    "GenericRigidity.Jets.metricJetPoly_totalDegree_le",
+    "GenericRigidity.Jets.metricJetPoly_comm",
+    "GenericRigidity.Jets.metricJet_comm",
+    "GenericRigidity.Jets.splitWeight_mul_multiFactorial",
+    "GenericRigidity.Jets.polynomialCoordinate_mul",
+    "GenericRigidity.Jets.polynomialMapJet",
+    "GenericRigidity.Jets.polynomialMetric",
+    "GenericRigidity.Jets.metricJet_polynomialMap",
+    "GenericRigidity.Jets.metricJet_taylorPolynomial",
+    "GenericRigidity.Jets.MetricVariable",
+    "GenericRigidity.Jets.metricJetFamily",
+    "GenericRigidity.Jets.metricJetFamily_mk",
+    "GenericRigidity.Jets.card_metricVariable",
+    "GenericRigidity.Jets.metric_dimension_gap_iff",
+    "GenericRigidity.Jets.metric_dimension_gap",
+    "GenericRigidity.Jets.exists_polynomial_relation",
+    "GenericRigidity.Jets.eval_polynomial_relation",
+    "GenericRigidity.Jets.exists_metricJet_relation_of_dimension",
+    "GenericRigidity.Jets.exists_metricJet_relation",
+    "GenericRigidity.ScalarModel.Var",
+    "GenericRigidity.ScalarModel.Poly",
+    "GenericRigidity.ScalarModel.Exp",
+    "GenericRigidity.ScalarModel.euler",
+    "GenericRigidity.ScalarModel.euler_euler_of_ne",
+    "GenericRigidity.ScalarModel.operator",
+    "GenericRigidity.ScalarModel.ordinaryDegree",
+    "GenericRigidity.ScalarModel.Squarefree",
+    "GenericRigidity.ScalarModel.Multiaffine",
+    "GenericRigidity.ScalarModel.GraphMode",
+    "GenericRigidity.ScalarModel.weight",
+    "GenericRigidity.ScalarModel.coeff_euler",
+    "GenericRigidity.ScalarModel.coeff_operator",
+    "GenericRigidity.ScalarModel.operator_monomial",
+    "GenericRigidity.ScalarModel.weight_eq_zero_iff",
+    "GenericRigidity.ScalarModel.operator_eq_zero_iff",
+    "GenericRigidity.ScalarModel.graphMode_zero",
+    "GenericRigidity.ScalarModel.pure_second_eq_zero_iff",
+    "GenericRigidity.ScalarModel.scalar_equations_iff",
+    "GenericRigidity.ScalarModel.expOf",
+    "GenericRigidity.ScalarModel.Selection",
+    "GenericRigidity.ScalarModel.GraphIndex",
+    "GenericRigidity.ScalarModel.graphExponent",
+    "GenericRigidity.ScalarModel.graphExponent_modes",
+    "GenericRigidity.ScalarModel.graphExponent_injective",
+    "GenericRigidity.ScalarModel.graphSpace",
+    "GenericRigidity.ScalarModel.scalar_equations_iff_mem_graphSpace",
+    "GenericRigidity.ScalarModel.graphSpace_eq_span",
+    "GenericRigidity.ScalarModel.graphSpace_finrank",
+    "GenericRigidity.ScalarModel.graphSpace_finrank_eq_metric_count",
+    "GenericRigidity.Jets.derivativeWord",
+    "GenericRigidity.Jets.derivativeWord_zero",
+    "GenericRigidity.Jets.shift",
+    "GenericRigidity.Jets.shift_C",
+    "GenericRigidity.Jets.shift_X",
+    "GenericRigidity.Jets.shift_neg_shift",
+    "GenericRigidity.Jets.eval_zero_shift",
+    "GenericRigidity.Jets.pderiv_shift",
+    "GenericRigidity.Jets.derivativeWord_shift",
+    "GenericRigidity.Jets.totalDegree_shift_le",
+    "GenericRigidity.Jets.exponentFactorial",
+    "GenericRigidity.Jets.eval_zero_derivativeWord",
+    "GenericRigidity.Jets.polynomial_eq_zero_of_derivativeWord",
+    "GenericRigidity.Jets.coordinatePartials_eq_eval_derivativeWord",
+    "GenericRigidity.Jets.totalDegree_pderiv_lt",
+    "GenericRigidity.Jets.eq_C_of_pderiv_eq_zero",
+    "GenericRigidity.Jets.exists_relation_pderiv_ne_zero",
+    "GenericRigidity.ScalarModel.totalDegree_pure_second_le",
+    "GenericRigidity.ScalarModel.totalDegree_multiaffine_le",
+    "GenericRigidity.ScalarModel.totalDegree_operator_le",
+    "GenericRigidity.ScalarModel.VanishesThrough",
+    "GenericRigidity.ScalarModel.prolonged_scalar_equations_iff",
+    "GenericRigidity.ScalarModel.prolonged_scalar_solution_set",
+    "GenericRigidity.Jets.coordDeriv",
+    "GenericRigidity.Jets.contDiff_coordDeriv",
+    "GenericRigidity.Jets.contDiff_coordinatePartials",
+    "GenericRigidity.Jets.wordDirections",
+    "GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv",
+    "GenericRigidity.Jets.coordDeriv_comm",
+    "GenericRigidity.Jets.coordinatePartials_perm",
+    "GenericRigidity.Jets.coordinatePartials_eq_jetAt",
+    "GenericRigidity.Jets.coordinatePartials_append",
+    "GenericRigidity.Jets.jetAt_coordinate_shift",
+    "GenericRigidity.Jets.MatchThrough",
+    "GenericRigidity.Jets.MatchThrough.mono",
+    "GenericRigidity.Jets.MatchThrough.deriv",
+    "GenericRigidity.Jets.MatchThrough.add",
+    "GenericRigidity.Jets.MatchThrough.mul",
+    "GenericRigidity.Jets.matchThrough_taylorPolynomial",
+    "GenericRigidity.Jets.MatchThrough.sum",
+    "GenericRigidity.Jets.smoothMetric",
+    "GenericRigidity.Jets.matchThrough_smoothMetric",
+    "GenericRigidity.Jets.coordinatePartials_smoothMetric",
+    "GenericRigidity.Jets.smoothCoordinate",
+    "GenericRigidity.Jets.smoothCoordinate_smoothMetric",
+    "GenericRigidity.Jets.smoothCoordinate_mul",
+    "GenericRigidity.Jets.includeJetVariable",
+    "GenericRigidity.Jets.includeJetVariable_injective",
+    "GenericRigidity.Jets.shiftJetVariable",
+    "GenericRigidity.Jets.jetAt_includeVariable",
+    "GenericRigidity.Jets.totalDerivative",
+    "GenericRigidity.Jets.totalDerivative_C",
+    "GenericRigidity.Jets.totalDerivative_X",
+    "GenericRigidity.Jets.totalDerivative_add",
+    "GenericRigidity.Jets.totalDerivative_mul",
+    "GenericRigidity.Jets.eval_totalDerivative",
+    "GenericRigidity.Jets.contDiff_eval_family",
+    "GenericRigidity.Jets.differentiableAt_eval_family",
+    "GenericRigidity.Jets.fderiv_eval_family",
+    "GenericRigidity.Jets.contDiff_eval_jetAt",
+    "GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt",
+    "GenericRigidity.Jets.isOpen_nonzero_eval_jetAt",
+    "GenericRigidity.Jets.exists_maximal_pderiv",
+    "GenericRigidity.Jets.exists_polynomial_descent",
+    "GenericRigidity.Jets.closedCriticalJetSet",
+    "GenericRigidity.Jets.isClosed_closedCriticalJetSet",
+    "GenericRigidity.Jets.subset_closure_nonzero_of_jet_critical_chain",
+    "GenericRigidity.Jets.exists_closed_critical_criterion",
+    "GenericRigidity.Jets.pderiv_ne_zero_of_mem_vars",
+    "GenericRigidity.Jets.exists_relation_pderiv_outside_range",
+    "GenericRigidity.Jets.metricVariableLift",
+    "GenericRigidity.Jets.metricVariableLift_injective",
+    "GenericRigidity.Jets.metricJetFamily_lift",
+    "GenericRigidity.Jets.HasMetricRelation",
+    "GenericRigidity.Jets.metric_low_independent",
+    "GenericRigidity.Jets.exists_least_metricRelation_top_partial",
+    "GenericRigidity.Graph.Vertical",
+    "GenericRigidity.Graph.singletonSelection",
+    "GenericRigidity.Graph.verticalIndex",
+    "GenericRigidity.Graph.verticalPolynomial",
+    "GenericRigidity.Graph.coordinatePolynomial",
+    "GenericRigidity.Graph.hessian",
+    "GenericRigidity.Graph.verticalHessian_linearIndependent",
+    "GenericRigidity.Graph.gradient",
+    "GenericRigidity.Graph.derivativeColumn",
+    "GenericRigidity.Graph.graphColumns_linearIndependent",
+    "GenericRigidity.Graph.verticalPolynomial_mem_graphSpace",
+    "GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin",
+    "GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero",
+    "GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero",
+    "GenericRigidity.Gluing.mfderiv_zero_of_eventually_const",
+    "GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const",
+    "GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero",
+    "GenericRigidity.Gluing.eq_of_dense_mfderiv_zero",
+    "GenericRigidity.Gluing.fderiv_of_eventually_affine",
+    "GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine",
+    "GenericRigidity.Gluing.contDiffAt_firstColumn",
+    "GenericRigidity.Gluing.contDiffAt_secondColumn",
+    "GenericRigidity.Gluing.frameMap",
+    "GenericRigidity.Gluing.frameMap_comp",
+    "GenericRigidity.Gluing.frameMap_eq_of_comp",
+    "GenericRigidity.Gluing.frameMap_eq_of_columns",
+    "GenericRigidity.Gluing.contDiffAt_frameMap",
+    "GenericRigidity.Gluing.contMDiffAt_frameMap",
+    "GenericRigidity.Gluing.contMDiffAt_constrL",
+    "GenericRigidity.Gluing.exists_frameMap_of_spanning_on",
+    "GenericRigidity.Gluing.exists_frameMap_of_spanning",
+    "GenericRigidity.Gluing.frameMap_overlap",
+    "GenericRigidity.Gluing.comp_eq_of_dense",
+    "GenericRigidity.Gluing.norm_eq_of_dense",
+    "GenericRigidity.Gluing.orthogonalOfDense",
+    "GenericRigidity.Gluing.orthogonalOfDense_apply",
+    "GenericRigidity.Gluing.derivativeColumnsInChart",
+    "GenericRigidity.Gluing.contDiffAt_atlasRepresentative",
+    "GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart",
+    "GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine",
+    "GenericRigidity.Gluing.exists_reconstruction_in_atlasChart",
+    "GenericRigidity.Gluing.coordinateDerivativeColumns",
+    "GenericRigidity.Gluing.contDiffAt_chartRepresentative",
+    "GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns",
+    "GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine",
+    "GenericRigidity.Gluing.exists_reconstruction_in_chart",
+    "GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span",
+    "GenericRigidity.Gluing.eqOn_open_of_dense",
+    "GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible",
+    "GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction",
+    "GenericRigidity.Gluing.derivative_span_of_sampled_span",
+    "GenericRigidity.Gluing.coordinate_span_of_sampled_span",
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas",
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas",
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts",
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion",
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth",
+    "GenericRigidity.Exceptional.symbolContraction",
+    "GenericRigidity.Exceptional.symbol_mul_linearForm_injective",
+    "GenericRigidity.Exceptional.symbolContraction_surjective",
+    "GenericRigidity.Exceptional.exists_order_succ_variation",
+    "GenericRigidity.Exceptional.orderSymbolContraction",
+    "GenericRigidity.Exceptional.orderSymbolContraction_surjective",
+    "GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain",
+    "GenericRigidity.Exceptional.dense_nonzero_of_critical_chain",
+    "GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain",
+    "GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance",
+    "GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains",
+    "GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on"
+  ],
+  "declaration_count": 230,
+  "external_declaration_count": 58,
+  "shared_root_import_integrated": false,
+  "axiom_command": "LEAN_NUM_THREADS=1 lake env lean -j1 ../research/20261201-1941-58c705c4/checks3/axiom-commands.lean",
+  "axiom_exit_code": 0,
+  "declaration_axioms": {
+    "GenericRigidity.Jets.MultiIndex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.order": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.JetIndex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.OrdinaryJet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.indexByOrder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.card_jetIndex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.finrank_ordinaryJet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.multiFactorial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.multiFactorial_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.multiFactorial_add_single": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialCoordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialCoordinate_pderiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.partials": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.partials_at_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDegree_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coeff_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialCoordinate_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.partials_taylorPolynomial_at_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.contDiff_eval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.fderiv_eval_single": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_eval": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_taylorPolynomial_at_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.jetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.jetAt_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_contDiff_jetAt_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.JetVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.splitWeight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.splitWeight_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricSplit_order_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.jetCoord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetPoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eval_metricJetPoly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetPoly_isHomogeneous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetPoly_totalDegree_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetPoly_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJet_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.splitWeight_mul_multiFactorial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialCoordinate_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialMapJet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomialMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJet_polynomialMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJet_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MetricVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetFamily": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetFamily_mk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.card_metricVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metric_dimension_gap_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metric_dimension_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_polynomial_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eval_polynomial_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_metricJet_relation_of_dimension": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_metricJet_relation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.Var": [],
+    "GenericRigidity.ScalarModel.Poly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.Exp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.euler": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.euler_euler_of_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.ordinaryDegree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.Squarefree": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.Multiaffine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.GraphMode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.coeff_euler": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.coeff_operator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.operator_monomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.weight_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.operator_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphMode_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.pure_second_eq_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.scalar_equations_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.expOf": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.Selection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.GraphIndex": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphExponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphExponent_modes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphExponent_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.scalar_equations_iff_mem_graphSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphSpace_eq_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphSpace_finrank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.graphSpace_finrank_eq_metric_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.derivativeWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.derivativeWord_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.shift_C": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.shift_X": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.shift_neg_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eval_zero_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.pderiv_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.derivativeWord_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDegree_shift_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exponentFactorial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eval_zero_derivativeWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.polynomial_eq_zero_of_derivativeWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_eq_eval_derivativeWord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDegree_pderiv_lt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eq_C_of_pderiv_eq_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_relation_pderiv_ne_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.totalDegree_pure_second_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.totalDegree_multiaffine_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.totalDegree_operator_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.VanishesThrough": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.prolonged_scalar_equations_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.ScalarModel.prolonged_scalar_solution_set": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.contDiff_coordDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.contDiff_coordinatePartials": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.wordDirections": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordDeriv_comm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_perm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_eq_jetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_append": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.jetAt_coordinate_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough.mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough.deriv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough.add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough.mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.matchThrough_taylorPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.MatchThrough.sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.smoothMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.matchThrough_smoothMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.coordinatePartials_smoothMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.smoothCoordinate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.smoothCoordinate_smoothMetric": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.smoothCoordinate_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.includeJetVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.includeJetVariable_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.shiftJetVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.jetAt_includeVariable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative_C": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative_X": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.eval_totalDerivative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.contDiff_eval_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.differentiableAt_eval_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.fderiv_eval_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.contDiff_eval_jetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.isOpen_nonzero_eval_jetAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_maximal_pderiv": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_polynomial_descent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.closedCriticalJetSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.isClosed_closedCriticalJetSet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.subset_closure_nonzero_of_jet_critical_chain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_closed_critical_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.pderiv_ne_zero_of_mem_vars": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_relation_pderiv_outside_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricVariableLift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricVariableLift_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metricJetFamily_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.HasMetricRelation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.metric_low_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Jets.exists_least_metricRelation_top_partial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.Vertical": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.singletonSelection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.verticalIndex": [
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.verticalPolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.coordinatePolynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.hessian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.verticalHessian_linearIndependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.gradient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.derivativeColumn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.graphColumns_linearIndependent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Graph.verticalPolynomial_mem_graphSpace": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.mfderiv_zero_of_eventually_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.eq_of_dense_mfderiv_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.fderiv_of_eventually_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contDiffAt_firstColumn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contDiffAt_secondColumn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.frameMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.frameMap_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.frameMap_eq_of_comp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.frameMap_eq_of_columns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contDiffAt_frameMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contMDiffAt_frameMap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contMDiffAt_constrL": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_frameMap_of_spanning_on": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_frameMap_of_spanning": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.frameMap_overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.comp_eq_of_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.norm_eq_of_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.orthogonalOfDense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.orthogonalOfDense_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.derivativeColumnsInChart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contDiffAt_atlasRepresentative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_reconstruction_in_atlasChart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.coordinateDerivativeColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contDiffAt_chartRepresentative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_reconstruction_in_chart": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.eqOn_open_of_dense": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.derivative_span_of_sampled_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.coordinate_span_of_sampled_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.symbolContraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.symbol_mul_linearForm_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.symbolContraction_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.exists_order_succ_variation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.orderSymbolContraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.orderSymbolContraction_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.dense_nonzero_of_critical_chain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "build_command": "lake build GenericRigidity GenericRigidity.JetAlgebra GenericRigidity.GlobalGluing",
+  "build_exit_code": 0,
+  "latest_main_observed": "8329c57d82e55c8982d2005d97825b64ce93c8c4",
+  "entry_test": {
+    "command": "LEAN_NUM_THREADS=1 lake build",
+    "exit_code": 0,
+    "job_count": 6140,
+    "method": "Isolated actual project entry importing JetAlgebra and unchanged external GlobalGluing",
+    "base_commit": "b69428bfcfc1e0f1445e39fa081ec65187420c97",
+    "shared_root_modified": false,
+    "integration_patch": "entry-import.patch"
+  },
+  "external_module_blobs": {
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DenseDerivative.lean": "802cf88e85863bdb49a16837195f864f4e29be2c",
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DerivativeTransport.lean": "e446c3c3d7d80b82aef803c4d2448815811e3f4c",
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/Frames.lean": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa",
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/ManifoldFrames.lean": "775608442eea8dde365bef03f72a37ecdb5b41fc",
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/LocalToGlobal.lean": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60",
+    "gromov-generic-rigidity/lean/GenericRigidity/Gluing/GlobalMotion.lean": "826a497a4b18e9cd045c4801e83d39949885b314",
+    "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialSymbol.lean": "3b3e77946ecd422e5e630b3d68fdfe417b679a25",
+    "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/DenseNonvanishing.lean": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c"
+  }
+}

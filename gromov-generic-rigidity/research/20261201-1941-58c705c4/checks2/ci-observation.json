@@ -1,0 +1,27 @@
+{
+  "observed_for_sha": "051c0bf39cb3e888c8a4df2e1ee64739193cf2dc",
+  "observed_at_utc": "2026-12-01T12:05:30.609Z",
+  "scope": "Inherited workflow only: the published coordinator-owned GenericRigidity.lean does not import JetAlgebra. These runs do not validate this contribution; checks2/entry-build.log and bundle-build.log are the actual checks.",
+  "runs": [
+    {
+      "id": 46642049886,
+      "head_sha": "051c0bf39cb3e888c8a4df2e1ee64739193cf2dc",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/2500223210-max/Research-log-/actions/runs/46642049886",
+      "created_at": "2026-12-01T12:01:23Z",
+      "updated_at": "2026-12-01T12:04:04Z"
+    },
+    {
+      "id": 46642042101,
+      "head_sha": "051c0bf39cb3e888c8a4df2e1ee64739193cf2dc",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/2500223210-max/Research-log-/actions/runs/46642042101",
+      "created_at": "2026-12-01T12:01:20Z",
+      "updated_at": "2026-12-01T12:03:27Z"
+    }
+  ]
+}
