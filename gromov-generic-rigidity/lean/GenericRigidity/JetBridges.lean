@@ -16,7 +16,6 @@ public import GenericRigidity.Local.AffineMotion
 public import GenericRigidity.Local.Coefficient
 public import GenericRigidity.Local.MetricSymbol
 public import GenericRigidity.Jets.OrderZero
-public import GenericRigidity.Exceptional.QuadraticJets
 public import GenericRigidity.Jets.LocalMetric
 public import GenericRigidity.Jets.ParametricJet
 public import GenericRigidity.Local.JetMatching
