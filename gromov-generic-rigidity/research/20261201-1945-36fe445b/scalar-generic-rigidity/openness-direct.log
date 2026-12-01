@@ -1,0 +1,16 @@
+GenericRigidity/Global/ScalarJetOpenness.lean:21:4: error: Type mismatch: After simplification, term
+  Nat.lt_succ_of_le j.property
+ has type
+  @LT.lt ℕ instLTNat (order ↑j) (Nat.succ 2)
+but is expected to have type
+  @LT.lt ℕ instLTNat (Finsupp.sum ↑j fun x => id) (2 + 1)
+GenericRigidity/Global/ScalarJetOpenness.lean:31:2: error: `fun_prop` was unable to prove `Continuous fun a_1 => sorry n a_1 a j`
+
+Issues:
+  No theorems found for `sorryAx` in order to prove `Continuous fun a_1 => sorry n a_1 a j`
+GenericRigidity/Global/ScalarJetOpenness.lean:42:2: error: 'change' tactic failed, pattern
+  ((iteratedFDeriv ℝ l.length h y) fun t => A (wordDirections l t)).ofLp a = coordinatePartials (⇑B ∘ h ∘ ⇑A) l y.ofLp
+is not definitionally equal to target
+  tupleJet n (fun k => iteratedFDeriv ℝ (↑k) h y) a j = jetAt 2 (fun z a => (h (WithLp.toLp 2 z)).ofLp a) y.ofLp a j
+GenericRigidity/Global/ScalarJetOpenness.lean:62:9: error(lean.unknownIdentifier): Unknown identifier `Exceptional.jetAt_eventuallyEq`
+GenericRigidity/Global/ScalarJetOpenness.lean:63:2: error: No goals to be solved

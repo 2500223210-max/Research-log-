@@ -1,0 +1,7 @@
+@genericMetricRigidity_scalar : ∀ {n : ℕ} {M : Type u_1} [inst : TopologicalSpace M]
+  [inst_1 : ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [inst_2 : IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin n)) ∞ M]
+  [inst_3 : T2Space M] [inst_4 : SecondCountableTopology M] [inst_5 : PreconnectedSpace M], GenericMetricRigidity n 1 M
+'GenericRigidity.genericMetricRigidity_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarGenericConsumer.arbitrary_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarGenericConsumer.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarGenericConsumer.empty_source' depends on axioms: [propext, Classical.choice, Quot.sound]

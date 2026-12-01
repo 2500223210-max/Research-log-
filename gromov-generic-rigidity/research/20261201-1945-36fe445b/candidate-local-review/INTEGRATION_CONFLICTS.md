@@ -1,0 +1,13 @@
+# Confirmed public Lean name collisions
+
+Primary 37fbd3ce7daf313caaaa9b0e2ea2764056ac598a and candidates 71d3ad5aa1f0e0d1bdb33f4e1895bdd11e53a7d0, 4b2e22a52b59afe77c7981680db37ac854abbcd5. Paths below are relative to lean/GenericRigidity. The candidate files in each row are byte-identical across both candidate revisions. Every named declaration is in GenericRigidity.Local.
+
+| Declaration | Primary file and Git blob | Candidate file and Git blob | Declaration difference |
+|---|---|---|---|
+| DerivativeRow | Local/JetElimination.lean, d822e14b345611998861814e4294a10a929d8f9a | Local/GraphResidualWitness.lean, 1e5138b48085b32cb5e053640f8858a4f463e1ab | Fin n ⊕ Sym2 (Fin n) versus Fin n ⊕ (Fin n × Fin n). |
+| affineJetFamily_linearIndependent | Local/KernelTransfer.lean, d610fa9daf755190dc91ac086b2ee5cdb1ef5f4c | Local/JetMatching.lean, 73cc4128babe89445f3da7c367636d023fdb7667 | Primary uses an ordinary jet, embedding into symmetric derivative rows and an invertible minor to prove independence of an Option-indexed family. Candidate uses an abstract finite evaluation family, nonzero constant and spanning evaluations to prove independence of a Unit ⊕ ι family. |
+| constantOneJet | Local/KernelTransfer.lean, d610fa9daf755190dc91ac086b2ee5cdb1ef5f4c | Local/JetMotion.lean, a685b7f3200d22de653b3426e980dbab6b687c6a | Same value by degree test. Primary has implicit n,s; candidate accepts n,s explicitly. Lean still forbids two definitions of the same name. |
+
+Candidate-side namespace isolation resolves all three declaration conflicts. For the constant, callers can instead use the primary definition with named size arguments. For the independent family results, retain their distinct hypotheses and use an index equivalence if connecting conclusions. For rows, the entire label sets have different cardinalities for n≥2, e.g. 5 versus 6 at n=2. Connect ordered pair labels to their unordered classes by the quotient, prove equality of the evaluated derivatives by smooth mixed-partial symmetry (or polynomial partial commutation), then separately compare pivot recovery and the resulting kernels if cross-branch interoperability is needed. Merely renaming does allow separate local proofs to coexist at these three names, without providing such a theorem.
+
+A lexical comparison of differently located public declaration heads on primary37 and candidate4b2e found these three hits, each verified directly against the fixed files. This scan does not certify absence of further collisions from generated names, shared paths with divergent definitions, attributes, name resolution or imports. None of the above identifies a cause for any CI failure on an isolated candidate revision. No foreign code was changed.

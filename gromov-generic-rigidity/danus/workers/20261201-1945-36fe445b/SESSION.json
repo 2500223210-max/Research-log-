@@ -16,19 +16,54 @@
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
   "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "phase": "stage4-checked-stage5-specialization-active",
-  "last_updated_at_utc": "2026-12-01T13:36:39.420603+00:00",
-  "latest_published_code_commit": "854be95577608ffec3be1871f5e45bb92e232de8",
+  "phase": "stage5-complete-scalar-theorem-checked-publication-next-general-q-active",
+  "last_updated_at_utc": "2026-12-01T14:36:52.718845+00:00",
+  "latest_published_code_commit": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
   "latest_checked_coordination_commit": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "pull_request": "https://github.com/2500223210-max/Research-log-/pull/2",
   "claimed_main_theorem_proved": false,
-  "entry_integration": "actual coordinator-owned root unchanged, imports Complementary; default lake build6320jobs passed",
+  "entry_integration": "actual unchanged coordinator root imports own56-file bundle; default lake build6546jobs passed",
   "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "continuation_policy": "User explicitly requires sustained work until full formalization is completed or user stops it; checkpoints are progress, not a final return.",
   "primary_api_commit": "87df046f42e62460684752d3eba177b4ca66ab14",
-  "latest_primary_api_observed": "3d1c9bc24f120f00d380fc9cc2269d733cef6851",
-  "latest_checked_manifest": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage4-checked.json",
+  "latest_primary_api_observed": "806d42023de9cb5c217f64bd001cd0e51cc83744",
+  "latest_checked_manifest": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage5-checked.json",
   "latest_coordinator_integration_merged": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
-  "current_public_axiom_count": 466,
-  "current_full_project_axiom_count": 1734
+  "current_public_axiom_count": 561,
+  "current_full_project_axiom_count": 2655,
+  "latest_primary_api_merged": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
+  "primary_merge_build_status": "passed6546 and full project audit2655",
+  "ci_observation": {
+    "observed_at_utc": "2026-12-01T14:02:37.977134+00:00",
+    "commit": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+    "runs": [
+      {
+        "event": "pull_request",
+        "id": 46660070474,
+        "job_id": 142686910243,
+        "conclusion": "success"
+      },
+      {
+        "event": "push",
+        "id": 46660060426,
+        "job_id": 142686873450,
+        "conclusion": "success"
+      }
+    ],
+    "verified_steps": [
+      "Build proof modules and API probes",
+      "Audit all imported project declarations",
+      "Generate web blueprint and graph",
+      "Check linked declarations and their axioms",
+      "Generate print blueprint"
+    ],
+    "source": "GitHub Actions run and job GET responses",
+    "scope": "Stage4 published commit only; Stage5 working tree not covered by these runs."
+  },
+  "current_full_project_module_count": 146,
+  "scalar_main_theorem": "GenericRigidity.genericMetricRigidity_scalar",
+  "scalar_main_theorem_checked": true,
+  "latest_complete_candidate_observed": "59a71ccb05370e3fd202f3d32b9f89f297117122",
+  "candidate_ci_status": "last observed full failure at aa6ab; newer59a71cc under separate validation",
+  "candidate_local_repair": "aa6ab original signature preserved; isolated formal module and consumer passed standard-only; no owner implementation edited"
 }

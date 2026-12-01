@@ -1,0 +1,257 @@
+{
+  "time_utc": "2026-12-01T13:32:21.588284+00:00",
+  "build_log": "root-targets-final.log",
+  "build_exit": 0,
+  "jobs": 6239,
+  "audit_exit": 0,
+  "declarations": {
+    "GenericRigidity.Jets.includeJetVariable_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.extendJetValues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.extendJetValues_include": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.extendJetValues_above": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.exists_jetPolynomial_of_pderiv_order_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.pderiv_includeJetVariable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.eval_pderiv_includeJetVariable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.exists_maximal_order_representation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.exists_fresh_component_variation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.exists_variation_totalDerivative_of_maximal_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.detColumnLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.detColumnLinear_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.pencilMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.pencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.eval_pencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.pencilLinear_basisColumn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.pencilLinear_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.symmetricPencilColumn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.eval_symmetricPencilColumn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.map_symmetricPencilColumn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.formPencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.formPencilLinear_basisColumn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.formPencilLinear_map": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.universalPencilCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.eval_universalPencilCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.universalPencilSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.PencilCoefficientIndex": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.pencilCoefficientMatrix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.universalPencilCoefficient_eq_zero_of_notMem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.coeff_formPencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.eval_pencilCoefficientMatrix_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.formPencilLinear_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.ker_formPencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.span_le_ker_formPencilLinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolComponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.coeff_metricSymbolComponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolComponent_homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.eval_metricSymbolComponent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolPolynomial_single": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.eval_metricSymbolPolynomial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolComponent_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.metricSymbolCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.eval_metricSymbolCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.dense_metricSymbol_nonzero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.dense_metricSymbol_nonzero_of_mapJet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Jets.exists_nonzero_metricSymbolCoefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GenericRigidity.Local.PencilIndex": [],
+    "GenericRigidity.Local.PencilParameter": []
+  },
+  "source_blobs": {
+    "Jets/PolynomialTruncation": "6970bb0ffe33a68eb09f41c33d45643172954432",
+    "Jets/CriticalTruncation": "aeeeed5c05595923623a834bfbb6742e2257b8fd",
+    "Local/PencilPolynomial": "e48560d60d0437f30a70d635e6dfdd8c5277672e",
+    "Jets/SymbolPolynomial": "6b7b50b326b21002de45f36a603cafbef72f2185"
+  },
+  "failed_attempt_logs": [
+    "root-targets.log",
+    "root-targets-second.log"
+  ],
+  "entry_import_pending": true
+}

@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-01T13:48:25.339159+00:00",
+  "commit": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+  "tree": "eb2c496e4fe5e36a2c643cc2526c758022b532e4",
+  "parents": [
+    "854be95577608ffec3be1871f5e45bb92e232de8",
+    "33b5523dc4709e2c9c72c82eea97a9a23e98461c"
+  ],
+  "verified_changed_entries": 330,
+  "verified_owned_source_hashes": 37,
+  "method": "Fetched remote commit; checked all explicit payload Git blobs, parent order, tree, and every owned source SHA256 against frozen actual-build manifest.",
+  "force_push": false
+}

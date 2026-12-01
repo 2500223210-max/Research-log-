@@ -1,0 +1,3 @@
+import GenericRigidity.Local.ScalarManifold
+#print axioms GenericRigidity.Local.ScalarManifold.local_signed_motion_in_chart
+#print axioms GenericRigidity.Local.ScalarManifold.local_signed_motion

@@ -1,0 +1,25 @@
+{
+  "declarations": 2655,
+  "modules": 146,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "named_own_public": 561,
+  "new_named_own_public": 95,
+  "standard_script": "unchanged scripts/audit_project.py from coordinator33b5523",
+  "audit_exit_code": 0,
+  "originals": {
+    "project-axioms.log": {
+      "sha256": "208e5474ff1e1e067198698951e0f4a72e50f7b81eddf25013b06a65edfb555c",
+      "bytes": 392095,
+      "gzip": "stage5-project-axioms.log.gz"
+    },
+    "project-axioms.json": {
+      "sha256": "ae75e6a6d288d1a838de19379858c6bfd793067842172dde7dc57e0b3bf69b57",
+      "bytes": 579450,
+      "gzip": "stage5-project-axioms.json.gz"
+    }
+  }
+}

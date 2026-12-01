@@ -1,0 +1,44 @@
+✖ [6236/6237] Building GenericRigidity.Local.PencilSymbol (2.8s)
+trace: .> LEAN_PATH=/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/GenericRigidity/Local/PencilSymbol.lean -o /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilSymbol.olean -i /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilSymbol.ilean -c /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilSymbol.c --setup /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilSymbol.setup.json --json
+error: GenericRigidity/Local/PencilSymbol.lean:65:4: Type mismatch: After simplification, term
+  hB a
+ has type
+  L (B a) = 0
+but is expected to have type
+  (L fun j =>
+      (fun i j =>
+            ((fun a => B a (e i)) ⊕ᵥ fun j =>
+                ((fun a => (eval ξ) (symmetricPencilColumn a (e i))) ⊕ᵥ fun x => b (e i)) j)
+              j)ᵀ
+        (Sum.inl a) (e.symm j)) =
+    0
+error: GenericRigidity/Local/PencilSymbol.lean:66:4: Type mismatch: After simplification, term
+  hξ i
+ has type
+  (L fun c => (eval ξ) (symmetricPencilColumn i c)) = 0
+but is expected to have type
+  (L fun j =>
+      (fun i j =>
+            ((fun a => B a (e i)) ⊕ᵥ fun j =>
+                ((fun a => (eval ξ) (symmetricPencilColumn a (e i))) ⊕ᵥ fun x => b (e i)) j)
+              j)ᵀ
+        (Sum.inr (Sum.inl i)) (e.symm j)) =
+    0
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  Real.instAdd ↦ 1
+error: GenericRigidity/Local/PencilSymbol.lean:67:4: Type mismatch: After simplification, term
+  hb
+ has type
+  L b = 0
+but is expected to have type
+  (L fun j =>
+      (fun i j =>
+            ((fun a => B a (e i)) ⊕ᵥ fun j =>
+                ((fun a => (eval ξ) (symmetricPencilColumn a (e i))) ⊕ᵥ fun x => b (e i)) j)
+              j)ᵀ
+        (Sum.inr (Sum.inr u)) (e.symm j)) =
+    0
+Some required targets logged failures:
+- GenericRigidity.Local.PencilSymbol
+error: build failed

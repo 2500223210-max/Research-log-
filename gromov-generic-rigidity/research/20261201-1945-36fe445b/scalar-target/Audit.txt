@@ -1,0 +1,6 @@
+'GenericRigidity.Local.ScalarTarget.local_motion_of_fderiv_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Local.ScalarTarget.local_motion_of_pullbackMetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

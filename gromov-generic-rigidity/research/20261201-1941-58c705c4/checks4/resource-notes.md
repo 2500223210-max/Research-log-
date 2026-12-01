@@ -1,0 +1,7 @@
+# Stage 4 resource and verification record
+
+Shared-host contention initially caused several independent direct imports/target builds to spend minutes before elaboration. The team limited Lean to one runtime thread and then serialized compiler access across the four workers. Agent checks interrupted by the queue change exited130 and are not counted as passes; their subsequent fresh checks are documented in their module reports. No toolchain or dependency version changed.
+
+The final required checks were executed sequentially by the root, with LEAN_NUM_THREADS=1 and pinned Lean4.36.0 on PATH. Both the combined library+JetAlgebra+GlobalGluing build and the isolated actual default-entry build passed6308 jobs. The intermediate explicit402-name audit passed and was parsed against the exact expected name set and the allowlist propext/Classical.choice/Quot.sound. All30 owned module blobs matched before validation, after the audit, and in the isolated tree. Logs and execution.json are the original subprocess output and timestamps.
+
+The isolated entry reused the separate entry-check3 worktree, copied exactly the30 checked owned files, and applied only the two proposed imports to that isolated root. It did not modify the primary coordinator-owned GenericRigidity.lean. Remote default-target CI without those imports is not evidence for the new modules. New stage5 sources outside the public bundle were excluded.

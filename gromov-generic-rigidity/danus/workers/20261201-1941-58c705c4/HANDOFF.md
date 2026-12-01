@@ -1,4 +1,6 @@
-# Handoff — two compiled algebra checkpoints
+# Handoff — active formalization, four published checkpoints
+
+Current authoritative status: active. Latest checked code is **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**; its tree is f48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. The historical sections below retain their original scope and failure records. The user requires continued work until the complete target is proved or they stop.
 
 Session 20261201-1941-58c705c4. Branch `lean-jet-algebra-20261201-1941-58c705c4`; draft PR #1: https://github.com/2500223210-max/Research-log-/pull/1. This session completed the two scoped implementation stages. The main generic rigidity theorem remains unproved. Exactly three actual gpt-6.2-astra subagents worked on disjoint modules and then reviewed one another's stated interfaces.
 
@@ -58,3 +60,36 @@ The new proofs close the globally smooth metric-jet formula, actual total deriva
 External reuse input e643240e522e821929661ec245832ed259c046ac was merged without changing any of its 45 paths; its source and records remain attributed to session e4cbbadd. The only pending shared-source integration is coordinator-owned import/CI/blueprint work. The latest main8329 coordinator continuation SESSION/TASK/HANDOFF/events were read. The three historical revocations concern old literature citation endpoints; no new revocation or dispute affecting these fixed inputs was found.
 
 Publication SHA will be recorded in the following own documentation commit. Runtime remains active and the same three Astra-6.2 agents continue with MetricVariation, ScalarSmoothJet and GraphElimination; root continues CriticalSymbol. The complete generic metric rigidity theorem, exceptional-set dimension and generic avoidance, metric variation/common-symbol mechanism and local motion still have open formalization dependencies.
+
+## Published stage 3 and current continuation
+
+The stage-3 code commit is **f4e0ff83c9b223911e6e3ae03e3aa1de6540d75d**, with both the old own head87df046 and the fixed external e643240 as parents. GitHub tree and local checked tree agree at 1dc6d73a11760b4e83d952cd064b741da92a2ab1. This is the code snapshot covered by checks3/manifest.json (6140-job combined and isolated-entry builds; 230-declaration allowlist audit). New stage-4 files are not included in that evidence.
+
+Before publication main was refreshed at a0db9dac09ea6ec01172ec5395abc9c8d91689c9 and coordination at1010705ba72f34279b16ed3fb4cb489eb26f80db. The new coordinator session's current registrations and classified events were read. External session e4cbbadd now has head31fd3c81e34215ecc385f91ca492f6c88c12c4d8 and concurrent Exceptional/PolynomialDescent, TotalDerivative, AugmentedSymbol, AvoidanceOpenness tasks. Those paths remain theirs; this session's Jets/PolynomialDescent and TotalDerivative were independently completed before that refresh. The fixed reused sources remain e643240 and are unchanged. No relevant new dispute or revocation was found.
+
+Stage 4 has locally built, separately reviewed modules in progress toward aggregate validation: local smooth jets and row-change prolongation; positivity K≥1; actual relation linearization; scalar smooth jet realization; graph pointwise constraints and eliminated finite equations. Root's CriticalSymbol compilation is still in progress: the imported Exceptional.symbolContraction has no exposed body or public computation lemma at the fixed input. A concrete coefficient-pairing API is being proved in the owned module, explicitly crediting the external dual-polynomial argument; no external file is changed.
+
+Current live assignments: ordinary_jets — Local/JetElimination and Local/KernelTransfer; metric_jets — Jets/MetricSymbol; scalar_model — GraphPencil after GraphElimination; root — critical highest-coordinate rank and aggregate integration. Main theorem, semialgebraic closure dimension, actual generic avoidance, and the full local-motion bridge remain open.
+
+## Stage4 checked; active stage5
+
+See PHASE4.md for the exact new claims and their limits. The fourth snapshot contains30 owned modules, with12 new modules and172 new public declarations; the combined owned+external audit covers402 names. Combined and isolated actual-entry builds both passed6308 jobs; the402-name axiom allowlist passed with only propext/Classical.choice/Quot.sound. Source blobs agree across both trees. Three different-author internal semantic reviews were completed. Publication SHA follows in the next record after remote verification.
+
+New code closes the local smooth jet/prolongation bridges, positive least order, actual relation linearization and first principal-symbol identity, the model's genuine smooth eliminated finite-kernel condition and exact directional-pencil intersection/rank, general selected-row elimination, conditional finite-kernel transfer, and precise highest-block total-derivative changes. It does not prove genericity, closed-fiber dimension, arbitrary-jet pencil/kernel minors, the Hessian symbol identity or the full theorem. All30 source blobs and402 exact names are fixed by checks4/manifest.json.
+
+Maina0/coord101 were refreshed again. Relevant external current records at e4cbbadd15ed2eb, globalization6fb1fe4, kernel9d26a4e and bridges45cf761 were read, including their categorized events. Only old literature-endpoint revocations remain; no pertinent new dispute was found. The externally reused code remains e643240 until a separately checked merge. Other sessions' continuing files are not taken over.
+
+Active same three Astra agents: metric — Jets/HessianSymbol and Jets/GramHessian; ordinary — Local/ProlongedElimination; scalar — GraphNormal. Root — Jets/PolynomialTruncation and Local/PencilPolynomial. Their draft files are excluded from the fourth snapshot until separately compiled/audited. The user requires continued implementation; runtime remains active.
+
+## Stage4 publication receipt
+
+Checked code **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**, parent3d1c9bc24f120f00d380fc9cc2269d733cef6851, tree f48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. The fetched remote tree is identical to the local committed tree covered by checks4. All57 changed paths were on this session's explicit whitelist. No force push, foreign source edit, shared root edit, old paper edit or old research edit occurred. Runtime remains active.
+
+Next root module PolynomialTruncation has passed a targeted5037-job build and PencilPolynomial its targeted3289-job build; they are intentionally outside the published fourth checkpoint pending their own aggregate/audit. Their first errors and interface refinements remain in ongoing reports. Other agents continue actual Hessian/Gram, prolonged elimination and normal-graph proofs.
+
+
+## Stage5 checked; continuous work active
+
+At 2026-12-01T13:43:59.887753+00:00 the fixed43-source stage5 snapshot passed both the actual combined build and isolated default-entry build (6336 jobs each), and all599 exact names passed the standard axiom/signature audit (541 own,58 fixed reused,197 new). Source hashes, raw logs, commands and actual exits are in research/20261201-1941-58c705c4/checks5/manifest.json; PHASE5.md separately reviews the mathematics, failed attempts and remaining gaps. Publication SHA will be appended only after fetching and checking the remote tree.
+
+New proved endpoints include actual Gram-normal Hessians and common-symbol determinant-kernel membership, and the complete numerical model prolonged kernel with an actual nonzero selected-row determinant. The main rigidity theorem remains unproved. Same three Astra-6.2 agents continue NormalPolynomial, GenericElimination and GraphPencilKernel/GraphNormalWeights; root continues denominator clearing and generic pencil assembly. Latest main/coordinator33b5523 and external globalizationd0e8782 records were read; their newer sources will be merged unchanged after publication, not retroactively counted as stage5 dependencies. No newly observed CI success is claimed.

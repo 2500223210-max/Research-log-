@@ -1,0 +1,71 @@
+✖ [6236/6237] Building GenericRigidity.Local.PencilSymbol (4.0s)
+trace: .> LEAN_PATH=/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/GenericRigidity/Local/PencilSymbol.lean -o /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilSymbol.olean -i /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilSymbol.ilean -c /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilSymbol.c --setup /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilSymbol.setup.json --json
+error: GenericRigidity/Local/PencilSymbol.lean:27:26: Application type mismatch: The argument
+  v
+has type
+  ι
+but is expected to have type
+  ι → ℝ
+in the application
+  hsurj v
+error: GenericRigidity/Local/PencilSymbol.lean:39:30: Type mismatch
+  rfl
+has type
+  ?m.61 = ?m.61
+but is expected to have type
+  (fun j => (x✝¹ • x✝) (e.symm j)) = ?m.42 x✝¹ • fun j => x✝ (e.symm j)
+error: GenericRigidity/Local/PencilSymbol.lean:47:75: Function expected at
+  b
+but this term has type
+  Sym2 (Fin n)
+
+Note: Expected a function because this term is being applied to the argument
+  (e i)
+warning: GenericRigidity/Local/PencilSymbol.lean:48:9: declaration uses `sorry`
+warning: GenericRigidity/Local/PencilSymbol.lean:63:11: declaration uses `sorry`
+warning: GenericRigidity/Local/PencilSymbol.lean:50:8: declaration uses `sorry`
+warning: GenericRigidity/Local/PencilSymbol.lean:54:5: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GenericRigidity/Local/PencilSymbol.lean:55:5: Variable name `hξ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hξ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GenericRigidity/Local/PencilSymbol.lean:56:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: GenericRigidity/Local/PencilSymbol.lean:83:10: unsolved goals
+case neg
+n : ℕ
+ξ : Fin n → ℝ
+i j k : Fin n
+hj : j = i
+hk : ¬k = i
+⊢ i = k → ξ i = 0
+
+case pos
+n : ℕ
+ξ : Fin n → ℝ
+i j k : Fin n
+hj : ¬j = i
+hk : k = i
+⊢ i = j → ξ i = 0
+
+case neg
+n : ℕ
+ξ : Fin n → ℝ
+i j k : Fin n
+hj : ¬j = i
+hk : ¬k = i
+⊢ 0 = (if i = k then ξ j else 0) + if i = j then ξ k else 0
+Some required targets logged failures:
+- GenericRigidity.Local.PencilSymbol
+error: build failed

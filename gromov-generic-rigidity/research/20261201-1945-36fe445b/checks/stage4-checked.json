@@ -677,5 +677,7 @@
   "persistent_entry_integration": "complete in carried unchanged coordinator33b5523 root; actual default build passed",
   "full_generic_rigidity_proved": false,
   "danus_mathematical_status": "unverified; internal distinct-author checks are not independent-session admission",
-  "publication_status": "source snapshot frozen; exact published SHA follows verification"
+  "publication_status": "published, fetched, tree/parents/all330 changed entries and37 owned source hashes verified",
+  "published_commit": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+  "published_tree": "eb2c496e4fe5e36a2c643cc2526c758022b532e4"
 }

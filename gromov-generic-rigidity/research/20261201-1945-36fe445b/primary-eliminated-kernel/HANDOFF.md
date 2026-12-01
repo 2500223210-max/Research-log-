@@ -1,0 +1,9 @@
+# Original primary eliminated equations at the maximal graph model
+
+The module connects three specific objects: the field formed by actual Local.eliminatedJet at each moving point of the canonical model with its original primary selector and its complementary rows; the standard LinearMap.ker of the finite primary residual at ones; and the coefficient vector of the actual affine generators (constant and graph component jets). Both public statements are equivalences. For the reverse implication in the uniqueness theorem, existence of one synthesized representation places u's jet in the actual range, which prior results identify with precisely the finite residual kernel. Independence supplies uniqueness in the forward direction. A locally smooth scalar u suffices. The extracted column can use its 2-jet at every point even when the vanishing order is k+2. Exact output is the k+4 jet at ones. The equality is model-specific; the separate arbitrary-map polynomial matrix is outside its scope.
+
+Isolated pinned verification uses the PrimaryRowEquiv and PrimaryScalarGerm oleans built by their owners in the current session's private overlay. The focused audit tests both public declarations and the k=0, s=2 boundary instance. A fresh audit of the scalar-rigidity review inputs is in ReviewAudit.lean and review-axioms.txt.
+a6269cd078d81685f09e071836436b6dd140defe8be025a60723f0db1ace8816  lean/GenericRigidity/Algebra/PrimaryScalarGerm.lean
+cb44b7ac51726bc06adb74e230a87b9deceee236945c553f9ace1240d2ddd6d1  lean/GenericRigidity/Algebra/ModelCoefficientEquiv.lean
+e22e0c62d507af66ab88a57bfbe8aaaa75749dbbfd30a924277a5af53d728416  lean/GenericRigidity/Algebra/PrimaryEliminatedKernel.lean
+The pinned isolated compile and verification of both public statements, plus the boundary instance, returned exit 0.

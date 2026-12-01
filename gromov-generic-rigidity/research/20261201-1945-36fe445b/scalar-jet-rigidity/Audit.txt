@@ -1,0 +1,6 @@
+'GenericRigidity.isClosed_scalarCriticalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.chartScalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.span_directionalColumn_of_chartScalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.euclideanScalar_motion_of_chartJet_avoidance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

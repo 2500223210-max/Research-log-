@@ -104,3 +104,15 @@ Next-stage scopes, not included in the stage4 manifest:
 - ordinary_jets owns Local/ScalarTarget.lean, Local/ScalarManifold.lean and scalar-target/, scalar-manifold/: actual local signed motion at regular points for real scalar targets, including compatible manifold charts. This is a labelled scalar-target branch, not a replacement for the full n,q theorem.
 
 Root maintains all publication/review records. No other session's implementation is modified. Internal different-author reviews retain their exact scope and do not masquerade as outside-session verification.
+
+### Active Stage5 exact ownership after Stage4 publication
+
+ordinary_jets owns Algebra/PrimaryScalarGerm.lean and Jets/ScalarParameterAvoidance.lean plus primary-scalar-germ/ and scalar-parameter-avoidance/ notes. scalar_kernel owns Algebra/PrimaryRowEquiv.lean, PrimaryEliminatedKernel.lean, PrimaryModelComparison.lean plus their exact interface/review notes. dense_gluing owns Global/EuclideanScalarRigidity.lean, Jets/ScalarCriticalJet.lean, Global/ScalarJetRigidity.lean and their notes. Root owns Complementary import aggregation and its own validation/registration/publication files. Stage4 remains fixed by its checked manifest.
+
+Primary37fbd3c is merged unchanged for Local/JetElimination and the actual numerical evaluatedProlongation API. Its GenericElimination, NormalPolynomial, GraphPencilKernel and PencilClearing work remains its owners'. e4 RankJet/RankFrameBridge/RankDimension are not taken over. Our scalar coordinate splitting and its adapters use the true primary coordinates; they do not claim general critical-set closure dimension or replace the target topology.
+
+Root additionally owns Global/ScalarJetOpenness.lean and Global/ScalarGenericRigidity.lean, with scalar-generic-rigidity/INTERFACE.md fixing exact types before implementation. These specialize the unchanged topology to the actual q=1 main specification; no general q claim. Pending compilation.
+
+## Stage5 final ownership and checked scope
+
+The final56-file list in checks/stage5-checked.json is the explicit owned implementation manifest. ordinary_jets additionally owns Jets/ScalarSupportedAvoidance.lean and Jets/HessianRowExpansion.lean; dense_gluing additionally owns Global/ScalarJetInvariance.lean. Their exact interfaces preceded use and the default entry now compiles them. Root ScalarJetOpenness/ScalarGenericRigidity are no longer pending: complete q=1 specification,6546-job entry,2655-declaration full audit. Generalq is still active. New independent reviews stay under this session's candidate-local-review, candidate-topology-review, candidate-global-review and general-avoidance-review. Proposed isolated fixes for foreign candidate sources are review artifacts only and do not transfer module ownership.

@@ -1,0 +1,17 @@
+'GenericRigidity.Jets.HessianRowExpansion.OrderedRow' does not depend on any axioms
+'GenericRigidity.Jets.HessianRowExpansion.collapse' does not depend on any axioms
+'GenericRigidity.Jets.HessianRowExpansion.collapse_surjective' does not depend on any axioms
+'GenericRigidity.Jets.HessianRowExpansion.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.exponent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.matrix_eq_submatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.range_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.span_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.rank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.mulVec_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.word' does not depend on any axioms
+'GenericRigidity.Jets.HessianRowExpansion.word_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.HessianRowExpansion.matrix_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]

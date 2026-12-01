@@ -1,0 +1,11 @@
+'GenericRigidity.Local.ScalarTarget.local_motion_of_fderiv_products' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Local.ScalarManifold.local_signed_motion_in_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.scalar_motion_of_spanning_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.directionalColumn_comp_linearIsometryEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.euclideanScalar_motion_of_spanning_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

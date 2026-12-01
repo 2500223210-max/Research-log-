@@ -1,0 +1,31 @@
+theorem coordinates_of_surjection (J : Ideal (MvPolynomial V ℝ))
+    (ψ : Localization.Away M →ₐ[ℝ] A) (hψ : Function.Surjective ψ)
+    (hkill : ∀ p ∈ J, ψ (algebraMap _ _ p) = 0) :
+    ∃ (u : V → A) (v : A), Algebra.adjoin ℝ (range u ∪ {v}) = ⊤ ∧
+      (∀ p ∈ J, aeval u p = 0) ∧ aeval u M * v = 1 := by
+  refine ⟨localizedCoordinates M ψ, _, ?_, ?_, localizedCoordinates_mul_invSelf M ψ⟩
+  · rw [union_comm, ← insert_eq]
+    exact adjoin_localizedCoordinates_eq_top M ψ hψ
+  · intro p hp
+    rw [aeval_localizedCoordinates]
+    exact hkill p hp
+
+theorem quotient_chart {L : Type*} [CommRing L] [Algebra ℝ L]
+    (I : Ideal L) (P : Ideal (L ⧸ I)) :
+    ∃ ψ : L →ₐ[ℝ] (L ⧸ I) ⧸ P, Function.Surjective ψ ∧ ∀ x ∈ I, ψ x = 0 := by
+  refine ⟨(Ideal.Quotient.mkₐ ℝ P).comp (Ideal.Quotient.mkₐ ℝ I),
+    (Ideal.Quotient.mkₐ_surjective ℝ P).comp (Ideal.Quotient.mkₐ_surjective ℝ I), ?_⟩
+  intro x hx
+  rw [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk ℝ I,
+    Ideal.Quotient.eq_zero_iff_mem.mpr hx, map_zero]
+
+theorem exists_localizedQuotient_coordinates
+    (J : Ideal (MvPolynomial V ℝ))
+    (P : Ideal (Localization.Away M ⧸
+      J.map (algebraMap (MvPolynomial V ℝ) (Localization.Away M)))) :
+    ∃ (u : V → (_ ⧸ P)) (v : _ ⧸ P), Algebra.adjoin ℝ (range u ∪ {v}) = ⊤ ∧
+      (∀ p ∈ J, aeval u p = 0) ∧ aeval u M * v = 1 := by
+  obtain ⟨ψ, hψ, hkill⟩ := quotient_chart (J.map (algebraMap _ (Localization.Away M))) P
+  exact coordinates_of_surjection M J ψ hψ (fun p hp => hkill _ (Ideal.mem_map_of_mem _ hp))
+
+end GenericRigidity.Exceptional

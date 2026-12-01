@@ -1,0 +1,3 @@
+# Scalar theorem consumer
+
+Import only `GenericRigidity.Global.ScalarGenericRigidity`. Expand the existential, manifold smooth function space, concrete strong Whitney topology, pullback equality and global Euclidean motion conclusion at target dimension one. Directly apply the public theorem to each of three sources: arbitrary admissible dimension and manifold, the Euclidean plane, and a possibly empty manifold equipped with an emptiness instance in dimension two. Check the public declaration and print the axioms of all four declarations. The tests require no chosen atlas, cover, jet hypothesis, or smooth perturbation parameters.
