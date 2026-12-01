@@ -44,7 +44,12 @@ names = [
     "GenericRigidity.jet_dimension_lt",
     "GenericRigidity.exists_polynomial_relation",
     "GenericRigidity.exists_jet_polynomial_relation",
-    "GenericRigidity.exists_least_jet_polynomial_relation"
+    "GenericRigidity.exists_least_jet_polynomial_relation",
+    "GenericRigidity.dimH_le_of_countable_differentiable_cover",
+    "GenericRigidity.isOpen_dense_compl_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_image_snd_le_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_le_of_countable_differentiableOn_cover",
+    "GenericRigidity.dense_avoiding_of_parameter_recovery"
 ]
 if not names:
     raise SystemExit("No worker Lean declarations were listed")
