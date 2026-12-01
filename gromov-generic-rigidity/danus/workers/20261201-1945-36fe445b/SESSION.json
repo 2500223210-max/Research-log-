@@ -7,7 +7,7 @@
   "branch": "lean-jet-kernel-gluing-20261201-1945-36fe445b",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/research/20261201-1945-36fe445b",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/TASK.md",
   "task_key": "lean-ordinary-jet-scalar-kernel-dense-gluing",
   "task_type": "implementation",
@@ -16,8 +16,8 @@
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
   "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "phase": "full-original-theorem-verified-record-publication-and-ci-finalization",
-  "last_updated_at_utc": "2026-12-01T14:51:58.635673+00:00",
+  "phase": "full-original-theorem-verified-local-and-remote-handoff-complete",
+  "last_updated_at_utc": "2026-12-01T14:56:47.421908+00:00",
   "latest_published_code_commit": "225c21809325c26a7e738d9aeea32c1d23935131",
   "latest_checked_coordination_commit": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "pull_request": "https://github.com/2500223210-max/Research-log-/pull/2",
@@ -64,7 +64,7 @@
   "scalar_main_theorem": "GenericRigidity.genericMetricRigidity_scalar",
   "scalar_main_theorem_checked": true,
   "latest_complete_candidate_observed": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
-  "candidate_ci_status": "dc24627 attempt1 proof build/audit passed then blueprint apt failed; attempt2 in_progress",
+  "candidate_ci_status": "dc24627 attempt2 complete success: build, full axiom audit, links, web and print blueprint",
   "candidate_local_repair": "aa6ab original signature preserved; isolated formal module and consumer passed standard-only; no owner implementation edited",
   "main_theorem_verified_commit": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
   "main_theorem_declaration": "GenericRigidity.genericMetricRigidity",
@@ -74,5 +74,8 @@
   "main_theorem_full_project_modules": 153,
   "main_theorem_scope": "Exact original all-n,q target, arbitrary g, strong topology, noncompact/empty sources; verified separate published candidate entry, not a merge of every alternate bundle.",
   "stage5_ci": "push and PR complete success",
-  "implementation_owner_publication": "7a9904adbc989e6733fc7be0ced30918c06d6d8d"
+  "implementation_owner_publication": "7a9904adbc989e6733fc7be0ced30918c06d6d8d",
+  "latest_published_evidence_commit": "7b4279540923b975508c75df963c3e57c1656076",
+  "formal_goal_completion": "Original all-n,q theorem proved, exact published public entry independently compiled and reviewed, remote complete CI passed. Alternate-bundle/main integration remains coordinator-owned and is not claimed merged.",
+  "completed_at_utc": "2026-12-01T14:56:47.421908+00:00"
 }

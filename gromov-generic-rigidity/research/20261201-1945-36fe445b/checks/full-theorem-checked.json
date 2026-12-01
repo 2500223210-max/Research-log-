@@ -805,17 +805,18 @@
     }
   ],
   "remote_ci": {
-    "job": 142721882465,
-    "proof_build": "success (6512 jobs)",
-    "axiom_audit": "success (2461 declarations in153 modules)",
-    "overall": "failure",
-    "failure_step": "Install blueprint tools",
-    "failure_reason": "Ubuntu apt failed downloading latexmk and libcdt-dev; resource/network errors; process exit100 after proof build/audit success",
     "run_id": 46669884206,
-    "retry": {
-      "job": 142728878432,
-      "status": "in_progress at latest observation"
-    }
+    "attempt": 2,
+    "job": 142728878432,
+    "status": "completed",
+    "conclusion": "success",
+    "proof_build": "success6512jobs",
+    "axiom_audit": "success2461declarations153modules",
+    "blueprint_web": "success",
+    "blueprint_print": "success",
+    "linked_declarations": "success69",
+    "artifacts": "success",
+    "prior_attempt": "Proof and audit passed; blueprint apt install failed, preserved separately."
   },
   "limits": [
     "No foreign source modified by this session.",
