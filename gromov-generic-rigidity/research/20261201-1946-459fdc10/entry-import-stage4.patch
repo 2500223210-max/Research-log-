@@ -1,0 +1,10 @@
+--- a/gromov-generic-rigidity/lean/GenericRigidity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity.lean
+@@ -6,3 +6,7 @@
+ public import GenericRigidity.Pullback
+ public import GenericRigidity.Statement
+ public import GenericRigidity.Congruence
++
++public import GenericRigidity.Globalization
++
++public import GenericRigidity.LocalRigidity

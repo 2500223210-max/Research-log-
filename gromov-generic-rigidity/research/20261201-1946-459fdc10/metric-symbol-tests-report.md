@@ -1,0 +1,9 @@
+# The two leading variations
+
+Local/MetricSymbolTests.lean implements both pure-power probes in Section 1 of paper blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1. In each case the theorem is a HasDerivAt for the true parameter curve obtained after taking genuine spatial iterated Fréchet derivatives, with indices j≤K. There is no additional mixed-derivative interchange hypothesis.
+
+For the Hessian test choose φ(y)=ξ(y−x)^K, and take the paired families f+tW and g+tφv. The derivative of each metric jet entry vanishes at every order j<K. In order K it is twice K! times the covector-component product and the corrected Hessian of u=⟨g,v⟩. The coefficient is the one obtained by taking the parameter difference first in ComponentVariation. Equal metric families place the curves over the same base jet.
+
+For the tangent test choose the actual covector field η(y)=ξ(y−x)^(K+1)η₀ and lift it by the inverse Gram matrix. The linear coefficient of the single-family metric perturbation factors as ξ(y−x)^K times the smooth factor (K+1)(ξ(a)η₀(b)+ξ(b)η₀(a))−2ξ(y−x)η₀(Γ(a,b)). Its second summand therefore contributes zero even at the top order. The derivative vanishes for j<K. At j=K the resulting expression is (K+1)! times the covector-component product and the symmetric source pairing. Both theorems include K=0. For the tangent path there is no comparison map or same-metric assumption.
+
+The pinned module build passed all 5229 jobs without warnings. A separate module-scoped import printed both full signatures and both axiom lists; each lists only propext, Classical.choice and Quot.sound. A preliminary local smoothness proof needed an explicit scalar on a coefficient; the final source uses the actual t². Tests are identities of the variation inputs. The existence and principal differential of the universal metric relation, annihilation by that differential and any graph/genericity consequence require further integration.
