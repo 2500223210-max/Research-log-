@@ -2,7 +2,7 @@ module
 
 public import GenericRigidity.Local.Coefficient
 public import GenericRigidity.Local.JetMatching
-public import GenericRigidity.Jets.SmoothMetric
+public import GenericRigidity.Jets.ChartMetricEvaluation
 public import Mathlib.Analysis.InnerProductSpace.PiL2
 public import Mathlib.LinearAlgebra.Matrix.ToLin
 
@@ -11,7 +11,7 @@ public import Mathlib.LinearAlgebra.Matrix.ToLin
 @[expose] public section
 
 open scoped ContDiff RealInnerProductSpace BigOperators
-open GenericRigidity.Jets Set
+open GenericRigidity.Jets GenericRigidity.Jets.ChartBridge Set
 
 namespace GenericRigidity.Local
 

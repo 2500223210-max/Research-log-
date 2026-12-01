@@ -103,7 +103,8 @@ private theorem exists_open_subset_range_gramOpenMap (n : ℕ) :
     ⟨gramOpenMap n 0, hcd.image_mem_toOpenPartialHomeomorph_target hd h1⟩,
     fun y hy => ⟨e.symm y, e.right_inv hy⟩⟩
 
-private theorem eq_zero_of_eval_on_open {ι : Type} [Fintype ι] (P : MvPolynomial ι ℝ)
+/-- A real polynomial that vanishes on a nonempty open set is zero. -/
+theorem eq_zero_of_eval_on_open {ι : Type} [Fintype ι] (P : MvPolynomial ι ℝ)
     {s : Set (ι → ℝ)} (hs : IsOpen s) (hne : s.Nonempty)
     (he : ∀ x ∈ s, eval x P = 0) : P = 0 := by
   obtain ⟨a, ha⟩ := hne

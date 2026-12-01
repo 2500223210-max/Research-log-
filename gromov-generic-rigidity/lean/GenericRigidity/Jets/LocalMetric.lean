@@ -1,6 +1,6 @@
 module
 
-public import GenericRigidity.Jets.SmoothMetric
+public import GenericRigidity.Jets.ChartMetricEvaluation
 public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
 public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 
@@ -8,8 +8,9 @@ public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 
 @[expose] public section
 
-namespace GenericRigidity.Jets
+namespace GenericRigidity.Jets.ChartBridge
 
+open GenericRigidity.Jets
 open scoped ContDiff Topology
 open Filter Function Set
 
@@ -193,7 +194,9 @@ theorem jetAt_add_of_contDiffOn (s : ℕ) {U : Set (Fin n → ℝ)} (hU : IsOpen
   exact jetAt_add s hF hG x
 
 end
-end GenericRigidity.Jets
+end GenericRigidity.Jets.ChartBridge
+
+
 
 
 

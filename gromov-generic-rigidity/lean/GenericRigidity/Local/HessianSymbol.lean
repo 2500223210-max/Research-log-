@@ -110,7 +110,7 @@ theorem laurent_ratio_coefficients_eq_zero (w : ι → ι → K) (d : ι → K) 
 
 
 /-- The ordered-pair convention doubles the weighted off-diagonal sum on symmetric forms. -/
-def weightedHessianEntries (w b : ι → ι → K) : K :=
+@[expose] def weightedHessianEntries (w b : ι → ι → K) : K :=
   ∑ i : ι, ∑ j : ι, w i j * b i j
 
 /-- Twice the symmetric product of two covectors. The range is unchanged by this
@@ -418,4 +418,5 @@ theorem hessian_graph_pencil_nonzero [NeZero (2 : K)] (k : ℕ) :
   simpa [b] using (NeZero.ne (2 : K))
 
 end GenericRigidity
+
 

@@ -1,315 +1,201 @@
 module
 
-public import GenericRigidity.Jets.Metric
-public import Mathlib.Analysis.Calculus.ContDiff.Comp
-public import Mathlib.Analysis.Calculus.FDeriv.Symmetric
+public import GenericRigidity.Jets.SmoothJet
 
-/-! Smooth coordinate derivatives of a Euclidean pullback metric agree with the
-ordinary metric jet polynomials. -/
-
+/-! Equality of finite smooth jets under differentiation, multiplication and summation. -/
 @[expose] public section
-
+noncomputable section
 namespace GenericRigidity.Jets
 
 open scoped ContDiff
+open MvPolynomial
 
-variable {n q s : ℕ}
+variable {n : ℕ}
 
-noncomputable section
+/-- Equality of all ordered derivatives through a finite order, allowing distinct centers. -/
+def MatchThrough (d : ℕ) (f g : (Fin n → ℝ) → ℝ) (x y : Fin n → ℝ) : Prop :=
+  ∀ l : List (Fin n), l.length ≤ d → coordinatePartials f l x = coordinatePartials g l y
 
-/-- Differentiate a scalar function in the direction of the indicated coordinate unit vector. -/
-def coordinatePartial (i : Fin n) (f : (Fin n → ℝ) → ℝ) : (Fin n → ℝ) → ℝ :=
-  fun x => fderiv ℝ f x (Pi.single i 1)
+namespace MatchThrough
 
-private theorem contDiff_coordinatePartial {f : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (i : Fin n) : ContDiff ℝ ∞ (coordinatePartial i f) :=
-  (hf.fderiv_right (by simp)).clm_apply contDiff_const
+variable {d : ℕ} {f g u v : (Fin n → ℝ) → ℝ} {x y : Fin n → ℝ}
 
-private theorem coordinatePartial_comm {f : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (i j : Fin n) :
-    coordinatePartial i (coordinatePartial j f) = coordinatePartial j (coordinatePartial i f) := by
-  funext x
-  have h := hf.contDiffAt.isSymmSndFDerivAt (x := x) (by simp <;> exact WithTop.coe_le_coe.mpr le_top)
-  have hd : ContDiff ℝ ∞ (fderiv ℝ f) := hf.fderiv_right (by simp)
-  have hj : HasFDerivAt (coordinatePartial j f)
-      ((ContinuousLinearMap.apply ℝ ℝ (Pi.single j 1)).comp (fderiv ℝ (fderiv ℝ f) x)) x := by
-    exact (ContinuousLinearMap.apply ℝ ℝ (Pi.single j 1)).hasFDerivAt.comp x
-      ((hd.differentiable (by simp) x).hasFDerivAt)
-  have hi : HasFDerivAt (coordinatePartial i f)
-      ((ContinuousLinearMap.apply ℝ ℝ (Pi.single i 1)).comp (fderiv ℝ (fderiv ℝ f) x)) x := by
-    exact (ContinuousLinearMap.apply ℝ ℝ (Pi.single i 1)).hasFDerivAt.comp x
-      ((hd.differentiable (by simp) x).hasFDerivAt)
-  change fderiv ℝ (coordinatePartial j f) x (Pi.single i 1) =
-    fderiv ℝ (coordinatePartial i f) x (Pi.single j 1)
-  rw [hj.fderiv, hi.fderiv]
-  exact h.eq _ _
+theorem mono (h : MatchThrough (d+1) f g x y) : MatchThrough d f g x y :=
+  fun l hl => h l (hl.trans (Nat.le_succ d))
 
-/-- Smooth coordinate partial derivatives depend only on the multiset of directions. -/
-theorem coordinatePartials_perm {f : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ ∞ f)
-    {l m : List (Fin n)} (h : l.Perm m) : coordinatePartials f l = coordinatePartials f m := by
-  induction h generalizing f with
-  | nil => rfl
-  | cons i _ ih =>
-      exact ih (contDiff_coordinatePartial hf i)
-  | swap i j l =>
-      change coordinatePartials (coordinatePartial i (coordinatePartial j f)) l = _
-      rw [coordinatePartial_comm hf i j]
-      rfl
-  | trans _ _ h₁ h₂ =>
-      exact (h₁ hf).trans (h₂ hf)
+theorem deriv (h : MatchThrough (d+1) f g x y) (i : Fin n) :
+    MatchThrough d (coordDeriv i f) (coordDeriv i g) x y :=
+  fun l hl => h (i :: l) (Nat.succ_le_succ hl)
 
-
-private theorem coordinatePartial_add {f g : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (i : Fin n) :
-    coordinatePartial i (f + g) = coordinatePartial i f + coordinatePartial i g := by
-  funext x
-  change fderiv ℝ (fun y => f y + g y) x (Pi.single i 1) =
-    coordinatePartial i f x + coordinatePartial i g x
-  rw [fderiv_fun_add (hf.differentiable (by simp) x) (hg.differentiable (by simp) x)]
-  rfl
-
-private theorem coordinatePartial_mul {f g : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (i : Fin n) :
-    coordinatePartial i (f * g) = coordinatePartial i f * g + f * coordinatePartial i g := by
-  funext x
-  change fderiv ℝ (fun y => f y * g y) x (Pi.single i 1) =
-    coordinatePartial i f x * g x + f x * coordinatePartial i g x
-  rw [fderiv_fun_mul (hf.differentiable (by simp) x) (hg.differentiable (by simp) x)]
-  simp [coordinatePartial, mul_comm, add_comm]
-
-private theorem coordinatePartials_add {f g : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (l : List (Fin n)) :
-    coordinatePartials (f + g) l = coordinatePartials f l + coordinatePartials g l := by
-  induction l generalizing f g with
+private theorem partials_add (hf : ContDiff ℝ ∞ f) (hu : ContDiff ℝ ∞ u) (l : List (Fin n)) :
+    coordinatePartials (fun z => f z + u z) l =
+      fun z => coordinatePartials f l z + coordinatePartials u l z := by
+  induction l generalizing f u with
   | nil => rfl
   | cons i l ih =>
-      change coordinatePartials (coordinatePartial i (f + g)) l =
-        coordinatePartials (coordinatePartial i f) l + coordinatePartials (coordinatePartial i g) l
-      rw [coordinatePartial_add hf hg i]
-      exact ih (contDiff_coordinatePartial hf i) (contDiff_coordinatePartial hg i)
+    have he : coordDeriv i (fun z => f z + u z) = fun z => coordDeriv i f z + coordDeriv i u z := by
+      funext z
+      simp only [coordDeriv, fderiv_fun_add (hf.differentiable (by simp) z)
+        (hu.differentiable (by simp) z), add_apply]
+    change coordinatePartials (coordDeriv i _) l = _
+    rw [he]
+    exact ih (contDiff_coordDeriv hf i) (contDiff_coordDeriv hu i)
 
-private theorem contDiff_finsetSum {ι : Type*} (S : Finset ι)
-    (f : ι → (Fin n → ℝ) → ℝ) (hf : ∀ a, ContDiff ℝ ∞ (f a)) :
-    ContDiff ℝ ∞ (∑ a ∈ S, f a) := by
-  classical
-  induction S using Finset.induction_on with
-  | empty => simpa only [Finset.sum_empty, Pi.zero_def] using (contDiff_const (c := (0 : ℝ)) :
-      ContDiff ℝ ∞ (fun _ : Fin n → ℝ => (0 : ℝ)))
-  | insert a S ha ih => simpa only [Finset.sum_insert ha, Pi.add_def] using (hf a).add ih
+theorem add (h : MatchThrough d f g x y) (k : MatchThrough d u v x y)
+    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (hu : ContDiff ℝ ∞ u) (hv : ContDiff ℝ ∞ v) :
+    MatchThrough d (fun z => f z + u z) (fun z => g z + v z) x y := by
+  intro l hl
+  simp only [partials_add hf hu, partials_add hg hv, h l hl, k l hl]
 
-private theorem coordinatePartials_finsetSum {ι : Type*} (S : Finset ι)
-    (f : ι → (Fin n → ℝ) → ℝ) (hf : ∀ a, ContDiff ℝ ∞ (f a))
-    (l : List (Fin n)) :
-    coordinatePartials (∑ a ∈ S, f a) l = ∑ a ∈ S, coordinatePartials (f a) l := by
+private theorem deriv_mul (hf : ContDiff ℝ ∞ f) (hu : ContDiff ℝ ∞ u) (i : Fin n) :
+    coordDeriv i (fun z => f z * u z) =
+      fun z => f z * coordDeriv i u z + u z * coordDeriv i f z := by
+  funext z
+  simp [coordDeriv, fderiv_fun_mul (hf.differentiable (by simp) z)
+    (hu.differentiable (by simp) z)]
+
+theorem mul (h : MatchThrough d f g x y) (k : MatchThrough d u v x y)
+    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (hu : ContDiff ℝ ∞ u) (hv : ContDiff ℝ ∞ v) :
+    MatchThrough d (fun z => f z * u z) (fun z => g z * v z) x y := by
+  induction d generalizing f g u v with
+  | zero =>
+    intro l hl
+    obtain rfl : l = [] := List.length_eq_zero_iff.mp (Nat.eq_zero_of_le_zero hl)
+    exact congrArg₂ (· * ·) (h [] le_rfl) (k [] le_rfl)
+  | succ d ih =>
+    intro l hl
+    cases l with
+    | nil => exact congrArg₂ (· * ·) (h [] (Nat.zero_le _)) (k [] (Nat.zero_le _))
+    | cons i l =>
+      change coordinatePartials (coordDeriv i _) l x = coordinatePartials (coordDeriv i _) l y
+      rw [deriv_mul hf hu, deriv_mul hg hv]
+      have hu' := contDiff_coordDeriv hu i
+      have hv' := contDiff_coordDeriv hv i
+      have hf' := contDiff_coordDeriv hf i
+      have hg' := contDiff_coordDeriv hg i
+      exact ((ih h.mono (k.deriv i) hf hg hu' hv').add (ih k.mono (h.deriv i) hu hv hf' hg')
+        (hf.mul hu') (hg.mul hv') (hu.mul hf') (hv.mul hg')) l (Nat.le_of_succ_le_succ hl)
+
+end MatchThrough
+
+theorem matchThrough_taylorPolynomial {q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ}
+    (hF : ContDiff ℝ ∞ F) (x : Fin n → ℝ) (a : Fin q) :
+    MatchThrough s (fun z => F z a) (fun z => eval z (taylorPolynomial (jetAt s F x) a)) x 0 := by
+  intro l hl
+  have hb : order (l : Multiset (Fin n)).toFinsupp ≤ s := by
+    change ((l : Multiset (Fin n)).toFinsupp.sum fun _ => id) ≤ s
+    simpa using hl
+  exact (coordinatePartials_eq_jetAt hF a l x hb).trans
+    (coordinatePartials_taylorPolynomial_at_zero _ _ _ hb).symm
+
+namespace MatchThrough
+
+theorem sum {κ : Type*} {d : ℕ} (t : Finset κ) {F G : κ → (Fin n → ℝ) → ℝ}
+    {x y : Fin n → ℝ} (h : ∀ a, MatchThrough d (F a) (G a) x y)
+    (hF : ∀ a, ContDiff ℝ ∞ (F a)) (hG : ∀ a, ContDiff ℝ ∞ (G a)) :
+    MatchThrough d (fun z => ∑ a ∈ t, F a z) (fun z => ∑ a ∈ t, G a z) x y := by
   classical
-  induction S using Finset.induction_on with
+  induction t using Finset.induction_on with
   | empty =>
-      simp only [Finset.sum_empty]
-      induction l with
-      | nil => rfl
-      | cons i l ih => simpa [coordinatePartials, Pi.zero_def] using ih
-  | insert a S ha ih =>
-      simp only [Finset.sum_insert ha]
-      rw [coordinatePartials_add (hf a) (contDiff_finsetSum S f hf), ih]
+    simp only [Finset.sum_empty]
+    intro l hl
+    clear hl
+    induction l with
+    | nil => rfl
+    | cons i l ih => simpa [coordinatePartials, fderiv_const] using ih
+  | insert a t ha ih =>
+    simp only [Finset.sum_insert ha]
+    exact (h a).add ih (hF a) (hG a) (ContDiff.sum fun i _ => hF i)
+      (ContDiff.sum fun i _ => hG i)
 
-/-- Products have the same derivative along a list whenever their factors have matching
-ordinary derivatives through that order. -/
-private theorem coordinatePartials_mul_congr (x : Fin n → ℝ) (l : List (Fin n))
-    {f f' g g' : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (hf' : ContDiff ℝ ∞ f')
-    (hg : ContDiff ℝ ∞ g) (hg' : ContDiff ℝ ∞ g')
-    (ef : ∀ m : List (Fin n), m.length ≤ l.length →
-      coordinatePartials f m x = coordinatePartials f' m x)
-    (eg : ∀ m : List (Fin n), m.length ≤ l.length →
-      coordinatePartials g m x = coordinatePartials g' m x) :
-    coordinatePartials (f * g) l x = coordinatePartials (f' * g') l x := by
-  induction l generalizing f f' g g' with
-  | nil => exact congrArg₂ (· * ·) (ef [] (by simp)) (eg [] (by simp))
-  | cons i l ih =>
-      change coordinatePartials (coordinatePartial i (f * g)) l x =
-        coordinatePartials (coordinatePartial i (f' * g')) l x
-      rw [coordinatePartial_mul hf hg, coordinatePartial_mul hf' hg',
-        coordinatePartials_add (f := coordinatePartial i f * g) (g := f * coordinatePartial i g)
-          ((contDiff_coordinatePartial hf i).mul hg)
-          (hf.mul (contDiff_coordinatePartial hg i)),
-        coordinatePartials_add (f := coordinatePartial i f' * g') (g := f' * coordinatePartial i g')
-          ((contDiff_coordinatePartial hf' i).mul hg')
-          (hf'.mul (contDiff_coordinatePartial hg' i))]
-      exact congrArg₂ (· + ·)
-        (ih (contDiff_coordinatePartial hf i) (contDiff_coordinatePartial hf' i) hg hg'
-          (fun m hm => ef (i :: m) (by simpa using hm))
-          (fun m hm => eg m (hm.trans (Nat.le_succ _))))
-        (ih hf hf' (contDiff_coordinatePartial hg i) (contDiff_coordinatePartial hg' i)
-          (fun m hm => ef m (hm.trans (Nat.le_succ _)))
-          (fun m hm => eg (i :: m) (by simpa using hm)))
+end MatchThrough
 
-private theorem coordinatePartial_translate {f : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (a : Fin n → ℝ) (i : Fin n) :
-    coordinatePartial i (fun x => f (x + a)) = fun x => coordinatePartial i f (x + a) := by
-  funext x
-  have h : HasFDerivAt (fun y : Fin n → ℝ => y + a) (ContinuousLinearMap.id ℝ _) x :=
-    (hasFDerivAt_id x).add_const a
-  change fderiv ℝ (fun y => f (y + a)) x (Pi.single i 1) =
-    fderiv ℝ f (x + a) (Pi.single i 1)
-  exact congrArg (fun d : (Fin n → ℝ) →L[ℝ] ℝ => d (Pi.single i 1))
-    (((hf.differentiable (by simp) (x + a)).hasFDerivAt.comp x h).fderiv.trans
-      (ContinuousLinearMap.comp_id _))
+/-- A Euclidean pullback metric coefficient in ordinary coordinates. -/
+def smoothMetric {q : ℕ} (F : (Fin n → ℝ) → Fin q → ℝ) (i j : Fin n) (z : Fin n → ℝ) : ℝ :=
+  ∑ a, coordDeriv i (fun y => F y a) z * coordDeriv j (fun y => F y a) z
 
-private theorem coordinatePartials_translate {f : (Fin n → ℝ) → ℝ}
-    (hf : ContDiff ℝ ∞ f) (a : Fin n → ℝ) (l : List (Fin n)) :
-    coordinatePartials (fun x => f (x + a)) l = fun x => coordinatePartials f l (x + a) := by
-  induction l generalizing f with
-  | nil => rfl
-  | cons i l ih =>
-      change coordinatePartials (coordinatePartial i (fun x => f (x + a))) l = _
-      rw [coordinatePartial_translate hf, ih (contDiff_coordinatePartial hf i)]
-      rfl
+theorem matchThrough_smoothMetric {q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ}
+    (hF : ContDiff ℝ ∞ F) (x : Fin n → ℝ) (i j : Fin n) :
+    MatchThrough s (smoothMetric F i j)
+      (fun z => eval z (polynomialMetric (taylorPolynomial (jetAt (s+1) F x)) i j)) x 0 := by
+  let P := taylorPolynomial (jetAt (s+1) F x)
+  have hm (a : Fin q) := matchThrough_taylorPolynomial (s := s+1) hF x a
+  have hder (a : Fin q) (b : Fin n) :
+      MatchThrough s (coordDeriv b (fun z => F z a)) (fun z => eval z (pderiv b (P a))) x 0 := by
+    have he : coordDeriv b (fun z => eval z (P a)) = fun z => eval z (pderiv b (P a)) :=
+      funext fun z => fderiv_eval_single (P a) z b
+    rw [← he]
+    exact (hm a).deriv b
+  have hh (a : Fin q) := (hder a i).mul (hder a j)
+    (contDiff_coordDeriv ((contDiff_pi.mp hF) a) i) (contDiff_eval _)
+    (contDiff_coordDeriv ((contDiff_pi.mp hF) a) j) (contDiff_eval _)
+  change MatchThrough s (fun z => ∑ a, coordDeriv i (fun w => F w a) z * coordDeriv j (fun w => F w a) z)
+    (fun z => eval z (polynomialMetric P i j)) x 0
+  simpa only [polynomialMetric, map_sum, map_mul] using
+    (MatchThrough.sum Finset.univ hh
+      (fun a => (contDiff_coordDeriv ((contDiff_pi.mp hF) a) i).mul
+        (contDiff_coordDeriv ((contDiff_pi.mp hF) a) j))
+      (fun a => (contDiff_eval _).mul (contDiff_eval _)))
 
-/-- Euclidean metric coefficient induced by the first derivatives of the map. -/
-def inducedMetricCoeff (f : (Fin n → ℝ) → Fin q → ℝ) (i j : Fin n) : (Fin n → ℝ) → ℝ :=
-  ∑ a : Fin q, coordinatePartial i (fun y => f y a) *
-    coordinatePartial j (fun y => f y a)
+/-- The polynomial metric-jet formula computes the actual derivative of the
+Euclidean pullback metric of every smooth map, at the specified center. -/
+theorem coordinatePartials_smoothMetric {q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ}
+    (hF : ContDiff ℝ ∞ F) (x : Fin n → ℝ) (i j : Fin n) (l : List (Fin n))
+    (hl : l.length ≤ s) (hb : order (l : Multiset (Fin n)).toFinsupp ≤ s) :
+    coordinatePartials (smoothMetric F i j) l x =
+      metricJet (jetAt (s+1) F x) i j ⟨(l : Multiset (Fin n)).toFinsupp, hb⟩ := by
+  rw [metricJet_taylorPolynomial, (matchThrough_smoothMetric hF x i j) l hl, coordinatePartials_eval]
+  exact partials_at_zero _ l
 
-theorem coordinatePartials_inducedMetric_polynomial_at_zero
-    (u : OrdinaryJet n q (s + 1)) (i j : Fin n) (α : JetIndex n s) :
-    coordinatePartials (inducedMetricCoeff (fun x a => MvPolynomial.eval x (taylorPolynomial u a))
-      i j) α.val.toMultiset.toList 0 = metricJet u i j α := by
-  have h : inducedMetricCoeff (fun x a => MvPolynomial.eval x (taylorPolynomial u a)) i j =
-      fun x => MvPolynomial.eval x (polynomialMetric (taylorPolynomial u) i j) := by
-    funext x
-    simp [inducedMetricCoeff, Finset.sum_apply, coordinatePartial, fderiv_eval_single, polynomialMetric]
-  simp only [h, coordinatePartials_eval, partials_at_zero, metricJet_taylorPolynomial]
-  congr 1
-  exact Multiset.toFinsupp_eq_iff.mpr (Multiset.coe_toList _)
+/-- Coordinate indexed directly by a multi-index, including the order-zero value. -/
+def smoothCoordinate (f : (Fin n → ℝ) → ℝ) (x : Fin n → ℝ) (α : MultiIndex n) : ℝ :=
+  coordinatePartials f α.toMultiset.toList x
 
-private theorem order_list (l : List (Fin n)) :
-    order (l : Multiset (Fin n)).toFinsupp = l.length := by
-  exact (Multiset.toFinsupp_sum_eq (l : Multiset (Fin n))).trans (Multiset.coe_card l)
-
-/-- A smooth Euclidean pullback metric has the jet given by the ordinary
-multi-index Leibniz polynomials. -/
-theorem coordinatePartials_inducedMetric_eq_metricJet {f : (Fin n → ℝ) → Fin q → ℝ}
-    (hf : ContDiff ℝ ∞ f) (x : Fin n → ℝ) (i j : Fin n) (α : JetIndex n s) :
-    coordinatePartials (inducedMetricCoeff f i j) α.val.toMultiset.toList x =
-      metricJet (jetAt (s + 1) f x) i j α := by
-  let g := fun y => f (y + x)
-  let u := jetAt (s + 1) f x
-  let p := fun y a => MvPolynomial.eval y (taylorPolynomial u a)
-  have hfa (a : Fin q) : ContDiff ℝ ∞ (fun y => f y a) :=
-    (contDiff_pi.mp hf) a
-  have hga (a : Fin q) : ContDiff ℝ ∞ (fun y => g y a) :=
-    (hfa a).comp (contDiff_id.add contDiff_const)
-  have hpa (a : Fin q) : ContDiff ℝ ∞ (fun y => p y a) :=
-    contDiff_eval _
-  have hm : inducedMetricCoeff g i j = fun y => inducedMetricCoeff f i j (y + x) := by
-    funext y
-    simp only [inducedMetricCoeff, Finset.sum_apply, Pi.mul_apply, g,
-      coordinatePartial_translate (hfa _)]
-  have hmetric : ContDiff ℝ ∞ (inducedMetricCoeff f i j) := by
-    change ContDiff ℝ ∞ (∑ a : Fin q, coordinatePartial i (fun y => f y a) *
-      coordinatePartial j (fun y => f y a))
-    exact contDiff_finsetSum _ _ fun a => (contDiff_coordinatePartial (hfa a) i).mul
-      (contDiff_coordinatePartial (hfa a) j)
-  let l := α.val.toMultiset.toList
-  have hl : (l : Multiset (Fin n)).toFinsupp = α.val :=
+theorem smoothCoordinate_smoothMetric {q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ}
+    (hF : ContDiff ℝ ∞ F) (x : Fin n → ℝ) (i j : Fin n) (α : JetIndex n s) :
+    smoothCoordinate (smoothMetric F i j) x α.val = metricJet (jetAt (s+1) F x) i j α := by
+  have he : (α.val.toMultiset.toList : Multiset (Fin n)).toFinsupp = α.val :=
     Multiset.toFinsupp_eq_iff.mpr (Multiset.coe_toList _)
-  have hls : l.length ≤ s := by
-    rw [← order_list l, hl]
-    exact α.property
-  have hjet (a : Fin q) (m : List (Fin n)) (hm : m.length ≤ s + 1) :
-      coordinatePartials (fun y => g y a) m 0 =
-        coordinatePartials (fun y => p y a) m 0 := by
-    have horder : order (m : Multiset (Fin n)).toFinsupp ≤ s + 1 := (order_list m).trans_le hm
-    rw [show (fun y => g y a) = fun y => f (y + x) a from rfl,
-      coordinatePartials_translate (hfa a)]
-    simp only [zero_add]
-    change _ = coordinatePartials (fun y => MvPolynomial.eval y (taylorPolynomial u a)) m 0
-    rw [coordinatePartials_taylorPolynomial_at_zero u a m horder]
-    apply congrFun (coordinatePartials_perm (hfa a) _) x
-    exact Multiset.coe_eq_coe.mp (by simp only [Multiset.coe_toList, Multiset.toFinsupp_toMultiset])
-  calc
-    _ = coordinatePartials (inducedMetricCoeff g i j) l 0 := by
-      simp only [hm, coordinatePartials_translate hmetric, zero_add, l]
-    _ = coordinatePartials (inducedMetricCoeff p i j) l 0 := by
-      let G := fun a : Fin q => coordinatePartial i (fun y => g y a) *
-        coordinatePartial j (fun y => g y a)
-      let P := fun a : Fin q => coordinatePartial i (fun y => p y a) *
-        coordinatePartial j (fun y => p y a)
-      have hG (a : Fin q) : ContDiff ℝ ∞ (G a) :=
-        (contDiff_coordinatePartial (hga a) i).mul (contDiff_coordinatePartial (hga a) j)
-      have hP (a : Fin q) : ContDiff ℝ ∞ (P a) :=
-        (contDiff_coordinatePartial (hpa a) i).mul (contDiff_coordinatePartial (hpa a) j)
-      change coordinatePartials (∑ a, G a) l 0 = coordinatePartials (∑ a, P a) l 0
-      rw [coordinatePartials_finsetSum Finset.univ G hG l,
-        coordinatePartials_finsetSum Finset.univ P hP l, Finset.sum_apply, Finset.sum_apply]
-      apply Finset.sum_congr rfl
-      intro a _
-      apply coordinatePartials_mul_congr _ _
-        (contDiff_coordinatePartial (hga a) i) (contDiff_coordinatePartial (hpa a) i)
-        (contDiff_coordinatePartial (hga a) j) (contDiff_coordinatePartial (hpa a) j)
-      · intro m hm
-        exact hjet a (i :: m) (Nat.succ_le_succ (hm.trans hls))
-      · intro m hm
-        exact hjet a (j :: m) (Nat.succ_le_succ (hm.trans hls))
-    _ = _ := coordinatePartials_inducedMetric_polynomial_at_zero u i j α
+  have hl : α.val.toMultiset.toList.length ≤ s := by
+    simpa only [Multiset.length_toList, Finsupp.card_toMultiset, Function.id_def, order] using α.property
+  simpa only [smoothCoordinate, he] using
+    coordinatePartials_smoothMetric hF x i j α.val.toMultiset.toList hl (he.symm ▸ α.property)
 
-/-- The ordinary derivatives of the induced metric, indexed by unordered pairs
-of coordinate directions. -/
-def inducedMetricJet (s : ℕ) (f : (Fin n → ℝ) → Fin q → ℝ) (x : Fin n → ℝ) :
-    MetricVariable n s → ℝ :=
-  fun z => Sym2.lift ⟨fun i j => coordinatePartials (inducedMetricCoeff f i j)
-    z.2.val.toMultiset.toList x, fun i j => by
-      have h : inducedMetricCoeff f i j = inducedMetricCoeff f j i := by
-        funext y
-        simp only [inducedMetricCoeff, mul_comm]
-      exact congrArg (fun g => coordinatePartials g z.2.val.toMultiset.toList x) h⟩ z.1
+private theorem MatchThrough.smoothCoordinate {f : (Fin n → ℝ) → ℝ}
+    {P : MvPolynomial (Fin n) ℝ} {x : Fin n → ℝ} {d : ℕ}
+    (h : MatchThrough d f (fun z => eval z P) x 0) (α : MultiIndex n) (ha : order α ≤ d) :
+    smoothCoordinate f x α = polynomialCoordinate P α := by
+  have hl : α.toMultiset.toList.length ≤ d := by
+    simpa only [Multiset.length_toList, Finsupp.card_toMultiset, Function.id_def, order] using ha
+  have he : (α.toMultiset.toList : Multiset (Fin n)).toFinsupp = α :=
+    Multiset.toFinsupp_eq_iff.mpr (Multiset.coe_toList _)
+  rw [GenericRigidity.Jets.smoothCoordinate, h _ hl, coordinatePartials_eval]
+  simpa only [he] using partials_at_zero P α.toMultiset.toList
 
-theorem inducedMetricJet_eq_eval_metricJetFamily {f : (Fin n → ℝ) → Fin q → ℝ}
-    (hf : ContDiff ℝ ∞ f) (x : Fin n → ℝ) (z : MetricVariable n s) :
-    inducedMetricJet s f x z =
-      MvPolynomial.eval (Function.uncurry (jetAt (s + 1) f x)) (metricJetFamily q s z) := by
-  obtain ⟨p, α⟩ := z
-  induction p using Sym2.inductionOn with
-  | _ i j =>
-    rw [metricJetFamily_mk, eval_metricJetPoly]
-    exact coordinatePartials_inducedMetric_eq_metricJet hf x i j α
+/-- The full multiindex product rule for actual smooth scalar functions at any center. -/
+theorem smoothCoordinate_mul {f g : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ ∞ f)
+    (hg : ContDiff ℝ ∞ g) (x : Fin n → ℝ) (α : MultiIndex n) :
+    smoothCoordinate (fun z => f z * g z) x α =
+      ∑ t ∈ Finset.antidiagonal α, (splitWeight t.1 t.2 : ℝ) *
+        (smoothCoordinate f x t.1 * smoothCoordinate g x t.2) := by
+  let s := order α
+  let F (z : Fin n → ℝ) (_ : Fin 1) := f z
+  let G (z : Fin n → ℝ) (_ : Fin 1) := g z
+  let P := taylorPolynomial (jetAt s F x) 0
+  let Q := taylorPolynomial (jetAt s G x) 0
+  have hF : ContDiff ℝ ∞ F := contDiff_pi.mpr fun _ => hf
+  have hG : ContDiff ℝ ∞ G := contDiff_pi.mpr fun _ => hg
+  have hp : MatchThrough s f (fun z => eval z P) x 0 := matchThrough_taylorPolynomial hF x 0
+  have hq : MatchThrough s g (fun z => eval z Q) x 0 := matchThrough_taylorPolynomial hG x 0
+  have hpq : MatchThrough s (fun z => f z * g z) (fun z => eval z (P * Q)) x 0 := by
+    simpa only [map_mul] using hp.mul hq hf (contDiff_eval _) hg (contDiff_eval _)
+  rw [hpq.smoothCoordinate α le_rfl, polynomialCoordinate_mul]
+  apply Finset.sum_congr rfl
+  intro t ht
+  have he := Finset.mem_antidiagonal.mp ht
+  have hd : order t.1 + order t.2 = s := by
+    change Finsupp.degree t.1 + Finsupp.degree t.2 = Finsupp.degree α
+    rw [← map_add, he]
+  rw [hp.smoothCoordinate t.1 (by omega), hq.smoothCoordinate t.2 (by omega)]
 
-/-- A polynomial identity of formal metric jets holds for the actual pullback
-metric of every smooth map. -/
-theorem eval_inducedMetricJet_of_relation {f : (Fin n → ℝ) → Fin q → ℝ}
-    (hf : ContDiff ℝ ∞ f) (x : Fin n → ℝ) (P : MvPolynomial (MetricVariable n s) ℝ)
-    (hP : MvPolynomial.aeval (metricJetFamily q s) P = 0) :
-    MvPolynomial.eval (inducedMetricJet s f x) P = 0 := by
-  let u := Function.uncurry (jetAt (s + 1) f x)
-  have h := congrArg (MvPolynomial.aeval u) hP
-  rw [MvPolynomial.comp_aeval_apply, map_zero] at h
-  rw [show inducedMetricJet s f x = fun z => MvPolynomial.eval u (metricJetFamily q s z)
-    from funext (inducedMetricJet_eq_eval_metricJetFamily hf x)]
-  simpa only [MvPolynomial.aeval_eq_eval] using h
-
-/-- Smooth coordinate jets are additive. -/
-theorem jetAt_add (s : ℕ) {f g : (Fin n → ℝ) → Fin q → ℝ}
-    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (x : Fin n → ℝ) :
-    jetAt s (f + g) x = jetAt s f x + jetAt s g x := by
-  funext a α
-  simpa only [jetAt, Pi.add_apply, Pi.add_def] using
-    congrFun (coordinatePartials_add (f := fun y => f y a) (g := fun y => g y a)
-      ((contDiff_pi.mp hf) a) ((contDiff_pi.mp hg) a) α.val.toMultiset.toList) x
-
-end
 end GenericRigidity.Jets
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

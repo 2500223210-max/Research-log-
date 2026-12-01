@@ -21,7 +21,7 @@ private theorem pderiv_X_indicator (i j : ι) :
     simp [coordIndicator]
   · simp [pderiv_X_of_ne (Ne.symm h), coordIndicator, h]
 
-noncomputable def polynomialHessianAtOne (P : MvPolynomial ι K) (i j : ι) : K :=
+@[expose] noncomputable def polynomialHessianAtOne (P : MvPolynomial ι K) (i j : ι) : K :=
   eval (fun _ => 1) (pderiv i (pderiv j P))
 
 private theorem polynomialHessianAtOne_pair (a b i j : ι) :
@@ -162,7 +162,7 @@ private noncomputable def polynomialHessianAtOneLinear :
 
 /-- The vertical combination of graph coordinates with symmetric (x_i x_j)
 coefficients, counted over ordered pairs with factor one half. -/
-noncomputable def polynomialGraphCombination {k : ℕ}
+@[expose] noncomputable def polynomialGraphCombination {k : ℕ}
     (p : Fin k → Fin k → K) (q r : Fin k → K) :
     MvPolynomial (HessianGraphCoord k) K :=
   (∑ a : Fin k, ∑ b : Fin k,
@@ -271,3 +271,4 @@ theorem polynomial_graph_hessian_recovery [Infinite K] [NeZero (2 : K)] {k : ℕ
     simp [hessianCovectorProduct]
 
 end GenericRigidity
+

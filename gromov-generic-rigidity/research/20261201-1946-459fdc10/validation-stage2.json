@@ -1,0 +1,39 @@
+{
+  "checked_at_utc": "2026-12-01T12:03:19.369696+00:00",
+  "integration_base": "a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497",
+  "entry_import": "public import GenericRigidity.Globalization",
+  "entry_import_in_isolated_copy_only": true,
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "build-stage2.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/audit-stage2.lean"
+      ],
+      "exit_code": 0,
+      "log": "axioms-stage2.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/signatures-stage2.lean"
+      ],
+      "exit_code": 0,
+      "log": "signatures-stage2.log"
+    }
+  ],
+  "ci": "not claimed; actual local pinned checks",
+  "axiom_allowlist_passed": true,
+  "audited_public_declarations": 28
+}

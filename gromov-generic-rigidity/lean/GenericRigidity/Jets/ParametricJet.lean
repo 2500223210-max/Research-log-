@@ -7,8 +7,9 @@ public import Mathlib.Analysis.Calculus.FDeriv.Prod
 
 @[expose] public section
 
-namespace GenericRigidity.Jets
+namespace GenericRigidity.Jets.ChartBridge
 
+open GenericRigidity.Jets
 open scoped ContDiff
 
 variable {n q : ℕ} {P : Type*} [NormedAddCommGroup P] [NormedSpace ℝ P]
@@ -59,6 +60,8 @@ theorem contDiff_jetAt_withParameter (s : ℕ) {F : P × (Fin n → ℝ) → Fin
     α.val.toMultiset.toList
 
 end
-end GenericRigidity.Jets
+end GenericRigidity.Jets.ChartBridge
+
+
 
 

@@ -13,3 +13,5 @@ Session 20261201-2029-4f0f24f0, on the existing worker branch lean-jet-bridges-2
 - Root: Exceptional/RankDimension.lean, bound on Hausdorff dimension via differentiable parametrizations; entry/audit only on the validation branch; session evidence and branch synchronization.
 
 Source paths are relative to GenericRigidity. Record exact signatures and keep peer source unchanged. The coordinator is handling strong Whitney projection and product pullback, while 20261201-1946-e4cbbadd handles critical descent, actual polynomial total derivatives, augmented symbol and avoidance openness. Refresh their records before reuse. The full target remains exactly the coordinator's specification.
+
+Integrated dependency `33b5523dc4709e2c9c72c82eea97a9a23e98461c`. The smooth bridge now owns `Jets/ChartMetricEvaluation.lean` instead of the coordinator's SmoothMetric path. Extra rank-chart lemmas are in `Exceptional/RankDimensionCharts.lean`. The current active tasks are algebraic critical-set closures, parameter avoidance and smooth residual and gluing adapters.

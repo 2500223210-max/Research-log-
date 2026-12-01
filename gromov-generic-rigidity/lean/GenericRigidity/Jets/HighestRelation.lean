@@ -46,10 +46,11 @@ private theorem pderiv_ne_zero_of_mem_vars {ι : Type} (P : MvPolynomial ι ℝ)
 
 /-- If substitution is injective on the complementary variables, a relation
 of least block degree has a partial derivative in the block surviving substitution. -/
-theorem exists_relation_pderiv_ne_zero_in_block {ι κ τ : Type}
+theorem exists_relation_pderiv_ne_zero_in_block {ι τ : Type} {A : Type*}
+    [CommSemiring A] [Algebra ℝ A]
     (B : Finset ι) (lift : τ → ι) (hlift : Function.Injective lift)
     (hcover : ∀ i, i ∉ B → i ∈ Set.range lift)
-    (f : ι → MvPolynomial κ ℝ) (hinj : Function.Injective (aeval (R := ℝ) (f ∘ lift)))
+    (f : ι → A) (hinj : Function.Injective (aeval (R := ℝ) (f ∘ lift)))
     (h : ∃ P : MvPolynomial ι ℝ, P ≠ 0 ∧ aeval f P = 0) :
     ∃ (P : MvPolynomial ι ℝ) (i : ι),
       i ∈ B ∧ P ≠ 0 ∧ aeval f P = 0 ∧ aeval f (pderiv i P) ≠ 0 := by

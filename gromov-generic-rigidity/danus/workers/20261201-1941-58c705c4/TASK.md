@@ -1,0 +1,67 @@
+# Ordinary jets, metric polynomials and the scalar model
+
+- session_id: 20261201-1941-58c705c4
+- task_key: lean-ordinary-jets-metric-polynomial-scalar-model
+- task_type: implementation
+- branch: lean-jet-algebra-20261201-1941-58c705c4
+- fixed code base: b52eb4c8b694dd35e5acd546be7b85e9e52b7b56
+- main observed: c713617e4980869f8d6fe55b5250f2b26b25518d
+- paper commit: 98f2a08cd9771f65dffec2af562e912dc3ec6385
+- paper blob: 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1
+- environment: Lean 4.36.0; mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. No lake update.
+
+## Scope and expected declarations
+
+This team implements complementary algebra for Sections 1 and 2 of the fixed paper. The full paper and all current Lean coordination files were read before assigning work. No dependency on any unproved topology, local rigidity, transversality or codimension assertion will be introduced. This is not a proof of the main theorem.
+
+1. Ordinary jets: finite multiindices with order bounded by s, ordinary derivative coordinates, factorial-normalized Taylor polynomials, exact polynomial realization and dimension results where proved. Proposed initial coordinates are Fin n →₀ ℕ, degree the sum of entries, and jets Fin q → {α // degree α ≤ s} → ℝ. Exact shared interface version will be recorded in ordinary-jets-interface.md before dependencies are used.
+2. Metric jets: explicit universal polynomials giving the ordinary Leibniz formula for derivatives of ∑a (∂i fᵃ)(∂j fᵃ), with correct binomial factors and finite input order s+1. Prove evaluation/symmetry/quadratic properties; the smooth-derivative bridge is a separate obligation unless actually proved.
+3. Scalar model: polynomial differential operator L from the graph, its monomial eigenvalues d(d−1)−ad+ab, and zero modes for every k=n−2 including k=0. Prove only the kernel statements actually obtained; do not label the D-jet prolongation or the smooth PDE bridge complete prematurely.
+
+Each implementation starts with an owned interface note containing exact types and prerequisites. These definitions are independent of Whitney topology and the final rigidity predicate.
+
+## File ownership within this team
+
+- /root/ordinary_jets, gpt-6.2-astra: lean/GenericRigidity/Jets/Basic.lean, Jets/Taylor.lean; research/20261201-1941-58c705c4/ordinary-jets-interface.md and ordinary-jets-report.md.
+- /root/metric_jets, gpt-6.2-astra: lean/GenericRigidity/Jets/Metric.lean; metric-jets-interface.md and metric-jets-report.md in the same research directory.
+- /root/scalar_model, gpt-6.2-astra: lean/GenericRigidity/ScalarModel.lean; scalar-model-interface.md and scalar-model-report.md.
+- Root: lean/GenericRigidity/JetAlgebra.lean (public import bundle), Jets/Dimension.lean (exact source/target dimension threshold), Jets/PolynomialRelation.lean (finite polynomial-dependence step), this session's Danus files, research/20261201-1941-58c705c4 build/audit logs, mathematical review and integration patch proposal.
+
+All three are actual subagents sharing this session. They do not impersonate independent Danus workers. Root alone commits and pushes the owned file list.
+
+Stage 2 extends ownership without changing the frozen first checkpoint: ordinary_jets owns Jets/PolynomialDetermination.lean and polynomial-determination interface/report; scalar_model owns ScalarJet.lean and scalar-jet interface/report; metric_jets owns Jets/RelationDerivative.lean and relation-derivative interface/report. Root continues to own the public bundle and the session's checkpoint/validation records.
+
+## Coordination and dependencies
+
+COORDINATION.md at b52eb4c assigns Topology, Pullback, Statement, Congruence, GenericRigidity.lean, CI/scripts and blueprint to the coordinator's team. None are owned here. We do not edit or commit those paths. The import proposal is `public import GenericRigidity.JetAlgebra`; the coordinator retains ownership of the shared import table. We will compile our public module with lake build and also test a temporary isolated copy of the project root including that import, without publishing an overwrite of the shared root. Final upstream integration remains the coordinator's action.
+
+The latest 20261201-1931-3f6a109a SESSION/TASK/HANDOFF and plan, article handoff and verification, and legacy revocation log were checked at the above commits. The only recorded legacy revocations concern old citation endpoints, not the present algebraic inputs. No new fact admission is claimed. Refresh main and coordination, check related events and revocations before publication and reuse.
+
+## Acceptance
+
+Actual pinned compilation, explicit axiom reports excluding sorryAx and any custom axioms, exact correspondence review, and honest open gaps. Every stage records failed attempts and next steps. The reviewed paper's target scope remains all smooth maps, arbitrary comparison map, one global motion, noncompact sources, open dense strong Whitney topology. No weakened version will be reported as that target.
+
+## Stage 3 resumed implementation
+
+The user explicitly resumed this same session and requires continuing beyond intermediate checkpoints until the full formalization is completed or the user stops the task. Main and coordination were refreshed at 1010705ba72f34279b16ed3fb4cb489eb26f80db. Other registered branches for jet bridges and globalization were read; their owned paths are not taken over. The overlapping Jets/Metric.lean implementation on 1b6d799e is not imported over our existing source.
+
+- ordinary_jets owns new Jets/SmoothJet.lean and smooth-jet interface/report: actual smooth derivative word compatibility and metric-jet analytic bridge.
+- metric_jets owns new Jets/TopOrderRelation.lean and top-order-relation interface/report: highest-block surviving derivative of a least relation, then exact finite-jet truncation compatibility where proved.
+- scalar_model owns new GraphDerivatives.lean and graph-derivatives interface/report: explicit graph Hessian independence and first/second derivative rank/kernel.
+- Root owns new Jets/PolynomialDescent.lean and polynomial-descent interface/report: finite nonzero polynomial derivative chains terminating at a nonzero constant, with derivative choice maximal in a prescribed order. Root retains bundle and own session records.
+
+Each new module freezes exact signatures before dependent reuse and is compiled with the unchanged pins. The existing checked code commit 051c0bf39cb3e888c8a4df2e1ee64739193cf2dc remains the fixed previous checkpoint. New work will be separately audited and published. No new full theorem or blueprint completion is claimed.
+
+Root additionally owns Jets/TotalDerivative.lean and total-derivative interface/report, for the standard total derivative of finite ordinary-jet polynomials and its actual smooth chain-rule compatibility. This is disjoint from other sessions' Exceptional modules. Exact signatures are frozen in total-derivative-interface.md before implementation.
+
+Root split ordinary coordinate inclusion and raising into Jets/Truncation.lean to keep the algebraic relation work independent of the new analytic imports. The module is compiled, with the exact earlier include/shift signatures.
+
+For reuse of established complementary results, the fixed published external branch 20261201-1946-e4cbbadd at e643240e522e821929661ec245832ed259c046ac was merged with its history preserved. All 45 incoming paths are byte-identical to that parent, and no external source or records were edited. The current HANDOFF/events and the full PolynomialSymbol, DenseNonvanishing and DenseDerivative proofs were read before reuse. Main/coordination remain 1010705. The latest external change only records the already successful PR CI; it introduces no disputed or revoked mathematical input. Local builds/audits of reused modules will be recorded separately. Their ownership remains with that session.
+
+ordinary_jets split its frozen SmoothJet foundation from the continuation module Jets/SmoothMetric.lean, which it additionally owns; the split avoids rebuilding a live unfinished proof while other modules use the compiled shift interface.
+
+Root additionally owns Jets/PolynomialAvoidance.lean and jet-avoidance interface/report: connect the genuine total derivative and finite polynomial descent to the fixed externally checked critical-chain density theorem. This closes the actual-jet compatibility hypothesis only; generic avoidance and codimension remain unproved.
+
+Stage 4 continues in new files while stage 3 is validated and published: Root owns Jets/CriticalSymbol.lean and critical-symbol interface/report, connecting the genuine finite-jet total derivative to the highest-order coefficient surjectivity theorem. metric_jets owns Jets/MetricZeroOrder.lean and its notes. ordinary_jets owns Jets/LocalSmoothJet.lean and Jets/Prolongation.lean with their notes. scalar_model owns GraphConstraints.lean and its notes. Frozen stage-3 files remain unchanged during their aggregate audit.
+
+Refreshed main8329c57 introduces coordinator continuation 20261201-2019-bf24bf23, read in full with its current classified plan/events. Its neighborhood, postcomposition, projection, product-pullback and target-reduction paths remain theirs. Our resumed session remains active. Next assigned new files: ordinary_jets owns ScalarSmoothJet.lean and scalar-smooth-jet notes; metric_jets owns Jets/MetricVariation.lean and metric-variation notes; scalar_model owns GraphElimination.lean and graph-elimination notes. Each must freeze its signatures before cross-dependencies.
