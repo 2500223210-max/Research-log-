@@ -36,10 +36,10 @@ def empty (F : Type u) [NormedAddCommGroup F] [NormedSpace ℝ F] (d : ℕ) :
   index := PEmpty
   countable := inferInstance
   dim := PEmpty.elim
-  dim_le := PEmpty.elim
-  domain := PEmpty.elim
-  chart := PEmpty.elim
-  differentiableOn_chart := PEmpty.elim
+  dim_le := fun i => i.elim
+  domain := fun i => i.elim
+  chart := fun i => i.elim
+  differentiableOn_chart := fun i => i.elim
   mapsTo := fun i => i.elim
   covers := empty_subset _
 
@@ -94,6 +94,37 @@ def union (a : CountableDifferentiableCover.{u,v} F d s)
       exact mem_iUnion.mpr ⟨Sum.inl i, ⟨y, hy, hxy⟩⟩
     · obtain ⟨i, y, hy, hxy⟩ := mem_iUnion.mp (b.covers hx)
       exact mem_iUnion.mpr ⟨Sum.inr i, ⟨y, hy, hxy⟩⟩
+
+/-- A finite union retains the same bound as its members. -/
+theorem exists_biUnion_finset {I : Type*} (t : Finset I) (B : I → Set F)
+    (h : ∀ i ∈ t, Nonempty (CountableDifferentiableCover.{u,v} F d (B i))) :
+    Nonempty (CountableDifferentiableCover.{u,v} F d (⋃ i ∈ t, B i)) := by
+  classical
+  induction t using Finset.induction_on with
+  | empty => simpa using (show Nonempty _ from ⟨empty F d⟩)
+  | @insert i t hi ih =>
+    obtain ⟨ci⟩ := h i (Finset.mem_insert_self i t)
+    obtain ⟨ct⟩ := ih (fun j hj => h j (Finset.mem_insert_of_mem hj))
+    rw [Finset.set_biUnion_insert]
+    exact ⟨ci.union ct⟩
+
+/-- A continuous linear map sends a differentiable chart family to a chart
+family of the same dimension. -/
+def image {G : Type*} [NormedAddCommGroup G] [NormedSpace ℝ G]
+    (L : F →L[ℝ] G) (c : CountableDifferentiableCover.{u,v} F d s) :
+    CountableDifferentiableCover G d (L '' s) where
+  index := c.index
+  countable := c.countable
+  dim := c.dim
+  dim_le := c.dim_le
+  domain := c.domain
+  chart i := L ∘ c.chart i
+  differentiableOn_chart i := L.differentiable.comp_differentiableOn (c.differentiableOn_chart i)
+  mapsTo := fun i x hx => ⟨c.chart i x, c.mapsTo i hx, rfl⟩
+  covers := by
+    rintro x ⟨y, hy, rfl⟩
+    obtain ⟨i, z, hz, hzy⟩ := mem_iUnion.mp (c.covers hy)
+    exact mem_iUnion.mpr ⟨i, z, hz, congrArg L hzy⟩
 
 theorem dimH_le (c : CountableDifferentiableCover.{u,v} F d s) :
     dimH s ≤ d := by
