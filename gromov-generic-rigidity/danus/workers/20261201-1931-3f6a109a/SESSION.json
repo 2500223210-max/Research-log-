@@ -7,8 +7,12 @@
   "branch": "lean-formalization-20261201",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/research/20261201-1931-3f6a109a",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261201-1931-3f6a109a/TASK.md",
   "task_key": "lean-clean-whitney-topology-and-rigidity-interface",
-  "task_type": "preparation"
+  "task_type": "preparation",
+  "updated_at_utc": "2026-12-01T11:58:57.838300+00:00",
+  "checked_code_commit": "a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497",
+  "main_merge_commit": "53084a5a35f6f381ce21b4fe450ac3a037f0521d",
+  "completion_scope": "Lean foundation checkpoint; the main rigidity theorem remains unproved"
 }
