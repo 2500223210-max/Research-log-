@@ -188,7 +188,7 @@ theorem totalDerivativeBlock_surjective (R : MvPolynomial (Fin q × JetIndex n s
         rw [order_nextJetVariable, (hT z hz').2]
       have hsum : (z.2.val + Finsupp.single i 1).degree = r + 1 := hnext
       have hfirst : (nextJetVariable i z).1 = a := (hT z hz').1
-      simp only [blockVariation, hfirst, if_true, dif_pos hsum, dif_pos hnext]
+      simp only [blockVariation, hfirst, if_true, dif_pos hsum, dif_pos hnext] <;> rfl
     _ = _ := by
       unfold totalDerivativeBlock
       apply Finset.sum_subset (Finset.subset_univ T)

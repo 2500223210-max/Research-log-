@@ -75,7 +75,7 @@ private theorem continuous_uncurryJet :
 /-- Small differentiable covers of the closed critical fibers imply that
 the initial polynomial is nonzero on a dense set of source points for every
 map in a strong Whitney open dense set. -/
-theorem CompactChartCover.exists_open_dense_chartPolynomialGood
+theorem _root_.GenericRigidity.Whitney.CompactChartCover.exists_open_dense_chartPolynomialGood
     (C : CompactChartCover ι E M)
     (r : ℕ → MvPolynomial (Fin q × JetIndex n s) ℝ) (m d : ℕ)
     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
@@ -90,7 +90,7 @@ theorem CompactChartCover.exists_open_dense_chartPolynomialGood
     {u | Function.uncurry u ∈ criticalBadFiber (r j.val) (r (j.val + 1))}
   let B := ⋃ j : Fin m, B' j
   have hB : IsClosed B :=
-    isClosed_iUnion fun j => (isClosed_criticalBadFiber _ _).preimage continuous_uncurryJet
+    isClosed_iUnion_of_finite fun j => (isClosed_criticalBadFiber _ _).preimage continuous_uncurryJet
   have hBcover : Nonempty (CountableDifferentiableCover.{0,0} (OrdinaryJet n q (s + 1)) d B) := by
     have hfin := CountableDifferentiableCover.exists_biUnion_finset (Finset.univ : Finset (Fin m))
       B' (fun j _ => by
@@ -106,9 +106,9 @@ theorem CompactChartCover.exists_open_dense_chartPolynomialGood
   intro f hf
   apply dense_chartPolynomialGood_of_avoids C f r m ha hend
   intro j hj i x hx hbad
-  have hread := rankOrdinaryJetReadout_derivativesInChart_eq_jetAt X Y f (C.chart i)
+  have hread := rankOrdinaryJetReadout_derivativesInChart_eq_jetAt (s := s + 1) X Y f (C.chart i)
     (C.compatible i) (C.block_subset_source i hx)
-  have hb := hf i hx
+  have hb := hf i x hx
   apply hb
   apply mem_iUnion.mpr
   refine ⟨⟨j, hj⟩, ?_⟩

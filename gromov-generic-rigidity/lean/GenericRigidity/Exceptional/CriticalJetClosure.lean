@@ -6,6 +6,7 @@ public import GenericRigidity.Exceptional.PrimeTrdeg
 public import GenericRigidity.Exceptional.LocalizedJetCoordinates
 public import GenericRigidity.Exceptional.CriticalJetAffine
 public import Mathlib.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.Localization.Submodule
 
 @[expose] public section
 
@@ -101,7 +102,7 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
   have hv : aeval u M * v = 1 := localizedCoordinates_mul_invSelf M ψ
   have hlt := criticalChart_trdeg_lt_card R z₀ hz₀ hmax u v hgen hR hD hv
   let t := Algebra.trdeg ℝ (A ⧸ P')
-  have hfin : t < Cardinal.aleph0 := hlt.trans (Cardinal.natCast_lt_aleph0 _)
+  have hfin : t < Cardinal.aleph0 := hlt.trans Cardinal.natCast_lt_aleph0
   have hcast : (t.toNat : Cardinal) = t := Cardinal.cast_toNat_of_lt_aleph0 hfin
   rw [← hcast] at hlt
   have hnat : t.toNat < Fintype.card V - n := by exact_mod_cast hlt

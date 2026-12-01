@@ -192,7 +192,12 @@ private theorem prolongedResidualAt_eq_zero_of_eventually_matched_zero
   obtain ⟨i, α⟩ := i
   let l := α.val.toMultiset.toList
   have hl : l.length ≤ e := by
-    simpa only [l, ← Multiset.coe_card, Multiset.coe_toList, Finsupp.card_toMultiset] using α.property
+    have he : (l : Multiset (Fin n)).toFinsupp = α.val :=
+      Multiset.toFinsupp_eq_iff.mpr (Multiset.coe_toList _)
+    have hlen : order (l : Multiset (Fin n)).toFinsupp = l.length :=
+      (Multiset.toFinsupp_sum_eq _).trans (Multiset.coe_card l)
+    rw [he] at hlen
+    exact hlen.symm.le.trans α.property
   have he : (fun y => eval (fun z => A z y) (residualExpression (q := q) i)) =ᶠ[𝓝 0]
       (fun _ => 0) := by
     filter_upwards [h] with y hy
@@ -205,7 +210,7 @@ private theorem prolongedResidualAt_eq_zero_of_eventually_matched_zero
     rw [hA]
     have hzero := congrFun (eliminatedRowsNumerator_kills_columnCombo v u c
       (fun j => by simpa [v, u, mul_comm] using hc j)) i
-    simpa only [coe_aeval_eq_eval] using (aeval_residualExpression v u i).trans hzero
+    simpa only [aeval_eq_eval, Pi.zero_apply] using (aeval_residualExpression v u i).trans hzero
   have hc := (coordinatePartials_eventuallyEq he l).eq_of_nhds
   have hB : (fun y => eval (fun z => B z y) (residualExpression (q := q) i)) =
       fun y => eval y (polynomialResidual rows F G i) := by
@@ -220,7 +225,7 @@ private theorem prolongedResidualAt_eq_zero_of_eventually_matched_zero
       cases z <;> simp [B, D, Function.uncurry, coordinatePartials_eval_formalPartials]
     rw [hA, ← hD]
     let φ : MvPolynomial (Fin n) ℝ →ₐ[ℝ] ℝ := aeval y
-    simpa only [φ, coe_aeval_eq_eval] using
+    simpa only [φ, aeval_eq_eval] using
       (MvPolynomial.comp_aeval_apply (f := D) φ (residualExpression (q := q) i)).symm
   have hzero : coordinatePartials (fun y => eval y (polynomialResidual rows F G i)) l 0 = 0 := by
     rw [← hB, ← coordinatePartials_eval_congr_through _ hAs hBs l 0

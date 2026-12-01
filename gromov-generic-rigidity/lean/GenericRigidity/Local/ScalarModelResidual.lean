@@ -132,7 +132,8 @@ theorem prolongedResidual_model_nullity_le
       | inl i => exact he.1 i
       | inr i => exact he.2
     simpa only [D₀, D₁, modelPivotRows, modelComplementaryRows, Matrix.add_apply,
-      Matrix.zero_apply, Matrix.mul_apply, Matrix.mulVec, dotProduct, Fintype.sum_sum_type] using hz
+      Matrix.zero_apply, Matrix.mul_apply, Matrix.submatrix_apply, Matrix.mulVec, id_eq,
+      dotProduct, Fintype.sum_sum_type] using hz
   apply finrank_modelKernel_le_of_prolonged_equations _ e x
   intro u hu
   have hf (i : Var k ⊕ Unit) := formalVanishingThrough_modelRows_of_prolongedResidualAt_eq_zero
@@ -145,13 +146,13 @@ theorem prolongedResidual_model_nullity_le
       x (k + 2) at hv
     rw [scalarModelRowMatrix_apply e x pick rows hpick] at hv
     simpa only [uncenterModelPolynomial, modelScalarJetTaylor, AlgHom.comp_apply,
-      renameEquiv_apply] using hv
+      renameEquiv_apply, FormalVanishingThrough, VanishesThrough] using hv
   · have hv := ((hsplit ▸ hf (inr ()))).shift_neg_rename e x
     change FormalVanishingThrough
       (uncenterModelPolynomial e x (D.mulVec (fun j => formalPartials (scalarJetTaylor u) (rows j)) (inr ())))
       x (k + 2) at hv
     rw [scalarModelRowMatrix_apply e x pick rows hpick] at hv
     simpa only [uncenterModelPolynomial, modelScalarJetTaylor, AlgHom.comp_apply,
-      renameEquiv_apply] using hv
+      renameEquiv_apply, FormalVanishingThrough, VanishesThrough] using hv
 
 end GenericRigidity.Local

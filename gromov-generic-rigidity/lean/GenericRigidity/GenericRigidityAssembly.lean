@@ -155,7 +155,8 @@ theorem genericMetricRigidity_maximal_of_nonzero_localPolynomial
   have hq : 0 < qmax := by omega
   have hD : n < D := sourceDim_lt_card_jetVariables n qmax s hq
   have hdim : Module.finrank ℝ (OrdinaryJet n qmax (s + 1)) = D := by
-    simp [D, OrdinaryJet, Module.finrank_pi_fintype, Fintype.card_prod]
+    rw [finrank_ordinaryJet]
+    simp only [D, Fintype.card_prod, Fintype.card_fin, card_jetIndex]
   refine genericMetricRigidity_maximal_of_localPolynomial hn r m (D - (n + 1)) ha
     hend (by rw [hdim]; omega) ?_ ?_
   · intro j hj

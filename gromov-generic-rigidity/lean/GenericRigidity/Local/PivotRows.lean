@@ -44,9 +44,11 @@ noncomputable def pivotRowEnumeration {r : Type*} {q : ℕ} (pivot : Fin q ↪ r
     (Fin q ⊕ {j : r // j ∉ Set.range pivot}) ≃ r := by
   classical
   exact (Equiv.sumCongr (Equiv.ofInjective pivot pivot.injective) (Equiv.refl _)).trans
-    (Equiv.sumCompl (Set.range pivot))
+    (Equiv.sumCompl (fun j : r => j ∈ Set.range pivot))
 
 @[simp] theorem pivotRowEnumeration_inl {r : Type*} {q : ℕ} (pivot : Fin q ↪ r) (i : Fin q) :
-    pivotRowEnumeration pivot (.inl i) = pivot i := rfl
+    pivotRowEnumeration pivot (.inl i) = pivot i := by
+  classical
+  simp [pivotRowEnumeration, Equiv.sumCompl_apply_inl]
 
 end GenericRigidity.Local
