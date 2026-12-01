@@ -40,7 +40,8 @@ private theorem pderiv_ne_zero_of_mem_vars {ι : Type} (P : MvPolynomial ι ℝ)
     · simp [Finsupp.single_eq_of_ne hk]
   intro hz
   have hc := congrArg (fun Q : MvPolynomial ι ℝ => Q.coeff (m - Finsupp.single i 1)) hz
-  simp only [coeff_pderiv, tsub_add_cancel_of_le hle, coeff_zero] at hc
+  change (pderiv i P).coeff (m - Finsupp.single i 1) = 0 at hc
+  rw [coeff_pderiv, tsub_add_cancel_of_le hle] at hc
   exact (mem_support_iff.mp hm) ((mul_eq_zero.mp hc).resolve_right (by positivity))
 
 /-- If substitution is injective on the complementary variables, a relation

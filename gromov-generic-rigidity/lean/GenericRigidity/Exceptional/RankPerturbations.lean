@@ -8,7 +8,7 @@ public section
 namespace GenericRigidity
 
 open Set Module
-open scoped ContDiff Matrix.Norms.Elementwise
+open scoped ContDiff
 
 /-- First derivatives and unordered second derivatives form the rows. -/
 abbrev DerivativeRows (n : ℕ) := Fin n ⊕ Sym2 (Fin n)
@@ -16,7 +16,7 @@ abbrev DerivativeRows (n : ℕ) := Fin n ⊕ Sym2 (Fin n)
 /-- The change in derivative rows produced by a quadratic perturbation with
 constant Hessian. The first block changes by the Hessian applied to the base
 point, and the second block is constant. -/
-def translateQuadraticRows {n q : ℕ} (x : Fin n → ℝ)
+@[expose] def translateQuadraticRows {n q : ℕ} (x : Fin n → ℝ)
     (A : Matrix (DerivativeRows n) (Fin q) ℝ) :
     Matrix (DerivativeRows n) (Fin q) ℝ :=
   fun r a => match r with
@@ -40,16 +40,20 @@ theorem contDiff_translateQuadraticRows {n q : ℕ} :
   intro r
   apply contDiff_pi.mpr
   intro a
+  have hsnd : ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
+      z.2) := contDiff_snd
+  have hfst : ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
+      z.1) := contDiff_fst
   cases r with
   | inl i =>
     simp only [translateQuadraticRows]
-    apply ContDiff.add (contDiff_pi.mp (contDiff_pi.mp contDiff_snd (.inl i)) a)
+    apply ContDiff.add (contDiff_pi.mp (contDiff_pi.mp hsnd (.inl i)) a)
     apply ContDiff.sum
     intro j _
-    exact (contDiff_pi.mp contDiff_fst j).mul
-      (contDiff_pi.mp (contDiff_pi.mp contDiff_snd (.inr (Sym2.mk i j))) a)
+    exact (contDiff_pi.mp hfst j).mul
+      (contDiff_pi.mp (contDiff_pi.mp hsnd (.inr (Sym2.mk i j))) a)
   | inr ij =>
-    exact contDiff_pi.mp (contDiff_pi.mp contDiff_snd (.inr ij)) a
+    exact contDiff_pi.mp (contDiff_pi.mp hsnd (.inr ij)) a
 
 /-- Dense quadratic coefficient choices make every derivative row matrix span
 over a fixed coordinate subset, provided the rank-deficient locus has

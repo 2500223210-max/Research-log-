@@ -133,7 +133,7 @@ theorem dimH_prod_univ_le_of_countable_differentiable_cover
     dimH (s ×ˢ (univ : Set K)) ≤ d + (finrank ℝ K : ℝ≥0∞) := by
   rw [← Nat.cast_add]
   refine dimH_le_of_countable_differentiable_cover
-    (fun i z : E i × K => (f i z.1, z.2))
+    (fun i (z : E i × K) => (f i z.1, z.2))
     (fun i => ((hf i).comp differentiable_fst).prodMk differentiable_snd)
     (fun i => by rw [Module.finrank_prod]; exact Nat.add_le_add_right (hd i) _) ?_
   rintro ⟨y, z⟩ hyz
@@ -143,14 +143,12 @@ theorem dimH_prod_univ_le_of_countable_differentiable_cover
 
 section RectangularMatrices
 
-open scoped Matrix.Norms.Elementwise
-
 variable {rows cols : Type*} [Fintype rows] [Fintype cols] [DecidableEq cols]
 
 /-- Matrices that fail the row-span condition lie in the finite union of
 charts obtained by fixing a nonzero entry of an annihilating covector. -/
 theorem dimH_rankDeficient_rows_le :
-    dimH {A : Matrix rows cols ℝ | Submodule.span ℝ (range A.row) ≠ ⊤} ≤
+    dimH {A : rows → cols → ℝ | Submodule.span ℝ (range (Matrix.row A)) ≠ ⊤} ≤
       ((Fintype.card rows * (Fintype.card cols - 1) +
         (Fintype.card cols - 1) : ℕ) : ℝ≥0∞) := by
   refine dimH_le_of_countable_differentiable_cover

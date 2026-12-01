@@ -115,7 +115,7 @@ def weightedHessianEntries (w b : ι → ι → K) : K :=
 
 /-- Twice the symmetric product of two covectors. The range is unchanged by this
 normalization when two is nonzero. -/
-def hessianCovectorProduct (x η : ι → K) (i j : ι) : K :=
+@[expose] def hessianCovectorProduct (x η : ι → K) (i j : ι) : K :=
   x i * η j + η i * x j
 
 omit [Fintype ι] [DecidableEq ι] [Infinite K] in
@@ -303,7 +303,7 @@ theorem hessianCovectorProduct_eq_zero_of_diag [NeZero (2 : K)]
 /-- Assemble the model Hessian from the coefficients of (Ax_ix_j), (Bx_i),
 and (ABx_i). The first family is indexed by a symmetric zero-diagonal array,
 with one coefficient for each unordered pair. -/
-def hessianGraphForm {k : ℕ} (p : Fin k → Fin k → K) (q r : Fin k → K) :
+@[expose] def hessianGraphForm {k : ℕ} (p : Fin k → Fin k → K) (q r : Fin k → K) :
     HessianGraphCoord k → HessianGraphCoord k → K
   | .inl i, .inl j => p i j
   | .inl i, .inr false | .inr false, .inl i => (∑ j, p i j) + r i
@@ -418,3 +418,4 @@ theorem hessian_graph_pencil_nonzero [NeZero (2 : K)] (k : ℕ) :
   simpa [b] using (NeZero.ne (2 : K))
 
 end GenericRigidity
+

@@ -1,6 +1,7 @@
 module
 
 public import GenericRigidity.Jets.Metric
+public import Mathlib.Algebra.MvPolynomial.CommRing
 public import Mathlib.Analysis.Calculus.Deriv.Add
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Data.Finsupp.Weight
@@ -195,7 +196,7 @@ def tangentTest (ξ η : Fin n → ℝ) (Γ : Sym2 (Fin n) → Fin n → SourceP
 private theorem coordinate_sub (P Q : SourcePolynomial n) (α : MultiIndex n) :
     polynomialCoordinate (P - Q) α =
       polynomialCoordinate P α - polynomialCoordinate Q α := by
-  simp [polynomialCoordinate, coeff_sub, mul_sub]
+  simp [polynomialCoordinate, MvPolynomial.coeff_sub, mul_sub]
 
 theorem tensorJet_tangent_test (ξ η : Fin n → ℝ)
     (Γ : Sym2 (Fin n) → Fin n → SourcePolynomial n) :
@@ -241,7 +242,7 @@ private theorem hasDerivAt_eval_curve {ι : Type*} [Fintype ι] (P : MvPolynomia
   induction P using MvPolynomial.induction_on with
   | C r => simpa [linearization, pderiv_C] using (hasDerivAt_const (0 : ℝ) r)
   | add P Q hp hq =>
-    simpa [linearization, add_mul, Finset.sum_add_distrib] using hp.add hq
+    simpa [linearization, add_mul, Finset.sum_add_distrib] using HasDerivAt.fun_add hp hq
   | mul_X P i hp =>
     convert hp.mul (hc i) using 1
     · funext t
@@ -300,7 +301,7 @@ private theorem polynomialMetricEntries_path {q : ℕ} (f w : Fin q → SourcePo
 private theorem coordinate_add (P Q : SourcePolynomial n) (α : MultiIndex n) :
     polynomialCoordinate (P + Q) α =
       polynomialCoordinate P α + polynomialCoordinate Q α := by
-  simp [polynomialCoordinate, coeff_add, mul_add]
+  simp [polynomialCoordinate, MvPolynomial.coeff_add, mul_add]
 
 /-- The common metric relation annihilates every variation of a polynomial map
 whose metric jet is the base point of the linearization. -/
@@ -326,8 +327,9 @@ theorem linearization_annihilates_metric_variation {q : ℕ}
     have h2 := ((hasDerivAt_id (0 : ℝ)).mul (hasDerivAt_id (0 : ℝ))).mul_const
       (polynomialCoordinate (polynomialMetricEntries w z.1) z.2.val)
     simpa [tensorJet, id, pow_two] using
-      ((hasDerivAt_const (0 : ℝ) (polynomialCoordinate (polynomialMetricEntries f z.1)
-        z.2.val)).add h1).add h2
+      HasDerivAt.fun_add (HasDerivAt.fun_add
+        (hasDerivAt_const (0 : ℝ) (polynomialCoordinate (polynomialMetricEntries f z.1)
+          z.2.val)) h1) h2
   · intro t
     let fₜ : Fin q → SourcePolynomial n := fun a => f a + C t * w a
     let u := Function.uncurry (polynomialMapJet (K+1) fₜ)

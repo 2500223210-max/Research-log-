@@ -29,7 +29,7 @@ private theorem coordinatePartial_comm {f : (Fin n → ℝ) → ℝ}
     (hf : ContDiff ℝ ∞ f) (i j : Fin n) :
     coordinatePartial i (coordinatePartial j f) = coordinatePartial j (coordinatePartial i f) := by
   funext x
-  have h := hf.contDiffAt.isSymmSndFDerivAt (x := x) (by simp; exact WithTop.coe_le_coe.mpr le_top)
+  have h := hf.contDiffAt.isSymmSndFDerivAt (x := x) (by simp <;> exact WithTop.coe_le_coe.mpr le_top)
   have hd : ContDiff ℝ ∞ (fderiv ℝ f) := hf.fderiv_right (by simp)
   have hj : HasFDerivAt (coordinatePartial j f)
       ((ContinuousLinearMap.apply ℝ ℝ (Pi.single j 1)).comp (fderiv ℝ (fderiv ℝ f) x)) x := by
@@ -93,9 +93,9 @@ private theorem contDiff_finsetSum {ι : Type*} (S : Finset ι)
     ContDiff ℝ ∞ (∑ a ∈ S, f a) := by
   classical
   induction S using Finset.induction_on with
-  | empty => simpa using (contDiff_const (c := (0 : ℝ)) :
+  | empty => simpa only [Finset.sum_empty, Pi.zero_def] using (contDiff_const (c := (0 : ℝ)) :
       ContDiff ℝ ∞ (fun _ : Fin n → ℝ => (0 : ℝ)))
-  | insert a S ha ih => simpa only [Finset.sum_insert ha] using (hf a).add ih
+  | insert a S ha ih => simpa only [Finset.sum_insert ha, Pi.add_def] using (hf a).add ih
 
 private theorem coordinatePartials_finsetSum {ι : Type*} (S : Finset ι)
     (f : ι → (Fin n → ℝ) → ℝ) (hf : ∀ a, ContDiff ℝ ∞ (f a))
@@ -107,7 +107,7 @@ private theorem coordinatePartials_finsetSum {ι : Type*} (S : Finset ι)
       simp only [Finset.sum_empty]
       induction l with
       | nil => rfl
-      | cons i l ih => simpa [coordinatePartials] using ih
+      | cons i l ih => simpa [coordinatePartials, Pi.zero_def] using ih
   | insert a S ha ih =>
       simp only [Finset.sum_insert ha]
       rw [coordinatePartials_add (hf a) (contDiff_finsetSum S f hf), ih]
@@ -274,8 +274,23 @@ theorem inducedMetricJet_eq_eval_metricJetFamily {f : (Fin n → ℝ) → Fin q 
     rw [metricJetFamily_mk, eval_metricJetPoly]
     exact coordinatePartials_inducedMetric_eq_metricJet hf x i j α
 
+/-- A polynomial identity of formal metric jets holds for the actual pullback
+metric of every smooth map. -/
+theorem eval_inducedMetricJet_of_relation {f : (Fin n → ℝ) → Fin q → ℝ}
+    (hf : ContDiff ℝ ∞ f) (x : Fin n → ℝ) (P : MvPolynomial (MetricVariable n s) ℝ)
+    (hP : MvPolynomial.aeval (metricJetFamily q s) P = 0) :
+    MvPolynomial.eval (inducedMetricJet s f x) P = 0 := by
+  let u := Function.uncurry (jetAt (s + 1) f x)
+  have h := congrArg (MvPolynomial.aeval u) hP
+  rw [MvPolynomial.comp_aeval_apply, map_zero] at h
+  rw [show inducedMetricJet s f x = fun z => MvPolynomial.eval u (metricJetFamily q s z)
+    from funext (inducedMetricJet_eq_eval_metricJetFamily hf x)]
+  simpa only [MvPolynomial.aeval_eq_eval] using h
+
 end
 end GenericRigidity.Jets
+
+
 
 
 

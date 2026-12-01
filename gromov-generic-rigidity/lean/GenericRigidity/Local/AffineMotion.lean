@@ -75,8 +75,7 @@ theorem DirectionalDerivatives.ofContDiff_second_comm {f : E → F}
   rw [heval, heval]
   have hsymm : IsSymmSndFDerivAt ℝ f x := by
     apply hf.contDiffAt.isSymmSndFDerivAt
-    simp
-    exact WithTop.coe_le_coe.mpr (show (2 : ℕ∞) ≤ ⊤ from le_top)
+    simp <;> exact WithTop.coe_le_coe.mpr (show (2 : ℕ∞) ≤ ⊤ from le_top)
   exact hsymm.eq (direction j) (direction i)
 
 private theorem eq_zero_of_spanning
@@ -202,9 +201,8 @@ theorem preserves_inner_of_metric
       (S.hasFDerivAt.comp x (jf.hasDSecond x hx j))
     have heq : (fun y => ⟪jf.first i y, S (jf.first j y)⟫) =ᶠ[𝓝 x] Function.const E 0 :=
       eventually_of_mem (hopen.mem_nhds hx) fun y hy => hz y hy i j
-    have he := h.fderiv.symm.trans (heq.fderiv_eq (𝕜 := ℝ))
-    rw [fderiv_const] at he
-    simpa only [ContinuousLinearMap.comp_apply, ContinuousLinearMap.prod_apply,
+    have he := h.unique (hasFDerivAt_zero_of_eventually_const 0 heq)
+    simpa only [ContinuousLinearMap.comp_apply, Function.comp_apply, ContinuousLinearMap.prod_apply,
       fderivInnerCLM_apply, ContinuousLinearMap.zero_apply, jf.second_eq x hx] using
       congrArg (fun L : E →L[ℝ] ℝ => L (direction k)) he
   have hmix (x : E) (hx : x ∈ chart) (i j k : ι) :
@@ -229,8 +227,7 @@ theorem preserves_inner_of_metric
     have h := S.hasFDerivAt.comp x (jf.hasDSecond x hx i)
     have heq : (fun y => S (jf.first i y)) =ᶠ[𝓝 x] Function.const E 0 :=
       eventually_of_mem (hopen.mem_nhds hx) fun y hy => hfirst y hy i
-    have he := h.fderiv.symm.trans (heq.fderiv_eq (𝕜 := ℝ))
-    rw [fderiv_const] at he
+    have he := h.unique (hasFDerivAt_zero_of_eventually_const 0 heq)
     simpa only [ContinuousLinearMap.comp_apply, jf.second_eq x hx,
       ContinuousLinearMap.zero_apply] using
       congrArg (fun L : E →L[ℝ] F => L (direction j)) he
