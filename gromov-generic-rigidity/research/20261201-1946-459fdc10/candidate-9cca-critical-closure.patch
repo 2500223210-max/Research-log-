@@ -1,0 +1,24 @@
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CriticalJetClosure.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CriticalJetClosure.lean
+@@ -72,17 +72,18 @@
+       (Fintype.card (Fin q × JetIndex n (s + 1)) - (n + 1))
+       (criticalBadFiber R (pderiv z₀ R))) := by
+   apply exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
+-  intro P hP
+   classical
+   let V := Fin q × JetIndex n (s + 1)
+   let M : MvPolynomial V ℝ := rename liftJetVariable (pderiv z₀ R)
+   let L := Localization.Away M
+   let I : Ideal L := (criticalJetIdeal R).map (algebraMap (MvPolynomial V ℝ) L)
+   let A := L ⧸ I
+-  let P' : Ideal A := P
++  change ∀ P' : Ideal A, P'.IsPrime → Algebra.trdeg ℝ (A ⧸ P') ≤
++    ((Fintype.card V - (n + 1) : ℕ) : Cardinal)
++  intro P' hP
+   letI : P'.IsPrime := hP
+   let ψ : L →ₐ[ℝ] (A ⧸ P') := (Ideal.Quotient.mkₐ ℝ P').comp (Ideal.Quotient.mkₐ ℝ I)
+-  let u := localizedCoordinates M ψ
++  let u : V → (A ⧸ P') := localizedCoordinates (A := A ⧸ P') M ψ
+   let v := ψ (IsLocalization.Away.invSelf (S := L) M)
+   have hψ : Function.Surjective ψ :=
+     Ideal.Quotient.mk_surjective.comp Ideal.Quotient.mk_surjective

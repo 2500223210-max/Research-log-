@@ -1,0 +1,86 @@
+Base: 71d3ad5aa1f0e0d1bdb33f4e1895bdd11e53a7d0
+Scope: pinned global genericity compatibility; text checked, not compiled.
+
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetAvoidance.lean b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetAvoidance.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetAvoidance.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetAvoidance.lean
+@@ -10,6 +10,8 @@
+ 
+ open Set Jets MvPolynomial Whitney Module
+ open scoped ContDiff
++
++universe v
+ 
+ variable {n q s : ℕ}
+ 
+@@ -38,7 +40,7 @@
+       (differentiable_snd.differentiableOn.sub
+         (hbase.comp differentiable_fst.differentiableOn fun _ hz => hz.1))
+   · intro i
+-    simpa only [Module.finrank_pi_fintype, Fintype.card_fin] using Nat.add_le_add_left (c.dim_le i) n
++    simpa only [Module.finrank_fin_fun] using Nat.add_le_add_left (c.dim_le i) n
+ 
+ /-- Flattened jet indices and the componentwise notation represent the same
+ finite vector space. -/
+@@ -48,19 +50,20 @@
+     ContinuousLinearMap.proj (a, α)
+ 
+ theorem curryJet_apply (u : (Fin q × JetIndex n s) → ℝ) (a : Fin q) (α : JetIndex n s) :
+-    curryJet u a α = u (a, α) := rfl
++    curryJet u a α = u (a, α) := by
++  simp only [curryJet, ContinuousLinearMap.pi_apply, ContinuousLinearMap.proj_apply]
+ 
+ /-- The rectangular indexing in `jetAt` transports a countable chart cover
+ of the flattened jet fiber to the corresponding exceptional set. -/
+-theorem CountableDifferentiableCover.of_uncurryJet
++noncomputable def CountableDifferentiableCover.of_uncurryJet
+     {d : ℕ} {B : Set ((Fin q × JetIndex n s) → ℝ)}
+-    (c : CountableDifferentiableCover ((Fin q × JetIndex n s) → ℝ) d B) :
+-    CountableDifferentiableCover (OrdinaryJet n q s) d
++    (c : CountableDifferentiableCover.{0,v} ((Fin q × JetIndex n s) → ℝ) d B) :
++    CountableDifferentiableCover.{0,v} (OrdinaryJet n q s) d
+       {z | Function.uncurry z ∈ B} := by
+   apply (c.image curryJet).restrict
+   intro z hz
+   refine ⟨Function.uncurry z, hz, ?_⟩
+   funext a α
+-  rfl
++  exact curryJet_apply (Function.uncurry z) a α
+ 
+ end GenericRigidity.Exceptional
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
+@@ -81,7 +81,7 @@
+     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
+     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n q (s + 1)))
+     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
+-      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))) :
++      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))) :
+     ∃ O : Set SmoothMap, (strongTopology E M F).IsOpen O ∧
+       @Dense _ (strongTopology E M F) O ∧
+       ∀ f ∈ O, Dense (chartPolynomialGood C f (r 0)) := by
+@@ -106,9 +106,9 @@
+   intro f hf
+   apply dense_chartPolynomialGood_of_avoids C f r m ha hend
+   intro j hj i x hx hbad
+-  have hread := rankOrdinaryJetReadout_derivativesInChart_eq_jetAt X Y f (C.chart i)
++  have hread := rankOrdinaryJetReadout_derivativesInChart_eq_jetAt (s := s + 1) X Y f (C.chart i)
+     (C.compatible i) (C.block_subset_source i hx)
+-  have hb := hf i hx
++  have hb := hf i x hx
+   apply hb
+   apply mem_iUnion.mpr
+   refine ⟨⟨j, hj⟩, ?_⟩
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean b/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
+@@ -32,7 +32,7 @@
+     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
+     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n qmax (s + 1)))
+     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
+-      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))
++      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))))
+     (hlocal : ∀ {U : Set (Fin n → ℝ)} {f g : (Fin n → ℝ) → Fin qmax → ℝ}
+       {x : Fin n → ℝ}, IsOpen U → ContDiffOn ℝ ∞ f U → ContDiffOn ℝ ∞ g U →
+       x ∈ U → (∀ i j, EqOn (ChartBridge.inducedMetricCoeff f i j)

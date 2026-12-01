@@ -1,0 +1,36 @@
+Base: 9cca913d9dd1c596c95d94d8c0974304c0f55bcf
+Scope: type the local descent step and close two hcover binders; text checked, not compiled.
+
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean
+@@ -51,7 +51,7 @@
+     change WithLp.toLp 2 (X (e p)) ∈ e.target
+     exact e.map_source (hs hp)
+   have hf := (contDiffOn_euclideanChartCoordinates e (C.compatible i) f).mono hsub
+-  have havoid' j hj : ∀ z ∈ U,
++  have havoid' (j : ℕ) (hj : j < m) : ∀ z ∈ U,
+       Function.uncurry (jetAt (s + 1) (euclideanChartCoordinates e f) z) ∉
+         criticalBadFiber (r j) (r (j + 1)) := by
+     rintro _ ⟨_, ⟨p, hp, rfl⟩, rfl⟩
+@@ -81,7 +81,7 @@
+     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
+     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n q (s + 1)))
+     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
+-      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))) :
++      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))) :
+     ∃ O : Set SmoothMap, (strongTopology E M F).IsOpen O ∧
+       @Dense _ (strongTopology E M F) O ∧
+       ∀ f ∈ O, Dense (chartPolynomialGood C f (r 0)) := by
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean b/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/GenericRigidityAssembly.lean
+@@ -32,7 +32,7 @@
+     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
+     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n qmax (s + 1)))
+     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
+-      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))
++      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))))
+     (hlocal : ∀ {U : Set (Fin n → ℝ)} {f g : (Fin n → ℝ) → Fin qmax → ℝ}
+       {x : Fin n → ℝ}, IsOpen U → ContDiffOn ℝ ∞ f U → ContDiffOn ℝ ∞ g U →
+       x ∈ U → (∀ i j, EqOn (ChartBridge.inducedMetricCoeff f i j)

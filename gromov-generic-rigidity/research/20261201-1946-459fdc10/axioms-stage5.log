@@ -1,0 +1,728 @@
+'GenericRigidity.Globalization.exists_basis_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.clm_ext_of_spanning_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_interpolant_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_fderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_locally_constant_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_mfderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.mfderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.isLocallyConstant_of_mfderiv_eq_zero_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_locally_constant_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.iteratedFDeriv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.contDiffAt_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.affine_eq_of_eventuallyEq_of_derivativeColumn_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_linearIsometryEquiv_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_of_unique_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn.derivativeColumn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_eq_zero_of_matchesThroughThreeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_affine_of_matchesThroughThreeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.bilinear_eq_zero_of_tangent_gram_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eventually_span_eq_top_of_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_open_derivativeColumn_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.evalMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_rank_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_kernel_span_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_simultaneous_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.evalFractionMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_common_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_fraction_kernel_span_locus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_matching_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_coordinateGram_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.twice_inner_second_first_eq_metric_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_second_first_eq_of_metric_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_normal_residual_eq_of_metric_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_common_symmetric_tangent_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_fderiv_comp_eq_of_pullbackMetric_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_global_motion_of_dense_matches_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_jet_match_of_scalar_basis_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_jet_match_of_scalar_affine_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.basisWordJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_jet_match_of_scalar_jet_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidual_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidual_ker_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidual_rows_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.row_equivalence_of_annihilating_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidualNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_rowResidualNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidual_eq_evalFractionMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.contDiff_eval_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_rowResidual_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryJetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryJetEquiv_apply_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.multiFactorial_ordinaryIndexEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.taylorPolynomial_ordinaryJetEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.jetAt_ordinaryTaylorPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.DerivativeRow' does not depend on any axioms
+'GenericRigidity.LocalRigidity.applyDerivativeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.scalarTaylorBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.JetParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.universalTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.specialize_universalTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.spatialRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.spatialResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.scalarTaylorRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.polynomialProlongation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_polynomialProlongation_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eval_polynomialProlongation_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.spatialResidual_mul_spatialRows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.component_mem_polynomialProlongation_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.valueMultiIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.oneScalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.one_mem_polynomialProlongation_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.affineScalarJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.pivotJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_pivotJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.affineScalarJets_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_polynomialProlongation_kernel_locus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.jetIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.partialWord_vanishes_iff_mem_jetIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.truncatedJetUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.cleared_row_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.truncated_row_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.truncated_row_equivalence_of_annihilating_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_polynomialProlongation_ker_iff_model_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_prolongation_locus_of_model_nullity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.weightedHessianSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.hessianPencilMember' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.weightedHessianSpace_of_pencil_on_principalOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.weightedHessianSpace_iff_pencil_on_principalOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hessianPencil_two_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.gramOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.gramOperator_isInvertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_inverse_gramOperator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.metricTangentLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricTangentLift_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.inner_metricTangentLift_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_metricTangentLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_coordinateGram_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_oneForm_eq_lift_pairings' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_coordinateGram_metricTangentLift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateTangentCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateTangentCorrection_normal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_coordinateTangentCorrection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_coordinateGram_tangentVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.ambientComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_ambientComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_ambientComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_coordinateGram_componentVariation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.testOneForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_testOneForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_testOneForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGramVariationsSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_coordinateGram_variations_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGram_variations_sub_zero_and_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGram_affine_variation_eq_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_coordinateGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.testedCovariantHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.variationQuadraticCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_testedCovariantHessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.contDiffOn_variationQuadraticCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGramVariationsSub_eq_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.iteratedFDeriv_coordinateGramVariationsSub_eq_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_iteratedFDeriv_coordinateGramVariationsSub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.iteratedFDeriv_centered_pow_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.iteratedFDeriv_centered_pow_mul_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.iteratedFDeriv_centered_pow_mul_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_purePower_hessian_metric_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasDerivAt_purePower_tangent_metric_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.selectedMetricJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.selectedMetricJet_eq_of_gram_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.differentiableAt_selectedMetricJet_variation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_relation_tangent_symbol_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_relation_hessian_symbol_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.indexOfBasisWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryToWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryToWord_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_global_smooth_germ_of_contDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.ordinaryToWord_jetAt_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.basisWordJet_mem_span_of_ordinary_jet_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_jet_match_of_ordinary_jet_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_jet_match_of_ordinary_jet_span_in_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_first_second_match_of_normal_hessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_affine_two_jet_of_normal_hessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_ordinary_jet_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_ordinary_jet_span_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_global_motion_of_dense_ordinary_jet_spans' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.centerGraphPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.centerGraphPolynomial_X' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.centerGraphPolynomial_pderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.centerGraphPolynomial_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.partialWord_centerGraphPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.Equation' does not depend on any axioms
+'GenericRigidity.LocalRigidity.GraphRows.PicksMixedRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.mixedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.equationMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelEquationMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelEquationMatrix_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.finiteGraphResidual_eq_centered_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelParameterJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.taylor_modelParameterJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelEquationMatrix_annihilates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.mem_prolongation_ker_iff_finiteGraphKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.finrank_prolongation_model_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.PicksMixedRows.pair_eq_of_pick_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.equationPivot' does not depend on any axioms
+'GenericRigidity.LocalRigidity.GraphRows.PicksMixedRows.equationPivot_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelEquationMatrix_pivot_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelEquationMatrix_rows_independent_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_prolongation_kernel_locus_at_graph_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanTuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableOrder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricVariableDirections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanMetricJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanMetricJet_eq_eval_metricJetFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eval_euclideanMetricJet_eq_zero_of_relation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.polynomialMetricSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.polynomial_tangent_symbol_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.polynomial_hessian_symbol_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_row_partition_of_independent_cols' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.primary_graphSpace_eq_solutionSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ModelComponent' depends on axioms: [propext, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.modelTarget' does not depend on any axioms
+'GenericRigidity.LocalRigidity.GraphRows.card_modelComponent_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.componentEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.coordinateFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.coordinateFamily_mem_solutionSpace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.PackedDerivativeRow' does not depend on any axioms
+'GenericRigidity.LocalRigidity.GraphRows.unpackDerivativeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.packedMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.packedMixed_picks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.packedModelMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.packedModelMatrix_cols_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_graph_scalar_kernel_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.PrimaryParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.parameterIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.boundedParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.primaryPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_primaryPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.primaryProlongation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_primaryProlongation_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.scalarIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.scalarIndexEquiv_oneScalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.map_affineScalarJets_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.primaryProlongation_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_primaryPivot_eq_derivativeColumn_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeColumn_span_of_primaryPivot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.primaryModelJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.primaryModelJet_eq_jetAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_primary_graph_scalar_kernel_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.scalarKernelChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.coordinateJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.scalarChartOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.coordinate_derivativeColumn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.derivativeColumn_span_of_scalarChart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_local_motion_of_scalarChart_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_motion_germ_of_scalarChart_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.at_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.ScalarKernelChart.regular' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.pencil_eq_ker_of_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.mem_pencils_on_principalOpen_of_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_hessianSpace_of_polynomial_pencil_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.symmetricMetricSymbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.metricSymbolPairPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.coeff_metricSymbolPairPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eval_metricSymbolPairPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_nonzero_principalOpen_symmetricMetricSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.polynomialMetricSymbol_eq_symmetricMetricSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanCovectorOfCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanCovectorOfCoordinates_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.symmetricMetricSymbol_eq_polynomialMetricSymbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.canonicalNormalPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.normalHessianPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.scalarCovariantHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.canonicalNormalPart_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.normalHessianPairing_canonicalNormalPart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_range_normalHessianPairing_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.normalHessianPairing_range_eq_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.normalHessianPairing_eq_covariantHessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.normalHessianPairing_range_eq_covariantHessian_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_first_second_match_of_covariantHessian_mem_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_affine_two_jet_of_covariantHessian_mem_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.symbolCoordinateBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.symbolCoordinateBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.hessianCoordinateTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.symmetric_bilinear_eq_of_hessianCoordinateTable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.scalarCovariantHessianBilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.scalarCovariantHessian_symmetric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateNormalHessianSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateHessianPencilMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.HasSeparatingHessianPencils' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.mem_coordinateNormalHessianSpace_of_common_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_range_normalHessianPairing_of_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_range_normalHessianPairing_of_common_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_first_second_match_of_common_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_affine_two_jet_of_common_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.commonJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.commonJetPolynomial_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_commonJetPolynomial_jetAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eval_commonJetPolynomial_jetAt_ne_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_simultaneous_taylorJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_simultaneous_taylorJet_of_separate_witnesses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanMetricJet_congr_of_eventuallyEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanCoordinateJet_eq_of_eventuallyEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.euclideanMetricJet_eq_eval_metricJetFamily_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.metricSymbolCondition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.eval_metricSymbolCondition_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_nonzero_symbol_on_metricSymbolCondition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_positive_metric_relation_with_symbol_locus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.rawEuclideanJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rawEuclideanJet_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeColumn_mem_range_of_affine_two_jet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.reordered_rowResidualNumerator_mulVec_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeColumn_mem_range_of_common_symbol_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eliminatedJet_eq_zero_of_common_symbol_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.rowResidualNumerator_eq_zero_of_common_symbol_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eqOn_raw_eliminatedJet_zero_of_common_symbol' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeRowExponent_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeRowIndex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.UnusedDerivativeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowIndexPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowIndexPartition_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rowIndexPartition_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeRankFiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeRankFiberEquiv_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeMatrix_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.rankDeficient_jet_eq_preimage_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.card_unusedDerivativeIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_smooth_derivativeMatrix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.isClosed_rankDeficient_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.graphHessianReadback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.graphHessianReadback_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.mem_range_graphHessianReadback_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.map_graphCoordinateTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.map_graphCoordinatePencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.graphCoordinatePencil_codim_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.hasSeparatingHessianPencils_of_graph_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.range_fderiv_le_ker_normalHessianPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_range_normalHessianPairing_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.ker_normalHessianPairing_eq_range_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_range_normalHessianPairing_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.ker_hessianCoordinateTable_comp_normalHessianPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_coordinateNormalHessianSpace_eq_pairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_coordinateNormalHessianSpace_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_coordinateNormalHessianSpace_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_coordinateHessianPencil_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateNormalHessianSpace_eq_bot_of_equal_dimension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.finrank_coordinateHessianPencil_add_one_of_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.rowIndex_range_eq_firstSecondSelector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.derivativeMatrix_rank_eq_firstSecondSelector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.dimH_derivativeMatrix_rank_add_n_add_two_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.GraphRows.exists_global_motion_of_full_rank_and_scalarChart_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,41 @@
+{
+  "checked_at_utc": "2026-12-01T13:56:19.579907+00:00",
+  "merges": [
+    {
+      "merge_commit": "00a43b91bb83f6b44753474f7fcd684a69661077",
+      "published_dependency_parent": "833c2b9c16526a78200609a5dd4a2cb609429310",
+      "incoming_paths": 57,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "e70e91a2ec3f526295593a9744c2b2afbf498c20"
+    },
+    {
+      "merge_commit": "40718b4823f65f328b66ad840d1a8e82e9e61503",
+      "published_dependency_parent": "854be95577608ffec3be1871f5e45bb92e232de8",
+      "incoming_paths": 106,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "7caf68a5a1c0d4813d6bb6fe7605e9cd9b6c4467"
+    },
+    {
+      "merge_commit": "5a283de27f68bc9d7a198c6d4be0f814e38da655",
+      "published_dependency_parent": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+      "incoming_paths": 94,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "c34beafb7f4147461e75b0846d5719dcbc272763"
+    },
+    {
+      "merge_commit": "efe75d3d0ba8d2f4b5139d02744177d19142780b",
+      "published_dependency_parent": "a897bc6968f0e4d8911031181109c26e014457fc",
+      "incoming_paths": 131,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "148f56077927dc739c4424885ea5bdb35296fd40"
+    },
+    {
+      "merge_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+      "published_dependency_parent": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
+      "incoming_paths": 68,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "60b3839f20f6e7bdd1a502a1f994c610ec273969"
+    }
+  ],
+  "foreign_source_edits": false
+}

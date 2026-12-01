@@ -1,0 +1,7 @@
+--- a/gromov-generic-rigidity/lean/GenericRigidity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity.lean
+@@ -29,3 +29,4 @@
+ public import GenericRigidity.Topology.LocallyFiniteApproximation
+ public import GenericRigidity.Topology.TaylorPerturbation
+ public import GenericRigidity.Topology.TaylorTranslation
++public import GenericRigidity.LocalRigidity

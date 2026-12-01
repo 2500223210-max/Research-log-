@@ -1,0 +1,60 @@
+{
+  "checked_at_utc": "2026-12-01T14:21:00.814081+00:00",
+  "integration_base": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+  "fixed_dependencies": {
+    "coordinator_commit": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "primary_jet_dependency": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
+    "alternative_jet_dependency": "854be95577608ffec3be1871f5e45bb92e232de8",
+    "exceptional_jet_dependency": "a897bc6968f0e4d8911031181109c26e014457fc"
+  },
+  "entry_imports": [
+    "public import GenericRigidity.LocalRigidity"
+  ],
+  "entry_import_in_isolated_copy_only": true,
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 1629.89,
+      "isolated_project": "/workspace/scratch/c0caf1e2736d/integration-stage5",
+      "log": "build-stage5.log",
+      "jobs": 6614
+    },
+    {
+      "command": [
+        "/workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean",
+        "-j1",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/audit-stage5.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 17.97,
+      "isolated_project": "/workspace/scratch/c0caf1e2736d/integration-stage5",
+      "log": "axioms-stage5.log"
+    },
+    {
+      "command": [
+        "/workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean",
+        "-j1",
+        "/workspace/scratch/c0caf1e2736d/Research-log-/gromov-generic-rigidity/research/20261201-1946-459fdc10/signatures-stage5.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 3.58,
+      "isolated_project": "/workspace/scratch/c0caf1e2736d/integration-stage5",
+      "log": "signatures-stage5.log"
+    }
+  ],
+  "ci": "No new cloud CI claim; pinned actual default-entry build and transitive audit of every own named public declaration.",
+  "axiom_allowlist_passed": true,
+  "audited_public_declarations": 344,
+  "new_public_declarations": 151,
+  "axiom_free_declarations": 5,
+  "placeholder_scan_passed": true,
+  "source_hashes_matched": true,
+  "own_source_count": 45,
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "whole_main_theorem_proved": false
+}
