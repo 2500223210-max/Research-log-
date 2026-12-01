@@ -11,3 +11,5 @@ public import GenericRigidity.Exceptional.RankDimension
 public import GenericRigidity.Exceptional.RankCharts
 public import GenericRigidity.Local.HessianSymbol
 public import GenericRigidity.Jets.HighestRelation
+public import GenericRigidity.Jets.SmoothMetric
+public import GenericRigidity.Exceptional.RankPerturbations

@@ -68,7 +68,18 @@ names = [
     "GenericRigidity.Jets.exists_metricJet_highest_relation",
     "GenericRigidity.dimH_prod_univ_le_of_countable_differentiable_cover",
     "GenericRigidity.dimH_rankDeficient_rows_le",
-    "GenericRigidity.rankChart_dimension_sub"
+    "GenericRigidity.rankChart_dimension_sub",
+    "GenericRigidity.hessianCovectorProduct_eq_zero_of_diag",
+    "GenericRigidity.hessianGraphForm_exists_iff",
+    "GenericRigidity.hessianGraphForm_injective",
+    "GenericRigidity.hessian_graph_pencil_nonzero",
+    "GenericRigidity.Jets.coordinatePartials_perm",
+    "GenericRigidity.Jets.coordinatePartials_inducedMetric_polynomial_at_zero",
+    "GenericRigidity.Jets.coordinatePartials_inducedMetric_eq_metricJet",
+    "GenericRigidity.Jets.inducedMetricJet_eq_eval_metricJetFamily",
+    "GenericRigidity.translateQuadraticRows_neg_left",
+    "GenericRigidity.contDiff_translateQuadraticRows",
+    "GenericRigidity.dense_row_spanning_quadratic_perturbations"
 ]
 if not names:
     raise SystemExit("No worker Lean declarations were listed")

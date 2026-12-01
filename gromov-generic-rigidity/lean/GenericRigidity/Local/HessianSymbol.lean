@@ -289,5 +289,132 @@ theorem hessian_graph_recovery {k : ℕ} (b : HessianGraphCoord k → HessianGra
   weighted_hessian_recovery _ hessianGraphWeight_symm hessianGraphWeight_diag
     hessianGraphWeight_neighbor b hP
 
-end GenericRigidity
 
+omit [Fintype ι] [DecidableEq ι] [Infinite K] in
+/-- The diagonal forces a covector product in the model Hessian space to be zero. -/
+theorem hessianCovectorProduct_eq_zero_of_diag [NeZero (2 : K)]
+    (x η : ι → K) (hx : ∀ i, x i ≠ 0)
+    (h : ∀ i, hessianCovectorProduct x η i i = 0) : η = 0 := by
+  funext i
+  have hi := h i
+  rw [hessianCovectorProduct_diag, mul_eq_zero, mul_eq_zero] at hi
+  exact (hi.resolve_right (hx i)).resolve_left (NeZero.ne (2 : K))
+
+/-- Assemble the model Hessian from the coefficients of (Ax_ix_j), (Bx_i),
+and (ABx_i). The first family is indexed by a symmetric zero-diagonal array,
+with one coefficient for each unordered pair. -/
+def hessianGraphForm {k : ℕ} (p : Fin k → Fin k → K) (q r : Fin k → K) :
+    HessianGraphCoord k → HessianGraphCoord k → K
+  | .inl i, .inl j => p i j
+  | .inl i, .inr false | .inr false, .inl i => (∑ j, p i j) + r i
+  | .inl i, .inr true | .inr true, .inl i => q i + r i
+  | .inr a, .inr b => if a = b then 0 else ∑ i, r i
+
+omit [Fintype ι] [DecidableEq ι] [Infinite K] in
+private theorem weightedHessianEntries_graph_formula {k : ℕ}
+    (b : HessianGraphCoord k → HessianGraphCoord k → K)
+    (hs : ∀ i j, b i j = b j i) (hd : ∀ i, b i i = 0) :
+    weightedHessianEntries hessianGraphWeight b =
+      2 * ((∑ i : Fin k, ∑ j : Fin k, b (.inl i) (.inl j)) -
+        (∑ i : Fin k, b (.inr false) (.inl i)) + b (.inr false) (.inr true)) := by
+  have hXX (i j : Fin k) :
+      (if i = j then 0 else (2 : K)) * b (.inl i) (.inl j) =
+        2 * b (.inl i) (.inl j) := by
+    by_cases h : i = j
+    · subst j
+      simp [hd]
+    · simp [h]
+  simp only [weightedHessianEntries, Fintype.sum_sum_type, Fintype.sum_bool,
+    hessianGraphWeight, hXX, if_true, zero_mul, one_mul, neg_mul, add_zero, zero_add,
+    Finset.sum_add_distrib, ← Finset.mul_sum, Finset.sum_neg_distrib, Finset.sum_const_zero]
+  simp [hs (.inr true) (.inr false), fun i : Fin k => hs (.inl i) (.inr false)]
+  ring
+
+omit [Fintype ι] [DecidableEq ι] [Infinite K] in
+/-- The graph's normal Hessian coefficients are determined in order by the
+(x_i x_j), (A x_i), and (B x_i) entries. Their remaining mixed entry is
+precisely the weighted constraint. -/
+theorem hessianGraphForm_exists_iff [NeZero (2 : K)] {k : ℕ}
+    (b : HessianGraphCoord k → HessianGraphCoord k → K)
+    (hs : ∀ i j, b i j = b j i) (hd : ∀ i, b i i = 0) :
+    (∃ (p : Fin k → Fin k → K) (q r : Fin k → K),
+      (∀ i j, p i j = p j i) ∧ (∀ i, p i i = 0) ∧ hessianGraphForm p q r = b) ↔
+      weightedHessianEntries hessianGraphWeight b = 0 := by
+  rw [weightedHessianEntries_graph_formula b hs hd, mul_eq_zero,
+    or_iff_right (NeZero.ne (2 : K))]
+  constructor
+  · rintro ⟨p, q, r, -, -, rfl⟩
+    simp [hessianGraphForm, Finset.sum_add_distrib, sub_eq_add_neg]
+  · intro h
+    let p : Fin k → Fin k → K := fun i j => b (.inl i) (.inl j)
+    let r : Fin k → K := fun i => b (.inr false) (.inl i) - ∑ j, p i j
+    let q : Fin k → K := fun i => b (.inr true) (.inl i) - r i
+    have hAB : (∑ i, r i) = b (.inr false) (.inr true) := by
+      dsimp [r, p]
+      rw [Finset.sum_sub_distrib]
+      apply sub_eq_zero.mp
+      convert congrArg Neg.neg h using 1 <;> ring
+    refine ⟨p, q, r, fun i j => hs _ _, fun i => hd _, ?_⟩
+    funext i j
+    cases i with
+    | inl i =>
+      cases j with
+      | inl j => rfl
+      | inr j =>
+        cases j
+        · simp [hessianGraphForm, r, hs (.inr false) (.inl i)]
+        · simp [hessianGraphForm, q, hs (.inr true) (.inl i)]
+    | inr i =>
+      cases j with
+      | inl j =>
+        cases i
+        · simp [hessianGraphForm, r]
+        · simp [hessianGraphForm, q]
+      | inr j =>
+        cases i <;> cases j <;>
+          simp [hessianGraphForm, hAB, hd, hs (.inr false) (.inr true)]
+
+
+omit [Fintype ι] [DecidableEq ι] [Infinite K] in
+/-- The three families of vertical graph coefficients are independently recovered
+from the (x_ix_j), (Ax_i), and (Bx_i) entries. -/
+theorem hessianGraphForm_injective {k : ℕ}
+    {p₁ p₂ : Fin k → Fin k → K} {q₁ q₂ r₁ r₂ : Fin k → K}
+    (h : hessianGraphForm p₁ q₁ r₁ = hessianGraphForm p₂ q₂ r₂) :
+    p₁ = p₂ ∧ q₁ = q₂ ∧ r₁ = r₂ := by
+  have hp : p₁ = p₂ := by
+    funext i j
+    exact congrFun (congrFun h (.inl i)) (.inl j)
+  subst p₂
+  have hr : r₁ = r₂ := by
+    funext i
+    have hi := congrFun (congrFun h (.inr false)) (.inl i)
+    exact add_left_cancel hi
+  subst r₂
+  refine ⟨rfl, ?_, rfl⟩
+  funext i
+  have hi := congrFun (congrFun h (.inr true)) (.inl i)
+  exact add_right_cancel hi
+
+omit [Fintype ι] [DecidableEq ι] [Infinite K] in
+/-- A symmetric form supported in the (AB) entry makes the pencil equation
+nonzero. Its diagonal is zero and its weighted sum is two. -/
+theorem hessian_graph_pencil_nonzero [NeZero (2 : K)] (k : ℕ) :
+    ∃ b : HessianGraphCoord k → HessianGraphCoord k → K,
+      (∀ i j, b i j = b j i) ∧ (∀ i, b i i = 0) ∧
+      weightedHessianEntries hessianGraphWeight b ≠ 0 := by
+  let b : HessianGraphCoord k → HessianGraphCoord k → K :=
+    fun i j => match i, j with
+    | .inr a, .inr b => if a = b then 0 else 1
+    | _, _ => 0
+  have hs : ∀ i j, b i j = b j i := by
+    intro i j
+    cases i <;> cases j <;> simp [b, eq_comm]
+  have hd : ∀ i, b i i = 0 := by
+    intro i
+    cases i <;> simp [b]
+  refine ⟨b, hs, hd, ?_⟩
+  rw [weightedHessianEntries_graph_formula b hs hd]
+  simpa [b] using (NeZero.ne (2 : K))
+
+end GenericRigidity

@@ -1,5 +1,7 @@
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Analysis.Calculus.ContDiff.Operations
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.Calculus.ContDiff.Operations
 
 /-!
 # Parameter charts for rank-deficient matrices
@@ -8,6 +10,8 @@ A nonzero vector in the right kernel has some nonzero coordinate. Dividing by
 that coordinate lets us recover the corresponding column of the matrix from
 the other columns and the remaining coordinates of the normalized vector.
 -/
+
+@[expose] public section
 
 namespace GenericRigidity
 

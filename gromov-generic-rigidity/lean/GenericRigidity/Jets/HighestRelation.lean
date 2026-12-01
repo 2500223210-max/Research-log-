@@ -31,7 +31,7 @@ private theorem blockDegree_pderiv_lt {ι : Type} {B : Finset ι}
 private theorem pderiv_ne_zero_of_mem_vars {ι : Type} (P : MvPolynomial ι ℝ)
     {i : ι} (hi : i ∈ P.vars) : pderiv i P ≠ 0 := by
   classical
-  obtain ⟨m, hm, him⟩ := (mem_vars i).mp hi
+  obtain ⟨m, hm, him⟩ := (mem_vars_iff_mem_support i).mp hi
   have hle : Finsupp.single i 1 ≤ m := by
     intro k
     by_cases hk : k = i
@@ -70,7 +70,7 @@ theorem exists_relation_pderiv_ne_zero_in_block {ι κ τ : Type}
     exact hP (by rw [← hQ, hQ0, map_zero])
   obtain ⟨i, hi, hiv⟩ := hmem
   have hpos : 0 < blockDegree B P := by
-    obtain ⟨m, hm, him⟩ := (mem_vars i).mp hiv
+    obtain ⟨m, hm, him⟩ := (mem_vars_iff_mem_support i).mp hiv
     have h₁ : m i ≤ ∑ j ∈ B, m j := Finset.single_le_sum (fun j _ => Nat.zero_le (m j)) hi
     have h₂ : (∑ j ∈ B, m j) ≤ blockDegree B P :=
       Finset.le_sup (f := fun v : ι →₀ ℕ => ∑ j ∈ B, v j) hm
@@ -92,12 +92,16 @@ private def raiseJetVariable {n N k : ℕ} (i : JetVariable n N k) :
 private theorem raiseMetricVariable_injective {n k : ℕ} :
     Function.Injective (raiseMetricVariable (n := n) (k := k)) := by
   intro i j h
-  exact Prod.ext (congrArg Prod.fst h) (Subtype.ext (congrArg (fun z => z.2.val) h))
+  have h₁ := congrArg Prod.fst h
+  have h₂ := congrArg (fun z => z.2.val) h
+  exact Prod.ext h₁ (Subtype.ext h₂)
 
 private theorem raiseJetVariable_injective {n N k : ℕ} :
     Function.Injective (raiseJetVariable (n := n) (N := N) (k := k)) := by
   intro i j h
-  exact Prod.ext (congrArg Prod.fst h) (Subtype.ext (congrArg (fun z => z.2.val) h))
+  have h₁ := congrArg Prod.fst h
+  have h₂ := congrArg (fun z => z.2.val) h
+  exact Prod.ext h₁ (Subtype.ext h₂)
 
 private theorem rename_raiseJetVariable_jetCoord {n N k : ℕ} (a : Fin N)
     (β : MultiIndex n) (h : order β ≤ k) :
@@ -144,7 +148,7 @@ theorem exists_metricJet_highest_relation (n N : ℕ)
     (hex : ∃ s, ∃ P : MvPolynomial (MetricVariable n s) ℝ,
       P ≠ 0 ∧ aeval (metricJetFamily (n := n) N s) P = 0)
     (hzero : Function.Injective (aeval (R := ℝ) (metricJetFamily (n := n) N 0))) :
-    ∃ k (P : MvPolynomial (MetricVariable n (k+1)) ℝ) (i : MetricVariable n (k+1)),
+    ∃ (k : ℕ) (P : MvPolynomial (MetricVariable n (k+1)) ℝ) (i : MetricVariable n (k+1)),
       (∀ s ≤ k, Function.Injective (aeval (R := ℝ) (metricJetFamily (n := n) N s))) ∧
       order i.2.val = k+1 ∧ P ≠ 0 ∧ aeval (metricJetFamily (n := n) N (k+1)) P = 0 ∧
       aeval (metricJetFamily (n := n) N (k+1)) (pderiv i P) ≠ 0 := by

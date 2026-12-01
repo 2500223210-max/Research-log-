@@ -65,6 +65,7 @@ theorem dimH_image_snd_le_of_countable_differentiable_cover
   exact mem_iUnion.mpr ⟨i, ⟨p, rfl⟩⟩
 
 
+
 /-- The countable cover also works with parameters restricted to arbitrary
 subsets. This allows the use of smooth charts with open domains. -/
 theorem dimH_le_of_countable_differentiableOn_cover
