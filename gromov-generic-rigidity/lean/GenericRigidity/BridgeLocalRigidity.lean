@@ -15,10 +15,7 @@ public import GenericRigidity.Jets.ParametricJet
 public import GenericRigidity.Jets.ChartMetric
 public import GenericRigidity.Exceptional.RankCharts
 public import GenericRigidity.Exceptional.RankDimensionCharts
-public import GenericRigidity.Exceptional.CountableCover
 public import GenericRigidity.Exceptional.RegularLevel
-public import GenericRigidity.Exceptional.TriangularStrata
-public import GenericRigidity.Exceptional.AlgebraicCoverInduction
 public import GenericRigidity.Exceptional.VanishingIdeal
 public import GenericRigidity.Exceptional.PrimeCoordinates
 public import GenericRigidity.Exceptional.ProjectionDimension
