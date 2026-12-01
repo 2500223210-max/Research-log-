@@ -1,0 +1,51 @@
+'GenericRigidity.Globalization.exists_basis_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.clm_ext_of_spanning_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_interpolant_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_fderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_locally_constant_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_mfderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.mfderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.isLocallyConstant_of_mfderiv_eq_zero_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_locally_constant_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.iteratedFDeriv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.contDiffAt_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.affine_eq_of_eventuallyEq_of_derivativeColumn_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_linearIsometryEquiv_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_of_unique_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]

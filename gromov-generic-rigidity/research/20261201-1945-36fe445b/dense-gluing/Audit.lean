@@ -1,0 +1,10 @@
+import GenericRigidity.Global.DenseGluing
+
+#print axioms GenericRigidity.eqOn_of_dense_inter_open
+#print axioms GenericRigidity.mapsTo_of_dense_inter_open
+#print axioms GenericRigidity.fderiv_eq_zero_of_dense
+#print axioms GenericRigidity.exists_const_of_dense_fderiv_zero
+#print axioms GenericRigidity.isLocallyConstant_of_dense_eventuallyEq
+#print axioms GenericRigidity.exists_const_of_dense_eventuallyEq
+#print axioms GenericRigidity.exists_const_of_dense_compatible_fields
+#print axioms GenericRigidity.exists_motion_of_dense_local_fields

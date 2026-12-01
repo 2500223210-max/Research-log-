@@ -1,0 +1,459 @@
+GenericRigidity.Globalization.exists_basis_from_columns.{u, u_2} {ι : Type u} {E : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] (v : ι → E) (hspan : Submodule.span ℝ (Set.range v) = ⊤) :
+  ∃ κ a, Function.Injective a ∧ ∃ b, ∀ (j : κ), b j = v (a j)
+GenericRigidity.Globalization.clm_ext_of_spanning_columns.{u, u_2, u_3} {ι : Type u} {E : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {v : ι → E}
+  (hspan : Submodule.span ℝ (Set.range v) = ⊤) {L K : E →L[ℝ] F} (h : ∀ (i : ι), L (v i) = K (v i)) : L = K
+GenericRigidity.Globalization.contDiffOn_frame_operator.{u, u_1, u_2, u_3} {ι : Type u} {X : Type u_1} {E : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup X] [NormedSpace ℝ X] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] {n : WithTop ℕ∞} [Finite ι] (b : Module.Basis ι ℝ E) (V : ι → X → F)
+  {s : Set X} (hV : ∀ (i : ι), ContDiffOn ℝ n (V i) s) : ContDiffOn ℝ n (fun y => b.constrL fun i => V i y) s
+GenericRigidity.Globalization.contDiffOn_frame_recovery.{u_1, u_2, u_3} {X : Type u_1} {E : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup X] [NormedSpace ℝ X] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {n : WithTop ℕ∞} [CompleteSpace E] {s : Set X} {P : X → E →L[ℝ] E} {T : X → E →L[ℝ] F}
+  (hP : ContDiffOn ℝ n P s) (hT : ContDiffOn ℝ n T s) (hinv : ∀ y ∈ s, (P y).IsInvertible) :
+  ContDiffOn ℝ n (fun y => T y ∘SL (P y).inverse) s
+GenericRigidity.Globalization.exists_local_frame_recovery.{u, u_1, u_2, u_3} {ι : Type u} {X : Type u_1} {E : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup X] [NormedSpace ℝ X] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] {n : WithTop ℕ∞} [Finite ι] [FiniteDimensional ℝ E] {u : Set X} {x : X}
+  (hu : IsOpen u) (hx : x ∈ u) (V : ι → X → E) (W : ι → X → F) (hV : ∀ (i : ι), ContDiffOn ℝ n (V i) u)
+  (hW : ∀ (i : ι), ContDiffOn ℝ n (W i) u) (hspan : Submodule.span ℝ (Set.range fun i => V i x) = ⊤) :
+  ∃ o,
+    IsOpen o ∧
+      x ∈ o ∧ o ⊆ u ∧ ∃ A, ContDiffOn ℝ n A o ∧ ∀ y ∈ o, ∀ (L : E →L[ℝ] F), (∀ (i : ι), L (V i y) = W i y) → A y = L
+GenericRigidity.Globalization.exists_local_frame_interpolant_of_dense.{u, u_1, u_2, u_3} {ι : Type u} {X : Type u_1}
+  {E : Type u_2} {F : Type u_3} [NormedAddCommGroup X] [NormedSpace ℝ X] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] {n : WithTop ℕ∞} [Finite ι] [FiniteDimensional ℝ E] {u D : Set X} {x : X}
+  (hu : IsOpen u) (hx : x ∈ u) (hD : Dense D) (V : ι → X → E) (W : ι → X → F) (hV : ∀ (i : ι), ContDiffOn ℝ n (V i) u)
+  (hW : ∀ (i : ι), ContDiffOn ℝ n (W i) u) (hspan : Submodule.span ℝ (Set.range fun i => V i x) = ⊤)
+  (hcompatible : ∀ y ∈ D ∩ u, ∃ L, ∀ (i : ι), L (V i y) = W i y) :
+  ∃ o, IsOpen o ∧ x ∈ o ∧ o ⊆ u ∧ ∃ A, ContDiffOn ℝ n A o ∧ ∀ y ∈ o, ∀ (i : ι), (A y) (V i y) = W i y
+GenericRigidity.Globalization.fderiv_eq_zero_of_denseOn.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {U D : Set E} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ 1 f U) (hDU : D ⊆ U) (hd : U ⊆ closure D) (hz : Set.EqOn (fderiv ℝ f) 0 D) :
+  Set.EqOn (fderiv ℝ f) 0 U
+GenericRigidity.Globalization.exists_const_of_fderiv_eq_zero_denseOn.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {U D : Set E}
+  (hU : IsOpen U) (hc : IsPreconnected U) (hf : ContDiffOn ℝ 1 f U) (hDU : D ⊆ U) (hd : U ⊆ closure D)
+  (hz : Set.EqOn (fderiv ℝ f) 0 D) : ∃ c, ∀ x ∈ U, f x = c
+GenericRigidity.Globalization.eventually_eq_of_locally_constant_denseOn.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {U D : Set E}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ 1 f U) (hd : U ⊆ closure D) (hloc : ∀ x ∈ U ∩ D, ∀ᶠ (y : E) in nhds x, f y = f x)
+  {x : E} (hx : x ∈ U) : ∀ᶠ (y : E) in nhds x, f y = f x
+GenericRigidity.Globalization.eventually_eq_of_mfderiv_eq_zero_denseOn.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {f : M → F} {U D : Set M} (hU : IsOpen U)
+  (hf : ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f U) (hd : U ⊆ closure D)
+  (hz : ∀ x ∈ U ∩ D, mfderiv% f x = 0) {x : M} (hxU : x ∈ U) : ∀ᶠ (y : M) in nhds x, f y = f x
+GenericRigidity.Globalization.mfderiv_eq_zero_of_denseOn.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {f : M → F} {U D : Set M} (hU : IsOpen U)
+  (hf : ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f U) (hd : U ⊆ closure D)
+  (hz : ∀ x ∈ U ∩ D, mfderiv% f x = 0) {x : M} (hx : x ∈ U) : mfderiv% f x = 0
+GenericRigidity.Globalization.isLocallyConstant_of_mfderiv_eq_zero_dense.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] {f : M → F} {D : Set M}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hd : Dense D)
+  (hz : ∀ x ∈ D, mfderiv% f x = 0) : IsLocallyConstant f
+GenericRigidity.Globalization.exists_const_of_locally_constant_dense.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {M : Type u_3} [TopologicalSpace M]
+  [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) 1 M] [PreconnectedSpace M] {f : M → F} {D : Set M}
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 1 f) (hd : Dense D)
+  (hloc : ∀ x ∈ D, ∀ᶠ (y : M) in nhds x, f y = f x) : ∃ c, ∀ (x : M), f x = c
+GenericRigidity.Globalization.fderiv_eq_of_eventuallyEq_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {f : E → F} {g : E → G} {x : E} (Q : F →L[ℝ] G) (b : G)
+  (hf : DifferentiableAt ℝ f x) (h : g =ᶠ[nhds x] fun y => Q (f y) + b) : fderiv ℝ g x = Q ∘SL fderiv ℝ f x
+GenericRigidity.Globalization.iteratedFDeriv_eq_of_eventuallyEq_affine.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {f : E → F} {g : E → G} {x : E} {k : ℕ} (Q : F →L[ℝ] G) (b : G) (hk : k ≠ 0)
+  (hf : ContDiffAt ℝ (↑k) f x) (h : g =ᶠ[nhds x] fun y => Q (f y) + b) :
+  iteratedFDeriv ℝ k g x = Q.compContinuousMultilinearMap (iteratedFDeriv ℝ k f x)
+GenericRigidity.Globalization.derivativeColumn.{u_1, u_2, u_4} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {ι : Type u_4} (directions : ι → E) (f : E → F) (x : E) :
+  ι ⊕ ι × ι → F
+GenericRigidity.Globalization.derivativeColumn_eq_of_eventuallyEq_affine.{u_1, u_2, u_3, u_4} {E : Type u_1}
+  {F : Type u_2} {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {f : E → F} {g : E → G} {x : E} {ι : Type u_4} (directions : ι → E)
+  (Q : F →L[ℝ] G) (b : G) (hf : ContDiffAt ℝ 2 f x) (h : g =ᶠ[nhds x] fun y => Q (f y) + b) (i : ι ⊕ ι × ι) :
+  GenericRigidity.Globalization.derivativeColumn directions g x i =
+    Q (GenericRigidity.Globalization.derivativeColumn directions f x i)
+GenericRigidity.Globalization.contDiffAt_derivativeColumn.{u_1, u_2, u_4} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {x : E} {ι : Type u_4}
+  (directions : ι → E) (hf : ContDiffAt ℝ 3 f x) (i : ι ⊕ ι × ι) :
+  ContDiffAt ℝ 1 (fun y => GenericRigidity.Globalization.derivativeColumn directions f y i) x
+GenericRigidity.Globalization.contDiffOn_derivativeColumn.{u_1, u_2, u_4} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] {f : E → F} {ι : Type u_4}
+  (directions : ι → E) {s : Set E} (hs : IsOpen s) (hf : ContDiffOn ℝ 3 f s) (i : ι ⊕ ι × ι) :
+  ContDiffOn ℝ 1 (fun y => GenericRigidity.Globalization.derivativeColumn directions f y i) s
+GenericRigidity.Globalization.affine_eq_of_eventuallyEq_of_derivativeColumn_span.{u_1, u_2, u_3, u_4} {E : Type u_1}
+  {F : Type u_2} {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {f : E → F} {g : E → G} {x : E} {ι : Type u_4} (directions : ι → E)
+  (hf : ContDiffAt ℝ 2 f x)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  {Q R : F →L[ℝ] G} {b c : G} (hQ : g =ᶠ[nhds x] fun y => Q (f y) + b) (hR : g =ᶠ[nhds x] fun y => R (f y) + c) :
+  Q = R ∧ b = c
+GenericRigidity.Globalization.exists_linearIsometryEquiv_of_dense.{u_2, u_5} {F : Type u_2} [NormedAddCommGroup F]
+  [NormedSpace ℝ F] {X : Type u_5} [TopologicalSpace X] [FiniteDimensional ℝ F] {s t : Set X} {A : X → F →L[ℝ] F}
+  (hA : ContinuousOn A t) (hst : s ⊆ t) (hd : t ⊆ closure s) (hnorm : ∀ x ∈ s, ∀ (v : F), ‖(A x) v‖ = ‖v‖) (x : X)
+  (hx : x ∈ t) : ∃ Q, ∀ (v : F), Q v = (A x) v
+GenericRigidity.Globalization.exists_global_of_unique_local.{u_1, u_2} {X : Type u_1} {P : Type u_2}
+  [TopologicalSpace X] [PreconnectedSpace X] [Nonempty P] (R : X → P → Prop)
+  (hex : ∀ (x : X), ∃ p, ∀ᶠ (y : X) in nhds x, R y p)
+  (huniq : ∀ (x : X) (p q : P), (∀ᶠ (y : X) in nhds x, R y p) → (∀ᶠ (y : X) in nhds x, R y q) → p = q) :
+  ∃ p, ∀ (x : X), R x p
+GenericRigidity.Globalization.exists_local_motion_of_dense.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} {F : Type u_3}
+  [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F]
+  {f g : E → F} {U D : Set E} {x : E} (directions : ι → E) (hU : IsOpen U) (hx : x ∈ U) (hf : ContDiffOn ℝ 3 f U)
+  (hg : ContDiffOn ℝ 3 g U) (hd : U ⊆ closure D)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (hmotion : ∀ y ∈ U ∩ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, g =ᶠ[nhds x] fun z => Q (f z) + b
+GenericRigidity.Globalization.exists_local_motion_of_dense_manifold.{u_1, u_2, u_3, u_4} {ι : Type u_1} {E : Type u_2}
+  {F : Type u_3} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] {M : Type u_4} [TopologicalSpace M] [ChartedSpace E M]
+  [IsManifold (modelWithCornersSelf ℝ E) 3 M] {f g : M → F} {D : Set M} {x : M} (directions : ι → E)
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+  (hspan :
+    Submodule.span ℝ
+        (Set.range
+          (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑(chartAt E x).symm) (↑(chartAt E x) x))) =
+      ⊤)
+  (hmotion : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, g =ᶠ[nhds x] fun z => Q (f z) + b
+GenericRigidity.Globalization.exists_global_motion_of_dense_manifold.{u_1, u_2, u_3, u_4} {ι : Type u_1} {E : Type u_2}
+  {F : Type u_3} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] {M : Type u_4} [TopologicalSpace M] [ChartedSpace E M]
+  [IsManifold (modelWithCornersSelf ℝ E) 3 M] [PreconnectedSpace M] {f g : M → F} {D : Set M} (directions : ι → E)
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+  (hspan :
+    ∀ (x : M),
+      Submodule.span ℝ
+          (Set.range
+            (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑(chartAt E x).symm) (↑(chartAt E x) x))) =
+        ⊤)
+  (hmotion : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart.{u_1, u_2, u_3, u_4} {ι : Type u_1}
+  {E : Type u_2} {F : Type u_3} {M : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] {f g : M → F}
+  {D : Set M} {x : M} (directions : ι → E) (e : OpenPartialHomeomorph M E) (hx : x ∈ e.source)
+  (he : ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ E) 3 (↑e.symm) e.target)
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+  (hs :
+    Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑e.symm) (↑e x))) = ⊤)
+  (hm : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃! p, g =ᶠ[nhds x] fun z => p.1 (f z) + p.2
+GenericRigidity.Globalization.exists_global_motion_of_dense_charts.{u_1, u_2, u_3, u_4} {ι : Type u_1} {E : Type u_2}
+  {F : Type u_3} {M : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] {f g : M → F} {D : Set M}
+  [PreconnectedSpace M] (directions : ι → E) (c : M → OpenPartialHomeomorph M E) (hx : ∀ (x : M), x ∈ (c x).source)
+  (hc : ∀ (x : M), ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ E) 3 (↑(c x).symm) (c x).target)
+  (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+  (hs :
+    ∀ (x : M),
+      Submodule.span ℝ
+          (Set.range (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑(c x).symm) (↑(c x) x))) =
+        ⊤)
+  (hm : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+GenericRigidity.Globalization.exists_global_motion_of_dense_atlas.{u_1, u_2, u_3, u_4} {ι : Type u_1} {E : Type u_2}
+  {F : Type u_3} {M : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] {f g : M → F} {D : Set M}
+  [PreconnectedSpace M] (directions : ι → E) (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+  (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+  (hcover :
+    ∀ (x : M),
+      ∃ e,
+        x ∈ e.source ∧
+          e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M ∧
+            Submodule.span ℝ
+                (Set.range (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑e.symm) (↑e x))) =
+              ⊤)
+  (hm : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+GenericRigidity.LocalRigidity.MatchesThroughThreeOn.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {G : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [NormedAddCommGroup G]
+  [NormedSpace ℝ G] (s : Set E) (f : E → F) (g : E → G) (A : E → F →L[ℝ] G) : Prop
+GenericRigidity.LocalRigidity.MatchesThroughThreeOn.mono.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {G : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [NormedAddCommGroup G]
+  [NormedSpace ℝ G] {s : Set E} {f : E → F} {g : E → G} {A : E → F →L[ℝ] G} {t : Set E}
+  (hm : GenericRigidity.LocalRigidity.MatchesThroughThreeOn s f g A) (hts : t ⊆ s) :
+  GenericRigidity.LocalRigidity.MatchesThroughThreeOn t f g A
+GenericRigidity.LocalRigidity.MatchesThroughThreeOn.derivativeColumn.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E} {f : E → F} {g : E → G} {A : E → F →L[ℝ] G} {x : E}
+  (hm : GenericRigidity.LocalRigidity.MatchesThroughThreeOn s f g A) (directions : ι → E) (hx : x ∈ s) (i : ι ⊕ ι × ι) :
+  GenericRigidity.Globalization.derivativeColumn directions g x i =
+    (A x) (GenericRigidity.Globalization.derivativeColumn directions f x i)
+GenericRigidity.LocalRigidity.fderiv_eq_zero_of_matchesThroughThreeOn.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E} {f : E → F} {g : E → G} {A : E → F →L[ℝ] G} {x : E}
+  (directions : ι → E) (hs : IsOpen s) (hf : ContDiffOn ℝ 3 f s) (hg : ContDiffOn ℝ 3 g s) (hA : DifferentiableOn ℝ A s)
+  (hm : GenericRigidity.LocalRigidity.MatchesThroughThreeOn s f g A)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (hx : x ∈ s) : fderiv ℝ A x = 0
+GenericRigidity.LocalRigidity.exists_affine_of_matchesThroughThreeOn.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E} {f : E → F} {g : E → G} {A : E → F →L[ℝ] G} (directions : ι → E)
+  (hs : IsOpen s) (hc : IsPreconnected s) (hf : ContDiffOn ℝ 3 f s) (hg : ContDiffOn ℝ 3 g s)
+  (hA : DifferentiableOn ℝ A s) (hm : GenericRigidity.LocalRigidity.MatchesThroughThreeOn s f g A)
+  (hspan : ∀ x ∈ s, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤) :
+  ∃ C b, ∀ x ∈ s, A x = C ∧ g x = C (f x) + b
+GenericRigidity.LocalRigidity.bilinear_eq_zero_of_tangent_gram_zero.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2}
+  {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] (directions : ι → E)
+  {U : Set E} (hU : IsOpen U) (hne : U.Nonempty) {f : E → F} (hf : ContDiffOn ℝ 2 f U) (B : F →L[ℝ] F →L[ℝ] ℝ)
+  (hsymm : ∀ (v w : F), (B v) w = (B w) v)
+  (hgram : ∀ x ∈ U, ∀ (i j : ι), (B ((fderiv ℝ f x) (directions i))) ((fderiv ℝ f x) (directions j)) = 0)
+  (hspan : ∀ x ∈ U, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (v w : F) : (B v) w = 0
+GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric.{u_1, u_2, u_4} {ι : Type u_1} {E : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] {V : Type u_4} [NormedAddCommGroup V] [InnerProductSpace ℝ V]
+  [FiniteDimensional ℝ V] (directions : ι → E) {U : Set E} (hU : IsOpen U) (hne : U.Nonempty) {f g : E → V}
+  (hf : ContDiffOn ℝ 2 f U) (C : V →L[ℝ] V) (b : V) (haff : Set.EqOn g (fun y => C (f y) + b) U)
+  (hmetric :
+    ∀ x ∈ U,
+      ∀ (i j : ι),
+        inner ℝ ((fderiv ℝ g x) (directions i)) ((fderiv ℝ g x) (directions j)) =
+          inner ℝ ((fderiv ℝ f x) (directions i)) ((fderiv ℝ f x) (directions j)))
+  (hspan : ∀ x ∈ U, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤) :
+  ∃ Q, ∀ (v : V), Q v = C v
+GenericRigidity.LocalRigidity.eventually_span_eq_top_of_continuousAt.{u_1, u_3, u_4} {X : Type u_1} {F : Type u_3}
+  {ι : Type u_4} [TopologicalSpace X] [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] {x : X}
+  (V : ι → X → F) (hV : ∀ (i : ι), ContinuousAt (V i) x) (hspan : Submodule.span ℝ (Set.range fun i => V i x) = ⊤) :
+  ∀ᶠ (y : X) in nhds x, Submodule.span ℝ (Set.range fun i => V i y) = ⊤
+GenericRigidity.LocalRigidity.exists_open_derivativeColumn_span.{u_2, u_3, u_4} {E : Type u_2} {F : Type u_3}
+  {ι : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] {s : Set E} {f : E → F} {x : E} (directions : ι → E) (hs : IsOpen s) (hf : ContDiffOn ℝ 3 f s)
+  (hx : x ∈ s)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤) :
+  ∃ o,
+    IsOpen o ∧
+      x ∈ o ∧
+        o ⊆ s ∧
+          ∀ y ∈ o, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f y)) = ⊤
+GenericRigidity.LocalRigidity.evalMatrix.{u_1, u_2, u_3} {σ : Type u_1} {m : Type u_2} {n : Type u_3}
+  (A : Matrix m n (MvPolynomial σ ℝ)) (x : σ → ℝ) : Matrix m n ℝ
+GenericRigidity.LocalRigidity.exists_rank_minor.{u_1, u_2, u_3} {σ : Type u_1} {m : Type u_2} {n : Type u_3} [Fintype m]
+  [Fintype n] (A : Matrix m n (MvPolynomial σ ℝ)) (x₀ : σ → ℝ) {r : ℕ}
+  (hr : (GenericRigidity.LocalRigidity.evalMatrix A x₀).rank = r) :
+  ∃ i j,
+    have P := (A.submatrix ⇑i ⇑j).det;
+    P ≠ 0 ∧
+      (MvPolynomial.eval x₀) P ≠ 0 ∧
+        ∀ (x : σ → ℝ), (MvPolynomial.eval x) P ≠ 0 → r ≤ (GenericRigidity.LocalRigidity.evalMatrix A x).rank
+GenericRigidity.LocalRigidity.exists_kernel_span_locus.{u_1, u_2, u_3, u_4} {σ : Type u_1} {m : Type u_2} {n : Type u_3}
+  {κ : Type u_4} [Fintype m] [Fintype n] [Fintype κ] (A : Matrix m n (MvPolynomial σ ℝ)) (Q : MvPolynomial σ ℝ)
+  (x₀ : σ → ℝ) (v : (σ → ℝ) → κ → n → ℝ) (hQ : (MvPolynomial.eval x₀) Q ≠ 0)
+  (hind : ∀ (x : σ → ℝ), (MvPolynomial.eval x) Q ≠ 0 → LinearIndependent ℝ (v x))
+  (hmem :
+    ∀ (x : σ → ℝ),
+      (MvPolynomial.eval x) Q ≠ 0 → ∀ (k : κ), v x k ∈ (GenericRigidity.LocalRigidity.evalMatrix A x).mulVecLin.ker)
+  (hmodel : (GenericRigidity.LocalRigidity.evalMatrix A x₀).mulVecLin.ker = Submodule.span ℝ (Set.range (v x₀))) :
+  ∃ P,
+    P ≠ 0 ∧
+      (MvPolynomial.eval x₀) P ≠ 0 ∧
+        ∀ (x : σ → ℝ),
+          (MvPolynomial.eval x) P ≠ 0 →
+            (MvPolynomial.eval x) Q ≠ 0 ∧
+              (GenericRigidity.LocalRigidity.evalMatrix A x).mulVecLin.ker = Submodule.span ℝ (Set.range (v x))
+GenericRigidity.LocalRigidity.exists_simultaneous_nonvanishing.{u_1, u_5} {σ : Type u_1} {ι : Type u_5} [Fintype ι]
+  (p : ι → MvPolynomial σ ℝ) (hp : ∀ (i : ι), p i ≠ 0) :
+  ∏ i, p i ≠ 0 ∧
+    (∃ x, ∀ (i : ι), (MvPolynomial.eval x) (p i) ≠ 0) ∧
+      ∀ (x : σ → ℝ), (MvPolynomial.eval x) (∏ i, p i) ≠ 0 ↔ ∀ (i : ι), (MvPolynomial.eval x) (p i) ≠ 0
+GenericRigidity.LocalRigidity.evalFractionMatrix.{u_1, u_2, u_3} {σ : Type u_1} {m : Type u_2} {n : Type u_3}
+  (a d : Matrix m n (MvPolynomial σ ℝ)) (x : σ → ℝ) : Matrix m n ℝ
+GenericRigidity.LocalRigidity.exists_common_denominator.{u_1, u_2, u_3} {σ : Type u_1} {m : Type u_2} {n : Type u_3}
+  [Fintype m] [Fintype n] (a d : Matrix m n (MvPolynomial σ ℝ)) :
+  ∃ D A,
+    ∀ (x : σ → ℝ),
+      ((MvPolynomial.eval x) D ≠ 0 ↔ ∀ (i : m) (j : n), (MvPolynomial.eval x) (d i j) ≠ 0) ∧
+        ((MvPolynomial.eval x) D ≠ 0 →
+          GenericRigidity.LocalRigidity.evalMatrix A x =
+            (MvPolynomial.eval x) D • GenericRigidity.LocalRigidity.evalFractionMatrix a d x)
+GenericRigidity.LocalRigidity.exists_fraction_kernel_span_locus.{u_1, u_2, u_3, u_4} {σ : Type u_1} {m : Type u_2}
+  {n : Type u_3} {κ : Type u_4} [Fintype m] [Fintype n] [Fintype κ] (a d : Matrix m n (MvPolynomial σ ℝ))
+  (Q : MvPolynomial σ ℝ) (x₀ : σ → ℝ) (v : (σ → ℝ) → κ → n → ℝ) (hQ : (MvPolynomial.eval x₀) Q ≠ 0)
+  (hd : ∀ (i : m) (j : n), (MvPolynomial.eval x₀) (d i j) ≠ 0)
+  (hind :
+    ∀ (x : σ → ℝ),
+      (MvPolynomial.eval x) Q ≠ 0 → (∀ (i : m) (j : n), (MvPolynomial.eval x) (d i j) ≠ 0) → LinearIndependent ℝ (v x))
+  (hmem :
+    ∀ (x : σ → ℝ),
+      (MvPolynomial.eval x) Q ≠ 0 →
+        (∀ (i : m) (j : n), (MvPolynomial.eval x) (d i j) ≠ 0) →
+          ∀ (k : κ), v x k ∈ (GenericRigidity.LocalRigidity.evalFractionMatrix a d x).mulVecLin.ker)
+  (hmodel :
+    (GenericRigidity.LocalRigidity.evalFractionMatrix a d x₀).mulVecLin.ker = Submodule.span ℝ (Set.range (v x₀))) :
+  ∃ P,
+    P ≠ 0 ∧
+      (MvPolynomial.eval x₀) P ≠ 0 ∧
+        ∀ (x : σ → ℝ),
+          (MvPolynomial.eval x) P ≠ 0 →
+            (MvPolynomial.eval x) Q ≠ 0 ∧
+              (∀ (i : m) (j : n), (MvPolynomial.eval x) (d i j) ≠ 0) ∧
+                (GenericRigidity.LocalRigidity.evalFractionMatrix a d x).mulVecLin.ker =
+                  Submodule.span ℝ (Set.range (v x))
+GenericRigidity.LocalRigidity.exists_local_matching_field.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} {ι : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [FiniteDimensional ℝ F] [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E} {x : E} {f : E → F}
+  {g : E → G} (directions : ι → E) (hs : IsOpen s) (hx : x ∈ s) (hf : ContDiffOn ℝ 3 f s) (hg : ContDiffOn ℝ 3 g s)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (hm :
+    ∀ y ∈ s,
+      ∃ L, ∀ (k : ℕ), 1 ≤ k → k ≤ 3 → ∀ (v : Fin k → E), (iteratedFDeriv ℝ k g y) v = L ((iteratedFDeriv ℝ k f y) v)) :
+  ∃ o, IsOpen o ∧ x ∈ o ∧ o ⊆ s ∧ ∃ A, ContDiffOn ℝ 1 A o ∧ GenericRigidity.LocalRigidity.MatchesThroughThreeOn o f g A
+GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches.{u_1, u_2, u_3, u_4} {E : Type u_1}
+  {F : Type u_2} {G : Type u_3} {ι : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E}
+  {x : E} {f : E → F} {g : E → G} (directions : ι → E) (hs : IsOpen s) (hx : x ∈ s) (hf : ContDiffOn ℝ 3 f s)
+  (hg : ContDiffOn ℝ 3 g s)
+  (hspan : ∀ y ∈ s, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f y)) = ⊤)
+  (hm :
+    ∀ y ∈ s,
+      ∃ L, ∀ (k : ℕ), 1 ≤ k → k ≤ 3 → ∀ (v : Fin k → E), (iteratedFDeriv ℝ k g y) v = L ((iteratedFDeriv ℝ k f y) v)) :
+  ∃ o, IsOpen o ∧ x ∈ o ∧ o ⊆ s ∧ ∃ C b, Set.EqOn g (fun y => C (f y) + b) o
+GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches_at.{u_1, u_2, u_3, u_4} {E : Type u_1}
+  {F : Type u_2} {G : Type u_3} {ι : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] [NormedAddCommGroup G] [NormedSpace ℝ G] {s : Set E}
+  {x : E} {f : E → F} {g : E → G} (directions : ι → E) (hs : IsOpen s) (hx : x ∈ s) (hf : ContDiffOn ℝ 3 f s)
+  (hg : ContDiffOn ℝ 3 g s)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (hm :
+    ∀ y ∈ s,
+      ∃ L, ∀ (k : ℕ), 1 ≤ k → k ≤ 3 → ∀ (v : Fin k → E), (iteratedFDeriv ℝ k g y) v = L ((iteratedFDeriv ℝ k f y) v)) :
+  ∃ o, IsOpen o ∧ x ∈ o ∧ o ⊆ s ∧ ∃ C b, Set.EqOn g (fun y => C (f y) + b) o
+GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches.{u_1, u_4, u_5} {E : Type u_1} {ι : Type u_4}
+  [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] {s : Set E} {x : E} {V : Type u_5} [NormedAddCommGroup V]
+  [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] (directions : ι → E) {f g : E → V} (hs : IsOpen s) (hx : x ∈ s)
+  (hf : ContDiffOn ℝ 3 f s) (hg : ContDiffOn ℝ 3 g s)
+  (hspan : ∀ y ∈ s, Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f y)) = ⊤)
+  (hm :
+    ∀ y ∈ s,
+      ∃ L, ∀ (k : ℕ), 1 ≤ k → k ≤ 3 → ∀ (v : Fin k → E), (iteratedFDeriv ℝ k g y) v = L ((iteratedFDeriv ℝ k f y) v))
+  (hmetric :
+    ∀ y ∈ s,
+      ∀ (i j : ι),
+        inner ℝ ((fderiv ℝ g y) (directions i)) ((fderiv ℝ g y) (directions j)) =
+          inner ℝ ((fderiv ℝ f y) (directions i)) ((fderiv ℝ f y) (directions j))) :
+  ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b
+GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_at.{u_1, u_4, u_5} {E : Type u_1} {ι : Type u_4}
+  [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] {s : Set E} {x : E} {V : Type u_5} [NormedAddCommGroup V]
+  [InnerProductSpace ℝ V] [FiniteDimensional ℝ V] (directions : ι → E) {f g : E → V} (hs : IsOpen s) (hx : x ∈ s)
+  (hf : ContDiffOn ℝ 3 f s) (hg : ContDiffOn ℝ 3 g s)
+  (hspan : Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions f x)) = ⊤)
+  (hm :
+    ∀ y ∈ s,
+      ∃ L, ∀ (k : ℕ), 1 ≤ k → k ≤ 3 → ∀ (v : Fin k → E), (iteratedFDeriv ℝ k g y) v = L ((iteratedFDeriv ℝ k f y) v))
+  (hmetric :
+    ∀ y ∈ s,
+      ∀ (i j : ι),
+        inner ℝ ((fderiv ℝ g y) (directions i)) ((fderiv ℝ g y) (directions j)) =
+          inner ℝ ((fderiv ℝ f y) (directions i)) ((fderiv ℝ f y) (directions j))) :
+  ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b
+GenericRigidity.LocalRigidity.coordinateGram.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+  [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] (f : E → F) (a b x : E) : ℝ
+GenericRigidity.LocalRigidity.fderiv_coordinateGram_apply.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] {f : E → F} {x : E}
+  (hf : ContDiffAt ℝ 2 f x) (a b c : E) :
+  (fderiv ℝ (GenericRigidity.LocalRigidity.coordinateGram f b c) x) a =
+    inner ℝ ((fderiv ℝ f x) b) (((fderiv ℝ (fderiv ℝ f) x) a) c) +
+      inner ℝ (((fderiv ℝ (fderiv ℝ f) x) a) b) ((fderiv ℝ f x) c)
+GenericRigidity.LocalRigidity.twice_inner_second_first_eq_metric_derivatives.{u_1, u_2} {E : Type u_1} {F : Type u_2}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] {f : E → F} {x : E}
+  (hf : ContDiffAt ℝ 2 f x) (a b c : E) :
+  2 * inner ℝ (((fderiv ℝ (fderiv ℝ f) x) a) b) ((fderiv ℝ f x) c) =
+    (fderiv ℝ (GenericRigidity.LocalRigidity.coordinateGram f b c) x) a +
+        (fderiv ℝ (GenericRigidity.LocalRigidity.coordinateGram f a c) x) b -
+      (fderiv ℝ (GenericRigidity.LocalRigidity.coordinateGram f a b) x) c
+GenericRigidity.LocalRigidity.inner_second_first_eq_of_metric_eqOn.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+  [NormedAddCommGroup G] [InnerProductSpace ℝ G] {f : E → F} {g : E → G} {U : Set E} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ 2 f U) (hg : ContDiffOn ℝ 2 g U)
+  (hm :
+    ∀ (a b : E),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  {x : E} (hx : x ∈ U) (a b c : E) :
+  inner ℝ (((fderiv ℝ (fderiv ℝ f) x) a) b) ((fderiv ℝ f x) c) =
+    inner ℝ (((fderiv ℝ (fderiv ℝ g) x) a) b) ((fderiv ℝ g x) c)
+GenericRigidity.LocalRigidity.inner_normal_residual_eq_of_metric_eqOn.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+  [NormedAddCommGroup G] [InnerProductSpace ℝ G] {f : E → F} {g : E → G} {U : Set E} (hU : IsOpen U)
+  (hf : ContDiffOn ℝ 2 f U) (hg : ContDiffOn ℝ 2 g U)
+  (hm :
+    ∀ (a b : E),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  {x : E} (hx : x ∈ U) (a b z c : E) :
+  inner ℝ (((fderiv ℝ (fderiv ℝ f) x) a) b - (fderiv ℝ f x) z) ((fderiv ℝ f x) c) =
+    inner ℝ (((fderiv ℝ (fderiv ℝ g) x) a) b - (fderiv ℝ g x) z) ((fderiv ℝ g x) c)
+GenericRigidity.LocalRigidity.exists_common_symmetric_tangent_correction.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2}
+  {G : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+  [NormedAddCommGroup G] [InnerProductSpace ℝ G] [FiniteDimensional ℝ E] {f : E → F} {g : E → G} {U : Set E}
+  (hU : IsOpen U) (hf : ContDiffOn ℝ 2 f U) (hg : ContDiffOn ℝ 2 g U)
+  (hm :
+    ∀ (a b : E),
+      Set.EqOn (GenericRigidity.LocalRigidity.coordinateGram f a b) (GenericRigidity.LocalRigidity.coordinateGram g a b)
+        U)
+  {x : E} (hx : x ∈ U) (hi : Function.Injective ⇑(fderiv ℝ f x)) :
+  ∃ Γ,
+    (∀ (a b : E), (Γ a) b = (Γ b) a) ∧
+      ∀ (a b c : E),
+        inner ℝ (((fderiv ℝ (fderiv ℝ f) x) a) b - (fderiv ℝ f x) ((Γ a) b)) ((fderiv ℝ f x) c) = 0 ∧
+          inner ℝ (((fderiv ℝ (fderiv ℝ g) x) a) b - (fderiv ℝ g x) ((Γ a) b)) ((fderiv ℝ g x) c) = 0
+GenericRigidity.LocalRigidity.inner_fderiv_comp_eq_of_pullbackMetric_eq.{u_1, u_2, u_3, u_4, u_5} {E : Type u_1}
+  {X : Type u_2} {F : Type u_3} {G : Type u_4} {M : Type u_5} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  [NormedAddCommGroup X] [NormedSpace ℝ X] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [NormedAddCommGroup G]
+  [InnerProductSpace ℝ G] [TopologicalSpace M] [ChartedSpace E M]
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ G) M G ↑⊤)
+  (hmetric : GenericRigidity.pullbackMetric f = GenericRigidity.pullbackMetric g) {e : X → M} {x : X} (he : MDiffAt e x)
+  (v w : X) :
+  inner ℝ ((fderiv ℝ (⇑f ∘ e) x) v) ((fderiv ℝ (⇑f ∘ e) x) w) =
+    inner ℝ ((fderiv ℝ (⇑g ∘ e) x) v) ((fderiv ℝ (⇑g ∘ e) x) w)
+GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_chart.{u_1, u_3, u_5, u_6} {E : Type u_1}
+  {F : Type u_3} {M : Type u_5} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+  [TopologicalSpace M] [ChartedSpace E M] {ι : Type u_6} [Finite ι] [FiniteDimensional ℝ F] (directions : ι → E)
+  (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (hmetric : GenericRigidity.pullbackMetric g = GenericRigidity.pullbackMetric f) (e : OpenPartialHomeomorph M E)
+  {x : M} (hx : x ∈ e.source)
+  (he : ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ E) 3 (↑e.symm) e.target) {U : Set E}
+  (hU : IsOpen U) (hxU : ↑e x ∈ U) (hUt : U ⊆ e.target)
+  (hspan :
+    Submodule.span ℝ (Set.range (GenericRigidity.Globalization.derivativeColumn directions (⇑f ∘ ↑e.symm) (↑e x))) = ⊤)
+  (hm :
+    ∀ y ∈ U,
+      ∃ L,
+        ∀ (k : ℕ),
+          1 ≤ k →
+            k ≤ 3 →
+              ∀ (v : Fin k → E),
+                (iteratedFDeriv ℝ k (⇑g ∘ ↑e.symm) y) v = L ((iteratedFDeriv ℝ k (⇑f ∘ ↑e.symm) y) v)) :
+  ∃ Q b, ⇑g =ᶠ[nhds x] fun y => Q (f y) + b
+GenericRigidity.LocalRigidity.exists_global_motion_of_dense_matches_charts.{u_1, u_3, u_5, u_6} {E : Type u_1}
+  {F : Type u_3} {M : Type u_5} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+  [TopologicalSpace M] [ChartedSpace E M] {ι : Type u_6} [Finite ι] [FiniteDimensional ℝ F] [PreconnectedSpace M]
+  (directions : ι → E) (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (hmetric : GenericRigidity.pullbackMetric g = GenericRigidity.pullbackMetric f) {D : Set M} (hd : Dense D)
+  (c : M → OpenPartialHomeomorph M E) (hx : ∀ (x : M), x ∈ (c x).source)
+  (hc : ∀ (x : M), ContMDiffOn (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ E) 3 (↑(c x).symm) (c x).target)
+  (hspan :
+    ∀ (x : M),
+      Submodule.span ℝ
+          (Set.range (GenericRigidity.Globalization.derivativeColumn directions (⇑f ∘ ↑(c x).symm) (↑(c x) x))) =
+        ⊤)
+  (hm :
+    ∀ x ∈ D,
+      ∃ U,
+        IsOpen U ∧
+          ↑(c x) x ∈ U ∧
+            U ⊆ (c x).target ∧
+              ∀ y ∈ U,
+                ∃ L,
+                  ∀ (k : ℕ),
+                    1 ≤ k →
+                      k ≤ 3 →
+                        ∀ (v : Fin k → E),
+                          (iteratedFDeriv ℝ k (⇑g ∘ ↑(c x).symm) y) v =
+                            L ((iteratedFDeriv ℝ k (⇑f ∘ ↑(c x).symm) y) v)) :
+  ∃ Q b, ∀ (x : M), g x = Q (f x) + b

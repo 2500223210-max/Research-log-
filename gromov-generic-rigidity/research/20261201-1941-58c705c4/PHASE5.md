@@ -44,3 +44,7 @@ Latest refreshed main/coordinator33b5523 includes our earlier stage3 with select
 After this publication, merge the fixed coordinator and globalization histories unchanged, verify incoming blobs and jointly compile before using PolynomialRank. Ordinary worker has a draft actual GenericElimination instantiation, whose model premise is discharged by this stage's GraphKernel. Metric worker continues NormalPolynomial, scalar worker GraphPencilKernel and GraphNormalWeights; root continues pencil clearing and generic normal-pencil assembly. These new live drafts are excluded from this completed source manifest.
 
 The shared root import table, CI and blueprint remain coordinator-owned. Only our JetAlgebra bundle and our explicit records/files are committed. The isolated entry patch is a concrete integration test, not an overwrite of the coordinator's entry. No new full-theorem or blueprint completion is claimed.
+
+## Verified publication
+
+Code commit **37fbd3ce7daf313caaaa9b0e2ea2764056ac598a**, tree **d46ef870dfab349099d7f47c3af713b2d39de37e**, parent833c2b9. The branch was fetched after its non-forced leased update; the remote tree equals the exact checked local tree, and all68 published changes match the explicit own whitelist. Source and audit evidence above therefore refer to this exact published code.

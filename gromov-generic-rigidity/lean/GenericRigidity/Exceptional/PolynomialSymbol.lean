@@ -93,6 +93,14 @@ noncomputable def orderSymbolContraction (A : MvPolynomial ι K) (k : ℕ) :
       map_add' := by intro v w; funext γ; by_cases h : γ.degree = k <;> simp [h]
       map_smul' := by intro a v; funext γ; by_cases h : γ.degree = k <;> simp [h] })
 
+omit [Fintype ι] in
+/-- Coordinate formula for the restricted symbol, available across module boundaries. -/
+theorem orderSymbolContraction_apply (A : MvPolynomial ι K) (k : ℕ)
+    (v : {γ : ι →₀ ℕ // γ.degree = k} → K) (i : ι) :
+    orderSymbolContraction A k v i = ∑ β ∈ A.support, A.coeff β *
+      (if h : (β + Finsupp.single i 1).degree = k then v ⟨_, h⟩ else 0) := by
+  simp [orderSymbolContraction, symbolContraction]
+
 /-- Surjectivity on the actual degree-(t+1) block. -/
 theorem orderSymbolContraction_surjective {A : MvPolynomial ι K} (hA : A ≠ 0) {t : ℕ}
     (ht : ∀ β ∈ A.support, β.degree = t) :

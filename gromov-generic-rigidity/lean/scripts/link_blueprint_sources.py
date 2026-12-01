@@ -2,7 +2,7 @@
 
 The project does not yet publish doc-gen pages. leanblueprint's usual finder
 URLs are served by a small source index in the downloadable HTML artifact.
-Only uniquely located declarations are linked; Lean existence and axioms are
+Compiler-recorded declaration ranges are used; Lean existence and axioms are
 checked separately by check_blueprint.py.
 """
 from pathlib import Path
@@ -22,23 +22,41 @@ names = list(dict.fromkeys(
     name.strip() for name in (root / "blueprint/lean_decls").read_text().splitlines()
     if name.strip()
 ))
-declaration = re.compile(
-    r"^\s*(?:@\[[^\]]*\]\s*)?"
-    r"(?:(?:private|protected|noncomputable)\s+)*"
-    r"(?:def|theorem|lemma|abbrev|structure|class)\s+([^\s(:{\[]+)"
+for name in names:
+    if not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_'.]*", name):
+        raise SystemExit(f"Unexpected declaration name: {name!r}")
+
+# Read the compiler's declaration ranges and module ownership. Matching only a
+# final identifier is ambiguous when independent namespaces use the same name.
+probe = root / ".lake" / "BlueprintSourceIndex.lean"
+probe.write_text(
+    "import Lean\nimport GenericRigidity\n"
+    "open Lean Elab Command in\nrun_elab do\n"
+    "  let names : Array Name := #[" + ", ".join("`" + n for n in names) + "]\n"
+    "  for n in names do\n"
+    "    let env ← getEnv\n"
+    "    let some idx := env.getModuleIdxFor? n | throwError m!\"No source module: {n}\"\n"
+    "    let some ranges ← findDeclarationRanges? n | throwError m!\"No source range: {n}\"\n"
+    "    logInfo m!\"BLUEPRINT_SOURCE|{n}|{env.header.moduleNames[idx]!}|{ranges.selectionRange.pos.line}\"\n"
 )
+run = subprocess.run(["lake", "env", "lean", "-j", "1", str(probe)], cwd=root,
+                     text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+if run.returncode:
+    print(run.stdout, end="")
+    run.check_returncode()
 locations = {}
-for source in sorted((root / "GenericRigidity").rglob("*.lean")):
-    for line_number, line in enumerate(source.read_text().splitlines(), 1):
-        match = declaration.match(line)
-        if match:
-            locations.setdefault(match[1], []).append((source, line_number))
+for name, module, line_number in re.findall(
+    r"^BLUEPRINT_SOURCE\|([^|\n]+)\|([^|\n]+)\|(\d+)$", run.stdout, re.MULTILINE
+):
+    source = root / (module.replace(".", "/") + ".lean")
+    if not source.is_file():
+        raise SystemExit(f"Source module is outside this project: {module}")
+    locations[name] = (source, int(line_number))
 links = {}
 for name in names:
-    found = locations.get(name.rsplit(".", 1)[-1], [])
-    if len(found) != 1:
-        raise SystemExit(f"Expected one source declaration for {name}, found {len(found)}")
-    source, line_number = found[0]
+    if name not in locations:
+        raise SystemExit(f"Compiler did not locate {name}")
+    source, line_number = locations[name]
     path = source.relative_to(repo_root).as_posix()
     links[name] = (
         f"https://github.com/2500223210-max/Research-log-/blob/{revision}/{path}#L{line_number}"

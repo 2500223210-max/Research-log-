@@ -1,0 +1,10 @@
+{
+  "command": [
+    "lake",
+    "build"
+  ],
+  "exit_code": 0,
+  "seconds": 12.99,
+  "isolated_project": "/workspace/scratch/c0caf1e2736d/integration-stage4",
+  "log": "build-stage4.log"
+}

@@ -93,3 +93,10 @@ Next root module PolynomialTruncation has passed a targeted5037-job build and Pe
 At 2026-12-01T13:43:59.887753+00:00 the fixed43-source stage5 snapshot passed both the actual combined build and isolated default-entry build (6336 jobs each), and all599 exact names passed the standard axiom/signature audit (541 own,58 fixed reused,197 new). Source hashes, raw logs, commands and actual exits are in research/20261201-1941-58c705c4/checks5/manifest.json; PHASE5.md separately reviews the mathematics, failed attempts and remaining gaps. Publication SHA will be appended only after fetching and checking the remote tree.
 
 New proved endpoints include actual Gram-normal Hessians and common-symbol determinant-kernel membership, and the complete numerical model prolonged kernel with an actual nonzero selected-row determinant. The main rigidity theorem remains unproved. Same three Astra-6.2 agents continue NormalPolynomial, GenericElimination and GraphPencilKernel/GraphNormalWeights; root continues denominator clearing and generic pencil assembly. Latest main/coordinator33b5523 and external globalizationd0e8782 records were read; their newer sources will be merged unchanged after publication, not retroactively counted as stage5 dependencies. No newly observed CI success is claimed.
+
+
+## Stage5 publication and next unchanged dependencies
+
+Published code **37fbd3ce7daf313caaaa9b0e2ea2764056ac598a**, tree **d46ef870dfab349099d7f47c3af713b2d39de37e**, was fetched and verified byte-for-byte after a non-forced leased ref update.68 explicit owned paths were published. This fixes the599-name and dual6336-job evidence above to a concrete SHA.
+
+The next working snapshot merges coordinator33b5523dc4709e2c9c72c82eea97a9a23e98461c and globalizationd0e87820c7107d3a74c3ec3a73ec9d4941524bf9 with all histories preserved. All329 incoming paths match one of those original dependency commits; our43 frozen sources remain unchanged. The exact provenance is dependency-merge-stage6.json. This merge does not retroactively change stage5 evidence; a combined build for the newer dependency snapshot is still pending. Main-theorem completion and new cloud CI are not claimed.

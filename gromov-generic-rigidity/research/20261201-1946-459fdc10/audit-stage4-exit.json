@@ -1,0 +1,8 @@
+{
+  "input": "audit-stage4.lean",
+  "log": "axioms-stage4.log",
+  "exit_code": 0,
+  "seconds": 11.41,
+  "module_system": true,
+  "lean_threads": 1
+}

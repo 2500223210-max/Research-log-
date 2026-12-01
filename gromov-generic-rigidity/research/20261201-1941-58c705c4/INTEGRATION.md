@@ -53,3 +53,5 @@ Published checked stage4 source: **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**, e
 ## Checked stage5 continuation
 
 The same `public import GenericRigidity.JetAlgebra` now covers43 owned source modules, including13 new modules. Both the explicit bundle build and an actual isolated default project-entry `lake build` passed6336 jobs;599 exact public names passed the standard axiom allowlist. Use checks5/manifest.json and PHASE5.md for source blobs, proved scope and remaining gaps. No shared root/blueprint/CI file was overwritten. Runtime continues into generic pencil and scalar-kernel transfer.
+
+Stage5 published and fetched at **37fbd3ce7daf313caaaa9b0e2ea2764056ac598a** (treed46ef870dfab349099d7f47c3af713b2d39de37e); exact source/evidence identity verified.

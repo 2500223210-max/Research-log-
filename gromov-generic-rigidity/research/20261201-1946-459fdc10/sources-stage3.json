@@ -1,0 +1,170 @@
+{
+  "base_commit": "6fb1fe4aab0981b4e6c2e67a4199220dd0b5a970",
+  "coordinator_commit": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "new_declarations": [
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn.mono",
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn.derivativeColumn",
+    "GenericRigidity.LocalRigidity.fderiv_eq_zero_of_matchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.exists_affine_of_matchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.bilinear_eq_zero_of_tangent_gram_zero",
+    "GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric",
+    "GenericRigidity.LocalRigidity.eventually_span_eq_top_of_continuousAt",
+    "GenericRigidity.LocalRigidity.exists_open_derivativeColumn_span",
+    "GenericRigidity.LocalRigidity.evalMatrix",
+    "GenericRigidity.LocalRigidity.exists_rank_minor",
+    "GenericRigidity.LocalRigidity.exists_kernel_span_locus",
+    "GenericRigidity.LocalRigidity.exists_simultaneous_nonvanishing",
+    "GenericRigidity.LocalRigidity.evalFractionMatrix",
+    "GenericRigidity.LocalRigidity.exists_common_denominator",
+    "GenericRigidity.LocalRigidity.exists_fraction_kernel_span_locus",
+    "GenericRigidity.LocalRigidity.exists_local_matching_field",
+    "GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches",
+    "GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches_at",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_at",
+    "GenericRigidity.LocalRigidity.coordinateGram",
+    "GenericRigidity.LocalRigidity.fderiv_coordinateGram_apply",
+    "GenericRigidity.LocalRigidity.twice_inner_second_first_eq_metric_derivatives",
+    "GenericRigidity.LocalRigidity.inner_second_first_eq_of_metric_eqOn",
+    "GenericRigidity.LocalRigidity.inner_normal_residual_eq_of_metric_eqOn",
+    "GenericRigidity.LocalRigidity.exists_common_symmetric_tangent_correction",
+    "GenericRigidity.LocalRigidity.inner_fderiv_comp_eq_of_pullbackMetric_eq",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_chart",
+    "GenericRigidity.LocalRigidity.exists_global_motion_of_dense_matches_charts"
+  ],
+  "all_declarations": [
+    "GenericRigidity.Globalization.exists_basis_from_columns",
+    "GenericRigidity.Globalization.clm_ext_of_spanning_columns",
+    "GenericRigidity.Globalization.contDiffOn_frame_operator",
+    "GenericRigidity.Globalization.contDiffOn_frame_recovery",
+    "GenericRigidity.Globalization.exists_local_frame_recovery",
+    "GenericRigidity.Globalization.exists_local_frame_interpolant_of_dense",
+    "GenericRigidity.Globalization.fderiv_eq_zero_of_denseOn",
+    "GenericRigidity.Globalization.exists_const_of_fderiv_eq_zero_denseOn",
+    "GenericRigidity.Globalization.eventually_eq_of_locally_constant_denseOn",
+    "GenericRigidity.Globalization.eventually_eq_of_mfderiv_eq_zero_denseOn",
+    "GenericRigidity.Globalization.mfderiv_eq_zero_of_denseOn",
+    "GenericRigidity.Globalization.isLocallyConstant_of_mfderiv_eq_zero_dense",
+    "GenericRigidity.Globalization.exists_const_of_locally_constant_dense",
+    "GenericRigidity.Globalization.fderiv_eq_of_eventuallyEq_affine",
+    "GenericRigidity.Globalization.iteratedFDeriv_eq_of_eventuallyEq_affine",
+    "GenericRigidity.Globalization.derivativeColumn",
+    "GenericRigidity.Globalization.derivativeColumn_eq_of_eventuallyEq_affine",
+    "GenericRigidity.Globalization.contDiffAt_derivativeColumn",
+    "GenericRigidity.Globalization.contDiffOn_derivativeColumn",
+    "GenericRigidity.Globalization.affine_eq_of_eventuallyEq_of_derivativeColumn_span",
+    "GenericRigidity.Globalization.exists_linearIsometryEquiv_of_dense",
+    "GenericRigidity.Globalization.exists_global_of_unique_local",
+    "GenericRigidity.Globalization.exists_local_motion_of_dense",
+    "GenericRigidity.Globalization.exists_local_motion_of_dense_manifold",
+    "GenericRigidity.Globalization.exists_global_motion_of_dense_manifold",
+    "GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart",
+    "GenericRigidity.Globalization.exists_global_motion_of_dense_charts",
+    "GenericRigidity.Globalization.exists_global_motion_of_dense_atlas",
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn.mono",
+    "GenericRigidity.LocalRigidity.MatchesThroughThreeOn.derivativeColumn",
+    "GenericRigidity.LocalRigidity.fderiv_eq_zero_of_matchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.exists_affine_of_matchesThroughThreeOn",
+    "GenericRigidity.LocalRigidity.bilinear_eq_zero_of_tangent_gram_zero",
+    "GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric",
+    "GenericRigidity.LocalRigidity.eventually_span_eq_top_of_continuousAt",
+    "GenericRigidity.LocalRigidity.exists_open_derivativeColumn_span",
+    "GenericRigidity.LocalRigidity.evalMatrix",
+    "GenericRigidity.LocalRigidity.exists_rank_minor",
+    "GenericRigidity.LocalRigidity.exists_kernel_span_locus",
+    "GenericRigidity.LocalRigidity.exists_simultaneous_nonvanishing",
+    "GenericRigidity.LocalRigidity.evalFractionMatrix",
+    "GenericRigidity.LocalRigidity.exists_common_denominator",
+    "GenericRigidity.LocalRigidity.exists_fraction_kernel_span_locus",
+    "GenericRigidity.LocalRigidity.exists_local_matching_field",
+    "GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches",
+    "GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches_at",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_at",
+    "GenericRigidity.LocalRigidity.coordinateGram",
+    "GenericRigidity.LocalRigidity.fderiv_coordinateGram_apply",
+    "GenericRigidity.LocalRigidity.twice_inner_second_first_eq_metric_derivatives",
+    "GenericRigidity.LocalRigidity.inner_second_first_eq_of_metric_eqOn",
+    "GenericRigidity.LocalRigidity.inner_normal_residual_eq_of_metric_eqOn",
+    "GenericRigidity.LocalRigidity.exists_common_symmetric_tangent_correction",
+    "GenericRigidity.LocalRigidity.inner_fderiv_comp_eq_of_pullbackMetric_eq",
+    "GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_chart",
+    "GenericRigidity.LocalRigidity.exists_global_motion_of_dense_matches_charts"
+  ],
+  "sources": [
+    {
+      "path": "GenericRigidity/Globalization.lean",
+      "git_blob": "48231e3996756e8947ed474a226209b74971ae94",
+      "sha256": "c210cfa8c68d76149c35bae2ff0251597184235a5b03ea60542e2222ec468752"
+    },
+    {
+      "path": "GenericRigidity/Globalization/Frames.lean",
+      "git_blob": "6c8678a6d0e7c2a4b1e8ae650463775cc498b781",
+      "sha256": "5a41433ae8b7deee4a45cf44e960a4ecd08fe839da5f41119e762408935cb10a"
+    },
+    {
+      "path": "GenericRigidity/Globalization/DenseConstancy.lean",
+      "git_blob": "c7b2652a0b451fd96202c57db025ae31a92c0138",
+      "sha256": "69b853e22f6154dcb2c4275a27885dcd8e2ca151b24605fadf7b3de9c9b99dd7"
+    },
+    {
+      "path": "GenericRigidity/Globalization/MotionDerivatives.lean",
+      "git_blob": "e44650eab850b950ccf6363515d52db2904d8fd0",
+      "sha256": "18800941cca7cd7b7951e6300857b49e42a916b972029cba57a4fb50fd40e35f"
+    },
+    {
+      "path": "GenericRigidity/Globalization/GlobalMotion.lean",
+      "git_blob": "c326bf0ac2909acba522ae58c80a99ded13d3f13",
+      "sha256": "63064f9526f3ab0edbe927a58b48d44bf21729a0f69db9ddd7a1c675af71db00"
+    },
+    {
+      "path": "GenericRigidity/Globalization/ChartGluing.lean",
+      "git_blob": "e40275a08c66f883ca6d77e7a8d13950df6cddba",
+      "sha256": "6f0a0545e084d784041682786d8599309b68525230473dfbe58fc01134882701"
+    },
+    {
+      "path": "GenericRigidity/Local/CoefficientConstancy.lean",
+      "git_blob": "c2c76d2084e3bd83804884dd48bfca9a75c73475",
+      "sha256": "d736907acdedeb230cecbb66ef670f05e0de1ab720de5a82c13804de25806087"
+    },
+    {
+      "path": "GenericRigidity/Local/Orthogonality.lean",
+      "git_blob": "e75f4d869b67d45276c71cc58ccf03fed10fd90e",
+      "sha256": "f1ac4945a8c82111fc4e18b7ff86bdb5a028e4247099338d9fba2b5a7fbeb756"
+    },
+    {
+      "path": "GenericRigidity/Local/SpanningNeighborhood.lean",
+      "git_blob": "f5b1caae503e9b98e78ccc81d54c1fe9b4753531",
+      "sha256": "521015ef13066fde4105585c95446f181d9bd628b6997be6bc10e3dc9245f375"
+    },
+    {
+      "path": "GenericRigidity/Local/PolynomialRank.lean",
+      "git_blob": "50fc0eb62bef92cc1b66e4dea4c7faa190289666",
+      "sha256": "e16e6b89ce534a5a783035f9712611a2c4c26a4a416f6e2fb05186772fc575ed"
+    },
+    {
+      "path": "GenericRigidity/Local/FromJets.lean",
+      "git_blob": "7198bde9086274e2df964ba8b95782e2674d55ba",
+      "sha256": "1e61033560d0c84873426312c78fa620b5f61c57a45ed650e733b5a8cd73e381"
+    },
+    {
+      "path": "GenericRigidity/Local/MetricSecondOrder.lean",
+      "git_blob": "d80b727fd1a0009da4909bb3662025abc89dfbe5",
+      "sha256": "4e2f6fd9af0d56a4a8017d774fd6c24b993624f61762daac3d8930815509487a"
+    },
+    {
+      "path": "GenericRigidity/Local/Charts.lean",
+      "git_blob": "be08560c0c0d4e71d307ef46ddec681f93917769",
+      "sha256": "91b325c16ead391acc30d5b246f6035b15120a2c322b920112eb791aea957614"
+    },
+    {
+      "path": "GenericRigidity/LocalRigidity.lean",
+      "git_blob": "6a2a5126a1a59861357e96013f44e925ed687d3b",
+      "sha256": "e0492caddc987eca6b5c644f2c8e243bf94a5500c7d2ccecadacf4ad5532c903"
+    }
+  ]
+}

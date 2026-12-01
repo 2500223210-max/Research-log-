@@ -30,19 +30,28 @@ These are explicit `TopologicalSpace` values. The main proposition installs the 
 
 The coordinate formulation is the conventional strong Whitney smooth topology for the finite-dimensional manifolds and vector targets used here. For the bounded-order distinction, see Hjelle and Schmeding, *Strong topologies for spaces of smooth maps with infinite-dimensional target*, Remark 1.11, [arXiv:1603.09127](https://arxiv.org/abs/1603.09127). The correspondence with that formulation is reviewed in the session's `topology-review.md` and `independent-review.md`; the Lean comparison theorems concern the explicit definitions in this project.
 
-## Implemented modules
+## Implemented modules and remaining proof
 
-| Module | Checked content |
+The ordinary project entry imports every integrated bundle. Independent peer implementations are preserved under distinct namespaces; the primary coordinate-jet API is `GenericRigidity.Jets` with finitely supported multi-indices and ordinary, unnormalized partial derivatives.
+
+| Part | Checked scope |
 | --- | --- |
-| `Topology/Defs.lean` | Chart tests; weak, finite-order strong and strong smooth topologies |
-| `Topology/Basic.lean` | Strong-to-weak comparison; equality on compact sources; finite-order characterization; continuity of fixed chart derivative and point evaluation |
-| `Pullback.lean` | Pullback formula, symmetry, nonnegativity, null directions, pointwise equality and invariance under affine isometric embeddings |
-| `Statement.lean` | Full target proposition and its empty-source case |
-| `Congruence.lean` | Equal Gram entries imply an orthogonal map; equal pairwise distances imply one Euclidean motion; cancellation of common padding |
-| `ScalarWeights.lean` | Three elementary integer-weight identities used in the finite scalar kernel calculation |
-| `Reuse.lean` | Smooth cutoff and low-dimensional image lemmas, with probes of reusable mathlib APIs |
+| `Topology/Defs`, `Basic`, `Neighborhoods` | Conventional weak/strong topology; compact-source comparison; derivative evaluation; centered neighborhood bases |
+| `Pullback`, `Pullback/Coordinates`, `Local/MetricVariation` | Actual pullback forms, chart coefficient equivalence and genuine metric variation/Hessian identities |
+| `Congruence`, `Pullback/Products`, `Pullback/Projection` | Configuration congruence, actual common-padding pullback identity and descent of a rigid lift |
+| `Topology/Postcompose`, `Projection`; `TargetReduction` | Continuous affine postcomposition, open surjective split projections, and reduction from the maximal target to every smaller target |
+| `JetAlgebra`, `Jets/SmoothJet`, `SmoothMetric`, `TotalDerivative` | Ordinary jet dimensions and Taylor realization; actual smooth metric-jet formula; formal/analytic total derivatives |
+| `Jets/TopOrderRelation` | A surviving highest-order partial at least relation order; positivity of that order remains separate |
+| `ScalarModel`, `ScalarJet`, `GraphDerivatives`; alternate `Complementary` | Explicit finite polynomial-model kernel of dimension N+1 and graph derivative-column independence; generic eliminated-system transfer remains separate |
+| `Jets/PolynomialDescent`, `PolynomialAvoidance`; alternate `Exceptional` modules | Finite closed critical families and avoidance implying a dense good locus for each map; no closed-fiber codimension is inferred |
+| `GlobalGluing`, `Globalization`, `Global/FrameFields` | Actual first/second-derivative frame constructions and conditional dense-local-to-global Euclidean motion |
+| `Topology/JetConditions`, `OrdinaryJets` | Openness of finite-order closed avoidance on locally finite compact chart blocks |
+| `Topology/ChartCover`, `CompactPerturbation`, `TaylorPerturbation`, `TaylorTranslation` | Countable supported chart cover, actual smooth extensions, strongly continuous supported Taylor families and smooth moving-center jet translation |
+| `Topology/ParametricAvoidance`, `LocallyFiniteApproximation` | Density from a specified lower-dimensional incidence cover, and global open density from successful supported one-block approximation |
 
-An ambient motion of the commonly padded maps implies equal chord lengths in the original target. `exists_motion_of_common_padding` uses those lengths to obtain a motion there. Obtaining the padded motion from pullback equality still requires the higher-dimensional rigidity theorem. Coordinate jets, the metric relation, the common symbol, the finite kernel, exceptional-set codimension, open density and global extension remain to be implemented. The smaller-target reduction also needs mapping-space projection results and the pullback identity for padded maps.
+**The main theorem is still unproved.** The remaining mathematical work includes the positive-order relation/common-symbol connection, the Hessian intersection and generic finite-kernel transfer, the resulting local rigidity criterion, and the small-dimensional covers of the *closed* exceptional jet fibers. The local-to-global approximation theorem has explicit local approximation premises; it does not silently assert their existence. The global gluing and target-reduction theorems are genuine implications with the required arbitrary comparison maps, but their hypotheses still need the local and genericity arguments.
+
+The latest exact peer inputs and active continuation are recorded in `../research/20261201-2019-bf24bf23/peer-integration-inputs.json` and the corresponding Danus HANDOFF. Separate peer reports distinguish source compilation, statement correspondence, inherited CI and actual root-entry validation. Historical alternatives and failed approaches are retained.
 
 ## Build and blueprint
 
@@ -51,8 +60,9 @@ The project is nested in a Git monorepo. The pinned leanblueprint CLI assumes th
 Install Graphviz and its development headers, then install Python dependencies from `blueprint/requirements.txt`. From this directory:
 
 ```sh
-lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.LinearAlgebra.Isomorphisms Mathlib.Geometry.Manifold.MFDeriv.NormedSpace Mathlib.Topology.Compactness.LocallyFinite Mathlib.Analysis.Normed.Lp.ProdLp
+python3 scripts/get_mathlib_cache.py
 lake build
+python3 scripts/audit_project.py
 (cd blueprint/src && plastex -c plastex.cfg web.tex)
 python3 scripts/check_blueprint.py
 python3 scripts/link_blueprint_sources.py
@@ -60,7 +70,7 @@ python3 scripts/link_blueprint_sources.py
 
 For the PDF, run `latexmk -pdf -outdir=../build print.tex` inside `blueprint/src` with a TeX installation. For local viewing, serve `blueprint/web` with `python3 -m http.server 8000 --directory blueprint/web`.
 
-The checker verifies every name exported by leanblueprint and permits only `propext`, `Classical.choice` and `Quot.sound` as transitive axioms. It replaces the official declaration-existence command for this monorepo. Compilation does not prove correspondence between prose and Lean statements. A source index resolves declaration links to the exact build commit; local uncommitted source changes must be committed before those public links represent them.
+The project audit enumerates compiler-recorded declarations from all imported project modules, including definitions and generated declarations. The blueprint checker also verifies every linked name. Both permit only `propext`, `Classical.choice` and `Quot.sound` as transitive axioms. The blueprint checker replaces the official declaration-existence command for this monorepo. Compilation does not prove correspondence between prose and Lean statements. A source index resolves declaration links to the exact build commit; local uncommitted source changes must be committed before those public links represent them.
 
 ## Collaboration
 

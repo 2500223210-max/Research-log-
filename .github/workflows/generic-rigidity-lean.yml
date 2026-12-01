@@ -38,10 +38,13 @@ jobs:
         working-directory: gromov-generic-rigidity/lean
         run: |
           lean --version
-          lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.LinearAlgebra.Isomorphisms Mathlib.Geometry.Manifold.MFDeriv.NormedSpace Mathlib.Topology.Compactness.LocallyFinite Mathlib.Analysis.Normed.Lp.ProdLp
+          python3 scripts/get_mathlib_cache.py
       - name: Build proof modules and API probes
         working-directory: gromov-generic-rigidity/lean
         run: lake build
+      - name: Audit all imported project declarations
+        working-directory: gromov-generic-rigidity/lean
+        run: python3 scripts/audit_project.py
       - name: Install blueprint tools
         working-directory: gromov-generic-rigidity/lean
         run: |
@@ -76,5 +79,6 @@ jobs:
             gromov-generic-rigidity/lean/blueprint/lean_decls
             gromov-generic-rigidity/lean/blueprint/build/print.pdf
             gromov-generic-rigidity/lean/blueprint/python-installed.txt
+            gromov-generic-rigidity/lean/.lake/audit/
           if-no-files-found: error
           retention-days: 30

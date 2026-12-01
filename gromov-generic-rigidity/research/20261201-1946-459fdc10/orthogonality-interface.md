@@ -1,0 +1,7 @@
+# Orthogonality from directional metric data
+
+Task within session 20261201-1946-459fdc10, Section 3 of the source fixed at 98f2a08cd9771f65dffec2af562e912dc3ec6385, blueprint prop:local. Lean v4.36.0 and mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+
+The public entry point is `GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric`. Let E be a real normed vector space, F a finite-dimensional real inner-product space, directions an arbitrary family indexed by ι, U nonempty open in E, f,g maps E → F, and f twice continuously differentiable on U. Supply a constant continuous linear endomorphism C, translation b, pointwise affine agreement g(x)=C(f(x))+b, equality of the g and f derivative Gram coefficients at each pair of selected directions throughout U, and full span of the first and second derivative columns of f at every point of U. The conclusion is an orthogonal equivalence Q on F satisfying Q(v)=C(v) for every v. The hypotheses do not require immersion, connectedness, smoothness of g separately, or a basis of directions. Connectedness was used at the preceding scalar coefficient step. The genericity, Whitney topology, closure and global gluing arguments lie outside this declaration.
+
+The calculus statement uses an arbitrary constant symmetric continuous bilinear form on F. Differentiation and Hessian symmetry annihilate first/second mixed evaluations. The span gives the radical inclusion for first derivatives; differentiating its equality at a fixed arbitrary ambient vector puts second derivatives in the radical as well.
