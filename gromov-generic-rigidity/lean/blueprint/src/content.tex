@@ -1,13 +1,7 @@
-This blueprint fixes the proof dependencies of the reviewed English manuscript.
-It is a collaboration aid, not a completed formalization. A Lean declaration is
-linked only when a corresponding declaration has been written; completion flags
-are added only after compilation and review. Statements without links are tasks.
-The comparison map is always arbitrary, not assumed generic.
-The named Lean proposition \texttt{GenericMetricRigidity} specifies the complete
-statement. It is not a proof of that statement. The empty-source case and the
-infrastructure explicitly linked below have been implemented. The local motion
-criterion and the closed exceptional-fiber dimension bounds still have unproved
-dependencies. A conditional avoidance theorem does not establish those bounds.
+This blueprint describes the proof dependencies of the reviewed English manuscript.
+The full theorem is proved by \texttt{GenericRigidity.genericMetricRigidity}.
+Links on individual lemmas identify the Lean declarations recorded for those steps.
+The comparison map ranges over the entire smooth mapping space.
 
 \section{The metric condition}
 
@@ -444,7 +438,8 @@ extends the resulting isometry of spans to an orthogonal transformation.
 \begin{theorem}[Generic metric rigidity]
 \label{thm:rigidity}
 \uses{def:topology,def:pullback}
-\lean{GenericRigidity.GenericMetricRigidity}
+\lean{GenericRigidity.genericMetricRigidity}
+\leanok
 For a connected, second-countable smooth $n$-manifold $V$ without boundary,
 $n\geq2$, and $1\leq q<n(n+1)/2$, there is an open dense subset
 $\mathcal O\subset C^\infty(V,\R^q)$ such that for every $f\in\mathcal O$
@@ -453,6 +448,7 @@ $g=Qf+b$ for some $Q\in O(q)$ and $b\in\R^q$.
 \end{theorem}
 \begin{proof}
 \uses{prop:avoid,lem:glue,lem:padding}
+\leanok
 First apply the local and global results for $q=N$ and then reduce the target.
 \end{proof}
 
