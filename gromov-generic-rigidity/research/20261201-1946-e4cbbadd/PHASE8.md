@@ -44,3 +44,15 @@ All four new Lean files were recovered from the original author/root write text 
 ## Coordinator integration
 
 Import GenericRigidity already exposes GenericRigidity.Gluing.genericMetricRigidity. No shared-root edit is required for this branch. The coordinator may merge the branch and update the owned blueprint main node to link that theorem. GenericRigidity.GenericMetricRigidity remains the specification definition, not its proof. The manuscript commit98f2a08cd9771f65dffec2af562e912dc3ec6385 and blob00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1 are unchanged. No mathematical premise is left unproved in the delivered final statement. Remote publication and CI outcomes are recorded separately when observed.
+
+## Final published-tree CI receipt
+
+Source **6594ff332b77f2981d3176f32e38acd68c31c397**, tree **0afe51e954bfcd15aeeb6a65fe7e98eb1db2d2ab**, has now passed [remote CI run 46685638161](https://github.com/2500223210-max/Research-log-/actions/runs/46685638161). The actual CI checkout **b173b84c99fdd4fe8ffe3d04c51bb2e56c510cf5** has the identical tree. Default build: **6448 jobs**. All-imported-project audit: **2553 declarations in 160 modules**, standard three-axiom allowlist only. Existing 69 linked declarations, HTML/graph, revision source links, PDF and artifact upload also pass.
+
+The complete decoded job log is preserved at checks-stage8/ci-run-46685638161.log (Git blob 69656fa96f72ea784aa370e36c428e8ea2b7fab7; SHA256 7910a691d61dae2eb8f0539710df45bfd00157ca723d68c8ede34463203a49c7). Artifact **15509076926** contains the detailed project-axioms reports and blueprint: https://github.com/2500223210-max/Research-log-/actions/runs/46685638161/artifacts/15509076926. Digest: sha256:23cda10f154250906febc829c76f0309d9ae0e21a86bfc761583cadb1ad706a5. Full receipt: ci-stage8-evidence.json.
+
+The semantic reviews are distinct-author cross-reviews by this session's actual Astra-6.2 subagents, not external independent sessions. Formal proof completion and CI success do not automatically admit a Danus fact. The classified mathematical conclusion remains unverified for that separate admission procedure. No fact_id or independent external acceptance is claimed.
+
+All mathematical premises of the delivered final theorem have now been discharged. Remaining coordinator actions are review/merge and blueprint linkage; the existing ordinary entry already imports the theorem.
+
+The final main-file reviews are frame-author-metric-rigidity-review.md by /root/derivative_frames (report blob f1d541d5c54095e7f09fc316129f08bddbc6f8e4) and independent-coordinate-metric-rigidity-review.md by /root/exceptional_symbol (b4c4588628d46aeda5dcb8888081e92eefe3cfd6), both referring to the final main source blob 9b2b7c4babfc221d3207050d3df72f44b9cd061a. The separate independent-combined-density-review.md is also by /root/exceptional_symbol and reviews CombinedDensity (report blob b6b2e3f065532a84b06130a0877b37e6315189aa). Thus there are two same-session reviewers of the final main file and a third report for a different module; no external independent-session review is asserted.

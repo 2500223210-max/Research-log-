@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "session_id": "20261201-1946-e4cbbadd",
+  "recorded_at_utc": "2026-12-01T16:08:11Z",
+  "source_commit": "6594ff332b77f2981d3176f32e38acd68c31c397",
+  "source_tree": "0afe51e954bfcd15aeeb6a65fe7e98eb1db2d2ab",
+  "branch": "lean-global-gluing-20261201-1946-e4cbbadd",
+  "pull_request_url": "https://github.com/2500223210-max/Research-log-/pull/5",
+  "theorem": "GenericRigidity.Gluing.genericMetricRigidity",
+  "theorem_source": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/MetricRigidity.lean",
+  "theorem_blob": "9b2b7c4babfc221d3207050d3df72f44b9cd061a",
+  "theorem_sha256": "a2638137877b8028873fddc21f8bc73eb68b429f54e72f64ae83071d3a80513f",
+  "target": "GenericRigidity.GenericMetricRigidity n q M",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "ci": {
+    "run_id": 46685638161,
+    "run_number": 130,
+    "job_id": 142778728179,
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "6594ff332b77f2981d3176f32e38acd68c31c397",
+    "checked_merge_commit": "b173b84c99fdd4fe8ffe3d04c51bb2e56c510cf5",
+    "checked_merge_tree": "0afe51e954bfcd15aeeb6a65fe7e98eb1db2d2ab",
+    "checked_tree_equals_source_tree": true,
+    "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46685638161",
+    "build_jobs": 6448,
+    "imported_project_declarations": 2553,
+    "project_modules_with_declarations": 160,
+    "linked_blueprint_declarations": 69,
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Get mathlib cache",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Build proof modules and API probes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Audit all imported project declarations",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Install blueprint tools",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Generate web blueprint and graph",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Check linked declarations and their axioms",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Link declarations to this source revision",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Verify web output",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      },
+      {
+        "name": "Generate print blueprint",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      },
+      {
+        "name": "Post Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 26
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 27
+      }
+    ],
+    "created_at_utc": "2026-12-01T15:58:59Z",
+    "run_started_at_utc": "2026-12-01T15:58:59Z",
+    "updated_at_utc": "2026-12-01T16:06:18Z",
+    "status_observed_at_utc": "2026-12-01T16:08:11Z"
+  },
+  "ci_artifact": {
+    "id": 15509076926,
+    "name": "generic-rigidity-blueprint",
+    "size_in_bytes": 936342,
+    "digest": "sha256:23cda10f154250906febc829c76f0309d9ae0e21a86bfc761583cadb1ad706a5",
+    "expires_at_utc": "2026-12-31T16:06:14Z",
+    "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46685638161/artifacts/15509076926",
+    "contents_from_upload_log": [
+      "HTML blueprint and graph",
+      "blueprint/lean_decls",
+      "blueprint/build/print.pdf",
+      "blueprint/python-installed.txt",
+      ".lake/audit/"
+    ],
+    "per_declaration_reports": ".lake/audit/project-axioms.json and project-axioms.log inside the artifact; not unpacked in the unavailable local environment"
+  },
+  "archived_ci_job_log": {
+    "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/checks-stage8/ci-run-46685638161.log",
+    "git_blob": "69656fa96f72ea784aa370e36c428e8ea2b7fab7",
+    "sha256": "7910a691d61dae2eb8f0539710df45bfd00157ca723d68c8ede34463203a49c7"
+  },
+  "axiom_evidence": {
+    "allowed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "observed_local_main_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "remote_check": "Every project declaration imported by GenericRigidity passes the transitive allowlist. Lean module ownership selects declarations, including private/generated names.",
+    "audit_script_blob": "0d328001a7fa1d12a801ca233402c9efe407d29f",
+    "main_module_compiled_and_imported": true
+  },
+  "own_inventory": {
+    "implementation_modules": 42,
+    "named_public_declarations": 276,
+    "bundle_separate": true
+  },
+  "coordination_refresh": {
+    "main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "coordination": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "peer_head": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+    "fixed_peer_input": "aa6ab8886b787f918e81f3fd9cf4bbb1be43c164",
+    "revocation_log_blob": "edde8c7449b8fda4a435b1e8c5949a96c6808b19",
+    "new_relevant_dispute_or_revocation_observed": false
+  },
+  "semantic_review": {
+    "scope": "Exact final source, target quantifiers, fixed-chain/order-lift/chart correspondence, full dimension range, noncompact and empty sources, target reduction",
+    "reviewer_origin": "Distinct authors among the three actual gpt-6.2-astra subagents in this one session; not external independent sessions",
+    "reports": [
+      {
+        "path": "frame-author-metric-rigidity-review.md",
+        "reviewer": "/root/derivative_frames",
+        "module": "GenericRigidity.Gluing.MetricRigidity",
+        "source_blob": "9b2b7c4babfc221d3207050d3df72f44b9cd061a",
+        "report_blob": "f1d541d5c54095e7f09fc316129f08bddbc6f8e4"
+      },
+      {
+        "path": "independent-coordinate-metric-rigidity-review.md",
+        "reviewer": "/root/exceptional_symbol",
+        "module": "GenericRigidity.Gluing.MetricRigidity",
+        "source_blob": "9b2b7c4babfc221d3207050d3df72f44b9cd061a",
+        "report_blob": "b4c4588628d46aeda5dcb8888081e92eefe3cfd6"
+      },
+      {
+        "path": "independent-combined-density-review.md",
+        "reviewer": "/root/exceptional_symbol",
+        "module": "GenericRigidity.Exceptional.CombinedDensity",
+        "source_blob": "989140ea8d5061bc08c027c7006c3437f6294b33",
+        "report_blob": "b6b2e3f065532a84b06130a0877b37e6315189aa"
+      }
+    ]
+  },
+  "formalization_status": "complete original target, compiled and published",
+  "danus_fact_admission": {
+    "status": "unverified",
+    "fact_id": null,
+    "reason": "Formal-kernel and CI checks plus within-session semantic cross-reviews do not constitute external-session full analytic review or Danus fact admission."
+  },
+  "remaining_mathematical_premises": [],
+  "remaining_coordinator_actions": [
+    "Review and merge PR #5 if desired.",
+    "Update the coordinator-owned blueprint main proof link to GenericRigidity.Gluing.genericMetricRigidity; the ordinary root import is already present."
+  ],
+  "recovery_limitation": "Original complete raw local stage7/stage8 logs and unpublished local tree remain in the unavailable execution environment. Exact Lean source was recovered by frozen hashes. This receipt archives the complete fresh CI job log and identifies the independently regenerated audit/blueprint artifact.",
+  "paper": {
+    "commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
+    "blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
+    "path": "gromov-generic-rigidity/research/20261130-2317-3570b4ea/generic-metric-rigidity.tex"
+  },
+  "standard_entry": {
+    "path": "gromov-generic-rigidity/lean/GenericRigidity.lean",
+    "git_blob": "4661d77ec35fefffc94269d35355af4a99f8f153",
+    "public_bundle": "GenericRigidity.GlobalGluing",
+    "bundle_blob": "f012f85e7a8c4c7267b3094de0e93a58c827d7b2"
+  },
+  "specification_blob": "0156580830ed833621c9f3d50cea21e72ab02276"
+}

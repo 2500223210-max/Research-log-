@@ -938,5 +938,21 @@
       "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/WeightedPolynomialKernel.lean",
       "git_blob": "948036aee67b05c9e243e0e8fe9c2272c1140ddc"
     }
-  ]
+  ],
+  "published_source_commit": "6594ff332b77f2981d3176f32e38acd68c31c397",
+  "published_source_tree": "0afe51e954bfcd15aeeb6a65fe7e98eb1db2d2ab",
+  "remote_ci": {
+    "run_id": 46685638161,
+    "conclusion": "success",
+    "build_jobs": 6448,
+    "declarations": 2553,
+    "modules": 160,
+    "receipt": "ci-stage8-evidence.json"
+  },
+  "semantic_review_origin": "Distinct authors among the three actual gpt-6.2-astra subagents in this one session; not external independent sessions",
+  "danus_fact_admission": {
+    "status": "unverified",
+    "fact_id": null,
+    "reason": "Formal-kernel and CI checks plus within-session semantic cross-reviews do not constitute external-session full analytic review or Danus fact admission."
+  }
 }

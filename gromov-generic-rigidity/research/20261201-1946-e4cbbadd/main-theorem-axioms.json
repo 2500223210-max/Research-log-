@@ -16,5 +16,14 @@
     "modules": 160,
     "seconds": 5.27
   },
-  "evidence_status": "Observed actual local outputs; raw full logs remain in unavailable workspace. Remote CI replay pending."
+  "evidence_status": "Observed local exact main axiom set; full published-tree imported-project allowlist independently passed remote CI. Complete fresh CI job log archived; detailed per-declaration remote reports are in artifact 15509076926. Original complete raw local logs remain unavailable.",
+  "published_source_commit": "6594ff332b77f2981d3176f32e38acd68c31c397",
+  "remote_ci": {
+    "run_id": 46685638161,
+    "conclusion": "success",
+    "audited_declarations": 2553,
+    "project_modules": 160,
+    "scope": "Transitive allowlist for all project declarations imported by the ordinary entry, including the final theorem's module.",
+    "receipt": "ci-stage8-evidence.json"
+  }
 }
