@@ -3,6 +3,44 @@ It is a collaboration aid, not a completed formalization. A Lean declaration is
 linked only when a corresponding declaration has been written; completion flags
 are added only after compilation and review. Statements without links are tasks.
 The comparison map is always arbitrary, not assumed generic.
+The named Lean proposition \texttt{GenericMetricRigidity} specifies the complete
+statement. It is not a proof of that statement. The empty-source case and the
+infrastructure explicitly linked below have been implemented.
+
+\section{The metric condition}
+
+\begin{definition}[Pullback of the Euclidean inner product]
+\label{def:pullback}
+\lean{GenericRigidity.pullbackMetric}
+For a smooth map $f:M\to F$ into a real inner product space, define the field of
+continuous bilinear forms
+$(f^*\delta)_x(v,w)=\langle df_xv,df_xw\rangle$.
+No nondegeneracy is imposed.
+\end{definition}
+
+\begin{lemma}[Pullback identities]
+\label{lem:pullback-identities}
+\uses{def:pullback}
+\lean{GenericRigidity.pullbackMetric_apply,GenericRigidity.pullbackMetric_symm,GenericRigidity.pullbackMetric_self_nonneg,GenericRigidity.pullbackMetric_self_eq_zero_iff,GenericRigidity.pullbackMetric_eq_iff}
+The pullback is symmetric and nonnegative on the diagonal. Its null directions
+are exactly the kernel of the differential. Two such fields are equal if and only
+if their values agree at every point and on every pair of tangent vectors.
+\end{lemma}
+\begin{proof}
+Evaluate the bundled bilinear form and use the real inner product identities.
+\end{proof}
+
+\begin{lemma}[Affine isometric embeddings preserve the pullback]
+\label{lem:pullback-motion}
+\uses{def:pullback}
+\lean{GenericRigidity.pullbackMetric_eq_of_isometricEmbedding,GenericRigidity.pullbackMetric_eq_of_rigidMotion}
+If $g(x)=Qf(x)+b$, where $Q$ is a linear isometric embedding into a real inner
+product space, then $g^*\delta=f^*\delta$. This includes an ambient Euclidean motion.
+\end{lemma}
+\begin{proof}
+Apply the chain rule, eliminate the constant translation and use preservation of
+inner products by $Q$.
+\end{proof}
 
 \section{Local jet algebra}
 
@@ -121,12 +159,42 @@ spanning property of $f_i,f_{ij}$ to show the constant matrix is orthogonal.
 
 \begin{definition}[Strong smooth topology]
 \label{def:topology}
-On the smooth maps of a fixed manifold into Euclidean space, use the
-strong Whitney smooth topology, given by derivative bounds of finite
-orders on locally finite families of compact coordinate sets.
-On compact sources this is the usual smooth topology.
-The exact Lean definition and equivalence to this description must be reviewed.
+\lean{GenericRigidity.Whitney.weakTopology,GenericRigidity.Whitney.strongTopologyAtOrder,GenericRigidity.Whitney.strongTopology}
+Use all smooth compatible source charts. In one neighborhood choose a locally
+finite family of compact sets inside their chart domains, one positive tolerance
+for each member, and one finite order $r$. Require the operator-norm difference
+of the coordinate derivatives through order $r$ to be smaller than that member's
+tolerance at every point of its compact set. These sets generate the strong
+Whitney smooth topology. The weak topology uses finite families instead.
+The finite-order strong topology uses orders at most a fixed $r$.
 \end{definition}
+
+\begin{lemma}[Comparison of the smooth topologies]
+\label{lem:topology-comparison}
+\uses{def:topology}
+\lean{GenericRigidity.Whitney.strongTopology_le_weakTopology,GenericRigidity.Whitney.strongTopology_eq_weakTopology,GenericRigidity.Whitney.strongTopologyAtOrder_antitone,GenericRigidity.Whitney.strongTopology_eq_iInf_atOrder}
+The strong topology refines the weak topology and agrees with it on compact
+sources. It is the coarsest topology containing every finite-order strong topology.
+Increasing the finite order refines the corresponding topology.
+\end{lemma}
+\begin{proof}
+Compare the generating sets. A locally finite family of nonempty sets on a compact
+source is finite. The topology order in Lean is reversed, so the supremum of open
+set families is represented by an infimum of topologies.
+\end{proof}
+
+\begin{lemma}[Evaluation]
+\label{lem:topology-evaluation}
+\uses{def:topology}
+\lean{GenericRigidity.Whitney.continuous_chartDerivative_weak,GenericRigidity.Whitney.continuous_eval_weak,GenericRigidity.Whitney.continuous_eval_strong}
+Evaluation at a fixed source point is continuous in both smooth topologies.
+Every fixed-order coordinate derivative evaluated at a point in a compatible
+chart is continuous in the weak topology.
+\end{lemma}
+\begin{proof}
+Use a single compact singleton in the generating family. Order zero recovers
+ordinary evaluation.
+\end{proof}
 
 \begin{lemma}[Cutoff]
 \label{lem:cutoff}
@@ -213,9 +281,24 @@ orthogonal on the dense open set. Extend the identities by continuity
 and glue the fields; connectedness makes the matrix and translation constant.
 \end{proof}
 
+\begin{lemma}[Congruence of Euclidean configurations]
+\label{lem:chord}
+\lean{GenericRigidity.exists_orthogonal_of_inner_eq,GenericRigidity.exists_motion_of_dist_eq,GenericRigidity.exists_motion_of_common_padding}
+Two families in the same finite-dimensional real inner product space with equal
+Gram entries are related by one ambient orthogonal transformation. Two maps from
+an arbitrary source with equal pairwise distances are related by one Euclidean
+motion. If such a motion exists after adjoining the same padding map to both
+maps, a motion already exists in the original target.
+\end{lemma}
+\begin{proof}
+Descend finite linear combinations to their span using equality of norms, extend
+the resulting linear isometry to the ambient space, and translate a basepoint.
+For common padding, square the chord lengths and cancel the common summand.
+\end{proof}
+
 \begin{lemma}[Reduction of target dimension]
 \label{lem:padding}
-\uses{def:topology}
+\uses{def:topology,lem:chord}
 If the rigidity conclusion with arbitrary comparison maps holds on an open
 dense subset for target dimension $N$, it holds for every $1\leq q<N$.
 \end{lemma}
@@ -228,7 +311,8 @@ extends the resulting isometry of spans to an orthogonal transformation.
 
 \begin{theorem}[Generic metric rigidity]
 \label{thm:rigidity}
-\uses{def:topology}
+\uses{def:topology,def:pullback}
+\lean{GenericRigidity.GenericMetricRigidity}
 For a connected, second-countable smooth $n$-manifold $V$ without boundary,
 $n\geq2$, and $1\leq q<n(n+1)/2$, there is an open dense subset
 $\mathcal O\subset C^\infty(V,\R^q)$ such that for every $f\in\mathcal O$
@@ -238,4 +322,16 @@ $g=Qf+b$ for some $Q\in O(q)$ and $b\in\R^q$.
 \begin{proof}
 \uses{prop:avoid,lem:glue,lem:padding}
 First apply the local and global results for $q=N$ and then reduce the target.
+\end{proof}
+
+
+\begin{lemma}[Empty source]
+\label{lem:empty-source}
+\uses{def:topology,def:pullback}
+\lean{GenericRigidity.genericMetricRigidity_of_isEmpty}
+The target proposition holds when the source is empty.
+\end{lemma}
+\begin{proof}
+Take the whole smooth mapping space and the identity motion. All pointwise
+requirements are vacuous.
 \end{proof}
