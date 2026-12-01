@@ -5,8 +5,12 @@
   "source_commit": "97ac36e3527abdc368c0c62df91af7dc1b0e26a9",
   "legacy_path": null,
   "research_path": "gromov-generic-rigidity/lean",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_path": "gromov-generic-rigidity/danus/workers/20261201-1838-9a74c52b/TASK.md",
   "task_key": "lean-cloud-infrastructure-smoke-test",
-  "task_type": "preparation"
+  "task_type": "preparation",
+  "ci_tested_commit": "488f34132a2d25d28c7e4d8325e3ac0728a2522e",
+  "ci_run_id": 46630894332,
+  "ci_conclusion": "success",
+  "ci_completed_at_utc": "2026-12-01T10:53:38Z"
 }
