@@ -1,9 +1,14 @@
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Data.Finsupp.Multiset
-import Mathlib.Data.Nat.Factorial.Basic
-import Mathlib.Basic.Real.Basic
-import Mathlib.Data.Sym.Card
-import Mathlib.LinearAlgebra.Dimension.Constructions
+module
+
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Data.Finsupp.Multiset
+public import Mathlib.Data.Nat.Factorial.Basic
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Data.Sym.Card
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+
+public section
 
 /-!
 # Coordinate jets and their Taylor polynomials
@@ -19,7 +24,7 @@ open scoped BigOperators
 namespace GenericRigidity
 
 /-- A multi-index in `n` coordinates of total order at most `s`. -/
-def MultiIndex (n s : ℕ) := {α : Fin n → ℕ // (∑ i, α i) ≤ s}
+@[expose] def MultiIndex (n s : ℕ) := {α : Fin n → ℕ // (∑ i, α i) ≤ s}
 
 namespace MultiIndex
 
@@ -123,8 +128,7 @@ theorem truncate_surjective (h : s ≤ t) :
   funext a α
   unfold truncate MultiIndex.liftOrder
   simp only [dite_eq_left α.2]
-  apply congrArg (J a)
-  exact Subtype.ext rfl
+  all_goals exact congrArg (J a) (Subtype.ext rfl)
 
 noncomputable section
 
