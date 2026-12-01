@@ -1,0 +1,12 @@
+import GenericRigidity.Complementary
+
+#check GenericRigidity.Jets.Ordinary.finrank_ordinaryJet
+#check GenericRigidity.Jets.Ordinary.exists_contDiff_realizing_jet_at
+#check GenericRigidity.Jets.Ordinary.finite_graph_jet_iff
+#check GenericRigidity.Jets.Ordinary.finiteGraphResidual
+#check GenericRigidity.Jets.Ordinary.finiteGraphKernelEquiv
+#check GenericRigidity.Jets.Ordinary.finrank_finiteGraphKernel
+#check GenericRigidity.Jets.Ordinary.metricJetPolynomial
+#check GenericRigidity.Jets.Ordinary.eval_metricJetPolynomial
+#check GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_derivatives
+#check GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_coordinate_partials
