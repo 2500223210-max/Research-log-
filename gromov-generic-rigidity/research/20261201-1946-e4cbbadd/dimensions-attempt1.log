@@ -1,0 +1,87 @@
+✔ [4137/4219] Built Mathlib.Analysis.Normed.Module.Complemented (6.6s)
+✔ [5850/5899] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn (10s)
+✔ [5858/5899] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv (2.7s)
+✔ [5863/5899] Built Mathlib.RingTheory.Localization.Module (4.1s)
+✔ [5864/5899] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff (2.6s)
+✔ [5869/5899] Built Mathlib.Analysis.Calculus.Implicit (6.2s)
+✔ [5873/5899] Built Mathlib.Algebra.Module.LocalizedModule.Submodule (7.5s)
+✔ [5877/5899] Built Mathlib.RingTheory.Localization.BaseChange (12s)
+✔ [5881/5899] Built Mathlib.LinearAlgebra.Dimension.Localization (7.9s)
+✔ [5883/5899] Built Mathlib.Analysis.Calculus.ImplicitFunction.ProdDomain (10s)
+✔ [5887/5899] Built Mathlib.Analysis.Calculus.ImplicitContDiff (8.8s)
+✔ [5892/5899] Built Mathlib.LinearAlgebra.Matrix.Rank (12s)
+✖ [5894/5899] Building GenericRigidity.Exceptional.RegularLevel (3.9s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularLevel.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RegularLevel.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RegularLevel.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RegularLevel.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RegularLevel.setup.json --json
+warning: GenericRigidity/Exceptional/RegularLevel.lean:27:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Exceptional/RegularLevel.lean:28:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: GenericRigidity/Exceptional/RegularLevel.lean:35:4: Type mismatch
+  ContDiffAt.comp x (ContDiff.contDiffAt (ContinuousLinearMap.contDiff (Classical.choose hker)))
+    (ContDiffAt.sub contDiffAt_id contDiffAt_const)
+has type
+  ContDiffAt ℝ ?m.311 (⇑(Classical.choose hker) ∘ fun x => id x - ?m.312) x
+but is expected to have type
+  ContDiffAt ℝ k p.rightFun p.pt
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  HasStrictFDerivAt.implicitFunctionDataOfComplemented ↦ 29
+  nhds ↦ 40
+error: GenericRigidity/Exceptional/RegularLevel.lean:86:32: Unknown identifier `countable_cover_nhdsWithin`
+error: GenericRigidity/Exceptional/RegularLevel.lean:86:9: Tactic `rcases` failed: `x✝ : ?m.385` is not an inductive datatype
+✖ [5898/5899] Building GenericRigidity.Exceptional.RankDimension (2.0s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankDimension.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RankDimension.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RankDimension.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RankDimension.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RankDimension.setup.json --json
+warning: GenericRigidity/Exceptional/RankDimension.lean:55:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+error: GenericRigidity/Exceptional/RankDimension.lean:58:8: unsolved goals
+r d : ℕ
+B : Fin r → Fin (d + 1) → ℝ
+hr : (Matrix.of B).rank < d + 1
+A : Matrix (Fin r) (Fin (d + 1)) ℝ := Matrix.of B
+j : Fin (d + 1)
+hj : A.col j ∈ Submodule.span ℝ (A.col '' (univ \ {j}))
+⊢ univ \ {j} = {j}ᶜ
+error: GenericRigidity/Exceptional/RankDimension.lean:57:88: unsolved goals
+r d : ℕ
+B : Fin r → Fin (d + 1) → ℝ
+hr : (Matrix.of B).rank < d + 1
+A : Matrix (Fin r) (Fin (d + 1)) ℝ := Matrix.of B
+j : Fin (d + 1)
+hj : A.col j ∈ Submodule.span ℝ (A.col '' (univ \ {j}))
+⊢ range (A.col ∘ j.succAbove) = range fun k => A.col (j.succAbove k)
+warning: GenericRigidity/Exceptional/RankDimension.lean:70:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: GenericRigidity/Exceptional/RankDimension.lean:70:2: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+error: GenericRigidity/Exceptional/RankDimension.lean:105:2: Type mismatch: After simplification, term
+  Differentiable.dimH_range_le
+    (ContDiff.differentiable h
+      (of_eq_true
+        (Eq.trans (congrArg Not (Eq.trans WithTop.coe_eq_zero._simp_1 ENat.top_ne_zero._simp_1)) not_false_eq_true)))
+ has type
+  dimH (range (T j)) ≤ ↑(Module.finrank ℝ G + (Module.finrank ℝ (Fin d → ℝ) + Module.finrank ℝ (Fin d → Fin r → ℝ)))
+but is expected to have type
+  dimH (range (T j)) ≤ ↑(Module.finrank ℝ G + (r + 1) * d)
+Some required targets logged failures:
+- GenericRigidity.Exceptional.RegularLevel
+- GenericRigidity.Exceptional.RankDimension
+error: build failed

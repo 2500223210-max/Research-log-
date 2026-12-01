@@ -1,0 +1,10 @@
+✔ [5586/5591] Built GenericRigidity.Exceptional.RankJet (5.9s)
+⚠ [5588/5591] Built GenericRigidity.Exceptional.RankFrameBridge (3.1s)
+warning: GenericRigidity/Exceptional/RankFrameBridge.lean:31:0: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.iteratedFDeriv_mem_derivativeColumnsInChart`:
+  [ChartedSpace E M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ChartedSpace E M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5590/5591] Built GenericRigidity.Gluing.FromOrdinaryJets (2.4s)
+Build completed successfully (5591 jobs).

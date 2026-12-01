@@ -1,0 +1,3 @@
+# Combined exceptional set
+
+The source dimension is n, the maximal target dimension is d+1 with d+2=n(n+1)/2, and the prolonged jet order s+1 is at least two. The exceptional set is the union of the actual critical-chain closed fiber and the actual deficient selected first/second derivative matrix. Its closedness uses the Gram determinant theorem via a continuous coordinate projection. Its governing coordinate relations have parameter dimension card(ambient coordinates)−(n+1), by weakening the rank piece from ambient−(n+2). A nonzero R selects a finite chain and this single closed exceptional union before any maps are quantified. Avoidance by a fixed locally smooth map implies both dense R-nonvanishing and full rank d+1 at every point in the open domain.

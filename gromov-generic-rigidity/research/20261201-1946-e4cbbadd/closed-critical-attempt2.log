@@ -1,0 +1,19 @@
+⚠ [6066/6081] Replayed GenericRigidity.Exceptional.JetEliminationChart
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:194:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:194:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:198:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:198:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6080/6081] Built GenericRigidity.Exceptional.ClosedCriticalDimension (3.7s)
+Build completed successfully (6081 jobs).

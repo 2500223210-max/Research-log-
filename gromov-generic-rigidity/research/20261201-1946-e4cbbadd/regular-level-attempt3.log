@@ -1,0 +1,42 @@
+✖ [5444/5445] Building GenericRigidity.Exceptional.RegularLevel (346s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularLevel.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RegularLevel.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RegularLevel.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RegularLevel.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RegularLevel.setup.json --json
+error: GenericRigidity/Exceptional/RegularLevel.lean:48:4: 'change' tactic failed, pattern
+  (f x, (Classical.choose hker) (x - x)) = ?m.445
+is not definitionally equal to target
+  p.prodFun p.pt = (f x, 0)
+error: GenericRigidity/Exceptional/RegularLevel.lean:50:78: Application type mismatch: The argument
+  hbase
+has type
+  p.prodFun p.pt = (f x, 0)
+but is expected to have type
+  ↑p.toOpenPartialHomeomorph x = (f x, 0)
+in the application
+  And.intro hbase
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  ImplicitFunctionData.prodFun ↦ 7
+  ImplicitFunctionData.toOpenPartialHomeomorph ↦ 10
+error: GenericRigidity/Exceptional/RegularLevel.lean:51:18: Application type mismatch: The argument
+  ContDiffAt.prodMk hf hright
+has type
+  ContDiffAt ℝ k (fun x => (f x, p.rightFun x)) x
+but is expected to have type
+  ContDiffAt ℝ k (↑p.toOpenPartialHomeomorph) x
+in the application
+  And.intro (ContDiffAt.prodMk hf hright)
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  ImplicitFunctionData.toOpenPartialHomeomorph ↦ 16
+  fderiv ↦ 48
+error: GenericRigidity/Exceptional/RegularLevel.lean:51:13: Type mismatch
+  rfl
+has type
+  ?m.485 = ?m.485
+but is expected to have type
+  (↑p.toOpenPartialHomeomorph x✝).1 = f x✝
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  ImplicitFunctionData.toOpenPartialHomeomorph ↦ 5
+Some required targets logged failures:
+- GenericRigidity.Exceptional.RegularLevel
+error: build failed

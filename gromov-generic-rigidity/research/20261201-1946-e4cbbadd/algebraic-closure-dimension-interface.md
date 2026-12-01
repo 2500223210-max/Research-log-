@@ -1,0 +1,5 @@
+# Coordinate relations and closure dimension
+
+For arbitrary finite coordinate indices ι, S ⊆ (ι → ℝ) and d : ℕ, define the hypothesis that every embedding e : Fin (d+1) ↪ ι has a nonzero polynomial Pₑ in d+1 variables satisfying eval (x ∘ e) Pₑ = 0 for all x ∈ S. The intended theorem dimH_closure_le_of_coordinate_relations d h gives dimH (closure S) ≤ (d : ℝ≥0∞). Theory is local to real finite-dimensional coordinate space and assumes no particular jet variety. Actual projection relations for the raw critical fiber are the algebraic worker's separate task.
+
+Use continuity to pass each relation to closure before doing geometry. Induct on the ambient cardinal. For any one chosen d+1-coordinate relation, induct on polynomial degree. A regular partial gives a smooth implicit graph over a projection forgetting one coordinate. The singular piece inherits the lower-degree partial derivative as an additional equation. The projection of any subpiece to the other coordinates still satisfies the original uniform coordinate-relation hypothesis. This approach replaces an earlier proposed simultaneous pivot-rank proof.

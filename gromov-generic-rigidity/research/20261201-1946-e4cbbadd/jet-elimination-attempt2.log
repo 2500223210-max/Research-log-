@@ -1,0 +1,78 @@
+✖ [6064/6065] Building GenericRigidity.Exceptional.JetEliminationChart (8.3s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetEliminationChart.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/JetEliminationChart.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/JetEliminationChart.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/JetEliminationChart.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/JetEliminationChart.setup.json --json
+error: GenericRigidity/Exceptional/JetEliminationChart.lean:192:6: Tactic `rewrite` failed: motive is not type correct:
+  fun _a =>
+    (eliminationEval e z)
+        (if e (nextJetVariable i w) = Sum.inr (some j) then
+          (eliminationSpecialize e) ((rename liftJetVariable) ((pderiv w) R))
+        else 0) =
+      if _a then (eval z) ((rename liftJetVariable) ((pderiv w) R)) else 0
+Error: Application type mismatch: The argument
+  instDecidableEqProd (nextJetVariable i w) (e.symm (Sum.inr (some j)))
+has type
+  Decidable (nextJetVariable i w = e.symm (Sum.inr (some j)))
+but is expected to have type
+  Decidable _a
+in the application
+  @ite ℝ _a (instDecidableEqProd (nextJetVariable i w) (e.symm (Sum.inr (some j))))
+
+Explanation: The rewrite tactic rewrites an expression 'e' using an equality 'a = b' by the following process. First, it looks for all 'a' in 'e'. Second, it tries to abstract these occurrences of 'a' to create a function 'm := fun _a => ...', called the *motive*, with the property that 'm a' is definitionally equal to 'e'. Third, we observe that 'congrArg' implies that 'm a = m b', which can be used with lemmas such as 'Eq.mpr' to change the goal. However, if 'e' depends on specific properties of 'a', then the motive 'm' might not typecheck.
+
+Possible solutions: use rewrite's 'occs' configuration option to limit which occurrences are rewritten, or use 'simp' or 'conv' mode, which have strategies for certain kinds of dependencies (these tactics can handle proofs and 'Decidable' instances whose types depend on the rewritten term, and 'simp' can apply user-defined '@[congr]' theorems as well).
+
+n q s k : ℕ
+R : MvPolynomial ((fun n q s => Fin q × JetIndex n s) n q s) ℝ
+a : Fin q
+t : ℕ
+e : (fun n q s => Fin q × JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n)
+hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ t
+hhigh : ∀ (j : Fin n), (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = t + 1
+z : (fun n q s => Fin q × JetIndex n s) n q (s + 1) → ℝ
+i j : Fin n
+w : Fin q × JetIndex n s
+a✝ : w ∈ Finset.univ
+⊢ (eliminationEval e z)
+      (if e (nextJetVariable i w) = Sum.inr (some j) then
+        (eliminationSpecialize e) ((rename liftJetVariable) ((pderiv w) R))
+      else 0) =
+    if nextJetVariable i w = e.symm (Sum.inr (some j)) then (eval z) ((rename liftJetVariable) ((pderiv w) R)) else 0
+error: GenericRigidity/Exceptional/JetEliminationChart.lean:234:50: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (rename liftJetVariable) ((pderiv ?x) ?p)
+in the target expression
+  (eliminationEval e ↑z) ((eliminationSpecialize e) ((pderiv (liftJetVariable (a, α))) ((rename liftJetVariable) R))) ≠
+    0
+
+case refine_2
+n q s k : ℕ
+J : Type u_1
+R : MvPolynomial ((fun n q s => Fin q × JetIndex n s) n q s) ℝ
+a : Fin q
+α : JetIndex n s
+e : (fun n q s => Fin q × JetIndex n s) n q (s + 1) ≃ Fin k ⊕ Option (Fin n)
+hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α
+hscalar : e (liftJetVariable (a, α)) = Sum.inr none
+hhigh :
+  ∀ (j : Fin n),
+    (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = Finsupp.degree ↑α + 1
+Q : (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k := (eliminationSpecialize e) ((rename liftJetVariable) R)
+N : Fin q × JetIndex n (s + 1) → (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k :=
+  fun w =>
+    match e w with
+    | Sum.inr (some j) => highNumerator e R j
+    | x => eliminationCoordinate e w
+D : Fin q × JetIndex n (s + 1) → (fun k => Polynomial (MvPolynomial (Fin k) ℝ)) k :=
+  fun w =>
+    match e w with
+    | Sum.inr (some val) => (eliminationMatrix e R).det
+    | x => 1
+hc :
+  ∀ (z : (fun n q s => Fin q × JetIndex n s) n q (s + 1) → ℝ),
+    (eliminationEval e z) Q = (eval z) ((rename liftJetVariable) R)
+hscalar' : e.symm (Sum.inr none) = liftJetVariable (a, α)
+hinj : Function.Injective liftJetVariable
+z : ↑(eliminationPatch e R a α)
+⊢ (eliminationEval e ↑z) ((eliminationSpecialize e) ((pderiv (liftJetVariable (a, α))) ((rename liftJetVariable) R))) ≠
+    0
+Some required targets logged failures:
+- GenericRigidity.Exceptional.JetEliminationChart
+error: build failed

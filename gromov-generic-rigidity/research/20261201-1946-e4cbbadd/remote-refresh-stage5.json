@@ -1,0 +1,20 @@
+{
+  "observed_at_utc": "2026-12-01T13:45:58.285430+00:00",
+  "refs": {
+    "main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "lean-formalization-20261201": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "lean-jet-algebra-20261201-1941-58c705c4": "833c2b9c16526a78200609a5dd4a2cb609429310",
+    "lean-dense-globalization-20261201-1946-459fdc10": "5a283de27f68bc9d7a198c6d4be0f814e38da655",
+    "lean-jet-bridges-20261201-1946-1b6d799e": "ac77df094d0a6d189d37e47b86fd219c77d00234",
+    "lean-jet-kernel-gluing-20261201-1945-36fe445b": "854be95577608ffec3be1871f5e45bb92e232de8"
+  },
+  "read_records": [
+    "latest coordinator COORDINATION/SESSION/HANDOFF/events",
+    "primary jet TASK/HANDOFF/events",
+    "local-globalization TASK/HANDOFF/events",
+    "legacy revocation_log.jsonl",
+    "PR5 comments"
+  ],
+  "revocation_result": "Only three historical citation-endpoint withdrawals; no new relevant mathematical revocation found. PR5 comments empty at observation.",
+  "ownership_correction": "Withdrew prospective determinant construction after current primary TASK showed ownership; no file written."
+}

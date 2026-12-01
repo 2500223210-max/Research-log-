@@ -1,0 +1,11 @@
+{
+  "main": "a0db9dac09ea6ec01172ec5395abc9c8d91689c9",
+  "lean-formalization-20261201": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "lean-topology-reduction-20261201-2019-bf24bf23": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "lean-jet-algebra-20261201-1941-58c705c4": "3d1c9bc24f120f00d380fc9cc2269d733cef6851",
+  "lean-jet-bridges-20261201-1946-1b6d799e": "80caae4df3bd97b77d66894bf09aef91c87159cb",
+  "lean-check-jet-bridges-20261201-1946-1b6d799e": "0113344dc062042c599de3bef8deb0638df903fb",
+  "lean-dense-globalization-20261201-1946-459fdc10": "13559c596a55e7259b1f43b70fcd0558d02a783d",
+  "lean-check-core-20261201-2029-4f0f24f0": "a0a6dad13e7cdfc7435cb250d8c2191d700a0ca2",
+  "reads": "Latest coordinator HANDOFF, COORDINATION, current classified events; peer source updates and handoffs; all four legacy revocation paths checked. No relevant new mathematical revocation. Two file path collisions resolved by renaming our unpublished files."
+}
