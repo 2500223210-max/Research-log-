@@ -1,0 +1,34 @@
+Running GenericRigidity.Exceptional.LocalizedJetCoordinates
+GenericRigidity/Exceptional/LocalizedJetCoordinates.lean:6:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+Exit 0
+Running GenericRigidity.Exceptional.CriticalJetClosure
+GenericRigidity/Exceptional/CriticalJetClosure.lean:124:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Exit 0
+Running GenericRigidity.GenericRigidityAssembly
+GenericRigidity/GenericRigidityAssembly.lean:47:62: error: unexpected token ':='; expected ')', ',' or ':'
+GenericRigidity/GenericRigidityAssembly.lean:45:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+GenericRigidity/GenericRigidityAssembly.lean:47:25: error: Function expected at
+  exists_countable_compactChartCover
+but this term has type
+  ∃ ι, Countable ι ∧ Nonempty (CompactChartCover ι ?m.461 ?m.462)
+
+Note: Expected a function because this term is being applied to the argument
+  failed to pretty print term (use 'set_option pp.rawOnError true' for raw representation)
+Exit 1

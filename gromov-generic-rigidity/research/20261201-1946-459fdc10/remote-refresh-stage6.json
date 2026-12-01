@@ -1,0 +1,38 @@
+{
+  "observed_at_utc": "2026-12-01T14:45:28.828406+00:00",
+  "refs": {
+    "origin": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/lean-blueprint-setup-20261201": "db0515bf4eda610879e0cdcd49bb1c55b3eb3db6",
+    "origin/lean-check-core-20261201-2029-4f0f24f0": "a0a6dad13e7cdfc7435cb250d8c2191d700a0ca2",
+    "origin/lean-check-integrated-local-20261201-2029-4f0f24f0": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+    "origin/lean-check-jet-bridges-20261201-1946-1b6d799e": "ab35a7b4997d235443388b44ccbf192d0db94753",
+    "origin/lean-check-local-proof-20261201-2029-4f0f24f0": "a1f322ceead7db14cbfa218beaee2523a78dbddf",
+    "origin/lean-ci-smoke-20261201": "fb958d070556a6d2506dc618a54aee8d8e42aea5",
+    "origin/lean-dense-globalization-20261201-1946-459fdc10": "008fba04520b622fb0605f61131f629e1751a63c",
+    "origin/lean-formalization-20261201": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/lean-global-gluing-20261201-1946-e4cbbadd": "2c32fceb7a1cd876d5e9d72279df28459353be9d",
+    "origin/lean-jet-algebra-20261201-1941-58c705c4": "806d42023de9cb5c217f64bd001cd0e51cc83744",
+    "origin/lean-jet-bridges-20261201-1946-1b6d799e": "57fa1d062a20f2a830e5b8b7840301bcd569b64a",
+    "origin/lean-jet-check-20261201-1941-58c705c4": "58474d2d9496d45a81048e3c445aa6887b34a5d3",
+    "origin/lean-jet-kernel-gluing-20261201-1945-36fe445b": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+    "origin/lean-topology-reduction-20261201-2019-bf24bf23": "289a7aaf26e0fe5b9e59b5456ba1221e4743fd4d",
+    "origin/main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "origin/research/2113-product-identities-28de537c": "dd92ed5b8cdec348c1870bfed5d0b41667556563"
+  },
+  "own_compiled_base": "008fba04520b622fb0605f61131f629e1751a63c",
+  "complete_compiled_candidate": "4b2e22a52b59afe77c7981680db37ac854abbcd5",
+  "complete_candidate_patches": [
+    "4da4569e4274166730821ca69a6f9d1ec573f4f4",
+    "e0d843cb71e45bffd16305b8f186c9d9e9d33006"
+  ],
+  "latest_separate_candidate_observed": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "latest_candidate_not_substituted_for_verified_snapshot": true,
+  "read_recent_changes": "aa6 anddc24627 LocalizedJetCoordinates/CriticalJetClosure and moved global PolynomialMotion assembly; latest related SESSION/HANDOFF/classified events read earlier and unchanged in these code-only commits",
+  "revocations": [
+    "{\"timestamp_utc\": \"2026-11-07T16:27:39.964373+00:00\", \"fact_id\": \"18fb27653646c539\", \"reason\": \"Primary scan p.132 states q \u2265 p/2+2n+2, not q>p/2+2n+2; the accepted fact has an OCR-induced strict-inequality error.\", \"revoked_as_dependent_of\": null}",
+    "{\"timestamp_utc\": \"2026-11-07T16:27:40.140744+00:00\", \"fact_id\": \"b83055c97be9d2da\", \"reason\": \"Primary scan pp.132-133 states Nash's range q \u2265 p+2n, not q>p+2n; the accepted fact has an OCR-induced strict-inequality error.\", \"revoked_as_dependent_of\": null}",
+    "{\"timestamp_utc\": \"2026-11-07T16:27:40.301810+00:00\", \"fact_id\": \"20dc36e279ce6fb2\", \"reason\": \"The q<p conjecture portion is correct, but the same fact incorrectly records Nash's proved endpoint as q>p+2n instead of the primary scan's q\u2265p+2n; revoke and replace with an exact statement.\", \"revoked_as_dependent_of\": null}"
+  ],
+  "relevant_new_revocation_observed": false,
+  "cloud_ci_scope": "289a coordinator exact CI succeeded; original unpatched4b/aa candidates failed. This completed snapshot relies on its own actual pinned local default and whole-project audit, not a different candidate cloud run."
+}

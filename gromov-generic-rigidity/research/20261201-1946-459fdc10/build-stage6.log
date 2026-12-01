@@ -1,0 +1,159 @@
+ℹ [5841/5881] Replayed GenericRigidity.Reuse
+info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+  (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+  {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+  iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+  {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+  [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+  (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+  iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+  {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+  ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+  {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+  [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+  {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+  {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+  ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+  [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+  (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+  [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+  {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+  ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+  {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+  [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+  (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+✔ [6138/6207] Built GenericRigidity.Jets.PolynomialDescent (7.6s)
+✔ [6140/6207] Built GenericRigidity.Exceptional.DenseNonvanishing (7.7s)
+✔ [6265/6349] Built GenericRigidity.Exceptional.PolynomialSymbol (3.0s)
+✔ [6268/6349] Built GenericRigidity.Jets.PolynomialAvoidance (3.5s)
+✔ [6278/6349] Built GenericRigidity.Exceptional.PolynomialDescent (1.8s)
+✔ [6281/6349] Built GenericRigidity.Jets.PolynomialTruncation (2.4s)
+✔ [6289/6349] Built GenericRigidity.Exceptional.AugmentedSymbol (2.7s)
+✔ [6298/6349] Built GenericRigidity.Exceptional.TotalDerivative (4.2s)
+✔ [6302/6355] Built GenericRigidity.Jets.CriticalSymbol (2.8s)
+✔ [6312/6373] Built GenericRigidity.Local.PencilPolynomial (2.1s)
+✔ [6321/6373] Built GenericRigidity.Exceptional.PolynomialBadSet (3.2s)
+✔ [6325/6373] Built GenericRigidity.Exceptional.HighestOrderBlock (3.3s)
+✔ [6331/6373] Built GenericRigidity.Jets.CriticalTruncation (1.8s)
+✔ [6338/6453] Built GenericRigidity.Jets.SymbolPolynomial (2.4s)
+✔ [6345/6501] Built GenericRigidity.Exceptional.ChartBadSet (2.4s)
+✔ [6348/6501] Built GenericRigidity.Exceptional.AlgebraicClosureDimension (3.4s)
+✔ [6355/6501] Built GenericRigidity.Exceptional.FiniteMinorCover (3.4s)
+✔ [6357/6501] Built GenericRigidity.Exceptional.JetAmbientDimension (1.3s)
+✔ [6363/6501] Built GenericRigidity.Padding (2.1s)
+✔ [6364/6501] Built GenericRigidity.GraphKernel (3.0s)
+⚠ [6365/6501] Built GenericRigidity.Jets.Coordinates (1.9s)
+warning: GenericRigidity/Jets/Coordinates.lean:131:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [6366/6501] Built GenericRigidity.Jets.MetricLeibniz (1.5s)
+✔ [6367/6501] Built GenericRigidity.ScalarKernel (1.3s)
+✔ [6368/6501] Built GenericRigidity.Glue.Frames (1.8s)
+✔ [6369/6501] Built GenericRigidity.Jets.RelationDimension (1.8s)
+✔ [6370/6501] Built GenericRigidity.Exceptional.RankDimension (2.5s)
+✔ [6371/6501] Built GenericRigidity.Jets.MetricPolynomial (1.8s)
+✔ [6374/6501] Built GenericRigidity.Global.DenseGluing (1.9s)
+✔ [6375/6501] Built GenericRigidity.Topology.Neighborhoods (1.0s)
+✔ [6376/6501] Built GenericRigidity.Topology.ChartCover (1.9s)
+✔ [6377/6501] Built GenericRigidity.Pullback.Coordinates (2.4s)
+✔ [6378/6501] Built GenericRigidity.Local.MetricVariation (2.7s)
+✔ [6379/6501] Built GenericRigidity.Pullback.Products (7.6s)
+✔ [6404/6505] Built GenericRigidity.Topology.ParametricAvoidance (2.1s)
+✔ [6409/6509] Built GenericRigidity.Jets.LocalAdditivity (2.0s)
+✔ [6410/6509] Built GenericRigidity.Exceptional.ChartAvoidanceSet (2.1s)
+✔ [6414/6521] Built GenericRigidity.Exceptional.CoordinateRelationProducts (2.2s)
+✔ [6419/6521] Built GenericRigidity.Local.PencilSymbol (2.4s)
+✔ [6420/6521] Built GenericRigidity.JetBridges (1.6s)
+✔ [6423/6521] Built GenericRigidity.Jets.MetricJet (1.9s)
+✔ [6424/6521] Built GenericRigidity.Global.FrameFields (2.7s)
+✔ [6425/6521] Built GenericRigidity.Topology.JetConditions (2.1s)
+✔ [6426/6521] Built GenericRigidity.Topology.Postcompose (2.1s)
+✔ [6439/6527] Built GenericRigidity.Topology.TaylorIncidence (2.6s)
+✔ [6446/6559] Built GenericRigidity.Pullback.CoordinateJets (1.9s)
+✔ [6449/6559] Built GenericRigidity.Pullback.Projection (6.4s)
+✔ [6454/6567] Built GenericRigidity.Exceptional.RelationParameterAvoidance (1.7s)
+✔ [6458/6567] Built GenericRigidity.Exceptional.CriticalComparison (1.8s)
+✔ [6459/6567] Built GenericRigidity.JetAlgebra (1.9s)
+✔ [6460/6567] Built GenericRigidity.Topology.LocallyFiniteApproximation (1.9s)
+✔ [6461/6567] Built GenericRigidity.Topology.OrdinaryJets (1.8s)
+✔ [6462/6567] Built GenericRigidity.Topology.CompactPerturbation (2.3s)
+✔ [6463/6567] Built GenericRigidity.Topology.Projection (1.8s)
+✔ [6466/6567] Built GenericRigidity.Topology.RegularLevel (1.7s)
+✔ [6470/6567] Built GenericRigidity.Exceptional.RegularFiberDimension (2.0s)
+⚠ [6485/6567] Built GenericRigidity.Exceptional.RankCharts (2.2s)
+warning: GenericRigidity/Exceptional/RankCharts.lean:52:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: GenericRigidity/Exceptional/RankCharts.lean:91:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/RankCharts.lean:100:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: GenericRigidity/Exceptional/RankCharts.lean:124:26: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [6487/6567] Built GenericRigidity.Exceptional.AlgebraicProjectionRelations (2.6s)
+✔ [6502/6567] Built GenericRigidity.Complementary (1.8s)
+✔ [6503/6567] Built GenericRigidity.Jets.Comparison (1.9s)
+✔ [6504/6567] Built GenericRigidity.Local.MetricJetVariation (8.2s)
+✔ [6505/6567] Built GenericRigidity.Topology.CanonicalJets (2.1s)
+✔ [6506/6567] Built GenericRigidity.Topology.TaylorPerturbation (2.6s)
+✔ [6507/6567] Built GenericRigidity.TargetReduction (2.4s)
+✔ [6508/6567] Built GenericRigidity.Exceptional.HighContactCriterion (1.7s)
+✔ [6516/6567] Built GenericRigidity.Exceptional.TriangularLevelCover (2.6s)
+✔ [6518/6567] Built GenericRigidity.Exceptional.RawCriticalDimension (1.8s)
+✔ [6520/6577] Built GenericRigidity.Exceptional.AlgebraicChartDimension (1.7s)
+✔ [6528/6577] Built GenericRigidity.Exceptional.PolynomialImageRelations (3.4s)
+✔ [6529/6577] Built GenericRigidity.Local.TangentialLift (4.7s)
+✔ [6530/6577] Built GenericRigidity.Jets.ChartRank (2.2s)
+✔ [6533/6579] Built GenericRigidity.Topology.BlockAvoidance (2.9s)
+✔ [6539/6686] Built GenericRigidity.Exceptional.DirectionalPolynomial (2.2s)
+✔ [6547/6686] Built GenericRigidity.Jets.RankCover (2.9s)
+✔ [6548/6686] Built GenericRigidity.Exceptional.JetEliminationChart (3.9s)
+✔ [6560/6686] Built GenericRigidity.Jets.TruncationCover (3.1s)
+✔ [6561/6686] Built GenericRigidity.Pullback.ChartImmersion (3.4s)
+✔ [6562/6686] Built GenericRigidity.Exceptional.AlgebraicImageRelations (1.7s)
+✔ [6563/6686] Built GenericRigidity.Jets.MetricSymbolNonvanishing (2.9s)
+✔ [6564/6686] Built GenericRigidity.Jets.NormalHessianPolynomial (4.5s)
+✔ [6582/6686] Built GenericRigidity.Jets.GoodPolynomial (3.2s)
+✔ [6584/6686] Built GenericRigidity.Exceptional.HighContactCover (3.4s)
+✔ [6586/6686] Built GenericRigidity.Topology.GenericRank (3.4s)
+✔ [6591/6686] Built GenericRigidity.Exceptional.ClosedCriticalDimension (2.5s)
+✔ [6592/6686] Built GenericRigidity.Pullback.ChartSymbol (2.0s)
+✔ [6593/6686] Built GenericRigidity.Exceptional.HypersurfaceDimension (1.9s)
+✔ [6604/6686] Built GenericRigidity.Local.PencilColumnScaling (2.1s)
+✔ [6608/6686] Built GenericRigidity.Local.HessianPolynomialSubstitution (2.2s)
+✔ [6610/6686] Built GenericRigidity.Exceptional.HighContactDirections (2.7s)
+✔ [6616/6686] Built GenericRigidity.Exceptional.FiniteBadFamily (1.7s)
+✔ [6619/6686] Built GenericRigidity.Topology.GenericPolynomial (2.1s)
+✔ [6625/6686] Built GenericRigidity.Local.CommonHessianSymbol (3.4s)
+✔ [6627/6686] Built GenericRigidity.Exceptional.CombinedBadSet (1.9s)
+✔ [6633/6686] Built GenericRigidity.GlobalGluing (1.3s)
+✔ [6676/6686] Built GenericRigidity.Assembly (3.0s)
+✔ [6678/6686] Built GenericRigidity.LocalRigidity (2.1s)
+✔ [6680/6686] Built GenericRigidity.Assembly.EuclideanCriterion (2.0s)
+✔ [6682/6686] Built GenericRigidity.Local.SquareTargetRigidity (3.4s)
+✔ [6684/6686] Built GenericRigidity (2.0s)
+Build completed successfully (6686 jobs).

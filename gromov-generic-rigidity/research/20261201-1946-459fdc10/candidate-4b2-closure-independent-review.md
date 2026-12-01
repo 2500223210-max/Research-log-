@@ -1,0 +1,19 @@
+# Independent check of the localized critical fiber repair
+
+The checked candidate is `4b2e22a52b59afe77c7981680db37ac854abbcd5`. In an isolated copy of its `CriticalJetClosure.lean` I checked the entire repaired file with pinned Lean 4.36.0, one thread, using a warm dependency cache. The final module has Git blob `fd93b3f1a94cbf35b6ad87452c67a45dd6b70b23`. The direct `lake env lean -j1` check exited zero, with a single nonfatal `letI` style warning. The source of each of its five direct project imports, plus the highest-symbol dependency `CriticalJetSymbol`, matched the fixed 4b2 tree by Git blob. This establishes that the tested module elaborates. The independent review did not build the whole candidate or run its CI axiom gate.
+
+The public statement is the same `exists_countable_cover_criticalBadFiber_pderiv` for the actual topological closure of the real critical fiber. Its hypotheses are occurrence of the chosen variable and upper-order maximality in that variable's component. The bound is still D−(n+1) for D the number of extended jet coordinates. The private auxiliary lemma with `(B : Type) [CommRing B] [IsDomain B] [Algebra ℝ B]` retains all hypotheses needed by `criticalChart_trdeg_lt_card`. Starting from a surjective real algebra homomorphism from the localization, it proves that the coordinate values and the localization inverse generate B. The inverse equation follows from the actual localization identity. The scalar relation and all n total derivative relations follow by evaluating the generators of the actual critical ideal. The strict transcendence-degree estimate and its conversion to D−(n+1) keep the same index count.
+
+At the public theorem's sole application of the auxiliary lemma, B is the quotient of the localized equation quotient by an arbitrary prime P. Its domain structure comes from the prime hypothesis. The canonical map is explicitly the composite of the two quotient maps. Surjectivity follows by composing the two standard quotient surjections. For every element of the critical ideal, membership in its extension to the localization kills it already in the first quotient. Applying the second quotient map sends that zero to zero. The public theorem consequently has no extra generators, vanishing hypotheses, or existence assumptions concerning a chart ring.
+
+The first reviewed diff, `023d637e18c9c1cd4671e5fecbce1deabfc62920`, retained a stale reference to `A ⧸ P` in the abstract B helper. The author corrected it to B. The resulting patch `d2315486caad6f85f62b2ab8b52b6a7513333e03` applied to 4b2 to produce blob `6ddc7cf1699d26eb99c0921bbd64c98ec858dbe1`. My direct compiler check of that exact file exposed one further residual error. A rewrite of `t` could not match its expansion `Algebra.trdeg ℝ B` in the strict bound. Immediately after `let t := Algebra.trdeg ℝ B`, the final tested file adds the following line.
+
+```lean
+  change t < ((Fintype.card V - n : ℕ) : Cardinal) at hlt
+```
+
+This exposes the intended local definition at the hypothesis before cardinal-to-natural conversion. The second direct compiler invocation on the resulting complete file returned zero. All source changes during this independent check were restricted to my scratch directory. The maintained foreign source remained untouched.
+
+The author regenerated `candidate-4b2-closure-compat.patch` as Git blob `4da4569e4274166730821ca69a6f9d1ec573f4f4` and verified its applied output is byte-identical to the compiled `fd93b3f1` module.
+
+A further direct `lake env lean -j1` run appended `#print axioms` for all four public declarations to the unchanged tested module. It exited zero. The ideal definition, the closure-zero-locus identity, the conditional localized-prime cover, and the final `exists_countable_cover_criticalBadFiber_pderiv` each report exactly `propext`, `Classical.choice`, and `Quot.sound`. See `candidate-4b2-closure-axioms.log` for the full compiler output.

@@ -1,0 +1,25 @@
+2026-12-01T14:31:46.4630864Z 
+2026-12-01T14:31:46.4631160Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:32:40.1133005Z ✖ [6498/6510] Building GenericRigidity.Exceptional.LocalizedJetCoordinates (83s)
+2026-12-01T14:32:40.1145600Z warning: GenericRigidity/Exceptional/LocalizedJetCoordinates.lean:8:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+2026-12-01T14:32:40.1146059Z 
+2026-12-01T14:32:40.1146147Z import Mathlib.Basic.Real.Basic
+2026-12-01T14:32:40.1146682Z error: GenericRigidity/Exceptional/LocalizedJetCoordinates.lean:74:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (1500000) has been reached
+2026-12-01T14:32:40.1147126Z 
+2026-12-01T14:32:40.1147649Z Note: Use `set_option maxHeartbeats <num>` to set the limit.
+2026-12-01T14:32:40.1147835Z 
+2026-12-01T14:32:40.1148080Z Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+2026-12-01T14:32:40.2134705Z Some required targets logged failures:
+2026-12-01T14:32:40.2135208Z - GenericRigidity.Exceptional.LocalizedJetCoordinates
+2026-12-01T14:32:40.2140113Z error: build failed
+2026-12-01T14:32:40.2566320Z ##[error]Process completed with exit code 1.
+2026-12-01T14:32:40.2705107Z Post job cleanup.
+2026-12-01T14:32:40.3389528Z [command]/usr/bin/git version
+2026-12-01T14:32:40.3427850Z git version 2.56.1
+2026-12-01T14:32:40.3461672Z Temporarily overriding HOME='/home/runner/work/_temp/33d4b8ac-6df6-4fae-a515-b7f31c0d33e6' before making global git config changes
+2026-12-01T14:32:40.3462917Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:32:40.3466252Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:32:40.3501133Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:32:40.3532315Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:32:40.3795261Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:32:40.3833214Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
