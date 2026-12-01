@@ -33,3 +33,7 @@ The coordinator retains GenericRigidity.lean, CI and blueprint. Add public impor
 The complete generic rigidity theorem remains unformalized. Other contemporaneous gluing implementations occupy different paths; this independent implementation and their sources may be compared for reuse without taking over files. The latest read records contained no dispute/revocation invalidating the fixed inputs.
 
 Updated at 2026-12-01T12:11:03.904874+00:00. The documentation commit following the code checkpoint changes only this session's publication records, not Lean sources.
+
+## Work resumed
+
+2026-12-01T12:21:11.802830+00:00: The user requested continuous work on the same task. Runtime is active; the previous stage-end record is historical. New exceptional-chain, actual-jet derivative, augmented-rank and strong-openness modules are in progress as specified in TASK.md. No new theorem is yet marked compiled.
