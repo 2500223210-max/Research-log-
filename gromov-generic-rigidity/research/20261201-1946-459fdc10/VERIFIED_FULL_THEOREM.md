@@ -37,3 +37,7 @@ lake env lean -j1 ../candidate-4b2-default-root-audit.lean
 The included lean-toolchain, lakefile.toml and lake-manifest.json fix the toolchain and dependencies. If mathlib artifacts are not present, use the project's pinned `python3 scripts/get_mathlib_cache.py` as in its original workflow. Do not run `lake update`. A fresh machine must be able to retrieve those pinned dependencies. The snapshot does not include generated build caches.
 
 verified-full-project-manifest.json fixes every copied source blob and Git mode. The completed mathematical target is available in this verified snapshot; integration of these exact fixes into the coordinator's maintained source/blueprint table is a separate organizational step. This session has supplied the source, patches, complete build/audit evidence and independent semantic reviews without taking over foreign paths or modifying the fixed paper.
+
+## Published identity
+
+The complete source and all compiler evidence are published in commit **15390ab553ef5fd438ec86803acb7dddd270faab**, root tree **cd539aac5970e01e3580d74234dbd7e7e3384c36**. The full-project subtree is **06d5642f0a209862ebdaccfa6c6d6f206c9d15f0**. All179 snapshot paths and53 maintained own source blobs were fetched and matched to the compiled manifests. PUBLICATION-complete.json records that verification.

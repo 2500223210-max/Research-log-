@@ -1,4 +1,4 @@
-# Active publication handoff — complete target verified; remote receipt pending
+# Completed handoff — full generic metric rigidity proved and published
 
 Session 20261201-1946-459fdc10; runtime active under the user's continuous-work instruction; branch lean-dense-globalization-20261201-1946-459fdc10. The older stage records below are historical. The latest checked scope and next work are in the appended stage5 section and SESSION.json.
 
@@ -99,3 +99,13 @@ The immutable **research/20261201-1946-459fdc10/verified-full-project/** artifac
 Earlier failures remain real historical evidence: the71d and9cca candidate type/parse errors,4b closure heartbeat exhaustion, the stale-type and cardinal-rewrite errors in our first repair drafts, and the assembly named-argument parsing error. Each was repaired before the final source hashes and successful gates. Neweraa6 CI46667831121 still failed its own LocalizedJetCoordinates heartbeat gate; it is a different source from this independently completed verified snapshot. Latest remote main/coordination and relevant records are refreshed before publication. The legacy revoked citation endpoints do not invalidate this machine-checked theorem.
 
 There is no remaining mathematical or compiler gap for the **stated full theorem in the verified snapshot**. Remaining organizational work is to publish this exact checkpoint, verify all remote source objects, and let the coordinator adopt the two proved-compatible fixes and blueprint links into their maintained table. The final publication SHA and receipt will follow. No user confirmation is needed for these already authorized branch updates.
+
+## Final publication and completion receipt
+
+The complete code/evidence checkpoint is **15390ab553ef5fd438ec86803acb7dddd270faab**, tree **cd539aac5970e01e3580d74234dbd7e7e3384c36**. The standalone full-project subtree is **06d5642f0a209862ebdaccfa6c6d6f206c9d15f0**. All258 changed paths were on the explicit own file/artifact whitelist. The branch was updated without force and then fetched. Every one of the53 maintained own source blobs and179 complete-project paths matched its compiled Git blob and SHA256; original snapshot Git modes also matched. PUBLICATION-complete.json is the full receipt.
+
+The main theorem is genuinely proved at that exact snapshot: ordinary pinned build6510jobs, official2448-name audit, and ordinary-root-only original-signature/three-axiom check all passed. The separate maintained own modules passed build6686jobs and409-name audit. The final source contains no sorry/admit/custom-axiom token outside comments. Machine evidence and independent mathematical/topology reviews are separately preserved. No unobserved cloud CI success, main-branch merge, blueprint adoption or external Danus fact admission is claimed.
+
+The final refresh observed main/coordination still33b5523, later peer code-only attempts and newly published scalar/theorem work. Related latest records and the historical citation revocations were read; no relevant withdrawal was found. Those other commits do not replace the immutable checked snapshot. A peer's reported CI state is not used as our compiler evidence.
+
+The user-authorized mathematical formalization goal is complete and the runtime is now completed. All three actual Astra-6.2 collaborators have finished. No unresolved mathematical/compiler gap remains for the original target in the delivered standalone project. The remaining repository-coordination choice is to adopt the exact proven source or compatible fixes into the shared maintenance line and link thm:rigidity to GenericRigidity.genericMetricRigidity; the coordinator owns that table. This record-only receipt does not change any checked Lean file.
