@@ -1,0 +1,15 @@
+✔ [5826/5829] Built GenericRigidity.Exceptional.JetTower (6.3s)
+✖ [5828/5829] Building GenericRigidity.Exceptional.ChartBadSet (2.8s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartBadSet.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/ChartBadSet.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/ChartBadSet.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/ChartBadSet.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/ChartBadSet.setup.json --json
+error: GenericRigidity/Exceptional/ChartBadSet.lean:50:46: Type mismatch: After simplification, term
+  hx
+ has type
+  Membership.mem.{u_1, u_1} U x
+but is expected to have type
+  Membership.mem.{0, 0} (↑e.symm ⁻¹' U) (↑e x)
+error: GenericRigidity/Exceptional/ChartBadSet.lean:55:34: Invalid `⟨...⟩` notation: The expected type `?m.261.1 y` is not an inductive type
+
+Note: This notation can only be used when the expected type is an inductive type with a single constructor
+Some required targets logged failures:
+- GenericRigidity.Exceptional.ChartBadSet
+error: build failed

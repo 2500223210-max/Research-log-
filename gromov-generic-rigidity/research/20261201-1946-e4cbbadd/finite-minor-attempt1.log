@@ -1,0 +1,92 @@
+✖ [5746/5747] Building GenericRigidity.Exceptional.FiniteMinorCover (13s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteMinorCover.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/FiniteMinorCover.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/FiniteMinorCover.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/FiniteMinorCover.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/FiniteMinorCover.setup.json --json
+error: GenericRigidity/Exceptional/FiniteMinorCover.lean:89:24: Unknown constant `MvPolynomial.coeff`
+error: GenericRigidity/Exceptional/FiniteMinorCover.lean:106:46: Invalid field notation: Type of
+  h
+is not known; cannot resolve field `val`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `AddUnits.val`
+  • `Char.val`
+  • `DerivedWanted.val`
+  • `Fin.val`
+  • `Finset.val`
+  • `IterateAddAct.val`
+  • `IterateMulAct.val`
+  • `NonScalar.val`
+  • `PNat.val`
+  • `PreQuasiregular.val`
+  • `Subalgebra.val`
+  • `SubalgebraClass.val`
+  • `Subtype.val`
+  • `Units.val`
+  • `ZMod.val`
+  • `Array.Mem.val`
+  • `Lean.ExprStructEq.val`
+  • `OrderHom.Subtype.val`
+  • `ST.Out.val`
+  • `Vector.Mem.val`
+  • `Lean.Doc.WithSyntax.val`
+  • `Lean.Elab.FieldInfo.val`
+  • `Lean.Language.DynamicSnapshot.val`
+  • `Lean.Language.SyntaxGuarded.val`
+  • `Lean.Meta.InstanceEntry.val`
+  • `Lean.Server.WithRpcRef.val`
+  • `Std.Time.Timestamp.val`
+  • `Std.Time.WallTime.val`
+  • `Lean.Elab.Term.LetRecToLift.val`
+  • `Lean.Elab.Term.NamedArg.val`
+  • `Lean.Html.Syntax.AttrView.val`
+  • `Lean.Html.Syntax.ValAttrView.val`
+  • `Lean.Meta.Match.Example.val`
+  • `Lean.Meta.Match.Pattern.val`
+  • `Lean.Meta.SynthInstance.Instance.val`
+  • `Std.Time.Internal.UnitVal.val`
+  • `Lean.Meta.Try.Collector.InductionCandidate.val`
+  • `Mathlib.Tactic.Ring.Common.Result.val`
+error: GenericRigidity/Exceptional/FiniteMinorCover.lean:107:62: Invalid field notation: Type of
+  h
+is not known; cannot resolve field `val`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `AddUnits.val`
+  • `Char.val`
+  • `DerivedWanted.val`
+  • `Fin.val`
+  • `Finset.val`
+  • `IterateAddAct.val`
+  • `IterateMulAct.val`
+  • `NonScalar.val`
+  • `PNat.val`
+  • `PreQuasiregular.val`
+  • `Subalgebra.val`
+  • `SubalgebraClass.val`
+  • `Subtype.val`
+  • `Units.val`
+  • `ZMod.val`
+  • `Array.Mem.val`
+  • `Lean.ExprStructEq.val`
+  • `OrderHom.Subtype.val`
+  • `ST.Out.val`
+  • `Vector.Mem.val`
+  • `Lean.Doc.WithSyntax.val`
+  • `Lean.Elab.FieldInfo.val`
+  • `Lean.Language.DynamicSnapshot.val`
+  • `Lean.Language.SyntaxGuarded.val`
+  • `Lean.Meta.InstanceEntry.val`
+  • `Lean.Server.WithRpcRef.val`
+  • `Std.Time.Timestamp.val`
+  • `Std.Time.WallTime.val`
+  • `Lean.Elab.Term.LetRecToLift.val`
+  • `Lean.Elab.Term.NamedArg.val`
+  • `Lean.Html.Syntax.AttrView.val`
+  • `Lean.Html.Syntax.ValAttrView.val`
+  • `Lean.Meta.Match.Example.val`
+  • `Lean.Meta.Match.Pattern.val`
+  • `Lean.Meta.SynthInstance.Instance.val`
+  • `Std.Time.Internal.UnitVal.val`
+  • `Lean.Meta.Try.Collector.InductionCandidate.val`
+  • `Mathlib.Tactic.Ring.Common.Result.val`
+Some required targets logged failures:
+- GenericRigidity.Exceptional.FiniteMinorCover
+error: build failed

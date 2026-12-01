@@ -1,0 +1,15 @@
+{
+  "stage": 4,
+  "commit": "6b73286e261ef24884c97e134b69c51a687f3e57",
+  "tree": "a8ef1a99e4dcd4f1a76bb2240d3875efa64e3289",
+  "parents": [
+    "15ed2eb5d778726e734607acadde9fc5968a54e3",
+    "33b5523dc4709e2c9c72c82eea97a9a23e98461c"
+  ],
+  "source_hashes_rechecked_from_remote": true,
+  "normal_nonforced_expected_head_update": true,
+  "pull_request": "https://github.com/2500223210-max/Research-log-/pull/5",
+  "previous_pr_3_merged_at_coordinator": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "named_declarations_audited": 201,
+  "runtime_state": "active"
+}

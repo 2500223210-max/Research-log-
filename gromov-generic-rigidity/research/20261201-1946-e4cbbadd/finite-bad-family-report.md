@@ -1,0 +1,3 @@
+# Finite exceptional family
+
+The proof chooses the initial polynomial's existing maximal-order partial-derivative chain, applies the proved closedness, coordinate-relations and dimension estimates to that very chain, and unfolds pointwise avoidance of its finite union to invoke the actual jet derivative density theorem. The avoidance premise refers only to a fixed map on its given open domain. The pinned build passed on the first attempt (6083 jobs, 2.1 seconds for this target), as recorded in `finite-bad-family-attempt1.log`. SHA256 `5fec438c35bd01562fb9c8db2cb57a4b573217994c7c01e4286c6ce2a43c0b7d`, Git blob `68cbae56ae7fe235fce822c8fe000b38b1d48369`.

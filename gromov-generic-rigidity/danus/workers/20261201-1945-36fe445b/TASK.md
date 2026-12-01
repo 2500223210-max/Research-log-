@@ -64,3 +64,31 @@ User explicitly instructed sustained work until the full formalization is comple
 - root owns new `lean/GenericRigidity/Jets/JetCongruence.lean` and `research/20261201-1945-36fe445b/jet-congruence/`: equality of all actual partial words through a finite order, its algebra and preservation under multiplication by smooth coefficients. Root continues to own the aggregate and session records.
 
 The full paper proofs and their prerequisites are read for these bridges. Exact interfaces are written before implementation. The generic E_f elimination and row equivalence remain distinct obligations; no declaration will assume the target theorem. Frozen stage-2 module files are not changed without a new compatibility record.
+
+Stage-3 extensions, after the preceding core compiled: ordinary_jets additionally owns `Jets/SmoothMetric.lean` and own research/smooth-metric/ to identify this session's formal metric polynomial map with actual smooth derivative-product metrics; root additionally owns `Algebra/RowElimination.lean` and own research/row-elimination/ to prove the abstract block row-system factorization. Interfaces are frozen before source implementation. No coordinator-owned module changes.
+
+## Current coordinator API selection and further owned bridges
+
+Main a0db9dac09ea6ec01172ec5395abc9c8d91689c9 was fetched; its full changed coordinator registration, events and COORDINATION.md were read and merged unchanged. The coordinator selects session58c705c4's Finsupp ordinary jets for the primary pipeline. This session retains its checked independent model proofs and will supply an explicit linear equivalence, rather than silently replacing the selected definitions.
+
+Minimal foreign dependencies reviewed completely by ordinary_jets: at 87df046f42e62460684752d3eba177b4ca66ab14, Jets/Basic.lean blob a3f92886e01930d941024dcdd94ed2e1181cb58d and Jets/Taylor.lean blob9cccd070cd09b31dce4a2196c78b13b85812469a. These immutable sources will be incorporated by an ordinary merge preserving their author history; no foreign file is edited or reassigned. Other files carried by that merge are not treated as new proof inputs merely because they exist in the checkout. Existing root entry remains coordinator-owned.
+
+- ordinary_jets additionally owns `Jets/PullbackCoordinates.lean` (flat finite-jet adapter only; general chart pullback identity belongs to coordinator Pullback/Coordinates) and `Jets/PrimaryAdapter.lean`, plus notes pullback-coordinates/ and primary-adapter/. The latter maps primary Finsupp jets linearly to this session's bounded coordinate arrays, with factorial/Taylor/actual extraction compatibility; exact interface is frozen before coding.
+- scalar_kernel additionally owns `Jets/LocalGerms.lean` and `Algebra/ModelElimination.lean`, plus local-germs/ and model-elimination/: actual chart-neighborhood smooth extension and local residual compatibility, then the explicit selected-row model elimination and its prolonged kernel. General arbitrary-map rational prolongation stays with58c.
+- dense_gluing additionally owns `Jets/MatrixVanishing.lean` and matrix-vanishing/: a smooth locally invertible row system preserves finite derivative vanishing, with no global smooth inverse assumption.
+
+The abstract RowElimination module and the checked independent graph model are used only through their fixed-source statements. No extra graph/pencil or generic-jet calculus extension is claimed here after the coordinator's allocation. The exact graph model endpoint and generic matrix lemma will connect through the primary-jet adapter.
+
+
+## Stage 3 checked snapshot and stage 4 continuation
+
+The stage3 manifest freezes twenty mathematical modules plus Complementary. The current SmoothMetric path is `Jets/Ordinary/SmoothMetric.lean`; old `Jets/SmoothMetric.lean` in this TASK is historical and was never published by us. This avoids a live foreign-owned path with no declaration or proof-content change. The current aggregate/default-entry builds and347-name audit passed; sources introduced after that freeze are not covered until the next manifest.
+
+- scalar_kernel owns new `Algebra/ModelKernelSpan.lean` and model-kernel-span/: identify the exact affine graph jet generators, independence and span of the actual E_F kernel; then `Algebra/EuclideanModel.lean` and euclidean-model/: actual bundled Euclidean graph, derivative injection and exact target dimension. These are fixed explicit-model wrappers, not generic rank/pencil work.
+- dense_gluing owns new `Algebra/PrimaryModelKernel.lean`, `Algebra/PrimaryModelSpan.lean` and primary-model-kernel/, primary-model-span/: transport actual model residuals, their kernel, local analytic equality and explicit affine generators to the coordinator-selected Finsupp API. Also conducts an independent fixed-source topology/statement review in own records; this grants no ownership of shared definitions.
+- ordinary_jets owns new `Jets/MetricCompatibility.lean`, `Jets/PrimaryPullback.lean` and metric-compatibility/, primary-pullback/: prove equality of both finite metric polynomials after variable renaming, then the primary actual bundled pullback derivative and arbitrary-comparison consequence. No general manifold chart file is taken over.
+
+Interfaces are frozen in each notes directory before code dependencies. Exactly the same three actual Astra-6.2 agents remain in use. Root retains publication, aggregate and own records. Full formalization is not complete; the user's instruction requires continuing beyond this checkpoint.
+
+
+Further finite-parameter adapter scope, frozen before implementation: ordinary_jets owns `Jets/PolynomialParameters.lean` and polynomial-parameters/, for the genuine joint-smooth Taylor family and its fixed-center jet evaluation as a continuous linear equivalence. dense_gluing owns `Jets/JetEvaluation.lean` and jet-evaluation/, for the affine evaluation around an arbitrary smooth background and actual parameter-derivative right inverse. These are finite-dimensional analytic interfaces only; no generic avoidance, strong-topology perturbation or transversality theorem is assumed proved. They do not edit the coordinator's CompactPerturbation or ParametricAvoidance.

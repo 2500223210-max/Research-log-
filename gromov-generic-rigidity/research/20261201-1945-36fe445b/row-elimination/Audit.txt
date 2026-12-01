@@ -1,0 +1,21 @@
+'GenericRigidity.Algebra.RowElimination.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.ker_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_annihilates_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_ker_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.RowElimination.rowEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.rowEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_ker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.inverse_factor_of_ker_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

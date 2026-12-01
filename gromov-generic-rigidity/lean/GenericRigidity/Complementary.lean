@@ -9,3 +9,14 @@ public import GenericRigidity.Algebra.ScalarDimension
 public import GenericRigidity.Global.FrameFields
 public import GenericRigidity.Jets.MetricJet
 public import GenericRigidity.Algebra.FiniteJetKernel
+public import GenericRigidity.Jets.SmoothCoordinates
+public import GenericRigidity.Jets.JetCongruence
+public import GenericRigidity.Algebra.SmoothResidual
+public import GenericRigidity.Jets.Ordinary.SmoothMetric
+public import GenericRigidity.Algebra.GraphGeometry
+public import GenericRigidity.Algebra.RowElimination
+public import GenericRigidity.Jets.LocalGerms
+public import GenericRigidity.Jets.MatrixVanishing
+public import GenericRigidity.Algebra.ModelElimination
+public import GenericRigidity.Jets.PrimaryAdapter
+public import GenericRigidity.Jets.PullbackCoordinates

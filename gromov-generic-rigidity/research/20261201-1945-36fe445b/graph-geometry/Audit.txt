@@ -1,0 +1,79 @@
+'GenericRigidity.Algebra.GraphGeometry.PairIndex' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.Vertical' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.Component' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.verticalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.verticalHessians_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphDerivativeColumns_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.card_pairIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.card_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.finrank_graphDerivativeColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphPolynomial_solves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.HessianRow' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.rowPair' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.packedHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedHessians_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mixedConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mixedConstraint_packedHessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianConstraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianConstraints_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.span_verticalHessians_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalLift_normalAtOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalHessianImage_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedDerivativeColumn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mem_graphDerivativeSpan_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.Data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedDerivativeAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.scaleData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.scaleData_graphColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphColumnMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.range_graphColumnMap_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.coordinatePartial_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.coordinatePartial_twice_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_packedDerivativeAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphColumnMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

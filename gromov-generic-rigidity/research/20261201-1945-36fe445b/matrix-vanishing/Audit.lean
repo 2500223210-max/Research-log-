@@ -1,0 +1,13 @@
+import GenericRigidity.Jets.MatrixVanishing
+
+#print axioms GenericRigidity.Jets.Ordinary.VanishesThrough
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.sameDerivatives_rowSum_zero_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_clm_apply_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_iff_basis_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_iff_coordinates_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_clm_apply_iff_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_iff_multiIndex_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_iff_smoothJetAt_eq_zero_on
+#print axioms GenericRigidity.Jets.Ordinary.vanishesThrough_iff_of_rowChange_germ
+#print axioms GenericRigidity.Jets.Ordinary.smoothJetAt_eq_zero_iff_of_rowChange_germ

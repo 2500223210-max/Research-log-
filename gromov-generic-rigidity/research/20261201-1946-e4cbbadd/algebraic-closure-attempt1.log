@@ -1,0 +1,30 @@
+✖ [5776/5777] Building GenericRigidity.Exceptional.AlgebraicClosureDimension (68s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicClosureDimension.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/AlgebraicClosureDimension.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/AlgebraicClosureDimension.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/AlgebraicClosureDimension.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/AlgebraicClosureDimension.setup.json --json
+error: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:89:14: invalid `▸` notation, expected result type of cast is 
+  dropCoordinate j y ∈ fill ⁻¹' V
+however, the equality 
+  hEq y hy
+of type 
+  H y = fill (dropCoordinate j y)
+does not contain the expected result type on either the left or the right hand side
+error: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:95:64: Invalid projection: Projection operates on types of the form `C ...` where C is a constant. The expression
+  h
+has type `?m.972.1 x✝` which does not have the necessary form.
+error: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:125:56: Type mismatch
+  inter_subset_left
+has type
+  ?m.209 ∩ ?m.210 ⊆ ?m.209
+but is expected to have type
+  A ⊆ S
+warning: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:141:0: unused termination hints, function is not recursive
+warning: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:151:0: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.HasCoordinateRelations.image`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:176:2: Invalid alternative name `h`: Expected `ind`
+error: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:175:2: Alternative `ind` has not been provided
+Some required targets logged failures:
+- GenericRigidity.Exceptional.AlgebraicClosureDimension
+error: build failed

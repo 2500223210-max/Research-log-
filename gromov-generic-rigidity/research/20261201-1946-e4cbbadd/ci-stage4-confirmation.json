@@ -1,0 +1,21 @@
+{
+  "source_commit": "6b73286e261ef24884c97e134b69c51a687f3e57",
+  "observed_at_utc": "2026-12-01T13:45:58.285430+00:00",
+  "pull_request": 5,
+  "run_id": 46658094688,
+  "run_number": 79,
+  "name": "Generic rigidity Lean and blueprint",
+  "conclusion": "success",
+  "job_id": 142679907198,
+  "job_name": "verify",
+  "job_conclusion": "success",
+  "observed_successful_gates": [
+    "Build proof modules and API probes",
+    "Audit all imported project declarations",
+    "Generate web blueprint and graph",
+    "Check linked declarations and their axioms",
+    "Generate print blueprint"
+  ],
+  "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46658094688",
+  "scope": "Published stage4 exact source; this does not certify subsequent stage5 changes"
+}

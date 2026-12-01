@@ -1,0 +1,541 @@
+{
+  "stage": 5,
+  "source_commit_before_changes": "6b73286e261ef24884c97e134b69c51a687f3e57",
+  "coordinator_input": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
+  "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "declaration_count": 247,
+  "new_declaration_count": 46,
+  "sources": [
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DenseDerivative.lean",
+      "git_blob": "802cf88e85863bdb49a16837195f864f4e29be2c",
+      "sha256": "605d4992d2d6d4595eab81b88c9df993919e6db350630ad5be47a4236913b892",
+      "declarations": [
+        "GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin",
+        "GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero",
+        "GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero",
+        "GenericRigidity.Gluing.mfderiv_zero_of_eventually_const",
+        "GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const",
+        "GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero",
+        "GenericRigidity.Gluing.eq_of_dense_mfderiv_zero"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DerivativeTransport.lean",
+      "git_blob": "e446c3c3d7d80b82aef803c4d2448815811e3f4c",
+      "sha256": "923dd1ed09ccd5f4dc7159311edf585874612f7f3d5e9da3e44ba05aac298fb3",
+      "declarations": [
+        "GenericRigidity.Gluing.fderiv_of_eventually_affine",
+        "GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine",
+        "GenericRigidity.Gluing.contDiffAt_firstColumn",
+        "GenericRigidity.Gluing.contDiffAt_secondColumn"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/Frames.lean",
+      "git_blob": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa",
+      "sha256": "c4cf5abf100a8d6510e79bfe440e071ba805e792365097ed2b2acdbfef0f5533",
+      "declarations": [
+        "GenericRigidity.Gluing.frameMap",
+        "GenericRigidity.Gluing.frameMap_comp",
+        "GenericRigidity.Gluing.frameMap_eq_of_comp",
+        "GenericRigidity.Gluing.frameMap_eq_of_columns",
+        "GenericRigidity.Gluing.contDiffAt_frameMap",
+        "GenericRigidity.Gluing.contMDiffAt_frameMap",
+        "GenericRigidity.Gluing.contMDiffAt_constrL",
+        "GenericRigidity.Gluing.exists_frameMap_of_spanning_on",
+        "GenericRigidity.Gluing.exists_frameMap_of_spanning",
+        "GenericRigidity.Gluing.frameMap_overlap",
+        "GenericRigidity.Gluing.comp_eq_of_dense",
+        "GenericRigidity.Gluing.norm_eq_of_dense",
+        "GenericRigidity.Gluing.orthogonalOfDense",
+        "GenericRigidity.Gluing.orthogonalOfDense_apply"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/LocalToGlobal.lean",
+      "git_blob": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60",
+      "sha256": "523a252ca6e223082fdeb8f509ebfd83caa44bfbd113eaa676fbc09f1d9fad4f",
+      "declarations": [
+        "GenericRigidity.Gluing.eqOn_open_of_dense",
+        "GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible",
+        "GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/ManifoldFrames.lean",
+      "git_blob": "775608442eea8dde365bef03f72a37ecdb5b41fc",
+      "sha256": "30eac52fa919a061e13861fb4654e263a52188ee73847a8a33bbda8060caee46",
+      "declarations": [
+        "GenericRigidity.Gluing.derivativeColumnsInChart",
+        "GenericRigidity.Gluing.contDiffAt_atlasRepresentative",
+        "GenericRigidity.Gluing.contMDiffOn_derivativeColumnsInChart",
+        "GenericRigidity.Gluing.derivativeColumnsInChart_of_eventually_affine",
+        "GenericRigidity.Gluing.exists_reconstruction_in_atlasChart",
+        "GenericRigidity.Gluing.coordinateDerivativeColumns",
+        "GenericRigidity.Gluing.contDiffAt_chartRepresentative",
+        "GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns",
+        "GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine",
+        "GenericRigidity.Gluing.exists_reconstruction_in_chart",
+        "GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/GlobalMotion.lean",
+      "git_blob": "826a497a4b18e9cd045c4801e83d39949885b314",
+      "sha256": "6eb592e210ae8a385222e8f084f895b1d1ed0bff15a596277234392e076e4a26",
+      "declarations": [
+        "GenericRigidity.Gluing.derivative_span_of_sampled_span",
+        "GenericRigidity.Gluing.coordinate_span_of_sampled_span",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_atlas",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialSymbol.lean",
+      "git_blob": "30e3c648e89fe2cb07237f5d735dd55abca670c4",
+      "sha256": "b0e223b45252d4486fab46dbf38ca70d79b5b0579564d40a59c7b3b865c52079",
+      "declarations": [
+        "GenericRigidity.Exceptional.symbolContraction",
+        "GenericRigidity.Exceptional.symbol_mul_linearForm_injective",
+        "GenericRigidity.Exceptional.symbolContraction_surjective",
+        "GenericRigidity.Exceptional.exists_order_succ_variation",
+        "GenericRigidity.Exceptional.orderSymbolContraction",
+        "GenericRigidity.Exceptional.orderSymbolContraction_apply",
+        "GenericRigidity.Exceptional.orderSymbolContraction_surjective"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/DenseNonvanishing.lean",
+      "git_blob": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c",
+      "sha256": "e556919462c81e7887b17149d6468ea9a25e6853b99a79aff846c12f70c56034",
+      "declarations": [
+        "GenericRigidity.Exceptional.subset_closure_nonzero_of_critical_chain",
+        "GenericRigidity.Exceptional.dense_nonzero_of_critical_chain",
+        "GenericRigidity.Exceptional.open_dense_nonzero_of_critical_chain",
+        "GenericRigidity.Exceptional.subset_closure_nonzero_of_fiber_avoidance",
+        "GenericRigidity.Exceptional.dense_iUnion_nonzero_of_critical_chains",
+        "GenericRigidity.Exceptional.isOpen_iUnion_nonzero_on"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialDescent.lean",
+      "git_blob": "2d2fa55389323e9d69d8698fbfde5b2930082a8c",
+      "sha256": "7e8959f3b469f858c39ac214ec29a003f23f3a561bbfbccce7f438a459c617a2",
+      "declarations": [
+        "GenericRigidity.Exceptional.pderiv_ne_zero_of_mem_vars",
+        "GenericRigidity.Exceptional.totalDegree_pderiv_lt",
+        "GenericRigidity.Exceptional.exists_maximal_pderiv",
+        "GenericRigidity.Exceptional.exists_polynomial_descent"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/TotalDerivative.lean",
+      "git_blob": "2bfe998ef77fba3d97dea9d02f717d093ce538bf",
+      "sha256": "be4a762d0c99979a50e7bbc6198b6a98d72a911eefbc51fbffe084e18a32951b",
+      "declarations": [
+        "GenericRigidity.Exceptional.coordinatePartials_eq_of_perm",
+        "GenericRigidity.Exceptional.contDiff_coordinatePartials",
+        "GenericRigidity.Exceptional.liftJetVariable",
+        "GenericRigidity.Exceptional.nextJetVariable",
+        "GenericRigidity.Exceptional.totalDerivative",
+        "GenericRigidity.Exceptional.fderiv_jetAt_single",
+        "GenericRigidity.Exceptional.contDiff_eval_coordinates",
+        "GenericRigidity.Exceptional.fderiv_eval_coordinates",
+        "GenericRigidity.Exceptional.fderiv_eval_apply",
+        "GenericRigidity.Exceptional.fderiv_eval_jetAt_single",
+        "GenericRigidity.Exceptional.exists_contDiff_of_contDiffOn_open",
+        "GenericRigidity.Exceptional.coordinatePartials_eventuallyEq",
+        "GenericRigidity.Exceptional.jetAt_eventuallyEq",
+        "GenericRigidity.Exceptional.contDiffOn_jetAt",
+        "GenericRigidity.Exceptional.contDiffOn_eval_jetAt",
+        "GenericRigidity.Exceptional.fderiv_eval_jetAt_single_on"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AugmentedSymbol.lean",
+      "git_blob": "73f5db69822143528371cacaabb35a3a6fdf0e37",
+      "sha256": "8c2e27eed05798d4629c58d7fc236b7d3676532e8205c0228037baa8f43c25e9",
+      "declarations": [
+        "GenericRigidity.Exceptional.augmentedSymbol_surjective",
+        "GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coeff",
+        "GenericRigidity.Exceptional.finrank_range_augmentedSymbol",
+        "GenericRigidity.Exceptional.finrank_quotKer_augmentedSymbol",
+        "GenericRigidity.Exceptional.symbolOfCoefficients",
+        "GenericRigidity.Exceptional.coeff_symbolOfCoefficients",
+        "GenericRigidity.Exceptional.augmentedSymbol_surjective_of_coefficient_table"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AvoidanceOpenness.lean",
+      "git_blob": "227087f26062a8de0749ae7c3916778ff36a6f53",
+      "sha256": "4be3c49a3695caeb0b76568578a5633341a146bea3d22d11fa1d125c807c2134",
+      "declarations": [
+        "GenericRigidity.Exceptional.DerivativeTower",
+        "GenericRigidity.Exceptional.chartDerivativeTower",
+        "GenericRigidity.Exceptional.continuousOn_chartDerivativeTower",
+        "GenericRigidity.Exceptional.exists_chartDerivativeTower_margin",
+        "GenericRigidity.Exceptional.isOpen_avoidance_strongAtOrder",
+        "GenericRigidity.Exceptional.isOpen_avoidance_strong",
+        "GenericRigidity.Exceptional.isOpen_avoidance_weak",
+        "GenericRigidity.Exceptional.isOpen_avoidance_observations_strongAtOrder",
+        "GenericRigidity.Exceptional.isOpen_avoidance_observations_strong"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialBadSet.lean",
+      "git_blob": "3fce5a54c48adb2d9a8d3d9e02ad2347e2393a71",
+      "sha256": "5821a479cb8d31c78fad38f3f93e55f0a19307d8b026711810509414e22a2c16",
+      "declarations": [
+        "GenericRigidity.Exceptional.criticalBadFiber",
+        "GenericRigidity.Exceptional.isClosed_criticalBadFiber",
+        "GenericRigidity.Exceptional.eval_lift_jetAt",
+        "GenericRigidity.Exceptional.subset_closure_nonzero_of_polynomial_avoidance",
+        "GenericRigidity.Exceptional.exists_polynomial_avoidance_chain"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetTower.lean",
+      "git_blob": "2fdf56eceb9ac527bdf6a04a33f71cc1e1c322c2",
+      "sha256": "4bcb172e27425ccc2d5c1c07d4be08440b01fafb024df10880a85cc1529b69b5",
+      "declarations": [
+        "GenericRigidity.Exceptional.listDirections",
+        "GenericRigidity.Exceptional.coordinatePartials_eq_iteratedFDeriv",
+        "GenericRigidity.Exceptional.jetIndex_listLength_le",
+        "GenericRigidity.Exceptional.ordinaryJetProjection",
+        "GenericRigidity.Exceptional.ordinaryJetProjection_iteratedFDeriv",
+        "GenericRigidity.Exceptional.ordinaryJetProjection_surjective",
+        "GenericRigidity.Exceptional.ordinaryJetProjection_chartDerivativeTower",
+        "GenericRigidity.Exceptional.derivativeTowerInCoordinates",
+        "GenericRigidity.Exceptional.derivativeTowerInCoordinates_iteratedFDeriv",
+        "GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates",
+        "GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_chartDerivativeTower",
+        "GenericRigidity.Exceptional.euclideanJetCoordinates"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/HighestOrderBlock.lean",
+      "git_blob": "8522834626d0e517658baaeb7a5c52fe9de91577",
+      "sha256": "6a43f3191fd759919aee40e4fc3e16ad9dd3b492951efe94d9579f064a12f666",
+      "declarations": [
+        "GenericRigidity.Exceptional.vars_pderiv_subset",
+        "GenericRigidity.Exceptional.notMem_vars_lift_of_maximal",
+        "GenericRigidity.Exceptional.pderiv_totalDerivative_top",
+        "GenericRigidity.Exceptional.highestVariation",
+        "GenericRigidity.Exceptional.fderiv_lift_highestVariation",
+        "GenericRigidity.Exceptional.fderiv_totalDerivative_highestVariation",
+        "GenericRigidity.Exceptional.highestExponents",
+        "GenericRigidity.Exceptional.highestCoefficient",
+        "GenericRigidity.Exceptional.fderiv_totalDerivative_highest_sum",
+        "GenericRigidity.Exceptional.fderiv_lift_single",
+        "GenericRigidity.Exceptional.jetRows_surjective",
+        "GenericRigidity.Exceptional.prolongedEquation",
+        "GenericRigidity.Exceptional.contDiff_prolongedEquation",
+        "GenericRigidity.Exceptional.fderiv_prolongedEquation_surjective",
+        "GenericRigidity.Exceptional.finrank_quotKer_fderiv_prolongedEquation"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartBadSet.lean",
+      "git_blob": "e9d0d098e411121690b3dcf8224cab4fdb69e78b",
+      "sha256": "c3f68ceb0f1be1590d613d59fd1374a484081421175ca146ef391ce250fff48f",
+      "declarations": [
+        "GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance",
+        "GenericRigidity.Exceptional.isOpen_nonzero_on_chart",
+        "GenericRigidity.Exceptional.open_dense_chart_good_locus",
+        "GenericRigidity.Exceptional.chartInLinearCoordinates",
+        "GenericRigidity.Exceptional.chartInLinearCoordinates_source",
+        "GenericRigidity.Exceptional.chartInLinearCoordinates_apply",
+        "GenericRigidity.Exceptional.chartInLinearCoordinates_symm_apply",
+        "GenericRigidity.Exceptional.contDiffOn_chartInLinearCoordinates",
+        "GenericRigidity.Exceptional.subset_closure_nonzero_of_chart_avoidance_in_coordinates",
+        "GenericRigidity.Exceptional.open_dense_chart_good_locus_in_coordinates",
+        "GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strongAtOrder",
+        "GenericRigidity.Exceptional.isOpen_ordinaryJet_avoidance_strong"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartAvoidanceSet.lean",
+      "git_blob": "ff63157d74dd706aeb2d6a2687cdf2ede0dc418b",
+      "sha256": "22b384a0cf29455e0bb999003d7ee59e4917af0a43d270853396d8d6e4deef51",
+      "declarations": [
+        "GenericRigidity.Exceptional.criticalChainBadFiber",
+        "GenericRigidity.Exceptional.isClosed_criticalChainBadFiber",
+        "GenericRigidity.Exceptional.not_mem_criticalChainBadFiber_iff",
+        "GenericRigidity.Exceptional.criticalChainAvoidanceSet",
+        "GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strongAtOrder",
+        "GenericRigidity.Exceptional.isOpen_criticalChainAvoidanceSet_strong",
+        "GenericRigidity.Exceptional.open_dense_good_locus_of_mem_criticalChainAvoidanceSet"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularFiberDimension.lean",
+      "git_blob": "69a8c5f57a083489aa1030474e6df55b1e54730d",
+      "sha256": "527bd5c20f73996b4c30c7096ecaf0c7fda181db19bb532d29d0a6498ad35f51",
+      "declarations": [
+        "GenericRigidity.Exceptional.exists_regular_level_chart",
+        "GenericRigidity.Exceptional.exists_lipschitz_regular_level_patch",
+        "GenericRigidity.Exceptional.dimH_regular_level_le"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RawCriticalDimension.lean",
+      "git_blob": "2fae38f3cb5c35b6faf2867074aeb124b6acb881",
+      "sha256": "52c01313b6e876526f0b441ddc7ea4227a76513e3b54e8f903b41b59e79236fb",
+      "declarations": [
+        "GenericRigidity.Exceptional.rawCriticalFiber",
+        "GenericRigidity.Exceptional.closure_rawCriticalFiber",
+        "GenericRigidity.Exceptional.dimH_rawCriticalFiber_pderiv_le",
+        "GenericRigidity.Exceptional.dimH_rawCriticalFiber_of_descent_step"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/MatrixRankDimension.lean",
+      "git_blob": "f4495c1aa07ee618b897f0627dc9098ba1e63a1c",
+      "sha256": "ddf69e379da65dd8d4c824703e84a35fe6a5538fe832112be00d2d9e0384dbec",
+      "declarations": [
+        "GenericRigidity.Exceptional.RankParameters",
+        "GenericRigidity.Exceptional.dependentColumnMap",
+        "GenericRigidity.Exceptional.contDiff_dependentColumnMap",
+        "GenericRigidity.Exceptional.exists_dependentColumnMap_of_rank_lt",
+        "GenericRigidity.Exceptional.finrank_rankParameters",
+        "GenericRigidity.Exceptional.dimH_rankDeficient_le",
+        "GenericRigidity.Exceptional.dimH_free_rankDeficient_le"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankJet.lean",
+      "git_blob": "1f72adff88274dd6a64f43c63473d833a99fb19e",
+      "sha256": "3834b7d9fdcde7b5ab17abd0827e22b99236e04074027491173a26bb39f386dd",
+      "declarations": [
+        "GenericRigidity.Exceptional.UnselectedJet",
+        "GenericRigidity.Exceptional.assembleSelectedJet",
+        "GenericRigidity.Exceptional.contDiff_assembleSelectedJet",
+        "GenericRigidity.Exceptional.dimH_selectedJetRank_le",
+        "GenericRigidity.Exceptional.secondJetZero",
+        "GenericRigidity.Exceptional.FirstSecondIndex",
+        "GenericRigidity.Exceptional.card_firstSecondIndex",
+        "GenericRigidity.Exceptional.embedFirstSecondIndex",
+        "GenericRigidity.Exceptional.firstSecondSelector",
+        "GenericRigidity.Exceptional.mem_range_firstSecondSelector_iff",
+        "GenericRigidity.Exceptional.dimH_firstSecondJetRank_le",
+        "GenericRigidity.Exceptional.dimH_selectedJetRank_add_codim_le",
+        "GenericRigidity.Exceptional.dimH_firstSecondJetRank_add_n_add_two_le"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankFrameBridge.lean",
+      "git_blob": "925958bcfee85476bb5e1ce83d2f78aa263e9e84",
+      "sha256": "eab730aa636246ce758bf60d51bf156a7e6ba8287d356e0bad057d291e715606",
+      "declarations": [
+        "GenericRigidity.Exceptional.ordinaryJetProjectionInCoordinates_column",
+        "GenericRigidity.Exceptional.iteratedFDeriv_mem_derivativeColumnsInChart",
+        "GenericRigidity.Exceptional.span_derivativeColumnsInChart_of_jet_rank"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/FromOrdinaryJets.lean",
+      "git_blob": "bf0bad46252f85cec69a08ed76f9684db0d5bc92",
+      "sha256": "d8ab8e458a3262f330364416bab19a077a8d9ee4b17988ab4a8bdae95e378914",
+      "declarations": [
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_ordinaryJet_rank",
+        "GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_and_chartTest_rank"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicClosureDimension.lean",
+      "git_blob": "aa9722536fb2a44c486e61ae89dd2b7ae8b25afb",
+      "sha256": "96ec077580de64b7f54e1e1e6842798f1c3f65b8032750a025315eaf01942289",
+      "declarations": [
+        "GenericRigidity.Exceptional.dropCoordinate",
+        "GenericRigidity.Exceptional.dimH_le_dropCoordinate_of_regular",
+        "GenericRigidity.Exceptional.HasCoordinateRelations",
+        "GenericRigidity.Exceptional.HasCoordinateRelations.mono",
+        "GenericRigidity.Exceptional.HasCoordinateRelations.union",
+        "GenericRigidity.Exceptional.HasCoordinateRelations.iUnion",
+        "GenericRigidity.Exceptional.HasCoordinateRelations.image",
+        "GenericRigidity.Exceptional.HasCoordinateRelations.closure",
+        "GenericRigidity.Exceptional.dimH_closure_le_of_coordinate_relations"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean",
+      "git_blob": "0ab43e2611f23b89f79afd4b7451f77be64188c5",
+      "sha256": "b123d622301f991c325b7374087550d06df6aa89a22accad12a45a624bb9866e",
+      "declarations": [
+        "GenericRigidity.Exceptional.exists_ultrafilter_eventually_eval_ne_zero",
+        "GenericRigidity.Exceptional.germ_eval_coordinates",
+        "GenericRigidity.Exceptional.exists_generic_coordinate_germ",
+        "GenericRigidity.Exceptional.not_algebraicIndependent_of_algebraic_over_base",
+        "GenericRigidity.Exceptional.chartPolynomialValue",
+        "GenericRigidity.Exceptional.isAlgebraic_chart_coordinate",
+        "GenericRigidity.Exceptional.exists_relation_of_algebraic_rational_chart",
+        "GenericRigidity.Exceptional.coordinate_relations_of_algebraic_rational_chart"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicChartDimension.lean",
+      "git_blob": "3a960c80efe4cc28df90b8a1cfa0edb286943203",
+      "sha256": "ecf302ce15eb58a84e5018c945fbd960867d468f5b08114968b00f4bb0dbc975",
+      "declarations": [
+        "GenericRigidity.Exceptional.AlgebraicRationalChart",
+        "GenericRigidity.Exceptional.AlgebraicRationalChart.coordinateRelations",
+        "GenericRigidity.Exceptional.AlgebraicRationalChart.dimH_closure_le",
+        "GenericRigidity.Exceptional.dimH_closure_le_of_algebraic_rational_cover"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CoordinateRelationProducts.lean",
+      "git_blob": "5d551df8cd7e60631cf93784c8ef3632b26d3b31",
+      "sha256": "7c5b3717b7525c4c0af88c5a8a8fefb68118dbdd09e1a11f2316f2423442332e",
+      "declarations": [
+        "GenericRigidity.Exceptional.HasCoordinateRelations.add_free",
+        "GenericRigidity.Exceptional.dimH_closure_free_coordinates_le"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteMinorCover.lean",
+      "git_blob": "9744e1b78db37a7856d7e946afd0f9c10e12ff46",
+      "sha256": "a5f33f71aac310ef3bdbb5e7bb3a4ebe4fc1a9c6919d403abd3a57263f0ec0d1",
+      "declarations": [
+        "GenericRigidity.Exceptional.exists_column_minor_of_surjective",
+        "GenericRigidity.Exceptional.surjective_subset_minor_cover",
+        "GenericRigidity.Exceptional.exists_equiv_fin_sum_option",
+        "GenericRigidity.Exceptional.highestShiftMatrix",
+        "GenericRigidity.Exceptional.exists_highestShiftMinor"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetEliminationChart.lean",
+      "git_blob": "268c75e72ad165eb196e674e70329163e5dcdecd",
+      "sha256": "ee71057e82b2369da89bf5bb613c5777271a3b6e90d918d637ff6854d2d1fb48",
+      "declarations": [
+        "GenericRigidity.Exceptional.eliminationCoordinate",
+        "GenericRigidity.Exceptional.eliminationSpecialize",
+        "GenericRigidity.Exceptional.eliminationEval",
+        "GenericRigidity.Exceptional.eliminationEval_eq_chartPolynomialValue",
+        "GenericRigidity.Exceptional.eliminationEval_specialize",
+        "GenericRigidity.Exceptional.derivative_eliminationSpecialize",
+        "GenericRigidity.Exceptional.eliminationMatrix",
+        "GenericRigidity.Exceptional.eliminationConstant",
+        "GenericRigidity.Exceptional.eliminationCoordinate_decomposition",
+        "GenericRigidity.Exceptional.totalDerivative_elimination_affine",
+        "GenericRigidity.Exceptional.highNumerator",
+        "GenericRigidity.Exceptional.highNumerator_identity",
+        "GenericRigidity.Exceptional.eliminationEval_matrix_entry",
+        "GenericRigidity.Exceptional.eliminationPatch",
+        "GenericRigidity.Exceptional.eliminationRationalChart"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ClosedCriticalDimension.lean",
+      "git_blob": "c517495864c7a205fbee2aaddb9cbf0d926fe0df",
+      "sha256": "94a1a622a8d625b36bfdfbb12daed73e25af5bc4a4b1d8940a6e33034651c986",
+      "declarations": [
+        "GenericRigidity.Exceptional.coordinateRelations_rawCriticalFiber_pderiv",
+        "GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_pderiv",
+        "GenericRigidity.Exceptional.dimH_criticalBadFiber_pderiv_le",
+        "GenericRigidity.Exceptional.coordinateRelations_criticalBadFiber_of_descent_step",
+        "GenericRigidity.Exceptional.dimH_criticalBadFiber_of_descent_step",
+        "GenericRigidity.Exceptional.coordinateRelations_criticalChainBadFiber",
+        "GenericRigidity.Exceptional.dimH_criticalChainBadFiber_le"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteBadFamily.lean",
+      "git_blob": "68cbae56ae7fe235fce822c8fe000b38b1d48369",
+      "sha256": "5fec438c35bd01562fb9c8db2cb57a4b573217994c7c01e4286c6ce2a43c0b7d",
+      "declarations": [
+        "GenericRigidity.Exceptional.exists_finite_critical_bad_family"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RelationParameterAvoidance.lean",
+      "git_blob": "85a53a0ea35c5937a4c2b876a83d3084270b00ff",
+      "sha256": "aa867aa502941b7efdb565790f077551d29a407ea7676543f0807272ccc3c3a4",
+      "declarations": [
+        "GenericRigidity.Exceptional.dimH_prod_le_of_coordinate_relations",
+        "GenericRigidity.Exceptional.dense_parameters_avoiding_of_coordinate_relations",
+        "GenericRigidity.Exceptional.dense_parameters_avoiding_closure_of_coordinate_relations"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetAmbientDimension.lean",
+      "git_blob": "1d26e5bc5e6a554cb279998aea13e39b811eb274",
+      "sha256": "7819d0ce781e542ae4247091323c9a09fe299d0e6cb0d47f2071c8545e3a7430",
+      "declarations": [
+        "GenericRigidity.Exceptional.valueFirstJetEmbedding",
+        "GenericRigidity.Exceptional.nextJet_card_ge_succ",
+        "GenericRigidity.Exceptional.nextJet_incidence_lt_card",
+        "GenericRigidity.Exceptional.nextJet_incidence_lt_ambient"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialImageRelations.lean",
+      "git_blob": "b581ddeeaee0498b3496afe2a3dcdf6eefb9b9b2",
+      "sha256": "13eb1b66d021bcee7ed16c05126a198979b6548ffadf6b80604d96127e6d7ec1",
+      "declarations": [
+        "GenericRigidity.Exceptional.HasCoordinateRelations.weaken",
+        "GenericRigidity.Exceptional.coordinateRelations_polynomialRange",
+        "GenericRigidity.Exceptional.coordinateRelations_of_finite_polynomial_cover",
+        "GenericRigidity.Exceptional.RankJetParameterIndex",
+        "GenericRigidity.Exceptional.rankJetChartPolynomial",
+        "GenericRigidity.Exceptional.coordinateRelations_selectedJetRank",
+        "GenericRigidity.Exceptional.coordinateRelations_firstSecondJetRank"
+      ]
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CombinedBadSet.lean",
+      "git_blob": "03d6a23bc43a61325544a50b388cb314e0086b48",
+      "sha256": "112f7e34da497e93c02d67acf76cacd466fe979a7d987b2f1e3167e45739bc67",
+      "declarations": [
+        "GenericRigidity.Exceptional.combinedBadFiber",
+        "GenericRigidity.Exceptional.isClosed_combinedBadFiber",
+        "GenericRigidity.Exceptional.coordinateRelations_combinedBadFiber",
+        "GenericRigidity.Exceptional.exists_combined_bad_family"
+      ]
+    }
+  ],
+  "bundle": {
+    "path": "gromov-generic-rigidity/lean/GenericRigidity/GlobalGluing.lean",
+    "git_blob": "2470ed3c30802b2e79bcb335bda7338c095cbe21",
+    "sha256": "71deb1746ee6f6f62b6e0a1fb1dccc6900c51ad95357c863931187fb90ba23e6"
+  },
+  "build": {
+    "command": "LEAN_NUM_THREADS=2 lake build",
+    "log": "build-stage5.log",
+    "jobs": 6302,
+    "exit_code": 0
+  },
+  "validation_status": "passed actual default-entry build, all247 listed transitive axiom checks, and distinct-author mathematical reviews",
+  "axioms": {
+    "command": "pinned Lean4.36.0 -j1 with explicit package LEAN_PATH Audit-stage5.lean",
+    "log": "axioms-stage5.log",
+    "exit_code": 0,
+    "audited_count": 247,
+    "allowlist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "entry": {
+    "coordinator_commit": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "entry_unmodified": true,
+    "bundle_imported_by_entry": true,
+    "jobs": 6302,
+    "exit_code": 0,
+    "log": "build-stage5.log"
+  },
+  "next_stage_excluded": [
+    "Exceptional/TranslatedJetAvoidance.lean",
+    "Gluing/FromCombinedAvoidance.lean",
+    "Local/FinitePencilTests.lean"
+  ]
+}

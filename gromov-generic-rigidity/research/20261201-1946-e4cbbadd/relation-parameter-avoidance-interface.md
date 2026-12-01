@@ -1,0 +1,3 @@
+# Dense finite-dimensional escaping parameters
+
+For finite coordinate index types κ,ι and a finite-dimensional real normed parameter space P, an arbitrary jet family jet : (κ→ℝ) → P → (ι→ℝ), domain subset u and fiber B with HasCoordinateRelations d B, let recover : (κ→ℝ)×(ι→ℝ) → P be differentiable on u ×ˢ B and satisfy recover (x,jet x a)=a whenever x∈u and jet x a∈B. If card κ+d < finrank ℝ P, the set of a avoiding B for every x∈u is dense. A closure variant applies the same criterion to closure B using polynomial persistence. It does not construct perturbation families, infer recovery from jet surjectivity, or assert that global manifold maps already admit such a parameterization.
