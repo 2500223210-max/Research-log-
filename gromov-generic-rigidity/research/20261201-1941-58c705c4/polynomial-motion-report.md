@@ -12,3 +12,5 @@ Implementation and dependency checks pending. The claimed endpoint is local at a
 First validation draft frozen with the retained order-D lower bound on s. No local compilation was started; the coordinator is arranging a pinned remote CI build including the prerequisite FiniteJetConditions.
 
 Pre-CI static signature review made the model row selector explicit at the motion consumer. Updated source ca370d5f6eb99796f9fe0a0d6bc580636317a060.
+
+CI2 run 46669257570 at 58474d2d reached this theorem and passed all prerequisites. The sole module error was the ordering of the final obligations from apply: Lean presented scalar jet membership before the subset obligation. Revised source 1ad2808ebd69d3c00c69f163ea2104407f1bd830 proves chart-target containment explicitly and uses exact with a pointwise lambda for the jet spans. The theorem signature and upstream polynomial are unchanged. Awaiting CI3.

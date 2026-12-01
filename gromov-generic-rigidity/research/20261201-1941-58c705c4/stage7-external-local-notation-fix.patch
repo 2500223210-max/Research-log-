@@ -1,0 +1,13 @@
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity/Global/PolynomialMotion.lean b/gromov-generic-rigidity/lean/GenericRigidity/Global/PolynomialMotion.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity/Global/PolynomialMotion.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity/Global/PolynomialMotion.lean
+@@ -43,7 +43,8 @@ theorem genericMetricRigidity_maximal_of_localPolynomial
+   classical
+   letI : TopologicalSpace SmoothMap := strongTopology E M F
+   intro _ _ _
+-  obtain ⟨ι, hι, ⟨C⟩⟩ := exists_countable_compactChartCover (E := E) (M := M)
++  obtain ⟨ι, hι, ⟨C⟩⟩ : ∃ ι : Type _, Countable ι ∧ Nonempty (CompactChartCover ι E M) :=
++    exists_countable_compactChartCover
+   letI : Countable ι := hι
+   let X : E ≃L[ℝ] (Fin n → ℝ) := PiLp.continuousLinearEquiv 2 ℝ _
+   let Y : (Fin qmax → ℝ) ≃L[ℝ] F := (PiLp.continuousLinearEquiv 2 ℝ _).symm

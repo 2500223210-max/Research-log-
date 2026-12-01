@@ -54,13 +54,13 @@ theorem exists_maximalTarget_localMotionPolynomial (n : ℕ) (hn : 2 ≤ n) :
       c.symm.differentiableAt.mdifferentiableAt
     exact coordinate_metric_eq_of_pullbackMetric_eq hm.symm hp i j
   have hJ := hspan (hG.mono inter_subset_left) hm'
-  apply exists_local_motion_of_selectedDet_and_ordinary_jet_span_chart
+  have hsub : c ⁻¹' V ⊆ e.target := by
+    intro y hy
+    simpa [U] using (show c y ∈ V from hy).1
+  exact exists_local_motion_of_selectedDet_and_ordinary_jet_span_chart
     (Graph.modelRows (Graph.modelSourceEquiv n hn) (Graph.modelTargetEquiv n hn)) c t
     (by omega : 3 ≤ 2+(n-2+2))
-    f g hm e hx he (hV.preimage c.continuous) hxV _ (hdet _ hxV)
-  · intro y hy
-    simpa [U] using (show c y ∈ V from hy).1
-  · intro y hy j
-    exact hJ (c y) hy j
+    f g hm e hx he (hV.preimage c.continuous) hxV hsub (hdet _ hxV)
+    (fun y hy j => hJ (c y) hy j)
 
 end GenericRigidity.Local

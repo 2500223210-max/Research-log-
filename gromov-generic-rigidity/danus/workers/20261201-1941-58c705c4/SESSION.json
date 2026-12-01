@@ -17,14 +17,14 @@
   "last_code_commit": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
   "last_checkpoint": "research/20261201-1941-58c705c4/PHASE5.md",
   "pull_request": 1,
-  "updated_at_utc": "2026-12-01T14:35:05.955569+00:00",
+  "updated_at_utc": "2026-12-01T14:42:03.126889+00:00",
   "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "coordination_source_merged": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "completion_scope": "Five scoped compiled checkpoints; latest checks5 has43 owned modules and599 declarations. Full theorem unproved; runtime active.",
   "resumed_at_utc": "2026-12-01T12:13:46.335152+00:00",
   "continuation_instruction": "Continue actual formalization across checkpoints until the full target is proved or user explicitly stops.",
   "latest_coordination_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
-  "active_phase": "Stage6 actual finite-jet local polynomial: validation round2 after two compiler failures",
+  "active_phase": "Stage6 validation round3; actual finite scalar conditions compiled; final local motion repair pending",
   "external_reuse_commit": "e643240e522e821929661ec245832ed259c046ac",
   "latest_external_observed": "15ed2eb5d778726e734607acadde9fc5968a54e3",
   "latest_globalization_input": "d0e87820c7107d3a74c3ec3a73ec9d4941524bf9",
@@ -47,5 +47,12 @@
     "job_id": 142712589163,
     "status": "failure",
     "build_exit": 1
-  }
+  },
+  "validation_ci_second": {
+    "run_id": 46669257570,
+    "job_id": 142719646145,
+    "status": "failure",
+    "build_exit": 1
+  },
+  "external_full_candidate": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0"
 }
