@@ -1,6 +1,6 @@
-# Handoff — checked code ready for publication
+# Handoff — published conditional gluing checkpoint
 
-Session 20261201-1946-e4cbbadd; branch lean-global-gluing-20261201-1946-e4cbbadd. Registration is on GitHub at 278775d8f0e04f8ef6f572d5245985cd879b52a5. Initial source b52eb4c8b694dd35e5acd546be7b85e9e52b7b56; integrated coordinator input a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497; main refreshed at 53084a5a35f6f381ce21b4fe450ac3a037f0521d.
+Session 20261201-1946-e4cbbadd; branch lean-global-gluing-20261201-1946-e4cbbadd. Registration is on GitHub at 278775d8f0e04f8ef6f572d5245985cd879b52a5. Initial source b52eb4c8b694dd35e5acd546be7b85e9e52b7b56; integrated coordinator input a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497; publication parent and refreshed main/coordination 1010705ba72f34279b16ed3fb4cb489eb26f80db. Its additional changes are coordinator records only; the checked Lean foundation sources equal a70eb47.
 
 ## Completed and checked
 
@@ -14,7 +14,11 @@ Independent statement reviews and actual failed approaches are listed in researc
 
 ## Publication and integration
 
-The 58-declaration code checkpoint is being published through the authorized GitHub connector because direct git push has no HTTPS credential. The next handoff update will give the remote code SHA and pull-request link. No force push is used.
+The 58-declaration code checkpoint is published at **28b24da0c21cf549b73fc80a2096cf5b749af80d**, tree fed309665eae07b8e7770d7a73a3be3a0463702f. The code tree matches the locally committed and checked tree exactly. [Draft PR #3](https://github.com/2500223210-max/Research-log-/pull/3) targets lean-formalization-20261201. Publication used the authorized GitHub connector, an expected-head check, and an ordinary non-forced branch update. All eight implementation source blobs were rechecked against the published commit.
+
+Branch CI [run 46643170787](https://github.com/2500223210-max/Research-log-/actions/runs/46643170787) completed successfully. The PR run 46643192124 was still in progress at the recorded check. These workflows use the inherited coordinator entry; its lack of the new bundle import means this is not remote CI evidence for the 58 new declarations. Their actual evidence remains the pinned local project+bundle and isolated full-entry builds plus axiom audit. See ci-evidence.json for the timestamped run states.
+
+This implementation stage is complete; the three actual Astra-6.2 subagents finished their assigned code and within-session cross-reviews. No continuing background runtime is implied. The full generic rigidity theorem is not complete.
 
 The coordinator retains GenericRigidity.lean, CI and blueprint. Add public import GenericRigidity.GlobalGluing after reviewing this branch; the exact import has already been compiled in an isolated entry. Shared-root integration is pending, and inherited CI on the root without that import does not verify this bundle. See INTEGRATION.md for suggested blueprint linking. Only lem:glue's conditional step is a completion candidate; do not mark lem:bad or GenericMetricRigidity proved.
 
@@ -27,3 +31,5 @@ The coordinator retains GenericRigidity.lean, CI and blueprint. Add public impor
 5. Coordinator imports the bundle and runs CI/audit at the final integrated commit.
 
 The complete generic rigidity theorem remains unformalized. Other contemporaneous gluing implementations occupy different paths; this independent implementation and their sources may be compared for reuse without taking over files. The latest read records contained no dispute/revocation invalidating the fixed inputs.
+
+Updated at 2026-12-01T12:11:03.904874+00:00. The documentation commit following the code checkpoint changes only this session's publication records, not Lean sources.
