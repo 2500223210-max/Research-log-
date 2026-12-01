@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "session_id": "20261201-1838-9a74c52b",
+  "created_at_utc": "2026-12-01T10:38:00Z",
+  "source_commit": "97ac36e3527abdc368c0c62df91af7dc1b0e26a9",
+  "legacy_path": null,
+  "research_path": "gromov-generic-rigidity/lean",
+  "runtime_state": "active",
+  "task_path": "gromov-generic-rigidity/danus/workers/20261201-1838-9a74c52b/TASK.md",
+  "task_key": "lean-cloud-infrastructure-smoke-test",
+  "task_type": "preparation"
+}

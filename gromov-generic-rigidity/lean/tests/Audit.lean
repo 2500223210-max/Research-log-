@@ -1,0 +1,3 @@
+import GenericRigiditySmoke
+
+#print axioms GenericRigiditySmoke.binomial_square
