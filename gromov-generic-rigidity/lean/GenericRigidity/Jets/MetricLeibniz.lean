@@ -19,7 +19,7 @@ and a target coordinate. It also applies to coordinate derivations on an algebra
 
 open scoped BigOperators
 
-namespace GenericRigidity.Jets
+namespace GenericRigidity.Jets.Leibniz
 
 /-- The multi-index Leibniz sum, formed by splitting each coordinate order. -/
 def splitSum {A : Type*} [AddCommMonoid A] :
@@ -154,4 +154,4 @@ theorem coordinateDerivatives_inducedMetric_eq {n q : ℕ} (D : Fin n → Deriva
 
 end Derivations
 
-end GenericRigidity.Jets
+end GenericRigidity.Jets.Leibniz
