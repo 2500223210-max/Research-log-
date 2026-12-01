@@ -1,0 +1,31 @@
+# Dense local motions and global continuation
+
+Session: 20261201-1946-459fdc10; task_key: lean-dense-motion-globalization; task_type: implementation.
+Branch: lean-dense-globalization-20261201-1946-459fdc10. Fixed code input: b52eb4c8b694dd35e5acd546be7b85e9e52b7b56. Main observed: c713617e4980869f8d6fe55b5250f2b26b25518d.
+Paper: commit 98f2a08cd9771f65dffec2af562e912dc3ec6385, blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1.
+Environment: Lean 4.36.0; mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. Do not run lake update.
+
+## Scope
+
+Implement the analytic and linear-algebraic ingredients of Section 4, paragraph Extending the motion, and the derivative identities it uses from Section 3. The complete fixed manuscript and its proof dependencies were read. The input is a dense set of points where actual local Euclidean motions exist, together with everywhere-spanning first/second derivative vectors; proving that those inputs hold generically remains separate. No Whitney topology or main theorem definition is owned here. The eventual global theorem must allow a noncompact boundaryless connected smooth source and one arbitrary smooth comparison map. Euclidean coordinate lemmas are intermediate statements and will be labelled as such.
+
+## File ownership and three Astra-6.2 tasks
+
+1. /root/frame_extension: lean/GenericRigidity/Globalization/Frames.lean. Basis/subset selection from spanning finite derivative columns; uniqueness and reconstruction of linear maps; smooth/continuous field expressions from a local invertible frame. Exact signatures in research/20261201-1946-459fdc10/frames-interface.md, report in frames-report.md.
+2. /root/dense_constancy: lean/GenericRigidity/Globalization/DenseConstancy.lean. Extend derivative-zero identities from a dense set for C1 maps, then constancy on preconnected open coordinate sets; manifold-friendly locality and empty-source handling where possible. Signatures/report in dense-interface.md and dense-report.md.
+3. /root/motion_derivatives: lean/GenericRigidity/Globalization/MotionDerivatives.lean. First/second derivative transport for actual local affine isometries, recovery of a constant linear map from an invertible derivative frame, and dense extension of orthogonality. Signatures/report in motion-interface.md and motion-report.md.
+4. Root: lean/GenericRigidity/Globalization.lean public import bundle and lean/GenericRigidity/Globalization/GlobalMotion.lean for integration; this session's records, review, build/axiom evidence, and proposed import patch.
+
+All agents are actual collaborators in this session, not fabricated external reviewers. Root alone commits and pushes. Shared files GenericRigidity.lean, COORDINATION.md, CI/scripts, blueprint, Topology, Pullback, Statement and Congruence remain owned by the coordinator. New modules will be checked through a temporary isolated root import during pinned lake build; the final import-table change is proposed for coordinator integration, not committed as an overwrite.
+
+## Declaration contract before cross-dependency
+
+Each task records exact Lean declaration types and required library prerequisites before another task uses them. Prefer mathlib linear/continuous linear maps, ContinuousLinearEquiv, basis, fderiv/iteratedFDeriv, ContDiff/ContMDiff and LinearIsometryEquiv. Do not encode the desired conclusion as a hypothesis or invent proof-specific axioms. If an abstraction assumes a supplied frame, explicitly identify the missing construction from derivatives. Shared interface changes require an append-only reason and compatibility note in this session's research files.
+
+## Coordination check
+
+At registration, main c713617e4980869f8d6fe55b5250f2b26b25518d, coordination b52eb4c8b694dd35e5acd546be7b85e9e52b7b56, and jet-algebra branch a2488461f43b62c09441d23c3ae534f42e13ccae were read. Coordinator 20261201-1931-3f6a109a owns topology/pullback/statement/congruence/CI. Session 20261201-1941-58c705c4 owns ordinary jets, metric polynomials and scalar model. No observed registration owns these Globalization files. Session silence is not grounds to take over any path. Current classified records and historical revocation log were checked; the three listed old revocations concern citation endpoints, not a new gluing theorem. Refresh main/coordination and related logs before each publication or reuse.
+
+## Acceptance
+
+Actual pinned compilation and axiom audit, no sorry/admit/custom axiom in completed declarations. Record separately machine checking and correspondence with the manuscript. Do not mark the full global gluing lemma complete while the local frame construction or manifold patching is open. Do not mark main theorem proved. Preserve all unresolved gaps, failed proof routes and exact next steps. Only owned paths may be staged and no force pushes.

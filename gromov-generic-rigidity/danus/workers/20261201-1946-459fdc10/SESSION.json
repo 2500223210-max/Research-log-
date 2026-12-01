@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "session_id": "20261201-1946-459fdc10",
+  "created_at_utc": "2026-12-01T11:47:42.162014+00:00",
+  "source_commit": "c713617e4980869f8d6fe55b5250f2b26b25518d",
+  "code_base_commit": "b52eb4c8b694dd35e5acd546be7b85e9e52b7b56",
+  "branch": "lean-dense-globalization-20261201-1946-459fdc10",
+  "research_path": "gromov-generic-rigidity/research/20261201-1946-459fdc10",
+  "runtime_state": "active",
+  "task_path": "gromov-generic-rigidity/danus/workers/20261201-1946-459fdc10/TASK.md",
+  "task_key": "lean-dense-motion-globalization",
+  "task_type": "implementation",
+  "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
+  "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}
