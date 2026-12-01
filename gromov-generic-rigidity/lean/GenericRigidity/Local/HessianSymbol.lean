@@ -241,7 +241,7 @@ The Boolean coordinate is false for (A) and true for (B). -/
 abbrev HessianGraphCoord (k : ℕ) := Fin k ⊕ Bool
 
 /-- The symmetric weights of the polynomial graph at the all-ones point. -/
-def hessianGraphWeight {k : ℕ} : HessianGraphCoord k → HessianGraphCoord k → K
+@[expose] def hessianGraphWeight {k : ℕ} : HessianGraphCoord k → HessianGraphCoord k → K
   | .inl i, .inl j => if i = j then 0 else 2
   | .inl _, .inr false | .inr false, .inl _ => -1
   | .inl _, .inr true | .inr true, .inl _ => 0

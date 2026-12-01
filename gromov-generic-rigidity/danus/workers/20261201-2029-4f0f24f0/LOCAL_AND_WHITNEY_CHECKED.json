@@ -1,0 +1,316 @@
+{
+  "validation_commit": "a1f322ceead7db14cbfa218beaee2523a78dbddf",
+  "ci_run": 46666978241,
+  "ci_job": 142711500009,
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "build_jobs": 6502,
+  "imported_modules": 149,
+  "audited_declarations": 2420,
+  "modules": [
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/AffineMotion.lean",
+      "sha": "e978b4c7bccb8f0cf9c15d9a6aaa9c1001141299"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/Coefficient.lean",
+      "sha": "1fa8abb7d2480ba063e331dc4a03370694685b33"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetMatching.lean",
+      "sha": "73cc4128babe89445f3da7c367636d023fdb7667"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetMotion.lean",
+      "sha": "a685b7f3200d22de653b3426e980dbab6b687c6a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricSymbol.lean",
+      "sha": "31a443eb9e141b4b5d4f86009ed8b83077f3d409"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianSymbol.lean",
+      "sha": "01726d0fa55d0c8e7f54d11f2297181823b51774"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianGraphPolynomial.lean",
+      "sha": "3f9a3ac6b06fb1fdb209b9eaa94b108c9cf561b7"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/HighestRelation.lean",
+      "sha": "8af99da03fc59c10060c68c6728c81998db1b294"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/OrderZero.lean",
+      "sha": "736a71954081c41891ed1191321aadcd3b698e99"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/ChartMetricEvaluation.lean",
+      "sha": "c9b7fc845c9d1474d1a3ec71a9b28c3e08e413d6"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalMetric.lean",
+      "sha": "93212c3454d2ce1a7c16743f63143ebb1216a3cb"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/ParametricJet.lean",
+      "sha": "7ee534bd28a857fdc96a6207aed34bbbed1567a1"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/ChartMetric.lean",
+      "sha": "c7143927fd43924963b1c96b95f8550fba567c98"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankCharts.lean",
+      "sha": "3062724e0bf2d7450f00b7e26420c6060f5a630d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankDimensionCharts.lean",
+      "sha": "04f0a6b9bfde0d878b0f37191a73a4e229a7bf77"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CountableCover.lean",
+      "sha": "620a3053c82ab7d232063e4ba1fa79060dd5846e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularLevel.lean",
+      "sha": "b90182c055508baad92973114f51818eefeeeba5"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/TriangularStrata.lean",
+      "sha": "64c478c02b3da97030149041c4b1628a5342165b"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicCoverInduction.lean",
+      "sha": "d27c9991240a634c9cc9fe9ea8219454471c151e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/VanishingIdeal.lean",
+      "sha": "89cc70d808d978d136a465c81680c3404a530622"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PrimeCoordinates.lean",
+      "sha": "2ed7c7759d1d1db349fdf71b3437fa36105f59b5"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ProjectionDimension.lean",
+      "sha": "44838f765bca3a124aa63db65d1d0f240795130a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartPerturbation.lean",
+      "sha": "d202d9e149d00e066b2ec9af7e78366cb1692249"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/TaylorChartPerturbation.lean",
+      "sha": "e80f6f6468e2ec8408b7ec3640dfb2ba28747051"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/TaylorLinearFamily.lean",
+      "sha": "59c14cb5bac0f88de5614127544b7bb8593b1b7c"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/BridgeLocalRigidity.lean",
+      "sha": "a8e36b8194b5e498ddb49bc60fb1038815a8158e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GraphPencil.lean",
+      "sha": "666226671055712fc115617ab8953edd70e64de9"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetPivot.lean",
+      "sha": "e115da2a782fcd2515cbcc72bc5ee86cbb3b8877"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetPivotPolynomial.lean",
+      "sha": "a31b63f142a89d495b11042566796c0d20757c91"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricHessianRecovery.lean",
+      "sha": "76b6c0061df4a42f4dc4f0bfedf3681492ad3d60"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricJetSymbol.lean",
+      "sha": "1c57b017aab8a7aed243a61f2fe9afa0615a131d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricPencil.lean",
+      "sha": "3ad2f66715ff5b2b39914da4592d5eba42f2846a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/OrdinaryRecoveryChart.lean",
+      "sha": "1a7cb72a5a45e942f2e9d0ce474440deb4b7d5fc"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PrescribedSecondJet.lean",
+      "sha": "6152014326b119c04da0af121bd89ce8ba48d9ee"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothJetRecovery.lean",
+      "sha": "4fe0b5caddf448b9417f449c5e4c7677984ab801"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianModelDimension.lean",
+      "sha": "89fd1c5f2bc953ffe5dc260d02250fc3496e74b6"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianPencil.lean",
+      "sha": "2793d800d3f89be5e2cf72e640b07219a551eba6"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/EliminatedRows.lean",
+      "sha": "475219c8f4f8a23f87a89690632e7162ffdcca0e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/RankMinor.lean",
+      "sha": "f61001956188b43088d5ce0b53bb4cc3c1bd65f9"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/RankMinorWitness.lean",
+      "sha": "aab4ba3aa2b164f819ae3a61cf2530949a149587"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PolynomialResidual.lean",
+      "sha": "dcfcd5401b892d82434883fcd298bfa4c17732e4"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PolynomialResidualAnnihilation.lean",
+      "sha": "a1f1a36683ffe0dfb68ce83e4f73ca4b4205c56a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianGraphScaling.lean",
+      "sha": "24c1159e57f1a8fa3340213d7e155457ed5de47b"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetRowOperations.lean",
+      "sha": "30a4abf937af32df140bb594f56bda9a6b01f1d4"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ResidualRankChart.lean",
+      "sha": "3802624ef6563a1a877695cacfc0ef7328a7909d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ClearedRowOperations.lean",
+      "sha": "3762a5b7e1abd1451849e3dd0926624b7ac338e9"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothResidual.lean",
+      "sha": "4c621726c010b71f9d1a7cb9ee32a345c156af99"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelRank.lean",
+      "sha": "181139b7f8de7675fc98f826bbf6f1064fee0453"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/TaylorKernelRank.lean",
+      "sha": "10490f5ab8c5df5e6aedc5387191cf5e4a587910"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/FormalRowJets.lean",
+      "sha": "437b1fea7d41c12e4e07eb09ab7e62156e2bbc07"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartTrdeg.lean",
+      "sha": "905221fce5239588c9c59d71851b45fa1e9d675d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PrimeTriangularCover.lean",
+      "sha": "55b8b56eaea4c252aecb864902865301d2b65200"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetRankProjection.lean",
+      "sha": "491899678f552c41f78a4d871972dbb4887443be"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetRankCodimension.lean",
+      "sha": "9161fb179482bd7f00f0fd051004205889e47196"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankGenericity.lean",
+      "sha": "0b0feb18d0e42785cf93f11d445afb4baea3f15c"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ClosedPolynomialCover.lean",
+      "sha": "40e72517b7e8b08d83b545185b21bdf3fe7adf50"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetAvoidance.lean",
+      "sha": "5cea998a284a01aad5f0b6da06e806f9bcbe2f3b"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CriticalJetSymbol.lean",
+      "sha": "649acb081570d72986b52c5533a3abcbedb00fe5"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/LocalizedJetCoordinates.lean",
+      "sha": "2c11d02fa1da7f2b04746d0fa5a5236597c63db2"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialJetGenericity.lean",
+      "sha": "42739342be871bd0ff6fcc45090da0c009cb529f"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankPerturbations.lean",
+      "sha": "bcd5613c02840822849a48f4e7d1806282d3b06d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PrimeTrdeg.lean",
+      "sha": "2abbb709a7ce42d230462877c7f094ac53afbb58"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ProlongedModelRows.lean",
+      "sha": "c267a455565f1a0c63ef6fcfb681b41089522573"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/SmoothLocalMotion.lean",
+      "sha": "d89ec0dd6146dab0ad6f726a172b997455603731"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GraphOperatorEvaluation.lean",
+      "sha": "08b34012803f947be9723fe2c60f8ff5c197a540"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GraphPolynomialModel.lean",
+      "sha": "af7e162ac7b4bf2d6b28a4baee88adb494860a37"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GraphResidualWitness.lean",
+      "sha": "1e5138b48085b32cb5e053640f8858a4f463e1ab"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PivotRows.lean",
+      "sha": "c352f08d72ca15ef6b1ea32b2c661b61844d2a3e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarModelResidual.lean",
+      "sha": "06e32777ed0f03a295cacabe97c449f6db5c8dc7"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/DenseLocalMotionChart.lean",
+      "sha": "5dfac00a4f22d5497be8588ad4e8aaf306bd6daf"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CriticalJetAffine.lean",
+      "sha": "76325e6188d1a69bb480df3e40882e470e23e563"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/TaylorParameters.lean",
+      "sha": "ff4cdc19ae39e040dcffc4a8d1bd81748fc1c336"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationGoodSet.lean",
+      "sha": "3e4d70664f18e310946f17563994cd6a3740e3ee"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Global/LocalMotionFields.lean",
+      "sha": "dd9ea926a6e12098f610107312add15355b70ed5"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/LocalMotionPolynomial.lean",
+      "sha": "c7650f18b0c06ad3758470e62dcfdf98e4d6108d"
+    }
+  ],
+  "pending": [
+    "exact closure codimension integration",
+    "unconditional global assembly"
+  ]
+}
