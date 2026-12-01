@@ -38,7 +38,7 @@ jobs:
         working-directory: gromov-generic-rigidity/lean
         run: |
           lean --version
-          lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact Mathlib.Analysis.Normed.Lp.ProdLp Mathlib.Topology.Maps.Basic Mathlib.Tactic.Linarith Mathlib.Algebra.MvPolynomial.Degrees Mathlib.Data.Finsupp.Multiset Mathlib.Data.Nat.Factorial.Basic Mathlib.Data.Real.Basic Mathlib.Data.Sym.Card Mathlib.LinearAlgebra.Dimension.Constructions Mathlib.Algebra.MvPolynomial.Eval Mathlib.Data.Fin.Tuple.Basic Mathlib.Data.Nat.Choose.Sum Mathlib.RingTheory.Derivation.Basic Mathlib.Data.Finset.Prod Mathlib.Data.Fintype.Card Mathlib.Data.Int.Cast.Lemmas Mathlib.Analysis.Calculus.MeanValue Mathlib.LinearAlgebra.Span.Basic Mathlib.LinearAlgebra.Matrix.Rank Mathlib.Topology.Instances.Matrix Mathlib.Topology.Instances.Real.Lemmas Mathlib.Data.Nat.Choose.Basic Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+          lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.LinearAlgebra.Isomorphisms Mathlib.Geometry.Manifold.MFDeriv.NormedSpace Mathlib.Topology.Compactness.LocallyFinite Mathlib.Analysis.Normed.Lp.ProdLp Mathlib.Topology.Maps.Basic Mathlib.Tactic.Linarith Mathlib.Algebra.MvPolynomial.Degrees Mathlib.Data.Finsupp.Multiset Mathlib.Data.Nat.Factorial.Basic Mathlib.Basic.Real.Basic Mathlib.Data.Sym.Card Mathlib.LinearAlgebra.Dimension.Constructions Mathlib.Algebra.MvPolynomial.Eval Mathlib.Data.Fin.Tuple.Basic Mathlib.Data.Nat.Choose.Sum Mathlib.RingTheory.Derivation.Basic Mathlib.Data.Finset.Prod Mathlib.Data.Fintype.Card Mathlib.Data.Int.Cast.Lemmas Mathlib.Analysis.Calculus.MeanValue Mathlib.LinearAlgebra.Span.Basic Mathlib.LinearAlgebra.Matrix.Rank Mathlib.Topology.Instances.Matrix Mathlib.Topology.Instances.Real.Lemmas Mathlib.Data.Nat.Choose.Basic Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
       - name: Build proof modules and API probes
         working-directory: gromov-generic-rigidity/lean
         run: lake build
@@ -59,6 +59,9 @@ jobs:
       - name: Check linked declarations and their axioms
         working-directory: gromov-generic-rigidity/lean
         run: python3 scripts/check_blueprint.py
+      - name: Link declarations to this source revision
+        working-directory: gromov-generic-rigidity/lean
+        run: python3 scripts/link_blueprint_sources.py
       - name: Verify web output
         working-directory: gromov-generic-rigidity/lean
         run: |
