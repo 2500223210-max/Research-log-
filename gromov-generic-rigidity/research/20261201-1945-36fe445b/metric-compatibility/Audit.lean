@@ -1,0 +1,4 @@
+import GenericRigidity.Jets.MetricCompatibility
+
+#print axioms GenericRigidity.Jets.Ordinary.formalMetricJet_primaryJetEquiv
+#print axioms GenericRigidity.Jets.Ordinary.rename_metricJetPolynomial_primary

@@ -1,0 +1,10 @@
+'GenericRigidity.Jets.Ordinary.jetAt_add_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.jetAt_add_parameterPolynomial_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.hasFDerivAt_jetAt_add_parameterPolynomial_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.existsUnique_parameter_jetAt_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

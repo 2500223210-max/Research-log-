@@ -1,0 +1,27 @@
+'GenericRigidity.Algebra.EuclideanSourceModel.Source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.sourceCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.coordinate_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.coordinate_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.fderiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fderiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.mvfderiv_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.firstRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.secondRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.firstRow_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.secondRow_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.row_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.span_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.EuclideanSourceModel.span_row_one' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -154,6 +154,10 @@
   "prohibited_source_token_scan": "No sorry/admit/axiom token in the 21 owned Lean source files.",
   "shared_root_entry": "unchanged; proposed import tested out of tree; coordinator integration pending",
   "danus_mathematical_status": "unverified; different-author internal reviews are not external independent-session admission",
-  "publication_status": "exact source hashes frozen; publication identity to be appended in following record",
-  "full_generic_rigidity_proved": false
+  "publication_status": "Fetched published commit; all154 tree changes matched frozen payload and all21 source SHA256 hashes matched compiled snapshot.",
+  "full_generic_rigidity_proved": false,
+  "published_code_commit": "854be95577608ffec3be1871f5e45bb92e232de8",
+  "published_tree": "5edfe8f6d6bbdd883192955c4116e17f939a5e20",
+  "publication_verified_entries": 154,
+  "new_coordinator_after_check": "33b5523dc4709e2c9c72c82eea97a9a23e98461c; read and merged unchanged after source verification; actual full-entry validation pending next checkpoint"
 }

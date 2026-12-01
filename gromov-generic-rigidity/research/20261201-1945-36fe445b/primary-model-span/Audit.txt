@@ -1,0 +1,11 @@
+'GenericRigidity.Algebra.PrimaryModelSpan.generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelSpan.transport_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelSpan.generators_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelSpan.kernel_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelSpan.exists_generator_of_vanishes_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

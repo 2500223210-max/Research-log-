@@ -1,0 +1,9 @@
+'GenericRigidity.Jets.Ordinary.primaryMetricJet_pullbackMetric_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_primaryMetricJetPoly_pullbackMetric_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryMetricJet_eq_of_pullbackMetric_eq_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

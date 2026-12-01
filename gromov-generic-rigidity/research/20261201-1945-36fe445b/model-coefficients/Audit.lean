@@ -1,0 +1,11 @@
+import GenericRigidity.Algebra.ModelCoefficientEquiv
+
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.Coefficients
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.Kernel
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.range_synthesis
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis_injective
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv_apply
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.existsUnique_coefficients
+#print axioms GenericRigidity.Algebra.ModelCoefficientEquiv.existsUnique_coefficients_of_vanishes_on

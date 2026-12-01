@@ -1,0 +1,23 @@
+{
+  "declarations": 1734,
+  "modules": 102,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "standard_script": "scripts/audit_project.py from immutable coordinator33b5523",
+  "audit_exit_code": 0,
+  "originals": {
+    "project-axioms.log": {
+      "sha256": "cb40270526202297cf5296fd9c5b35fad849d1216ce80d7bf81a80237fcc9a2e",
+      "bytes": 257911,
+      "gzip": "stage4-project-axioms.log.gz"
+    },
+    "project-axioms.json": {
+      "sha256": "a58f5ad34885372300782a17a7b11662310b714f461ce85684121601c439ede3",
+      "bytes": 381023,
+      "gzip": "stage4-project-axioms.json.gz"
+    }
+  }
+}

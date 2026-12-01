@@ -1,0 +1,16 @@
+'GenericRigidity.Jets.Ordinary.parameterPolynomial_eq_taylorValue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.parameterJetEquiv_eq_translateJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.solveParameter_eq_translateJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.blockChartMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.blockChartMap_perturbation_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.jetAt_blockChartMap_perturbation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

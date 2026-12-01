@@ -1,0 +1,14 @@
+Working directory: gromov-generic-rigidity/lean
+Toolchain: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Source SHA-256: 4f3b1bced05dea06eb9dc67733932f24c1061b70d8d06d3f794c4e7e2e195cdd
+Command: lake env lean ../research/20261201-1946-459fdc10/checks/paper-cover-unordered.lean
+'GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Exit status: 0

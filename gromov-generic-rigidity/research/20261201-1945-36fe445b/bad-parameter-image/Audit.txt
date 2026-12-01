@@ -1,0 +1,2 @@
+'GenericRigidity.Jets.Ordinary.badParameter_iff_mem_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.badParameter_set_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]

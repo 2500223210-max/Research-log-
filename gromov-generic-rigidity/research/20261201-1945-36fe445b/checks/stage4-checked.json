@@ -1,0 +1,681 @@
+{
+  "checked_at_utc": "2026-12-01T13:35:08.427581+00:00",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
+  "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
+  "source_parent": "854be95577608ffec3be1871f5e45bb92e232de8",
+  "coordinator_input": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "main_and_coordination_last_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "primary_latest_observed_not_merged": "833c2b9c16526a78200609a5dd4a2cb609429310",
+  "sources": {
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary.lean": {
+      "sha256": "71bb0d7d8a114e13c123da1ac6b02095f4048d5bf44d5854c4599ada148b306a",
+      "git_blob": "37a7f08d7838531001e02b42a16f01e1d01c742d",
+      "lines": 237
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricPolynomial.lean": {
+      "sha256": "3f8d71afd102ce4dc46037ffaccd468fd02c02d0e3cd648a22f5b69ba0a1f6c7",
+      "git_blob": "15c439caf4ef88d68427310fe70db3948f41e6a6",
+      "lines": 181
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarModel.lean": {
+      "sha256": "40a4986d2de6cc6b8696d514f25380a879b147e719c5f0298a9c74c1991fae48",
+      "git_blob": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1",
+      "lines": 259
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/DenseGluing.lean": {
+      "sha256": "dd23ff26841e6fffdc5235dc4cd8174ab56ecdd63d65081f79167e72f0f093af",
+      "git_blob": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7",
+      "lines": 178
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/FiniteDeterminacy.lean": {
+      "sha256": "3b843603a32defbb4c782eea03183eddeb5d1365eb974c13532ac7b00139cacd",
+      "git_blob": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8",
+      "lines": 251
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarDimension.lean": {
+      "sha256": "a4050fd0cb0c76c77284d592ade65f5148801ed914625820a6217961ca784fa2",
+      "git_blob": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926",
+      "lines": 140
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/FrameFields.lean": {
+      "sha256": "75064f6bbcd9f8bd10436aa8f092d7a36bdeb9af7d2e0b3c3f3a5a8b6df827d8",
+      "git_blob": "ddcef02fbb367447743edb41a2eddfe93c50fc0a",
+      "lines": 222
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricJet.lean": {
+      "sha256": "c17d17baac4b4e39b74addc60df24905ca72c5d1159a52ecf1f45f78a1ffcd7e",
+      "git_blob": "54ef9f866d2105575870f113a21573e9cd8b6bb1",
+      "lines": 114
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/FiniteJetKernel.lean": {
+      "sha256": "132afd7529bba0e61438c9ed6dfc43c0f686642636e89bb850eb7c1cc02e3a76",
+      "git_blob": "466da779d218e52121a6c0317fed1fa6e83b6179",
+      "lines": 139
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothCoordinates.lean": {
+      "sha256": "6289cab6c98828e96f10d5ce58b4d84cd229663a1c286ac676c33066b29e622f",
+      "git_blob": "f3cfed09e9dfd4869064e933a08ddd3d7aa28846",
+      "lines": 89
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetCongruence.lean": {
+      "sha256": "409786b0770e0daf20f65e5b7ab6821095f2f64f24ac8479c0b7e4279e4b620d",
+      "git_blob": "b48ffed02b34e6d4ba51669b0642e14c293ee945",
+      "lines": 174
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/SmoothResidual.lean": {
+      "sha256": "66911560a2eb3d413b88bc341d40deff142856c9426e411683207c19dc6e9b66",
+      "git_blob": "25c75907907dbf67711036cb824ed221f49ccf95",
+      "lines": 243
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary/SmoothMetric.lean": {
+      "sha256": "33c59cdf9a4b77822762642909545e9e87f5d4d9d597a3ba9fed1e480f12c6f0",
+      "git_blob": "5c66c81997adcd1b75442941985f95e9634dfb00",
+      "lines": 128
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/GraphGeometry.lean": {
+      "sha256": "30182bc7e834834a0a03599a46f997e1da087c731b8b45e7ba8726d7c9824015",
+      "git_blob": "b3fef77801cd5277807d2a8e6f6c04c6c24a9230",
+      "lines": 514
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/RowElimination.lean": {
+      "sha256": "0096016af0b4a7cab0d9f815579525766f6f0c27c36e9559ffc21b97408677ea",
+      "git_blob": "f903d2de488a47d7d8b7cc8adb59667d34cb10ed",
+      "lines": 109
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalGerms.lean": {
+      "sha256": "16ad6c4bf9a173da6350688c3b1e09199b5cb8edec98164774616260cac0ea0e",
+      "git_blob": "a103cc3e400b1df617751c51871a785518c20037",
+      "lines": 136
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MatrixVanishing.lean": {
+      "sha256": "ae3668f5b1b5072c58e015c4b84780f48146bcc3cd725f4294e4a4e2cd4543d4",
+      "git_blob": "c350f6c0014180954f6220af832d313fdd067ac4",
+      "lines": 169
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelElimination.lean": {
+      "sha256": "c17b5892b5bc8ea49eccb8efd6322d3c09ecda0aa42a6105caf5cd7f2517eaca",
+      "git_blob": "8463f511bbd54c6328daa80acf214e23a7d145d8",
+      "lines": 313
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryAdapter.lean": {
+      "sha256": "376769315b724bd6cfc7e311a4a75d59121e630dd60af10dfd385e3400c01ea6",
+      "git_blob": "0643c4ea3a3f21217b1e0568d47a7fb933caf519",
+      "lines": 71
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PullbackCoordinates.lean": {
+      "sha256": "0c10ee85b6a31630820a19a68e4549263995edd41398a62a592e4fb6ddc1182c",
+      "git_blob": "2f0ddd519d1c5f902052e62ebd8438b095a27088",
+      "lines": 60
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelKernelSpan.lean": {
+      "sha256": "3f92d9247bcfa1645c748e4a09feb8543407e5a20afe7b11e18520a6aaf19e16",
+      "git_blob": "36efbae361f17cc20b479adaa10f23ec0e3e4698",
+      "lines": 108
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelKernel.lean": {
+      "sha256": "af24bcbc6597cfa9796030f47d6281de52119dc65788f7fac20d876034c18002",
+      "git_blob": "807ac08d7784eae8d5915af3479c06acb2afcf4c",
+      "lines": 92
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricCompatibility.lean": {
+      "sha256": "a43bbe7b1b777abe9ab161fd9c0033afa5c09dadb91ca1dfec1c6d1f711535c4",
+      "git_blob": "9010bdce2325a1eed24387769f8724d50d230327",
+      "lines": 57
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelSpan.lean": {
+      "sha256": "4935d028af7de1d5e253255e1bdc47ec98388ab376396fbc213be352b7a16ac3",
+      "git_blob": "28d55d3caf03b006c6e13ad712081198a8ca16f6",
+      "lines": 61
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryPullback.lean": {
+      "sha256": "b9c8b6460eb06fda67b15a052e42808796bc68d4d93877bae0db0fe95866632f",
+      "git_blob": "1bfd348b0536680af806f0dfb875fc820dcf4649",
+      "lines": 51
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanModel.lean": {
+      "sha256": "1e8b8c24708b359f7e6b5df2795daccaf603d875141db0f1d2c7c0dbc01a4208",
+      "git_blob": "bcb0cab14742bb296cdca029a08890fc4329ad24",
+      "lines": 115
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/CanonicalModel.lean": {
+      "sha256": "778ea2687b02f8a1c43a88a82a929fe59d9b4688e5ac29fe1f442b08d3265f24",
+      "git_blob": "c56e1727ffcba425a6fe05b8fcc626020a76c6e4",
+      "lines": 103
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialParameters.lean": {
+      "sha256": "3e071285739d37b695a797a979584a8c4ae46d3772198dea2138fcb63bc4a848",
+      "git_blob": "5deeebb0cb439a0b4dd36c8796cfd6ab3c8b8ea2",
+      "lines": 104
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetEvaluation.lean": {
+      "sha256": "804c333e574c739ea878e65384629c0b7ed6ca14549e78b13a3ba2a8c2336f27",
+      "git_blob": "5863e286542842a02957aecb8dfa8b69e329f5f3",
+      "lines": 71
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialTrivialization.lean": {
+      "sha256": "3ab479e6f4544d1dae0bc7e3454b87c68a49adfbb49b7134bdbd51a38052982f",
+      "git_blob": "4c0151566a87aedd51d300c19568e8a7aff17bb4",
+      "lines": 85
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/BadParameterImage.lean": {
+      "sha256": "5ddc1e64c33aba22a790ee88fe6b86926c5096d7e35b0291a8c57a723cca4103",
+      "git_blob": "f26f643b4b3b0d41b880c0664263ff366689a85e",
+      "lines": 34
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanSourceModel.lean": {
+      "sha256": "cb141b3088d2df590bb28b534f18a8998c8f70b8804f2b8afcbca776fe7dd1ed",
+      "git_blob": "af39f0740b551d011683623a837540333425f2b3",
+      "lines": 98
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/CoordinatorTaylorAdapter.lean": {
+      "sha256": "3f50978aa86460d9dbd982306ed3ec493976f4c6cd4a8ce09944b686d99826fd",
+      "git_blob": "e366553eef62c8adc92f0d1bc493845690b026d6",
+      "lines": 89
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/SaturationClosure.lean": {
+      "sha256": "62e27a686f6443e27edc84b825b86d6cd7300331fc0d77cdf77a6b05e14d4cb3",
+      "git_blob": "15a54af2e4599422daae7552e5e6c7283d4bf55b",
+      "lines": 66
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelCoefficientEquiv.lean": {
+      "sha256": "cb44b7ac51726bc06adb74e230a87b9deceee236945c553f9ace1240d2ddd6d1",
+      "git_blob": "76af4ae562c064be3026b4bf52d96f4674283317",
+      "lines": 54
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelWitness.lean": {
+      "sha256": "25074a4d20ccf8a9d0a75c865d6fb7138d952897059bd539bd4af7c941c496ca",
+      "git_blob": "2d3339fe578701334115ce060a7a5a3b826d0af0",
+      "lines": 43
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Complementary.lean": {
+      "sha256": "67e224e09312565132d9935fa23ce495bb5776879f79c3bcb462dac97209ecd5",
+      "git_blob": "46c04bac4ac0814b57d6d40cb11f61bf2c2ded00",
+      "lines": 38
+    }
+  },
+  "total_own_source_lines": 4996,
+  "new_public_names_by_module": {
+    "Algebra/ModelKernelSpan": 8,
+    "Algebra/PrimaryModelKernel": 10,
+    "Jets/MetricCompatibility": 2,
+    "Algebra/PrimaryModelSpan": 5,
+    "Jets/PrimaryPullback": 3,
+    "Algebra/EuclideanModel": 12,
+    "Algebra/CanonicalModel": 17,
+    "Jets/PolynomialParameters": 7,
+    "Jets/JetEvaluation": 4,
+    "Jets/PolynomialTrivialization": 7,
+    "Jets/BadParameterImage": 2,
+    "Algebra/EuclideanSourceModel": 16,
+    "Jets/CoordinatorTaylorAdapter": 6,
+    "Exceptional/SaturationClosure": 5,
+    "Algebra/ModelCoefficientEquiv": 9,
+    "Algebra/ModelWitness": 6
+  },
+  "own_public_names_covered": 466,
+  "all_imported_module_sources": {
+    "GenericRigidity.Algebra.CanonicalModel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/CanonicalModel.lean",
+      "git_blob": "c56e1727ffcba425a6fe05b8fcc626020a76c6e4"
+    },
+    "GenericRigidity.Algebra.EuclideanModel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanModel.lean",
+      "git_blob": "bcb0cab14742bb296cdca029a08890fc4329ad24"
+    },
+    "GenericRigidity.Algebra.EuclideanSourceModel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanSourceModel.lean",
+      "git_blob": "af39f0740b551d011683623a837540333425f2b3"
+    },
+    "GenericRigidity.Algebra.FiniteJetKernel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/FiniteJetKernel.lean",
+      "git_blob": "466da779d218e52121a6c0317fed1fa6e83b6179"
+    },
+    "GenericRigidity.Algebra.GraphGeometry": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/GraphGeometry.lean",
+      "git_blob": "b3fef77801cd5277807d2a8e6f6c04c6c24a9230"
+    },
+    "GenericRigidity.Algebra.ModelCoefficientEquiv": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelCoefficientEquiv.lean",
+      "git_blob": "76af4ae562c064be3026b4bf52d96f4674283317"
+    },
+    "GenericRigidity.Algebra.ModelElimination": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelElimination.lean",
+      "git_blob": "8463f511bbd54c6328daa80acf214e23a7d145d8"
+    },
+    "GenericRigidity.Algebra.ModelKernelSpan": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelKernelSpan.lean",
+      "git_blob": "36efbae361f17cc20b479adaa10f23ec0e3e4698"
+    },
+    "GenericRigidity.Algebra.ModelWitness": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelWitness.lean",
+      "git_blob": "2d3339fe578701334115ce060a7a5a3b826d0af0"
+    },
+    "GenericRigidity.Algebra.PrimaryModelKernel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelKernel.lean",
+      "git_blob": "807ac08d7784eae8d5915af3479c06acb2afcf4c"
+    },
+    "GenericRigidity.Algebra.PrimaryModelSpan": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelSpan.lean",
+      "git_blob": "28d55d3caf03b006c6e13ad712081198a8ca16f6"
+    },
+    "GenericRigidity.Algebra.RowElimination": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/RowElimination.lean",
+      "git_blob": "f903d2de488a47d7d8b7cc8adb59667d34cb10ed"
+    },
+    "GenericRigidity.Algebra.ScalarDimension": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarDimension.lean",
+      "git_blob": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926"
+    },
+    "GenericRigidity.Algebra.ScalarModel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarModel.lean",
+      "git_blob": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1"
+    },
+    "GenericRigidity.Algebra.SmoothResidual": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/SmoothResidual.lean",
+      "git_blob": "25c75907907dbf67711036cb824ed221f49ccf95"
+    },
+    "GenericRigidity.Congruence": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Congruence.lean",
+      "git_blob": "2f19d03fdcb8b8b4f5bc864eacacac70bb02701d"
+    },
+    "GenericRigidity.Exceptional.AugmentedSymbol": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AugmentedSymbol.lean",
+      "git_blob": "73f5db69822143528371cacaabb35a3a6fdf0e37"
+    },
+    "GenericRigidity.Exceptional.AvoidanceOpenness": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AvoidanceOpenness.lean",
+      "git_blob": "227087f26062a8de0749ae7c3916778ff36a6f53"
+    },
+    "GenericRigidity.Exceptional.DenseNonvanishing": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/DenseNonvanishing.lean",
+      "git_blob": "f524c7bf7da37357c31ab7bc350a46eb7cc4317c"
+    },
+    "GenericRigidity.Exceptional.PolynomialBadSet": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialBadSet.lean",
+      "git_blob": "3fce5a54c48adb2d9a8d3d9e02ad2347e2393a71"
+    },
+    "GenericRigidity.Exceptional.PolynomialDescent": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialDescent.lean",
+      "git_blob": "2d2fa55389323e9d69d8698fbfde5b2930082a8c"
+    },
+    "GenericRigidity.Exceptional.PolynomialSymbol": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialSymbol.lean",
+      "git_blob": "30e3c648e89fe2cb07237f5d735dd55abca670c4"
+    },
+    "GenericRigidity.Exceptional.Rank": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/Rank.lean",
+      "git_blob": "5b94b333cb6708ab676bb56fa3afb5d07f4f69a4"
+    },
+    "GenericRigidity.Exceptional.RankDimension": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankDimension.lean",
+      "git_blob": "82dde7474ce83d994a2c42ddf89bc54bdefc8a2a"
+    },
+    "GenericRigidity.Exceptional.SaturationClosure": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/SaturationClosure.lean",
+      "git_blob": "15a54af2e4599422daae7552e5e6c7283d4bf55b"
+    },
+    "GenericRigidity.Exceptional.TotalDerivative": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/TotalDerivative.lean",
+      "git_blob": "2bfe998ef77fba3d97dea9d02f717d093ce538bf"
+    },
+    "GenericRigidity.Global.DenseGluing": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Global/DenseGluing.lean",
+      "git_blob": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7"
+    },
+    "GenericRigidity.Global.FrameFields": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Global/FrameFields.lean",
+      "git_blob": "ddcef02fbb367447743edb41a2eddfe93c50fc0a"
+    },
+    "GenericRigidity.Globalization.ChartGluing": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Globalization/ChartGluing.lean",
+      "git_blob": "e40275a08c66f883ca6d77e7a8d13950df6cddba"
+    },
+    "GenericRigidity.Globalization.DenseConstancy": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Globalization/DenseConstancy.lean",
+      "git_blob": "c7b2652a0b451fd96202c57db025ae31a92c0138"
+    },
+    "GenericRigidity.Globalization.Frames": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Globalization/Frames.lean",
+      "git_blob": "6c8678a6d0e7c2a4b1e8ae650463775cc498b781"
+    },
+    "GenericRigidity.Globalization.GlobalMotion": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Globalization/GlobalMotion.lean",
+      "git_blob": "c326bf0ac2909acba522ae58c80a99ded13d3f13"
+    },
+    "GenericRigidity.Globalization.MotionDerivatives": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Globalization/MotionDerivatives.lean",
+      "git_blob": "e44650eab850b950ccf6363515d52db2904d8fd0"
+    },
+    "GenericRigidity.Glue.Frames": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Glue/Frames.lean",
+      "git_blob": "a0042df0aee6fc462768f7603d9be92df6ce0a1d"
+    },
+    "GenericRigidity.Gluing.DenseDerivative": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DenseDerivative.lean",
+      "git_blob": "802cf88e85863bdb49a16837195f864f4e29be2c"
+    },
+    "GenericRigidity.Gluing.DerivativeTransport": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/DerivativeTransport.lean",
+      "git_blob": "e446c3c3d7d80b82aef803c4d2448815811e3f4c"
+    },
+    "GenericRigidity.Gluing.Frames": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/Frames.lean",
+      "git_blob": "87ac0291c06438802baf9a6c8ec4f2e47c4b75fa"
+    },
+    "GenericRigidity.Gluing.GlobalMotion": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/GlobalMotion.lean",
+      "git_blob": "826a497a4b18e9cd045c4801e83d39949885b314"
+    },
+    "GenericRigidity.Gluing.LocalToGlobal": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/LocalToGlobal.lean",
+      "git_blob": "486ea3f8c43557a33fe92b7a2a2ca617ecf6bd60"
+    },
+    "GenericRigidity.Gluing.ManifoldFrames": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/ManifoldFrames.lean",
+      "git_blob": "775608442eea8dde365bef03f72a37ecdb5b41fc"
+    },
+    "GenericRigidity.GraphDerivatives": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/GraphDerivatives.lean",
+      "git_blob": "cbefcfd5316ed434754ded17ae8e606187d23c96"
+    },
+    "GenericRigidity.Jets.BadParameterImage": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/BadParameterImage.lean",
+      "git_blob": "f26f643b4b3b0d41b880c0664263ff366689a85e"
+    },
+    "GenericRigidity.Jets.Basic": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Basic.lean",
+      "git_blob": "a3f92886e01930d941024dcdd94ed2e1181cb58d"
+    },
+    "GenericRigidity.Jets.Coordinates": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Coordinates.lean",
+      "git_blob": "d91ef8c99d27ddc2c7b4f487d8acbfac714e5097"
+    },
+    "GenericRigidity.Jets.CoordinatorTaylorAdapter": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/CoordinatorTaylorAdapter.lean",
+      "git_blob": "e366553eef62c8adc92f0d1bc493845690b026d6"
+    },
+    "GenericRigidity.Jets.Dimension": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Dimension.lean",
+      "git_blob": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f"
+    },
+    "GenericRigidity.Jets.FiniteDeterminacy": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/FiniteDeterminacy.lean",
+      "git_blob": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8"
+    },
+    "GenericRigidity.Jets.JetCongruence": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetCongruence.lean",
+      "git_blob": "b48ffed02b34e6d4ba51669b0642e14c293ee945"
+    },
+    "GenericRigidity.Jets.JetEvaluation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetEvaluation.lean",
+      "git_blob": "5863e286542842a02957aecb8dfa8b69e329f5f3"
+    },
+    "GenericRigidity.Jets.LocalGerms": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalGerms.lean",
+      "git_blob": "a103cc3e400b1df617751c51871a785518c20037"
+    },
+    "GenericRigidity.Jets.MatrixVanishing": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MatrixVanishing.lean",
+      "git_blob": "c350f6c0014180954f6220af832d313fdd067ac4"
+    },
+    "GenericRigidity.Jets.Metric": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Metric.lean",
+      "git_blob": "1791c2a56c410770b4356f6760c0483c4acd5dc3"
+    },
+    "GenericRigidity.Jets.MetricCompatibility": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricCompatibility.lean",
+      "git_blob": "9010bdce2325a1eed24387769f8724d50d230327"
+    },
+    "GenericRigidity.Jets.MetricJet": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricJet.lean",
+      "git_blob": "54ef9f866d2105575870f113a21573e9cd8b6bb1"
+    },
+    "GenericRigidity.Jets.MetricLeibniz": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricLeibniz.lean",
+      "git_blob": "538dd196dbd4fead25e629fd2a5ed98875151242"
+    },
+    "GenericRigidity.Jets.MetricPolynomial": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricPolynomial.lean",
+      "git_blob": "15c439caf4ef88d68427310fe70db3948f41e6a6"
+    },
+    "GenericRigidity.Jets.Ordinary": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary.lean",
+      "git_blob": "37a7f08d7838531001e02b42a16f01e1d01c742d"
+    },
+    "GenericRigidity.Jets.Ordinary.SmoothMetric": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary/SmoothMetric.lean",
+      "git_blob": "5c66c81997adcd1b75442941985f95e9634dfb00"
+    },
+    "GenericRigidity.Jets.PolynomialAvoidance": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialAvoidance.lean",
+      "git_blob": "7f18dd4605553617b512fda7fc95a1eb60794266"
+    },
+    "GenericRigidity.Jets.PolynomialDescent": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialDescent.lean",
+      "git_blob": "f8472ad6f6d21fc9d335f1199aab4ec9edda59da"
+    },
+    "GenericRigidity.Jets.PolynomialDetermination": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialDetermination.lean",
+      "git_blob": "08be07c2c668d8368b0232bf6b45cb155219b467"
+    },
+    "GenericRigidity.Jets.PolynomialParameters": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialParameters.lean",
+      "git_blob": "5deeebb0cb439a0b4dd36c8796cfd6ab3c8b8ea2"
+    },
+    "GenericRigidity.Jets.PolynomialRelation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialRelation.lean",
+      "git_blob": "c257294b80a96039997cf21d8699987f0d2eacbe"
+    },
+    "GenericRigidity.Jets.PolynomialTrivialization": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialTrivialization.lean",
+      "git_blob": "4c0151566a87aedd51d300c19568e8a7aff17bb4"
+    },
+    "GenericRigidity.Jets.PrimaryAdapter": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryAdapter.lean",
+      "git_blob": "0643c4ea3a3f21217b1e0568d47a7fb933caf519"
+    },
+    "GenericRigidity.Jets.PrimaryPullback": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryPullback.lean",
+      "git_blob": "1bfd348b0536680af806f0dfb875fc820dcf4649"
+    },
+    "GenericRigidity.Jets.PullbackCoordinates": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PullbackCoordinates.lean",
+      "git_blob": "2f0ddd519d1c5f902052e62ebd8438b095a27088"
+    },
+    "GenericRigidity.Jets.RelationDerivative": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationDerivative.lean",
+      "git_blob": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25"
+    },
+    "GenericRigidity.Jets.RelationDimension": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationDimension.lean",
+      "git_blob": "4204cf1e2ed94e863f93cb92177abe7f5ccafb98"
+    },
+    "GenericRigidity.Jets.SmoothCoordinates": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothCoordinates.lean",
+      "git_blob": "f3cfed09e9dfd4869064e933a08ddd3d7aa28846"
+    },
+    "GenericRigidity.Jets.SmoothJet": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothJet.lean",
+      "git_blob": "62015ab851f578f5e62d3b57633cd57e475c2027"
+    },
+    "GenericRigidity.Jets.SmoothMetric": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothMetric.lean",
+      "git_blob": "0e2b13d191c68b352b76b9f8782d7df586e7511c"
+    },
+    "GenericRigidity.Jets.Taylor": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Taylor.lean",
+      "git_blob": "9cccd070cd09b31dce4a2196c78b13b85812469a"
+    },
+    "GenericRigidity.Jets.TopOrderRelation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/TopOrderRelation.lean",
+      "git_blob": "94554d5c91fd660f496b86e165a909d17bc78bc1"
+    },
+    "GenericRigidity.Jets.TotalDerivative": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/TotalDerivative.lean",
+      "git_blob": "1532a2f5e3cefcffcb3e2f0dd6461284590193b4"
+    },
+    "GenericRigidity.Jets.Truncation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Truncation.lean",
+      "git_blob": "95ebcc64f6ec7be5eadf7f570b49946ad04d8340"
+    },
+    "GenericRigidity.Local.MetricVariation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricVariation.lean",
+      "git_blob": "23d2f33fca876497ef73552f44fc9de9118fb17a"
+    },
+    "GenericRigidity.Padding": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Padding.lean",
+      "git_blob": "f18bddb85dcb019474fc6c1d53a12378f70c2c4f"
+    },
+    "GenericRigidity.Pullback": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Pullback.lean",
+      "git_blob": "ca1796c3f7ffc4f4b43797c81b6950af7b3af4ae"
+    },
+    "GenericRigidity.Pullback.Coordinates": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Pullback/Coordinates.lean",
+      "git_blob": "3a3b9d2e1d839dd1ca30af54a27ca41ab0abd710"
+    },
+    "GenericRigidity.Pullback.Products": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Pullback/Products.lean",
+      "git_blob": "f7eb122b8aa53a2911ce9c03a63b9b82235a42ad"
+    },
+    "GenericRigidity.Pullback.Projection": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Pullback/Projection.lean",
+      "git_blob": "bbc9ced549c1296be00fe7f809635141eb291991"
+    },
+    "GenericRigidity.Reuse": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Reuse.lean",
+      "git_blob": "437c7b426f3caf3c8cff6c2196d2a6e4cc415751"
+    },
+    "GenericRigidity.ScalarJet": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarJet.lean",
+      "git_blob": "5d43b02783a058def5e5e40e65ccec09d3bfdd47"
+    },
+    "GenericRigidity.ScalarKernel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarKernel.lean",
+      "git_blob": "fcb20707ba486bb1b01295d4183353beb340b2e1"
+    },
+    "GenericRigidity.ScalarModel": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarModel.lean",
+      "git_blob": "645f03b60645b022349460a841a194d347940329"
+    },
+    "GenericRigidity.ScalarWeights": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarWeights.lean",
+      "git_blob": "97c1c6efd70efec8e49f83c22bbfa7c2ceed0b1d"
+    },
+    "GenericRigidity.Statement": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Statement.lean",
+      "git_blob": "0156580830ed833621c9f3d50cea21e72ab02276"
+    },
+    "GenericRigidity.TargetReduction": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/TargetReduction.lean",
+      "git_blob": "59d619c56b61d2c60931e01ad4a409b94842942d"
+    },
+    "GenericRigidity.Topology.Basic": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/Basic.lean",
+      "git_blob": "5725d731604051ffac451937cf8b25c9897b905a"
+    },
+    "GenericRigidity.Topology.ChartCover": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/ChartCover.lean",
+      "git_blob": "3d294cc32cc1ab22bf004e22d7a0eca981b0f4ee"
+    },
+    "GenericRigidity.Topology.CompactPerturbation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/CompactPerturbation.lean",
+      "git_blob": "1e8ebefa0dd0054b5ce6f4c16e7ea23b94494c09"
+    },
+    "GenericRigidity.Topology.Defs": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/Defs.lean",
+      "git_blob": "56822542010665689524ed7d4cbdbde5a1fb90fc"
+    },
+    "GenericRigidity.Topology.JetConditions": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/JetConditions.lean",
+      "git_blob": "421bd7b55ff45595b0449d61ac177161f0576fd8"
+    },
+    "GenericRigidity.Topology.LocallyFiniteApproximation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/LocallyFiniteApproximation.lean",
+      "git_blob": "8eccd57a9083ff78afe5891ea433049b26b5e316"
+    },
+    "GenericRigidity.Topology.Neighborhoods": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/Neighborhoods.lean",
+      "git_blob": "a122911f87646009de94ccd3697af40c85d83657"
+    },
+    "GenericRigidity.Topology.OrdinaryJets": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/OrdinaryJets.lean",
+      "git_blob": "15833749634049b71bcdd9fd9e2029076ceebbea"
+    },
+    "GenericRigidity.Topology.ParametricAvoidance": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/ParametricAvoidance.lean",
+      "git_blob": "c5f76112d40691137efc7ea1d47ff91eeea311fb"
+    },
+    "GenericRigidity.Topology.Postcompose": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/Postcompose.lean",
+      "git_blob": "1f235f3bc8406792ed39abfb74e5e840b7722204"
+    },
+    "GenericRigidity.Topology.Projection": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/Projection.lean",
+      "git_blob": "dde4d7b0d243622932d6955fd27788854a41e330"
+    },
+    "GenericRigidity.Topology.TaylorPerturbation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/TaylorPerturbation.lean",
+      "git_blob": "8a128b8ae1f4f5a2235e46c2ad920bfaf32b6073"
+    },
+    "GenericRigidity.Topology.TaylorTranslation": {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Topology/TaylorTranslation.lean",
+      "git_blob": "78233f9fb803837854336b751761a1775a15a19e"
+    }
+  },
+  "actual_default_entry": {
+    "git_blob": "4661d77ec35fefffc94269d35355af4a99f8f153",
+    "unchanged_from_coordinator": true,
+    "imports_own_aggregate": true
+  },
+  "checks": [
+    {
+      "command": "lake build",
+      "environment": "pinned PATH; LEAN_NUM_THREADS=2 only a runtime setting",
+      "exit_code": 0,
+      "jobs": 6320,
+      "log": "stage4-entry-build.log"
+    },
+    {
+      "command": "python3 scripts/audit_project.py",
+      "exit_code": 0,
+      "declarations": 1734,
+      "modules": 102,
+      "summary_log": "stage4-project-audit-summary.log",
+      "full_logs": "stage4-project-axioms.log.gz and stage4-project-axioms.json.gz"
+    }
+  ],
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "warnings": [
+    "Unchanged foreign Jets/Coordinates.lean:131 unused-tactic linter notice; no source changes made."
+  ],
+  "prohibited_source_scan": "No sorry/admit/axiom token in the37 owned project sources.",
+  "new_own_modules": [
+    "Algebra/ModelKernelSpan",
+    "Algebra/PrimaryModelKernel",
+    "Jets/MetricCompatibility",
+    "Algebra/PrimaryModelSpan",
+    "Jets/PrimaryPullback",
+    "Algebra/EuclideanModel",
+    "Algebra/CanonicalModel",
+    "Jets/PolynomialParameters",
+    "Jets/JetEvaluation",
+    "Jets/PolynomialTrivialization",
+    "Jets/BadParameterImage",
+    "Algebra/EuclideanSourceModel",
+    "Jets/CoordinatorTaylorAdapter",
+    "Exceptional/SaturationClosure",
+    "Algebra/ModelCoefficientEquiv",
+    "Algebra/ModelWitness"
+  ],
+  "persistent_entry_integration": "complete in carried unchanged coordinator33b5523 root; actual default build passed",
+  "full_generic_rigidity_proved": false,
+  "danus_mathematical_status": "unverified; internal distinct-author checks are not independent-session admission",
+  "publication_status": "source snapshot frozen; exact published SHA follows verification"
+}

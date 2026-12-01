@@ -1,6 +1,26 @@
+# Handoff — active, fourth actual-entry checkpoint
+
+Current source snapshot: research/20261201-1945-36fe445b/checks/stage4-checked.json. Actual default pinned lake build passed6320 jobs; whole imported-project axiom audit passed1734 declarations in102 modules. All466 named own public declarations are covered, with only propext/Classical.choice/Quot.sound. Exact37 owned files, source hashes, original compressed audit logs, mathematical scope and actual failures are recorded in checks/STAGE4.md. This snapshot's publication SHA will be appended after remote object verification.
+
+The previous code checkpoint is854be95577608ffec3be1871f5e45bb92e232de8, tree5edfe8f6d6bbdd883192955c4116e17f939a5e20. All154 changed entries and all21 checked source files were fetched and matched. Coordinator33b5523dc4709e2c9c72c82eea97a9a23e98461c was then merged with unchanged foreign files/history. Main and coordination now point to that commit; its root already imports Complementary. The persistent entry integration is therefore in place and has been actually built with this session's newer aggregate. No foreign/shared implementation is authored by us.
+
+## Proven new scope
+
+The primary model kernel has the actual affine graph basis, explicit coefficient equivalence and unique local-solution jet coefficients. A bundled standard-Euclidean model exists for every n≥2 at the maximal admissible target, with true injective differential and full first/second derivative span at ones. Metric polynomial reindexing and actual primary pullback derivatives are proved. Polynomial parameter jet evaluation is explicitly invertible, its moving inverse is smooth, its bad-parameter set is an exact image, and its jets agree with the coordinator's genuine compactly supported chart perturbations. Supplied saturated polynomial certificates remain valid on closed regular loci. Each boundary is detailed in STAGE4.md; none of these statements silently supplies generic avoidance or the remaining exceptional dimension bound.
+
+## Still active
+
+All three actual Astra-6.2 agents continue. scalar_kernel is identifying the new primary generic rowResidual on the concrete model through explicit matrix entries and row/column relabeling; no generic prolonged equivalence is yet claimed. ordinary_jets and dense_gluing are proving a clearly labelled scalar-target local/global implication and supporting regular-zero covers. Root publishes/audits and keeps the full n,q/strong-topology target unchanged. Current unvalidated/next-stage files are excluded from the stage4 manifest until actually imported and built.
+
+The full generic-rigidity theorem remains unproved. Critical closure codimension and actual avoiding-map density, together with the generic symbol/kernel/local-motion links, are material gaps. No sorry/admit/custom axiom, no weaker replacement target, and no independent fact-graph acceptance is claimed. The user requires continued work until full formalization or a stop instruction.
+
+---
+
+## Earlier checkpoints
+
 # Handoff — active, third compiled checkpoint
 
-Current status: active. Stage3 is checked at the exact21 source blobs in `research/20261201-1945-36fe445b/checks/stage3-checked.json`; code publication SHA will be appended after verifying the remote object. The previous published code ise31ed878fe9fcc406a344d02ff1ff1c6155f3de1. This is a progress checkpoint, not completion of the full formalization.
+Current status: active. Stage3 is checked at the exact21 source blobs in `research/20261201-1945-36fe445b/checks/stage3-checked.json`; published code commit is854be95577608ffec3be1871f5e45bb92e232de8, tree5edfe8f6d6bbdd883192955c4116e17f939a5e20. All154 changed entries and all21 checked sources were fetched and matched to the frozen payload. The previous code ise31ed878fe9fcc406a344d02ff1ff1c6155f3de1. This is a progress checkpoint, not completion of the full formalization.
 
 ## New checked results and evidence
 
@@ -10,7 +30,7 @@ The stage also supplies actual mixed derivative/smooth jet calculus, local germ 
 
 Pinned project+aggregate build:5940 jobs, exit0. Isolated proposed default-entry build:5940 jobs, exit0. Fully qualified current347-name axiom audit:exit0, only propext/Classical.choice/Quot.sound; nine declarations need none. No source placeholders or invented axioms. The initial audit's ten namespace errors are preserved separately; it was not a source failure. All toolchain pins remain unchanged.
 
-The shared root import, CI and blueprint are still coordinator-owned. The exact aggregate import is tested out of tree; existing remote default-target CI does not certify the new modules before integration. Internal mathematical reviews are actual different-author checks, not independent Danus fact admission. Full generic rigidity, closed exceptional codimension/dense avoidance and the generic local-motion pipeline remain open.
+The shared root import, CI and blueprint remain coordinator-owned. After this source checkpoint was checked, new coordinator33b5523 published the root Complementary import. That commit was read and merged unchanged locally; its full default-entry build with the newer sources is queued. Historical stage3 evidence uses the exact proposed import out of tree. The original stage3 CI target still omits it. Internal mathematical reviews are actual different-author checks, not independent Danus fact admission. Full generic rigidity, closed exceptional codimension/dense avoidance and the generic local-motion pipeline remain open.
 
 ## Live dependencies and next work
 

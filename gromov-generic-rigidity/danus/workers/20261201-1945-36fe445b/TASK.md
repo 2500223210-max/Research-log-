@@ -92,3 +92,15 @@ Interfaces are frozen in each notes directory before code dependencies. Exactly 
 
 
 Further finite-parameter adapter scope, frozen before implementation: ordinary_jets owns `Jets/PolynomialParameters.lean` and polynomial-parameters/, for the genuine joint-smooth Taylor family and its fixed-center jet evaluation as a continuous linear equivalence. dense_gluing owns `Jets/JetEvaluation.lean` and jet-evaluation/, for the affine evaluation around an arbitrary smooth background and actual parameter-derivative right inverse. These are finite-dimensional analytic interfaces only; no generic avoidance, strong-topology perturbation or transversality theorem is assumed proved. They do not edit the coordinator's CompactPerturbation or ParametricAvoidance.
+
+
+## Current actual-entry checkpoint and next owned interfaces
+
+Stage4 fixes37 own source files and466 named public declarations. Coordinator33b5523 is now main/coordination and was merged unchanged; its root imports our aggregate. The actual default entry and whole-project audit passed. Root additionally owns Algebra/ModelCoefficientEquiv.lean and model-coefficients/ for the actual coefficient LinearEquiv and ∃! jet coefficients. scalar_kernel additionally owns Algebra/CanonicalModel.lean, EuclideanSourceModel.lean, ModelWitness.lean and corresponding notes, constructing the full n≥2 standard-Euclidean explicit witness. ordinary_jets additionally owns Jets/PolynomialTrivialization.lean and CoordinatorTaylorAdapter.lean with their notes. dense_gluing additionally owns Jets/BadParameterImage.lean and Exceptional/SaturationClosure.lean with their notes. Precise prior interfaces are recorded before dependent use.
+
+Next-stage scopes, not included in the stage4 manifest:
+- scalar_kernel owns Algebra/ModelSpecialization.lean and model-specialization/: explicit specialization of the newly published primary Local/JetElimination to the fixed graph, with actual row/column labels and derived pivot invertibility. Its first dependency is exact primary commit833c2b9c16526a78200609a5dd4a2cb609429310; it is initially compiled in an isolated byte-exact overlay and not yet adopted by the main project. Other workers retain their ModelPivot/polynomial prolongation files.
+- dense_gluing owns Exceptional/RegularZeroCover.lean and regular-zero-cover/: the finite regular-piece cover of a polynomial zero locus from a genuine derivative descent; no closure codimension claim. It also owns Global/ScalarRegularLocus.lean and Global/ScalarRigidity.lean plus scalar-rigidity/ for the q=1 conditional dense-regular-locus and global motion consequence of actual derivative-span hypotheses.
+- ordinary_jets owns Local/ScalarTarget.lean, Local/ScalarManifold.lean and scalar-target/, scalar-manifold/: actual local signed motion at regular points for real scalar targets, including compatible manifold charts. This is a labelled scalar-target branch, not a replacement for the full n,q theorem.
+
+Root maintains all publication/review records. No other session's implementation is modified. Internal different-author reviews retain their exact scope and do not masquerade as outside-session verification.
