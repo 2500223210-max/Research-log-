@@ -1,6 +1,8 @@
 module
 
 public import GenericRigidity.Local.HessianSymbol
+public import Mathlib.Algebra.MvPolynomial.Basic
+public import Mathlib.LinearAlgebra.LinearIndependent.Lemmas
 public import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 public import Mathlib.LinearAlgebra.Matrix.Rank
 
@@ -88,13 +90,15 @@ section Field
 
 variable [Field K]
 
-private theorem hessianPencilMatrix_det_ne_zero_iff
+/-- The appended determinant is nonzero exactly when the pencil vectors are
+independent and the candidate lies outside their span. -/
+theorem hessianPencilMatrix_det_ne_zero_iff
     (A : Fin m → Fin (m + 1) → K) (b : Fin (m + 1) → K) :
     (hessianPencilMatrix A b).det ≠ 0 ↔
       LinearIndependent K A ∧ b ∉ Submodule.span K (Set.range A) := by
   rw [← isUnit_iff_ne_zero, ← Matrix.isUnit_iff_isUnit_det,
-    ← Matrix.linearIndependent_rows_iff_isUnit]
-  exact linearIndependent_fin_snoc
+    ← Matrix.linearIndependent_row_iff_isUnit]
+  exact linearIndependent_finSnoc
 
 /-- A nonzero witness determinant certifies independence of the spanning forms
 on its basic-open set. There the determinant of any appended vector vanishes
@@ -147,17 +151,17 @@ by a possible monomial and each column by a coordinate of the candidate. -/
 noncomputable def hessianPencilCoefficientMatrix
     (A : Fin m → Fin (m + 1) → MvPolynomial σ K) :
     Matrix (hessianPencilExponents A) (Fin (m + 1)) K :=
-  fun α j => coeff α.1 (hessianPencilDeterminant A (Pi.single j 1))
+  fun α j => (hessianPencilDeterminant A (Pi.single j 1)).coeff α.1
 
 private theorem hessianPencil_coeff_formula
     (A : Fin m → Fin (m + 1) → MvPolynomial σ K) (b : Fin (m + 1) → K) (α : σ →₀ ℕ) :
-    coeff α (hessianPencilDeterminant A b) =
-      ∑ j, coeff α (hessianPencilDeterminant A (Pi.single j 1)) * b j := by
+    (hessianPencilDeterminant A b).coeff α =
+      ∑ j, (hessianPencilDeterminant A (Pi.single j 1)).coeff α * b j := by
   have hb : (∑ j, b j • (Pi.single j (1 : K) : Fin (m + 1) → K)) = b := by
     funext i
     simp [Finset.sum_apply, Pi.single_apply, mul_ite]
   calc
-    _ = coeff α (hessianPencilDeterminant A (∑ j, b j • (Pi.single j (1 : K) : Fin (m + 1) → K))) := by rw [hb]
+    _ = (hessianPencilDeterminant A (∑ j, b j • (Pi.single j (1 : K) : Fin (m + 1) → K))).coeff α := by rw [hb]
     _ = _ := by
       simp only [map_sum, map_smul]
       refine (MvPolynomial.coeff_sum Finset.univ (fun j : Fin (m + 1) =>
@@ -172,12 +176,13 @@ theorem hessianPencilCoefficientMatrix_mulVec_eq_zero_iff
   classical
   have hcoeff (α : hessianPencilExponents A) :
       (hessianPencilCoefficientMatrix A *ᵥ b) α =
-        coeff α.1 (hessianPencilDeterminant A b) :=
+        (hessianPencilDeterminant A b).coeff α.1 :=
     (hessianPencil_coeff_formula A b α.1).symm
   constructor
   · intro h
     ext α
-    rw [coeff_zero]
+    have hzero : (0 : MvPolynomial σ K).coeff α = 0 := by simp
+    rw [hzero]
     by_cases hα : α ∈ hessianPencilExponents A
     · rw [← hcoeff ⟨α, hα⟩, h, Pi.zero_apply]
     · rw [hessianPencil_coeff_formula]
@@ -234,7 +239,7 @@ theorem hessianPencil_common_span_eq_of_rank [Infinite K]
 variable {τ : Type*}
 
 /-- Evaluate the polynomial parameters while retaining the covector variables. -/
-noncomputable def hessianPencilAt (A : Fin m → Fin (m + 1) → MvPolynomial σ (MvPolynomial τ K))
+@[expose] noncomputable def hessianPencilAt (A : Fin m → Fin (m + 1) → MvPolynomial σ (MvPolynomial τ K))
     (y : τ → K) : Fin m → Fin (m + 1) → MvPolynomial σ K :=
   fun i j => MvPolynomial.map (eval y) (A i j)
 
@@ -248,8 +253,8 @@ noncomputable def hessianPencilCoefficientMatrixAt
 private theorem coeff_hessianPencilDeterminant_at
     (A : Fin m → Fin (m + 1) → MvPolynomial σ (MvPolynomial τ K)) (y : τ → K)
     (b : Fin (m + 1) → K) (α : σ →₀ ℕ) :
-    coeff α (hessianPencilDeterminant (hessianPencilAt A y) b) =
-      ∑ j, eval y (coeff α (hessianPencilDeterminant A (Pi.single j 1))) * b j := by
+    (hessianPencilDeterminant (hessianPencilAt A y) b).coeff α =
+      ∑ j, eval y ((hessianPencilDeterminant A (Pi.single j 1)).coeff α) * b j := by
   let bC : Fin (m + 1) → MvPolynomial τ K := fun j => C (b j)
   have hmap := map_hessianPencilDeterminant (eval y) A bC
   have hC : (fun j => eval y (bC j)) = b := by funext j; simp [bC]
@@ -270,12 +275,13 @@ theorem hessianPencilCoefficientMatrixAt_mulVec_eq_zero_iff
   classical
   have hcoeff (α : hessianPencilExponents A) :
       (hessianPencilCoefficientMatrixAt A y *ᵥ b) α =
-        coeff α.1 (hessianPencilDeterminant (hessianPencilAt A y) b) :=
+        (hessianPencilDeterminant (hessianPencilAt A y) b).coeff α.1 :=
     (coeff_hessianPencilDeterminant_at A y b α.1).symm
   constructor
   · intro h
     ext α
-    rw [coeff_zero]
+    have hzero : (0 : MvPolynomial σ K).coeff α = 0 := by simp
+    rw [hzero]
     by_cases hα : α ∈ hessianPencilExponents A
     · rw [← hcoeff ⟨α, hα⟩, h, Pi.zero_apply]
     · rw [coeff_hessianPencilDeterminant_at]
@@ -400,7 +406,7 @@ private theorem exists_indexed_independent_spanning_subset {I E : Type*}
     ∃ f : Fin r → I, LinearIndependent K (v ∘ f) := by
   classical
   obtain ⟨s, hs, hspan, hli⟩ := exists_linearIndependent K (Set.range v)
-  letI : Fintype s := ((Set.finite_range v).subset hs).fintype
+  let : Fintype s := ((Set.finite_range v).subset hs).fintype
   have hsub : Set.range ((↑) : s → E) = s := by
     ext x
     constructor
@@ -436,7 +442,7 @@ private theorem exists_submatrix_det_ne_zero_of_rank {I J : Type*}
   let B := M.submatrix rows cols
   have hB : LinearIndependent K B.row := hrows
   exact isUnit_iff_ne_zero.mp
-    ((Matrix.isUnit_iff_isUnit_det B).mp (Matrix.linearIndependent_rows_iff_isUnit.mp hB))
+    ((Matrix.isUnit_iff_isUnit_det B).mp (Matrix.linearIndependent_row_iff_isUnit.mp hB))
 
 /-- At any parameter point of rank (r), some coefficient minor of size (r)
 is nonzero. The universally fixed row set includes every specialized row. -/
@@ -489,4 +495,7 @@ theorem hessianPencil_transfer_from_model [Infinite K]
     exact hessianPencil_parameter_chart A rows cols b b₀ x₀ y hy H hH hcodim hP
 
 end GenericRigidity
+
+
+
 

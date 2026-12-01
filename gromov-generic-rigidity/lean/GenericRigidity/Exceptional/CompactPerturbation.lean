@@ -15,6 +15,7 @@ variable {E M F P : Type*}
   [TopologicalSpace M] [ChartedSpace E M] [IsManifold 𝓘(ℝ, E) ∞ M]
   [NormedAddCommGroup F] [NormedSpace ℝ F] [TopologicalSpace P]
 
+set_option maxHeartbeats 1200000 in
 /-- A parameter family supported relative to one fixed map on a common compact
 set is continuous for the strong Whitney topology once its chart derivatives
 are jointly continuous. Only finitely many chart blocks can meet the compact
@@ -48,8 +49,11 @@ theorem continuous_strong_of_eqOn_compl_compact
     have hcenter : ContDiffAt ℝ ∞ (fun y => f (t.val.chart.symm y)) (t.val.chart x) := by
       have heinv := contMDiffAt_symm_of_mem_maximalAtlas t.val.compatible (t.val.chart.map_source he)
       exact (f.contMDiff.contMDiffAt.comp (t.val.chart x) heinv).contDiffAt
-    have hcx := (hcenter.continuousAt_iteratedFDeriv (k := k) (by simp)).comp
-      (t.val.chart.continuousAt he)
+    have hcx : ContinuousAt
+        (fun y : M =>
+          iteratedFDeriv ℝ k (fun z => f (t.val.chart.symm z)) (t.val.chart y)) x :=
+      (hcenter.continuousAt_iteratedFDeriv (k := k) (by simp)).comp
+        (t.val.chart.continuousAt he)
     have hc : ContinuousAt
         (fun z : P × M => ‖iteratedFDeriv ℝ k (fun y => g z.1 (t.val.chart.symm y)) (t.val.chart z.2) -
           iteratedFDeriv ℝ k (fun y => f (t.val.chart.symm y)) (t.val.chart z.2)‖) (p, x) :=

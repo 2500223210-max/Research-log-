@@ -55,7 +55,10 @@ private theorem order_derivativeRowMultiset_le {n s : ℕ} (hs : 2 ≤ s) (r : D
     order (derivativeRowMultiset r).toFinsupp ≤ s := by
   have horder : order (derivativeRowMultiset r).toFinsupp =
       (derivativeRowMultiset r).card := by
-    simpa only [order, id] using Multiset.toFinsupp_sum_eq (derivativeRowMultiset r)
+    have hfun : (fun (_ : Fin n) => @id ℕ) = (fun _ k => k) := by
+      funext i k
+      exact id_eq k
+    rw [order, ← hfun, Multiset.toFinsupp_sum_eq]
   rw [horder]
   cases r with
   | inl i => exact (Nat.le_succ 1).trans hs
@@ -88,7 +91,9 @@ theorem jetDerivativeRows_jetAt {n q s : ℕ} (hs : 2 ≤ s)
     (f : (Fin n → ℝ) → Fin q → ℝ) (x : Fin n → ℝ) (r : DerivativeRows n) (a : Fin q) :
     jetDerivativeRows hs (jetAt s f x) r a =
       coordinatePartials (fun y => f y a) (derivativeRowMultiset r).toList x := by
-  simp [jetDerivativeRows, jetAt, derivativeRowJetIndex, Multiset.toFinsupp_toMultiset]
+  change coordinatePartials (fun y => f y a)
+    (derivativeRowJetIndex hs r).val.toMultiset.toList x = _
+  rw [derivativeRowJetIndex_val, Multiset.toFinsupp_toMultiset]
 
 /-- The first-derivative rows use the corresponding singleton derivative. -/
 theorem jetDerivativeRows_jetAt_inl {n q s : ℕ} (hs : 2 ≤ s)

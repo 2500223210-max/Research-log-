@@ -35,3 +35,15 @@ public import GenericRigidity.Local.MetricHessianRecovery
 public import GenericRigidity.Local.RankMinor
 public import GenericRigidity.Local.EliminatedRows
 public import GenericRigidity.Jets.RelationGoodSet
+public import GenericRigidity.Jets.TaylorLinearFamily
+public import GenericRigidity.Exceptional.CompactLinearFamily
+public import GenericRigidity.Exceptional.ChartPerturbation
+public import GenericRigidity.Exceptional.TaylorChartPerturbation
+public import GenericRigidity.Exceptional.JetRankCodimension
+public import GenericRigidity.Local.HessianModelDimension
+public import GenericRigidity.Local.PolynomialResidual
+public import GenericRigidity.Local.PolynomialResidualAnnihilation
+public import GenericRigidity.Local.HessianGraphScaling
+public import GenericRigidity.Local.RankMinorWitness
+public import GenericRigidity.Local.JetRowOperations
+public import GenericRigidity.Exceptional.VanishingIdeal

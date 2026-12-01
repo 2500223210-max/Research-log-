@@ -174,7 +174,10 @@ theorem map_eliminatedRowsNumerator {K' : Type*} [CommRing K'] (φ : K →+* K')
   | inr j =>
     change φ (if i = j then A.det else 0) = (if i = j then (A.map φ).det else 0)
     by_cases hij : i = j
-    · simpa only [hij, if_true] using φ.map_det A
+    · have hmap : φ.mapMatrix A = A.map φ := by
+        ext a b
+        simp only [RingHom.mapMatrix_apply, Matrix.map_apply]
+      rw [if_pos hij, if_pos hij, φ.map_det, hmap]
     · simp [hij]
 
 end Matrix

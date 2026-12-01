@@ -89,6 +89,7 @@ theorem contDiff_eval_taylorPolynomial_parameter :
   exact (contDiff_pi.mp hx i).pow (α.val i)
 
 
+set_option maxHeartbeats 2000000 in
 theorem contDiff_translateJet :
     ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
       translateJet z.1 z.2) := by
@@ -96,7 +97,7 @@ theorem contDiff_translateJet :
       (z.2, z.1)) := contDiff_snd.prodMk contDiff_fst
   have hparam := contDiff_jetAt_withParameter (P := OrdinaryJet n q s) s
     (contDiff_eval_taylorPolynomial_parameter (n := n) (q := q) (s := s))
-  exact hparam.comp hs
+  simpa only [Function.comp_apply, translateJet] using hparam.comp hs
 
 set_option maxHeartbeats 800000 in
 theorem jetAt_add_taylorPolynomial
@@ -109,10 +110,27 @@ theorem jetAt_add_taylorPolynomial
     contDiff_pi.mpr fun b => contDiff_eval (taylorPolynomial a b)
   exact jetAt_add_of_contDiffOn s hu hg hp.contDiffOn hx
 
+private theorem differentiableOn_parameter_recovery
+    {X J : Type*} [NormedAddCommGroup X] [NormedSpace ℝ X]
+    [NormedAddCommGroup J] [NormedSpace ℝ J]
+    {u : Set X} {B : Set J} (background : X → J)
+    (hb : DifferentiableOn ℝ background u)
+    (T : X × J → J) (hT : Differentiable ℝ T) :
+    DifferentiableOn ℝ (fun z : X × J => T (-z.1, z.2 - background z.1)) (u ×ˢ B) := by
+  have hfst : DifferentiableOn ℝ (Prod.fst : X × J → X) (u ×ˢ B) :=
+    differentiable_fst.differentiableOn
+  have hsnd : DifferentiableOn ℝ (Prod.snd : X × J → J) (u ×ˢ B) :=
+    differentiable_snd.differentiableOn
+  have hb' : DifferentiableOn ℝ (background ∘ (Prod.fst : X × J → X)) (u ×ˢ B) :=
+    hb.comp hfst (fun _ hz => hz.1)
+  have harg : DifferentiableOn ℝ (fun z : X × J => (-z.1, z.2 - background z.1)) (u ×ˢ B) :=
+    hfst.neg.prodMk (hsnd.sub hb')
+  exact hT.comp_differentiableOn harg
+
+set_option maxHeartbeats 2000000 in
 /-- For a smooth background map on a coordinate region, Taylor perturbations
 with arbitrarily small coefficient parameters avoid any bad subset that
 admits the indicated countable low-dimensional cover. -/
-set_option maxHeartbeats 800000 in
 theorem dense_avoiding_taylor_jet_of_cover
     {ι : Type*} [Countable ι] {E : ι → Type*}
     [∀ i, NormedAddCommGroup (E i)] [∀ i, NormedSpace ℝ (E i)]
@@ -130,17 +148,9 @@ theorem dense_avoiding_taylor_jet_of_cover
       jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B} := by
   classical
   have hjet := (contDiffOn_jetAt s hu hg).differentiableOn (by simp)
-  have hr : DifferentiableOn ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
-      translateJet (-z.1) (z.2 - jetAt s g z.1)) (u ×ˢ B) := by
-    have htr : Differentiable ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
-        translateJet z.1 z.2) := contDiff_translateJet.differentiable (by simp)
-    have hdomain : MapsTo
-        (Prod.fst : (Fin n → ℝ) × OrdinaryJet n q s → (Fin n → ℝ))
-        (u ×ˢ B) u := fun _ hz => hz.1
-    have hjet' := hjet.comp differentiable_fst.differentiableOn hdomain
-    exact htr.comp_differentiableOn
-      (differentiable_fst.neg.differentiableOn.prodMk
-        (differentiable_snd.differentiableOn.sub hjet'))
+  have htr : Differentiable ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
+      translateJet z.1 z.2) := contDiff_translateJet.differentiable (by simp)
+  have hr := differentiableOn_parameter_recovery (B := B) (jetAt s g) hjet _ htr
   have he : {a : OrdinaryJet n q s | ∀ x ∈ u,
       jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B} =
       {a | ∀ x ∈ u, jetAt s g x + translateJet x a ∉ B} := by
