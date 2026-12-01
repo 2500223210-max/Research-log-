@@ -38,3 +38,7 @@ All new source files, session records, checks and reports in this PR belong to s
 ## Stage 3 continuation
 
 Stage3 source/evidence is fixed in checks3/manifest.json (18 owned modules, 172 declarations from this session, plus the 58 unchanged external GlobalGluing declarations audited together). The exact proposed entry-import.patch adds JetAlgebra and GlobalGluing and passed ordinary lake build, 6140 jobs. This branch preserves the external e643240 history/source and does not edit its files. Phase3 contains actual smooth metric jets, total-derivative compatibility and the conditional critical-family density bridge; main theorem and generic avoidance remain unproved. Please use these exact theorem scopes when splitting blueprint nodes. No blanket completion marker is justified. The branch remains active, with further files uncommitted until their own checks pass.
+
+## Stage-3 publication confirmation
+
+Checked source commit: **f4e0ff83c9b223911e6e3ae03e3aa1de6540d75d**; exact tree1dc6d73a11760b4e83d952cd064b741da92a2ab1. Remote branch fetched and matched against the local checked tree. The parents preserve own87df046 and external e643240 history. Latest main a0db9dac and coordination1010705 registrations/events were read; there was no relevant new revocation. Draft PR #1 remains the integration vehicle. The shared import table remains coordinator-owned; its proposed imports were actually built in the isolated entry worktree. Work continues; no complete theorem is claimed.
