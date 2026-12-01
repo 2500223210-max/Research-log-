@@ -5,7 +5,7 @@
   "source_commit": "8329c57d82e55c8982d2005d97825b64ce93c8c4",
   "code_base_commit": "dd31e2924b7a5c2cc4f8d8a454965b9aaf05bc61",
   "branch": "lean-jet-bridges-20261201-1946-1b6d799e",
-  "runtime_state": "active",
+  "runtime_state": "completed",
   "task_key": "lean-smooth-symbol-and-rank-codimension",
   "task_type": "implementation",
   "research_path": "gromov-generic-rigidity/research/20261201-2029-4f0f24f0",
