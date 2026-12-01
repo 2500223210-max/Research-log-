@@ -4,3 +4,4 @@ __pycache__/
 blueprint/web/
 blueprint/lean_decls
 blueprint/build/
+blueprint/src/*.paux
