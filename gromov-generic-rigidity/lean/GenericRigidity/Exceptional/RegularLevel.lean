@@ -35,7 +35,8 @@ theorem exists_differentiable_level_graph
   · exact differentiable_id.differentiableOn.prodMk (fun x hx =>
       ((hVV hx).differentiableAt (by decide)).differentiableWithinAt)
   · intro p hp
-    rw [hWW hp.1]
+    have hiff : f p = f z ↔ ψ p.1 = p.2 := hWW hp.1
+    rw [hiff]
     constructor
     · intro h
       exact ⟨p.1, hp.2, Prod.ext rfl h⟩
@@ -65,7 +66,8 @@ theorem exists_countable_differentiable_cover_of_regular_level
   intro z hz
   have hzW : z ∈ ⋃ j : S, W j := mem_iUnion.mpr ⟨⟨z, hz⟩, hm ⟨z, hz⟩⟩
   rw [← hUnion] at hzW
-  obtain ⟨j, hJ, hzj⟩ := mem_iUnion.mp hzW
+  obtain ⟨j, hzj⟩ := mem_iUnion.mp hzW
+  obtain ⟨hJ, hzj⟩ := mem_iUnion.mp hzj
   exact mem_iUnion.mpr ⟨⟨j, hJ⟩, (hφ j z hzj).mp ((hS z hz).1.trans (hS j j.property).1.symm)⟩
 
 end GenericRigidity

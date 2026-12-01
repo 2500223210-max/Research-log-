@@ -73,12 +73,14 @@ theorem dense_row_spanning_quadratic_perturbations {n q : ℕ} (hq : 0 < q)
     rankDeficient_eq_iUnion_range_rankChart
   have hr : DifferentiableOn ℝ (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
       translateQuadraticRows (-z.1) (z.2 - jet z.1)) (u ×ˢ B) := by
-    simpa only [Function.comp_apply] using
-      ((contDiff_translateQuadraticRows (n := n) (q := q)).differentiable (by simp))
-        .comp_differentiableOn
-        (differentiable_fst.neg.differentiableOn.prodMk
-          (differentiable_snd.differentiableOn.sub
-            (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1)))
+    have htr : Differentiable ℝ
+        (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
+          translateQuadraticRows z.1 z.2) :=
+      (contDiff_translateQuadraticRows (n := n) (q := q)).differentiable (by simp)
+    exact htr.comp_differentiableOn
+      (differentiable_fst.neg.differentiableOn.prodMk
+        (differentiable_snd.differentiableOn.sub
+          (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1)))
   have hd := dense_avoiding_of_parameter_recovery
     (fun x A => jet x + translateQuadraticRows x A)
     (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
@@ -96,7 +98,10 @@ theorem dense_row_spanning_quadratic_perturbations {n q : ℕ} (hq : 0 < q)
       rw [finrank_rankChartParameters]
       simp [Module.finrank_pi_fintype])
     (by
-      simp only [Module.finrank_pi_fintype, Fintype.card_fin]
+      have hfin : Module.finrank ℝ (DerivativeRows n → Fin q → ℝ) =
+          Fintype.card (DerivativeRows n) * q := by
+        simp [Module.finrank_pi_fintype]
+      rw [hfin]
       rw [← rankChart_dimension_sub (Fintype.card (DerivativeRows n)) q hq] at hcodim
       omega)
   simpa only [B, mem_setOf_eq, not_ne_iff] using hd

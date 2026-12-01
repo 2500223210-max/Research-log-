@@ -732,7 +732,8 @@ theorem exists_nonzero_metric_symbol {q : ℕ}
   have hpoly : symbolPolynomial P m z.1 ≠ 0 := by
     intro h
     apply hm
-    rw [← coeff_symbolPolynomial P m z.1 z.2 hz, h, coeff_zero]
+    rw [← coeff_symbolPolynomial P m z.1 z.2 hz, h]
+    exact map_zero (MvPolynomial.coeffAddMonoidHom (R := ℝ) z.2.val)
   have h₂ : ∃ ξ : Fin n → ℝ, eval ξ (symbolPolynomial P m z.1) ≠ 0 := by
     by_contra! h
     exact hpoly (MvPolynomial.funext fun ξ => by simpa using h ξ)
