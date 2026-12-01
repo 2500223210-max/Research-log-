@@ -29,3 +29,9 @@ At registration, main c713617e4980869f8d6fe55b5250f2b26b25518d, coordination b52
 ## Acceptance
 
 Actual pinned compilation and axiom audit, no sorry/admit/custom axiom in completed declarations. Record separately machine checking and correspondence with the manuscript. Do not mark the full global gluing lemma complete while the local frame construction or manifold patching is open. Do not mark main theorem proved. Preserve all unresolved gaps, failed proof routes and exact next steps. Only owned paths may be staged and no force pushes.
+
+## Scope refinement after concurrent registrations
+
+The next refresh discovered independent registrations 20261201-1946-e4cbbadd at 278775d8f0e04f8ef6f572d5245985cd879b52a5 and 20261201-1945-36fe445b at c34d7effa795384f67bf4e43f05e2650d6d00206. Both include dense-gluing ingredients in different owned paths. Their registrations and classified plan records were read. This session keeps its distinct Globalization directory as an explicitly independent implementation and verification of the complete dense-motion continuation implication. No competing path is taken over, and no uncompiled result of those sessions is used. The coordinator may select or consolidate APIs after comparing fixed compiled statements. The exceptional-polynomial work of e4cbbadd is complementary and remains theirs.
+
+After the first integrated theorem compiled, all three peer readers noticed that the preferred chart formulation might require a bridge from the manuscript's chosen cover charts. /root/motion_derivatives additionally owns GenericRigidity/Globalization/ChartGluing.lean, implementing supplied smooth charts and a compatible-atlas corollary. Its exact contracts are appended to motion-interface.md. Root alone will add it to this session's Globalization.lean bundle. This does not modify the shared entry table.
