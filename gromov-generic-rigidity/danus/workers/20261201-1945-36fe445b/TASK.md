@@ -53,3 +53,14 @@ Stage-2 completion extension: scalar_kernel additionally owns `lean/GenericRigid
 ## Concurrent-interface adjustment
 
 Read newly visible concurrent registrations and events at refs recorded in checks/NAMESPACE_MIGRATION.md and finite-determinacy/CONCURRENT_INTERFACES.md. Overlapping mathematical work is explicitly maintained as independent implementation, not a takeover. Namespace-only migration of our own colliding declarations is specified in NAMESPACE_MIGRATION.md before edits. No other branch source or shared import table is changed.
+
+## Stage 3: active analytic/model bridges
+
+User explicitly instructed sustained work until the full formalization is complete or a stop instruction. Checkpoints are progress records only. Current published input is e31ed878fe9fcc406a344d02ff1ff1c6155f3de1, with the migrated namespaces. Main 8329c57 adds coordinator continuation 20261201-2019-bf24bf23; its full new registration and events were read, and its topology/projection/product/target-reduction ownership is respected. Coordination remains 1010705.
+
+- ordinary_jets owns new `lean/GenericRigidity/Jets/SmoothCoordinates.lean` and `research/20261201-1945-36fe445b/smooth-coordinates/`: genuine fderiv/coordinatePartial identification, smoothness, actual mixed derivative symmetry and ordinary jet extraction from smooth maps.
+- scalar_kernel owns new `lean/GenericRigidity/Algebra/SmoothResidual.lean` and `research/20261201-1945-36fe445b/smooth-residual/`: actual variable-coefficient graph differential residual on smooth functions, dependence on the ordinary D-jet and exact agreement with the canonical polynomial residual.
+- dense_gluing owns new `lean/GenericRigidity/Algebra/GraphGeometry.lean` and `research/20261201-1945-36fe445b/graph-geometry/`: explicit graph component polynomials and actual evaluated first/second derivative independence at all ones, including empty vertical list k=0.
+- root owns new `lean/GenericRigidity/Jets/JetCongruence.lean` and `research/20261201-1945-36fe445b/jet-congruence/`: equality of all actual partial words through a finite order, its algebra and preservation under multiplication by smooth coefficients. Root continues to own the aggregate and session records.
+
+The full paper proofs and their prerequisites are read for these bridges. Exact interfaces are written before implementation. The generic E_f elimination and row equivalence remain distinct obligations; no declaration will assume the target theorem. Frozen stage-2 module files are not changed without a new compatibility record.

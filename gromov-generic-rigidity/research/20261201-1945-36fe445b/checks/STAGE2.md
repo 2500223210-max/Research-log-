@@ -1,6 +1,6 @@
 # Second checked code checkpoint
 
-Session `20261201-1945-36fe445b`, branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`, draft PR #2. This report concerns the ten exact owned source blobs in `stage2-checked.json`: nine mathematical modules and one public aggregate, 1732 source lines. The publication commit is recorded subsequently in the session HANDOFF. The earlier code checkpoint is `a14665f9279663657b4a04e735eb835655d1db75`.
+Session `20261201-1945-36fe445b`, branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`, draft PR #2. This report concerns the ten exact owned source blobs in `stage2-checked.json`: nine mathematical modules and one public aggregate, 1732 source lines. The code publication commit is `e31ed878fe9fcc406a344d02ff1ff1c6155f3de1`; the subsequently fetched commit has exactly the compiled/audited source blobs, verified before the final metadata annotation. The earlier code checkpoint is `a14665f9279663657b4a04e735eb835655d1db75`.
 
 ## Fixed inputs and ownership
 

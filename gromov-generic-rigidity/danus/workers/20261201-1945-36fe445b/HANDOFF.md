@@ -1,12 +1,12 @@
-# Handoff — second compiled checkpoint, publication in progress
+# Handoff — second compiled checkpoint published
 
-Session `20261201-1945-36fe445b`; branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`; draft PR [#2](https://github.com/2500223210-max/Research-log-/pull/2). Exactly three actual Astra-6.2 subagents worked on the registered complementary modules. All source work in this checkpoint is finished and frozen; no agent is claimed to be continuing in the background.
+Session `20261201-1945-36fe445b`; branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`; draft PR [#2](https://github.com/2500223210-max/Research-log-/pull/2). Exactly three actual Astra-6.2 subagents worked on the registered complementary modules. Stage-2 sources are finished and frozen. The same three actual Astra-6.2 agents and root are actively implementing the registered stage-3 interfaces below.
 
 ## Published and fixed inputs
 
 - Registration: `c34d7effa795384f67bf4e43f05e2650d6d00206`.
 - First code checkpoint: `a14665f9279663657b4a04e735eb835655d1db75`.
-- Second code checkpoint: exact checked source blobs and SHA256 hashes are in `research/20261201-1945-36fe445b/checks/stage2-checked.json`. The returned publication SHA will be appended by the next metadata commit.
+- Second code checkpoint: `e31ed878fe9fcc406a344d02ff1ff1c6155f3de1`. Exact checked source blobs and SHA256 hashes are in `research/20261201-1945-36fe445b/checks/stage2-checked.json`. All ten source blobs were fetched from this published commit and matched byte-for-byte to the compiled and audited snapshot.
 - Initial coordination base: `b52eb4c8b694dd35e5acd546be7b85e9e52b7b56`; refreshed main and coordination: `1010705ba72f34279b16ed3fb4cb489eb26f80db`.
 - Fixed paper: publication `98f2a08cd9771f65dffec2af562e912dc3ec6385`, blob `00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1`.
 - Lean 4.36.0 and mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`; no lake update.
@@ -52,3 +52,17 @@ Fourteen direct name collisions were removed solely within our owned files: jet 
 5. Feed those proved premises into the selected global propagation theorem. The open-dense set and full n,q range are not replaced by conditional assumptions in any claimed final theorem.
 
 No new source assignment is claimed beyond the paths in TASK.md. This scoped checkpoint is ready for coordinator integration and independent review; the full theorem remains open.
+
+## Publication evidence
+
+Second checkpoint [e31ed878fe9fcc406a344d02ff1ff1c6155f3de1](https://github.com/2500223210-max/Research-log-/commit/e31ed878fe9fcc406a344d02ff1ff1c6155f3de1) is published with parent a14665f9279663657b4a04e735eb835655d1db75. All 59 changed paths belong to this session's explicit whitelist; no shared or foreign-owned file changed. The fetched commit contains the exact ten compiled source blobs. PR #2 is open as a draft against the coordinator branch; no merge or force push was performed.
+
+The second checkpoint triggered push run [46645369133](https://github.com/2500223210-max/Research-log-/actions/runs/46645369133) and PR run [46645377284](https://github.com/2500223210-max/Research-log-/actions/runs/46645377284). At the latest API inspection the push run completed successfully and the PR run remained in progress. This is an observed status snapshot, not a new-module CI assertion. Their workflow still targets the unchanged shared entry, so regardless of eventual result they do not replace the actual local aggregate and isolated-entry build evidence above. The code is frozen; this publication annotation changes only this session's metadata and reports.
+
+The scoped second checkpoint is published and ready for integration. Active work continues below; the user explicitly requires continued work until complete formalization or a stop instruction, so this checkpoint is not a final return.
+
+## Active stage 3
+
+Latest main 8329c57d82e55c8982d2005d97825b64ce93c8c4 adds coordinator continuation session 20261201-2019-bf24bf23. Its complete new SESSION/TASK/HANDOFF and events were read. It owns topology neighborhood/postcomposition/projection and product pullback/target reduction, plus integration; no overlapping module is taken over. The coordination code base remains 1010705.
+
+The same three agents now own new smooth-coordinate, smooth-residual and explicit graph-geometry modules. Root owns JetCongruence. Precise types are frozen in the corresponding INTERFACE.md files before dependent implementation. The immediate goal is to identify actual prolonged smooth graph residuals with the already proved finiteGraphResidual, and to prove actual derivative rank for the explicit graph. These new claims are uncompiled/unproved until a new checked report says otherwise. Stage-2 blobs and evidence remain valid, with no new theorem inferred from this plan.

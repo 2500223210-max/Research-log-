@@ -7,7 +7,7 @@
   "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "stage1_commit": "a14665f9279663657b4a04e735eb835655d1db75",
-  "source_snapshot": "exact blobs below; stage-2 commit recorded after publication in HANDOFF",
+  "source_snapshot": "All ten exact source blobs below were fetched from the published code commit and matched to the compiled/audited files.",
   "sources": {
     "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary.lean": {
       "sha256": "71bb0d7d8a114e13c123da1ac6b02095f4048d5bf44d5854c4599ada148b306a",
@@ -90,5 +90,23 @@
   "prohibited_source_token_scan": "No sorry, admit or axiom token in any of the 10 owned project Lean sources",
   "shared_entry_and_interfaces": "byte-identical to coordination snapshot",
   "persistent_shared_entry_integration": "pending coordinator; import patch verified out of tree",
-  "danus_mathematical_status": "unverified (actual internal different-author reviews are not an external independent-session acceptance)"
+  "danus_mathematical_status": "unverified (actual internal different-author reviews are not an external independent-session acceptance)",
+  "published_code_commit": "e31ed878fe9fcc406a344d02ff1ff1c6155f3de1",
+  "published_tree": "508d0ca924f91ff1624b7d44cbae6c8217821cde",
+  "publication_verification": {
+    "verified_at_utc": "2026-12-01T12:23:31.571330+00:00",
+    "compiled_source_blobs_matched": 10,
+    "changed_paths": 59,
+    "all_changed_paths_in_owned_whitelist": true,
+    "force_push": false
+  },
+  "remote_ci_at_last_observation": {
+    "head_sha": "e31ed878fe9fcc406a344d02ff1ff1c6155f3de1",
+    "push_run": 46645369133,
+    "pull_request_run": 46645377284,
+    "observed_status": "push completed success; pull_request in_progress",
+    "coverage": "unchanged foundation default entry; not the new aggregate"
+  },
+  "latest_main_observed_after_build": "8329c57d82e55c8982d2005d97825b64ce93c8c4",
+  "latest_main_change_review": "Only the coordinator continuation registration and events changed; all five new records read. Compiled code input remains1010705."
 }
