@@ -61,6 +61,7 @@ theorem exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
   intro P hP
   exact hbound P hP.1.1
 
+set_option maxHeartbeats 1000000 in
 /-- The closed exceptional fiber attached to a highest-order derivative
 step has codimension at least the source dimension plus one. -/
 theorem exists_countable_cover_criticalBadFiber_pderiv
@@ -89,18 +90,22 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
     Ideal.Quotient.mk_surjective.comp Ideal.Quotient.mk_surjective
   have hgen : Algebra.adjoin ℝ (range u ∪ {v}) = ⊤ := by
     rw [union_comm, ← insert_eq]
-    exact adjoin_localizedCoordinates_eq_top M ψ hψ
+    exact adjoin_localizedCoordinates_eq_top (A := A ⧸ P) M ψ hψ
   have hvan (p : MvPolynomial V ℝ) (hp : p ∈ criticalJetIdeal R) : aeval u p = 0 := by
-    rw [aeval_localizedCoordinates]
     have hz : (Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p) = 0 :=
       Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.mem_map_of_mem _ hp)
-    change Ideal.Quotient.mkₐ ℝ P ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
-    rw [hz, map_zero]
+    calc
+      aeval u p = ψ (algebraMap (MvPolynomial V ℝ) L p) :=
+        aeval_localizedCoordinates (A := A ⧸ P) M ψ p
+      _ = 0 := by
+        change Ideal.Quotient.mkₐ ℝ P
+          ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
+        rw [hz, map_zero]
   have hR : aeval u (rename liftJetVariable R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert _ _))
   have hD (i : Fin n) : aeval u (totalDerivative i R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert_of_mem _ ⟨i, rfl⟩))
-  have hv : aeval u M * v = 1 := localizedCoordinates_mul_invSelf M ψ
+  have hv : aeval u M * v = 1 := localizedCoordinates_mul_invSelf (A := A ⧸ P) M ψ
   have hlt := criticalChart_trdeg_lt_card R z₀ hz₀ hmax u v hgen hR hD hv
   let t := Algebra.trdeg ℝ (A ⧸ P)
   have hfin : t < Cardinal.aleph0 := hlt.trans Cardinal.natCast_lt_aleph0
