@@ -38,7 +38,7 @@ jobs:
         working-directory: gromov-generic-rigidity/lean
         run: |
           lean --version
-          lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact
+          lake exe cache get Mathlib.Tactic.Ring Mathlib.Geometry.Manifold.PartitionOfUnity Mathlib.Topology.MetricSpace.HausdorffDimension Mathlib.Analysis.Calculus.ContDiff.Operations Mathlib.Geometry.Manifold.ContMDiffMFDeriv Mathlib.Topology.Compactness.Paracompact Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.LinearAlgebra.Finsupp.LinearCombination Mathlib.LinearAlgebra.Isomorphisms Mathlib.Geometry.Manifold.MFDeriv.NormedSpace Mathlib.Topology.Compactness.LocallyFinite Mathlib.Analysis.Normed.Lp.ProdLp
       - name: Build proof modules and API probes
         working-directory: gromov-generic-rigidity/lean
         run: lake build
@@ -56,6 +56,9 @@ jobs:
       - name: Check linked declarations and their axioms
         working-directory: gromov-generic-rigidity/lean
         run: python3 scripts/check_blueprint.py
+      - name: Link declarations to this source revision
+        working-directory: gromov-generic-rigidity/lean
+        run: python3 scripts/link_blueprint_sources.py
       - name: Verify web output
         working-directory: gromov-generic-rigidity/lean
         run: |
