@@ -100,6 +100,7 @@ theorem hessianGraphConstraintMap_surjective [NeZero (2 : K)] (k : ℕ) :
   · simp
   · simp [div_mul_cancel₀ _ hb]
 
+set_option backward.isDefEq.respectTransparency false in
 /-- The graph normal Hessians have codimension (n+1) inside the symmetric
 forms, with (n) the number of graph source coordinates. -/
 theorem hessianGraphNormalSpace_finrank_add_codim [NeZero (2 : K)] (k : ℕ) :
@@ -107,9 +108,7 @@ theorem hessianGraphNormalSpace_finrank_add_codim [NeZero (2 : K)] (k : ℕ) :
       (Fintype.card (HessianGraphCoord k) + 1) =
       Module.finrank K (HessianSymmetricForms (HessianGraphCoord k) K) := by
   let L := hessianGraphConstraintMap (K := K) k
-  have hr := @LinearMap.finrank_range_add_finrank_ker K
-    (HessianSymmetricForms (HessianGraphCoord k) K) _ _ _ _ (Submodule.module _)
-    ((HessianGraphCoord k → K) × K) _ _ _ L
+  have hr := L.finrank_range_add_finrank_ker
   have hR : L.range = ⊤ :=
     LinearMap.range_eq_top.mpr (hessianGraphConstraintMap_surjective (K := K) k)
   have hRdim : Module.finrank K ↥L.range = Fintype.card (HessianGraphCoord k) + 1 := by
@@ -119,7 +118,8 @@ theorem hessianGraphNormalSpace_finrank_add_codim [NeZero (2 : K)] (k : ℕ) :
       _ = _ := by
         rw [finrank_top, Module.finrank_prod, Module.finrank_fintype_fun_eq_card, Module.finrank_self]
   have hrank := (congrArg (· + Module.finrank K ↥L.ker) hRdim.symm).trans hr
-  simpa [hessianGraphNormalSpace, L, add_comm] using hrank
+  change Module.finrank K ↥L.ker + _ = _
+  exact (Nat.add_comm _ _).trans hrank
 
 
 /-- Unordered pairs index the independent entries of a symmetric form. -/

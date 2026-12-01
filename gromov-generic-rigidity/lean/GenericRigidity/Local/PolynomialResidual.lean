@@ -65,7 +65,20 @@ theorem map_polynomialResidual {K K' : Type*} [CommRing K] [CommRing K']
   have hmap := map_eliminatedRowsNumerator ψ A B
   have h' := h.trans (congrArg
     (fun M : Matrix r (Fin q ⊕ r) (MvPolynomial (Fin n) K') => M.mulVec (ψ ∘ v) i) hmap)
-  simpa only [A, B, v, ψ, Matrix.map, Function.comp_def, map_formalPartials] using h'
+  have hA : A.map ψ = fun i j => formalPartials (map φ (F j)) (rows (.inl i)) := by
+    apply Matrix.ext
+    intro i j
+    rw [Matrix.map_apply]
+    exact map_formalPartials φ (F j) (rows (.inl i))
+  have hB : B.map ψ = fun i j => formalPartials (map φ (F j)) (rows (.inr i)) := by
+    apply Matrix.ext
+    intro i j
+    rw [Matrix.map_apply]
+    exact map_formalPartials φ (F j) (rows (.inr i))
+  have hv : ψ ∘ v = fun j => formalPartials (map φ U) (rows j) :=
+    funext fun j => map_formalPartials φ U (rows j)
+  rw [hA, hB, hv] at h'
+  exact h'
 
 private noncomputable def polynomialResidualLinear {K : Type*} [CommRing K]
     (rows : Fin q ⊕ r → List (Fin n)) (F : Fin q → MvPolynomial (Fin n) K) :

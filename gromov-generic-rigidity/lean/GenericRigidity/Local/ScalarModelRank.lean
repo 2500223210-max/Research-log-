@@ -34,7 +34,9 @@ theorem finrank_modelKernel_le_of_prolonged_equations
     (shift (-x)).toLinearMap.comp
       ((renameEquiv ℝ e).toLinearEquiv.toLinearMap.comp scalarJetTaylorLinear)
   have hT (u : JetIndex (k + 2) (k + 4) → ℝ) : T u = modelScalarJetTaylor e x u := by
-    simp [T, modelScalarJetTaylor]
+    change shift (-x) (renameEquiv ℝ e (scalarJetTaylorLinear u)) = _
+    rw [scalarJetTaylorLinear_apply]
+    rfl
   have hinj : Function.Injective T := by
     intro u v h
     rw [hT, hT] at h

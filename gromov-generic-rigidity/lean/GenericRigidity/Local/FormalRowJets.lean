@@ -2,6 +2,7 @@ module
 
 public import GenericRigidity.Jets.PolynomialDetermination
 public import GenericRigidity.Local.ClearedRowOperations
+public import Mathlib.Algebra.MvPolynomial.Rename
 
 /-! Formal derivative vanishing is stable under polynomial row operations,
 including cancellation of a factor nonzero at the center. -/
@@ -53,15 +54,15 @@ theorem FormalVanishingThrough.mul_left {P : MvPolynomial ι ℝ}
   clear hP hl d
   induction l generalizing P Q with
   | nil =>
-    have hz := hsmall [] le_rfl
-    simpa [derivativeWord, hz]
+    have hz : eval x P = 0 := hsmall [] le_rfl
+    rw [derivativeWord, map_mul, hz, mul_zero]
   | cons i l ih =>
     have hp : FormalVanishingThrough P x l.length := fun m hm =>
       hsmall m (hm.trans (Nat.le_succ _))
     have hpi : FormalVanishingThrough (pderiv i P) x l.length := fun m hm =>
       hsmall (i :: m) (Nat.succ_le_succ hm)
     simp only [derivativeWord, pderiv_mul, derivativeWord_add, map_add]
-    rw [ih hp (pderiv i Q), ih hpi Q, add_zero]
+    rw [ih (pderiv i Q) hp, ih Q hpi, add_zero]
 
 /-- A factor nonzero at the center may be canceled from a prolonged vanishing condition. -/
 theorem FormalVanishingThrough.cancel_left {P Q : MvPolynomial ι ℝ}
@@ -89,6 +90,46 @@ theorem FormalVanishingThrough.cancel_left {P Q : MvPolynomial ι ℝ}
         rw [(hP.mul_left (pderiv i Q)) m hm, zero_add] at h
         exact h
       exact ih hz l (Nat.le_of_succ_le_succ hl)
+
+theorem pderiv_rename_of_equiv {κ : Type*}
+    (e : ι ≃ κ) (i : ι) (P : MvPolynomial ι ℝ) :
+    pderiv (e i) (rename e P) = rename e (pderiv i P) := by
+  classical
+  induction P using MvPolynomial.induction_on with
+  | C a => simp
+  | add P Q hp hq => simp [hp, hq]
+  | mul_X P j h =>
+    by_cases hj : j = i
+    · subst j
+      simp [h]
+    · have he : e j ≠ e i := fun hh => hj (e.injective hh)
+      simp [h, pderiv_X_of_ne hj, pderiv_X_of_ne he]
+
+private theorem derivativeWord_rename {κ : Type*}
+    (e : ι ≃ κ) (P : MvPolynomial ι ℝ) (l : List κ) :
+    derivativeWord (rename e P) l = rename e (derivativeWord P (l.map e.symm)) := by
+  induction l generalizing P with
+  | nil => rfl
+  | cons i l ih =>
+    simp only [derivativeWord, List.map_cons]
+    rw [← e.apply_symm_apply i, pderiv_rename_of_equiv, ih]
+    simp
+
+/-- Moving the center and relabeling the coordinate variables preserves formal jet vanishing. -/
+theorem FormalVanishingThrough.shift_neg_rename {κ : Type*}
+    {P : MvPolynomial ι ℝ} {d : ℕ}
+    (h : FormalVanishingThrough P 0 d) (e : ι ≃ κ) (x : κ → ℝ) :
+    FormalVanishingThrough (shift (-x) (rename e P)) x d := by
+  intro l hl
+  rw [derivativeWord_shift, derivativeWord_rename]
+  let Q := rename e (derivativeWord P (l.map e.symm))
+  have hq := eval_zero_shift x (shift (-x) Q)
+  rw [show shift x (shift (-x) Q) = Q by simpa only [neg_neg] using shift_neg_shift (-x) Q] at hq
+  change eval x (shift (-x) Q) = 0
+  rw [← hq]
+  change eval 0 (rename e (derivativeWord P (l.map e.symm))) = 0
+  rw [eval_rename]
+  exact h (l.map e.symm) (by simpa using hl)
 
 private theorem formalVanishingThrough_mulVec {r t : Type*} [Fintype r]
     (D : Matrix t r (MvPolynomial ι ℝ)) {u : r → MvPolynomial ι ℝ}

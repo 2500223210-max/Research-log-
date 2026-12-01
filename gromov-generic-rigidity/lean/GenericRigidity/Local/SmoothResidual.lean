@@ -35,13 +35,33 @@ private theorem aeval_residualExpression {K : Type*} [CommRing K] [Algebra ℝ K
   unfold residualExpression
   let Φ : MvPolynomial (ResidualVariable q r) ℝ →ₐ[ℝ] K :=
     aeval (Sum.elim (Function.uncurry v) u)
-  have h := Φ.toRingHom.map_mulVec
-    (eliminatedRowsNumerator
-      (fun a j => X (.inl (.inl a, j))) (fun a j => X (.inl (.inr a, j))))
-    (X ∘ Sum.inr) i
-  rw [map_eliminatedRowsNumerator] at h
-  simpa only [Matrix.map, Φ, Function.comp_def, Function.uncurry, AlgHom.toRingHom_eq_coe,
-    RingHom.coe_coe, aeval_X, Sum.elim_inl, Sum.elim_inr] using h
+  let A : Matrix (Fin q) (Fin q) (MvPolynomial (ResidualVariable q r) ℝ) :=
+    fun a j => X (.inl (.inl a, j))
+  let B : Matrix r (Fin q) (MvPolynomial (ResidualVariable q r) ℝ) :=
+    fun a j => X (.inl (.inr a, j))
+  let w : Fin q ⊕ r → MvPolynomial (ResidualVariable q r) ℝ := X ∘ Sum.inr
+  have h := Φ.toRingHom.map_mulVec (eliminatedRowsNumerator A B) w i
+  have hm := map_eliminatedRowsNumerator Φ.toRingHom A B
+  have h' := h.trans (congrArg
+    (fun M : Matrix r (Fin q ⊕ r) K => M.mulVec (Φ.toRingHom ∘ w) i) hm)
+  have hA : A.map Φ.toRingHom = fun a j => v (.inl a) j := by
+    apply Matrix.ext
+    intro a j
+    rw [Matrix.map_apply]
+    change Φ (X (.inl (.inl a, j))) = _
+    simp [Φ, Function.uncurry]
+  have hB : B.map Φ.toRingHom = fun a j => v (.inr a) j := by
+    apply Matrix.ext
+    intro a j
+    rw [Matrix.map_apply]
+    change Φ (X (.inl (.inr a, j))) = _
+    simp [Φ, Function.uncurry]
+  have hV : Φ.toRingHom ∘ w = u := by
+    funext j
+    change Φ (X (.inr j)) = u j
+    simp [Φ]
+  rw [hA, hB, hV] at h'
+  exact h'
 
 private theorem eliminatedRowsNumerator_kills_columnCombo
     {K : Type*} [CommRing K] (v : (Fin q ⊕ r) → Fin q → K)

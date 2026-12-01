@@ -3,7 +3,6 @@ module
 public import GenericRigidity.Exceptional.JetRankCodimension
 public import GenericRigidity.Exceptional.Rank
 public import GenericRigidity.Jets.SmoothJet
-public import GenericRigidity.Topology.ParametricAvoidance
 public import GenericRigidity.Topology.TaylorTranslation
 public import GenericRigidity.Topology.TaylorPerturbation
 public import GenericRigidity.Topology.OrdinaryJets
@@ -26,6 +25,7 @@ open scoped Manifold ContDiff ENNReal Topology
 
 variable {n q s : ℕ}
 
+set_option maxHeartbeats 800000 in
 /-- On a coordinate subset, perturbation parameters whose translated jets
 have full derivative row span at every base point form a dense set. -/
 theorem dense_taylorParameters_avoid_rankDeficientJets
@@ -36,23 +36,23 @@ theorem dense_taylorParameters_avoid_rankDeficientJets
       rankDeficientJets (n := n) q hs} := by
   let D : ℕ := finrank ℝ (OrdinaryJet n q s)
   let codim : ℕ := Fintype.card (DerivativeRows n) + 1 - q
-  let domain (pivot : Fin q) : Set ((Fin n → ℝ) × JetRankChartParameters (n := n) hs pivot) :=
-    K ×ˢ univ
-  let recover (pivot : Fin q) (z : (Fin n → ℝ) × JetRankChartParameters (n := n) hs pivot) :=
-    translateJet (-z.1) (jetRankChart hs pivot z.2 - base z.1)
+  let B := rankDeficientJets (n := n) q hs
+  let V := K ×ˢ B
+  let shift (z : (Fin n → ℝ) × OrdinaryJet n q s) := translateJet z.1 z.2
+  let input (z : (Fin n → ℝ) × OrdinaryJet n q s) := (-z.1, z.2 - base z.1)
+  let recover := shift ∘ input
   have hsize : q ≤ Fintype.card (DerivativeRows n) + 1 := by omega
-  have hreg (pivot : Fin q) : DifferentiableOn ℝ (recover pivot) (domain pivot) := by
-    change DifferentiableOn ℝ
-      ((fun z : (Fin n → ℝ) × OrdinaryJet n q s => translateJet z.1 z.2) ∘
-        (fun z => (-z.1, jetRankChart hs pivot z.2 - base z.1))) (domain pivot)
-    apply ((contDiff_translateJet n q s).differentiable (by simp)).comp_differentiableOn
-    refine differentiable_fst.neg.differentiableOn.prodMk ?_
-    exact (((contDiff_jetRankChart (n := n) hs pivot).differentiable (by simp)).comp
-      differentiable_snd).differentiableOn.sub
-      (hbase.comp differentiable_fst.differentiableOn fun _ hz => hz.1)
+  have hshift : Differentiable ℝ shift := (contDiff_translateJet n q s).differentiable (by simp)
+  have hbase' : DifferentiableOn ℝ (base ∘ Prod.fst) V :=
+    hbase.comp differentiable_fst.differentiableOn (fun _ hz => hz.1)
+  have hinput : DifferentiableOn ℝ input V :=
+    differentiable_fst.neg.differentiableOn.prodMk
+      (differentiable_snd.differentiableOn.sub hbase')
+  have hreg : DifferentiableOn ℝ recover V := hshift.comp_differentiableOn hinput
   have hparam (pivot : Fin q) :
-      finrank ℝ ((Fin n → ℝ) × JetRankChartParameters (n := n) hs pivot) ≤ n + (D - codim) := by
-    rw [Module.finrank_prod, finrank_jetRankChartParameters_eq_codimension hs pivot hsize,
+      finrank ℝ (Fin n → ℝ) + finrank ℝ (JetRankChartParameters (n := n) hs pivot) ≤
+        n + (D - codim) := by
+    rw [finrank_jetRankChartParameters_eq_codimension hs pivot hsize,
       Module.finrank_pi, Fintype.card_fin]
   have hlarge : n + (D - codim) < D := by
     have hrows : Fintype.card (DerivativeRows n) ≤ D := by
@@ -61,15 +61,17 @@ theorem dense_taylorParameters_avoid_rankDeficientJets
       exact (Nat.le_mul_of_pos_right _ hq).trans (Nat.le_add_right _ _)
     dsimp only [codim]
     omega
-  refine (dense_compl_iUnion_image_of_finrank_le domain recover (n + (D - codim))
-    hreg hparam hlarge).mono ?_
-  intro u hu x hx hbad
-  rw [rankDeficientJets_eq_iUnion_range_jetRankChart] at hbad
-  obtain ⟨pivot, p, hp⟩ := mem_iUnion.mp hbad
-  apply hu
-  refine mem_iUnion.mpr ⟨pivot, (x, p), ⟨hx, mem_univ _⟩, ?_⟩
-  change translateJet (-x) (jetRankChart hs pivot p - base x) = u
-  rw [hp, add_sub_cancel_left, translateJet_neg_translateJet]
+  have hcover : B = ⋃ pivot : Fin q, Set.range (jetRankChart hs pivot) :=
+    rankDeficientJets_eq_iUnion_range_jetRankChart hs
+  refine dense_avoiding_of_parameter_recovery (fun x a => base x + translateJet x a)
+    recover K B (fun x _ a => ?_) hreg (jetRankChart hs) (fun _ => univ)
+    (fun pivot => ((contDiff_jetRankChart (n := n) hs pivot).differentiable (by simp)).differentiableOn)
+    (fun pivot p _ => ?_) (by rw [hcover]; simp only [image_univ]; exact Subset.rfl)
+    hparam hlarge
+  · change translateJet (-x) (base x + translateJet x a - base x) = a
+    rw [add_sub_cancel_left, translateJet_neg_translateJet]
+  · rw [hcover]
+    exact mem_iUnion.mpr ⟨pivot, mem_range_self p⟩
 
 /-- The paper's maximal target dimension has codimension greater than the
 source dimension, so the preceding avoidance applies on every coordinate
@@ -144,7 +146,9 @@ private theorem rankReadout_coordinatePartials_onOpen
     (hf : ContDiffOn ℝ ∞ f U) (l : List (Fin n)) {x : Fin n → ℝ} (hx : x ∈ U) :
     coordinatePartials f l x = iteratedFDeriv ℝ l.length f x (wordDirections l) := by
   induction l generalizing f with
-  | nil => simp [coordinatePartials]
+  | nil =>
+    change f x = iteratedFDeriv ℝ 0 f x (fun j => Fin.elim0 j)
+    rfl
   | cons i l ih =>
     have hd : ContDiffOn ℝ ∞ (fderiv ℝ f) U := by
       intro y hy
@@ -162,6 +166,7 @@ private theorem rankReadout_coordinatePartials_onOpen
     rw [iteratedFDerivWithin_of_isOpen _ hU hx, iteratedFDerivWithin_of_isOpen _ hU hx] at h
     exact h
 
+omit [FiniteDimensional ℝ E] in
 private theorem rankOrdinaryJetReadout_transformed
     (X : E ≃L[ℝ] (Fin n → ℝ)) (Y : (Fin q → ℝ) ≃L[ℝ] F)
     (p : (Fin n → ℝ) → Fin q → ℝ) {U : Set (Fin n → ℝ)} (hU : IsOpen U)
@@ -212,6 +217,16 @@ theorem rankOrdinaryJetReadout_eq_jetAt
     simp [p]
   simpa only [he] using rankOrdinaryJetReadout_transformed X Y p hU' hp y hy'
 
+/-- In a compatible source chart, the ordinary readout is the jet of the
+coordinate expression of the manifold map. -/
+theorem rankOrdinaryJetReadout_derivativesInChart_eq_jetAt
+    (X : E ≃L[ℝ] (Fin n → ℝ)) (Y : (Fin q → ℝ) ≃L[ℝ] F)
+    (f : SmoothMap) (e : OpenPartialHomeomorph M E)
+    (he : e ∈ IsManifold.maximalAtlas 𝓘(ℝ, E) ∞ M) {x : M} (hx : x ∈ e.source) :
+    rankOrdinaryJetReadout X Y (derivativesInChart e s f x).2 =
+      jetAt s (fun z => Y.symm (f (e.symm (X.symm z)))) (X (e x)) :=
+  rankOrdinaryJetReadout_eq_jetAt X Y e.open_target (contDiffOn_inChart f e he) (e.map_source hx)
+
 private theorem rankOrdinaryJetReadout_taylorValue
     (X : E ≃L[ℝ] (Fin n → ℝ)) (Y : (Fin q → ℝ) ≃L[ℝ] F)
     (u : OrdinaryJet n q s) (y : E) :
@@ -223,14 +238,16 @@ private theorem rankOrdinaryJetReadout_taylorValue
   rw [← jetAt_taylorValue_eq_translateJet]
   exact rankOrdinaryJetReadout_transformed X Y _ isOpen_univ h.contDiffOn y (mem_univ _)
 
-/-- Closed rank conditions on the ordinary coordinate readout can be avoided on
-all blocks. The local readout identity identifies the actual compactly supported
-Taylor family with the affine translated jet family. -/
-theorem CompactChartCover.isOpen_dense_fullRank_of_taylorReadout
+/-- Closed jet conditions on the ordinary coordinate readout can be avoided
+on all blocks if the local Taylor families admit dense avoiding parameters. -/
+private theorem CompactChartCover.isOpen_dense_avoidsClosedOrdinaryJets_of_readout
     (C : CompactChartCover ι E M)
-    (hs : 2 ≤ s) (hq : 0 < q) (hcodim : n < Fintype.card (DerivativeRows n) + 1 - q)
     (X : E →L[ℝ] (Fin n → ℝ)) (Y : (Fin q → ℝ) →L[ℝ] F)
     (v : ∀ α : JetIndex n s, Fin (order α.val) → E) (L : Fin q → F →L[ℝ] ℝ)
+    (B : Set (OrdinaryJet n q s)) (hB : IsClosed B)
+    (hDense : ∀ K : Set (Fin n → ℝ), IsCompact K →
+      ∀ base : (Fin n → ℝ) → OrdinaryJet n q s, DifferentiableOn ℝ base K →
+        Dense {u | ∀ x ∈ K, base x + translateJet x u ∉ B})
     (hread : ∀ i (f : SmoothMap) (P : TaylorPerturbation C i X Y s f),
       ∃ base : (Fin n → ℝ) → OrdinaryJet n q s,
         DifferentiableOn ℝ base ((fun x => X (C.chart i x)) '' C.block i) ∧
@@ -238,22 +255,24 @@ theorem CompactChartCover.isOpen_dense_fullRank_of_taylorReadout
           ordinaryJetReadout v L (derivativesInChart (C.chart i) s (P.family u) x).2 =
             base (X (C.chart i x)) + translateJet (X (C.chart i x)) u) :
     let O := {f : SmoothMap | ∀ i x, x ∈ C.block i →
-      ordinaryJetReadout v L (derivativesInChart (C.chart i) s f x).2 ∉
-        rankDeficientJets (n := n) q hs}
+      ordinaryJetReadout v L (derivativesInChart (C.chart i) s f x).2 ∉ B}
     (strongTopology E M F).IsOpen O ∧ @Dense _ (strongTopology E M F) O := by
   let A : Set (E × DerivativeTuple E F s) :=
-    (fun p => ordinaryJetReadout v L p.2) ⁻¹' (rankDeficientJets (n := n) q hs)ᶜ
+    (fun p => ordinaryJetReadout v L p.2) ⁻¹' Bᶜ
   have hA : IsOpen A :=
-    (isClosed_rankDeficientJets hs).isOpen_compl.preimage
+    hB.isOpen_compl.preimage
       ((continuous_ordinaryJetReadout v L).comp continuous_snd)
   apply C.isOpen_dense_derivativesInChart_of_local s (fun _ => A) (fun _ => hA)
   intro i f
-  letI : TopologicalSpace SmoothMap := strongTopology E M F
+  let : TopologicalSpace SmoothMap := strongTopology E M F
   apply mem_closure_iff_nhds.mpr
   intro U hU
   obtain ⟨P⟩ := C.nonempty_taylorPerturbation i X Y s f
   obtain ⟨base, hb, hreadout⟩ := hread i f P
-  have hdense := dense_taylorParameters_avoid_rankDeficientJets hs hq hcodim _ base hb
+  have hK : IsCompact ((fun x => X (C.chart i x)) '' C.block i) :=
+    (C.compact_block i).image_of_continuousOn
+      (X.continuous.comp_continuousOn ((C.chart i).continuousOn.mono (C.block_subset_source i)))
+  have hdense := hDense _ hK base hb
   have hP : Continuous P.family := P.continuous_family
   have hpre : P.family ⁻¹' U ∈ 𝓝 (0 : OrdinaryJet n q s) :=
     hP.continuousAt.preimage_mem_nhds (by simpa only [P.zero_eq] using hU)
@@ -267,20 +286,22 @@ theorem CompactChartCover.isOpen_dense_fullRank_of_taylorReadout
 /-- It suffices to identify the readout of the polynomial directions with
 translated Taylor jets. The base readout is differentiable on the image of
 the block, and the cutoff family has the sum of the two readouts there. -/
-theorem CompactChartCover.isOpen_dense_fullRank_of_polynomialReadout
+private theorem CompactChartCover.isOpen_dense_avoidsClosedOrdinaryJets_of_polynomial
     (C : CompactChartCover ι E M)
-    (hs : 2 ≤ s) (hq : 0 < q) (hcodim : n < Fintype.card (DerivativeRows n) + 1 - q)
     (X : E ≃L[ℝ] (Fin n → ℝ)) (Y : (Fin q → ℝ) →L[ℝ] F)
     (v : ∀ α : JetIndex n s, Fin (order α.val) → E) (L : Fin q → F →L[ℝ] ℝ)
+    (B : Set (OrdinaryJet n q s)) (hB : IsClosed B)
+    (hDense : ∀ K : Set (Fin n → ℝ), IsCompact K →
+      ∀ base : (Fin n → ℝ) → OrdinaryJet n q s, DifferentiableOn ℝ base K →
+        Dense {u | ∀ x ∈ K, base x + translateJet x u ∉ B})
     (hTaylor : ∀ (u : OrdinaryJet n q s) (y : E),
       ordinaryJetReadout v L
         (fun k => iteratedFDeriv ℝ k.val (fun z => Y (taylorValue u (X z))) y) =
           translateJet (X y) u) :
     let O := {f : SmoothMap | ∀ i x, x ∈ C.block i →
-      ordinaryJetReadout v L (derivativesInChart (C.chart i) s f x).2 ∉
-        rankDeficientJets (n := n) q hs}
+      ordinaryJetReadout v L (derivativesInChart (C.chart i) s f x).2 ∉ B}
     (strongTopology E M F).IsOpen O ∧ @Dense _ (strongTopology E M F) O := by
-  apply C.isOpen_dense_fullRank_of_taylorReadout hs hq hcodim X.toContinuousLinearMap Y v L
+  apply C.isOpen_dense_avoidsClosedOrdinaryJets_of_readout X.toContinuousLinearMap Y v L B hB hDense
   intro i f P
   let fchart : E → F := fun y => f ((C.chart i).symm y)
   let base (z : Fin n → ℝ) : OrdinaryJet n q s :=
@@ -299,7 +320,11 @@ theorem CompactChartCover.isOpen_dense_fullRank_of_polynomialReadout
       (hfAt hx).iteratedFDeriv_right (by
         change ((1 + (order α.val : ENat) : ENat) : WithTop ENat) ≤ ((⊤ : ENat) : WithTop ENat)
         exact WithTop.coe_le_coe.mpr le_top)
-    have hd := (hD.differentiableAt (by simp)).comp (X (C.chart i x))
+    have hD' : DifferentiableAt ℝ (iteratedFDeriv ℝ (order α.val) fchart)
+        (X.symm (X (C.chart i x))) := by
+      rw [X.symm_apply_apply]
+      exact hD.differentiableAt (by simp)
+    have hd := hD'.comp (X (C.chart i x))
       X.symm.toContinuousLinearMap.differentiableAt
     have hd' : DifferentiableAt ℝ
         (fun z => iteratedFDeriv ℝ (order α.val) fchart (X.symm z)) (X (C.chart i x)) := by
@@ -330,6 +355,22 @@ theorem CompactChartCover.isOpen_dense_fullRank_of_polynomialReadout
       (X.symm (X (C.chart i x))) (v α)) + _
     rw [X.symm_apply_apply]
 
+/-- Closed ordinary-jet conditions are simultaneously avoided on all compact
+chart blocks when the translated Taylor parameters avoiding them are dense on
+each compact coordinate subset. -/
+theorem CompactChartCover.isOpen_dense_avoidsClosedOrdinaryJets
+    (C : CompactChartCover ι E M) (X : E ≃L[ℝ] (Fin n → ℝ))
+    (Y : (Fin q → ℝ) ≃L[ℝ] F) (B : Set (OrdinaryJet n q s)) (hB : IsClosed B)
+    (hDense : ∀ K : Set (Fin n → ℝ), IsCompact K →
+      ∀ base : (Fin n → ℝ) → OrdinaryJet n q s, DifferentiableOn ℝ base K →
+        Dense {u | ∀ x ∈ K, base x + translateJet x u ∉ B}) :
+    let O := {f : SmoothMap | ∀ i x, x ∈ C.block i →
+      rankOrdinaryJetReadout X Y (derivativesInChart (C.chart i) s f x).2 ∉ B}
+    (strongTopology E M F).IsOpen O ∧ @Dense _ (strongTopology E M F) O :=
+  C.isOpen_dense_avoidsClosedOrdinaryJets_of_polynomial X Y.toContinuousLinearMap
+    (rankReadout_directions X) (rankReadout_projections Y) B hB hDense
+    (rankOrdinaryJetReadout_taylorValue X Y)
+
 /-- In the maximal target dimension, full first- and second-derivative row
 span on every block of a compact chart cover is open and dense in the strong
 Whitney topology. -/
@@ -341,14 +382,8 @@ theorem CompactChartCover.isOpen_dense_fullRank_maximalTarget
       rankOrdinaryJetReadout X Y (derivativesInChart (C.chart i) s f x).2 ∉
         rankDeficientJets (n := n) (n * (n + 1) / 2 - 1) hs}
     (strongTopology E M F).IsOpen O ∧ @Dense _ (strongTopology E M F) O := by
-  have hprod : 2 * 3 ≤ n * (n + 1) := Nat.mul_le_mul hn (by omega)
-  have hcodim :
-      n < Fintype.card (DerivativeRows n) + 1 - (n * (n + 1) / 2 - 1) := by
-    rw [derivativeRows_target_codimension hn]
-    omega
-  exact C.isOpen_dense_fullRank_of_polynomialReadout hs (by omega) hcodim X
-    Y.toContinuousLinearMap (rankReadout_directions X) (rankReadout_projections Y)
-    (rankOrdinaryJetReadout_taylorValue X Y)
+  exact C.isOpen_dense_avoidsClosedOrdinaryJets X Y _ (isClosed_rankDeficientJets hs)
+    (fun K _ base hbase => dense_taylorParameters_avoid_rankDeficientJets_target hs hn K base hbase)
 
 end Cover
 

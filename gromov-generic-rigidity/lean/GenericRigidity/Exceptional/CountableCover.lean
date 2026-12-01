@@ -36,9 +36,9 @@ def empty (F : Type u) [NormedAddCommGroup F] [NormedSpace ℝ F] (d : ℕ) :
   index := PEmpty
   countable := inferInstance
   dim := PEmpty.elim
-  dim_le := PEmpty.elim
-  domain := PEmpty.elim
-  chart := PEmpty.elim
+  dim_le := fun i => i.elim
+  domain := fun i => i.elim
+  chart := fun i => i.elim
   differentiableOn_chart := fun i => i.elim
   mapsTo := fun i => i.elim
   covers := empty_subset _
