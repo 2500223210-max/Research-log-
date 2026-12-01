@@ -1,0 +1,126 @@
+✖ [5970/5971] Building GenericRigidity.Exceptional.PolynomialImageRelations (12s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialImageRelations.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/PolynomialImageRelations.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/PolynomialImageRelations.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/PolynomialImageRelations.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/PolynomialImageRelations.setup.json --json
+warning: GenericRigidity/Exceptional/PolynomialImageRelations.lean:47:34: This simp argument is unused:
+  aeval_eq_eval
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [chartPolynomialValue, eval_rename, Function.comp_def, t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+error: GenericRigidity/Exceptional/PolynomialImageRelations.lean:72:25: Invalid dotted identifier notation: The expected type of `.inr` could not be determined
+
+Hint: Using one of these would be unambiguous:
+  [apply] `AddMonoidHom.inr`
+  [apply] `ContinuousAddMonoidHom.inr`
+  [apply] `ContinuousLinearMap.inr`
+  [apply] `ContinuousMonoidHom.inr`
+  [apply] `IsSelfAdjoint.inr`
+  [apply] `IsStarProjection.inr`
+  [apply] `Isometry.inr`
+  [apply] `LinearIsometry.inr`
+  [apply] `LinearMap.inr`
+  [apply] `MonoidHom.inr`
+  [apply] `NonUnitalAlgHom.inr`
+  [apply] `NonUnitalStarAlgHom.inr`
+  [apply] `Or.inr`
+  [apply] `PSum.inr`
+  [apply] `Sum.inr`
+  [apply] `Unitization.inr`
+  [apply] `Finset.Nonempty.inr`
+  [apply] `Function.Embedding.inr`
+  [apply] `Nonempty.inr`
+  [apply] `Sum.Lex.inr`
+  [apply] `Sum.LiftRel.inr`
+  [apply] `Topology.IsClosedEmbedding.inr`
+  [apply] `Topology.IsEmbedding.inr`
+  [apply] `Topology.IsOpenEmbedding.inr`
+  [apply] `Unitization.IsIdempotentElem.inr`
+error: GenericRigidity/Exceptional/PolynomialImageRelations.lean:72:45: Invalid dotted identifier notation: The expected type of `.inr` could not be determined
+
+Hint: Using one of these would be unambiguous:
+  [apply] `AddMonoidHom.inr`
+  [apply] `ContinuousAddMonoidHom.inr`
+  [apply] `ContinuousLinearMap.inr`
+  [apply] `ContinuousMonoidHom.inr`
+  [apply] `IsSelfAdjoint.inr`
+  [apply] `IsStarProjection.inr`
+  [apply] `Isometry.inr`
+  [apply] `LinearIsometry.inr`
+  [apply] `LinearMap.inr`
+  [apply] `MonoidHom.inr`
+  [apply] `NonUnitalAlgHom.inr`
+  [apply] `NonUnitalStarAlgHom.inr`
+  [apply] `Or.inr`
+  [apply] `PSum.inr`
+  [apply] `Sum.inr`
+  [apply] `Unitization.inr`
+  [apply] `Finset.Nonempty.inr`
+  [apply] `Function.Embedding.inr`
+  [apply] `Nonempty.inr`
+  [apply] `Sum.Lex.inr`
+  [apply] `Sum.LiftRel.inr`
+  [apply] `Topology.IsClosedEmbedding.inr`
+  [apply] `Topology.IsEmbedding.inr`
+  [apply] `Topology.IsOpenEmbedding.inr`
+  [apply] `Unitization.IsIdempotentElem.inr`
+error: GenericRigidity/Exceptional/PolynomialImageRelations.lean:73:19: Invalid dotted identifier notation: The expected type of `.inr` could not be determined
+
+Hint: Using one of these would be unambiguous:
+  [apply] `AddMonoidHom.inr`
+  [apply] `ContinuousAddMonoidHom.inr`
+  [apply] `ContinuousLinearMap.inr`
+  [apply] `ContinuousMonoidHom.inr`
+  [apply] `IsSelfAdjoint.inr`
+  [apply] `IsStarProjection.inr`
+  [apply] `Isometry.inr`
+  [apply] `LinearIsometry.inr`
+  [apply] `LinearMap.inr`
+  [apply] `MonoidHom.inr`
+  [apply] `NonUnitalAlgHom.inr`
+  [apply] `NonUnitalStarAlgHom.inr`
+  [apply] `Or.inr`
+  [apply] `PSum.inr`
+  [apply] `Sum.inr`
+  [apply] `Unitization.inr`
+  [apply] `Finset.Nonempty.inr`
+  [apply] `Function.Embedding.inr`
+  [apply] `Nonempty.inr`
+  [apply] `Sum.Lex.inr`
+  [apply] `Sum.LiftRel.inr`
+  [apply] `Topology.IsClosedEmbedding.inr`
+  [apply] `Topology.IsEmbedding.inr`
+  [apply] `Topology.IsOpenEmbedding.inr`
+  [apply] `Unitization.IsIdempotentElem.inr`
+error: GenericRigidity/Exceptional/PolynomialImageRelations.lean:72:4: Type mismatch
+  l.insertNth (∑ k, X ?m.43 * X ?m.47) (fun k => ?m.66) j.1
+has type
+  ?m.33 j.1
+but is expected to have type
+  MvPolynomial (RankJetParameterIndex d pick) ℝ
+error: GenericRigidity/Exceptional/PolynomialImageRelations.lean:104:2: unsolved goals
+case neg
+n s r d : ℕ
+pick : Fin r ↪ JetIndex n s
+hc : Fintype.card { j // j ∉ range ⇑pick } = (n + s).choose n - r
+he : Fintype.card (RankJetParameterIndex d pick) = (d + 1) * ((n + s).choose n - r) + (r + 1) * d
+z : Fin (d + 1) × JetIndex n s → ℝ
+hz : z ∈ {z | (Matrix.of fun i a => z (a, pick i)).rank < d + 1}
+l : Fin (d + 1)
+p : RankParameters r d
+hp : dependentColumnMap l p = fun i a => z (a, pick i)
+b : RankJetParameterIndex d pick → ℝ := Sum.elim (fun j => z (j.1, ↑j.2)) (Sum.elim p.1 fun ki => p.2 ki.1 ki.2)
+a : Fin (d + 1)
+j : JetIndex n s
+hj : j ∉ range ⇑pick
+⊢ (eval (Sum.elim (fun j => z (j.1, ↑j.2)) (Sum.elim p.1 fun ki => p.2 ki.1 ki.2))) (sorry pick l (a, j)) = z (a, j)
+warning: GenericRigidity/Exceptional/PolynomialImageRelations.lean:102:13: declaration uses `sorry`
+warning: GenericRigidity/Exceptional/PolynomialImageRelations.lean:104:34: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rankJetChartPolynomial, b]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- GenericRigidity.Exceptional.PolynomialImageRelations
+error: build failed

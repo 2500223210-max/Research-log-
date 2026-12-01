@@ -1,0 +1,41 @@
+✖ [5746/5747] Building GenericRigidity.Exceptional.FiniteMinorCover (12s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteMinorCover.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/FiniteMinorCover.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/FiniteMinorCover.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/FiniteMinorCover.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/FiniteMinorCover.setup.json --json
+warning: GenericRigidity/Exceptional/FiniteMinorCover.lean:90:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [A, coeff_symbolOfCoefficients, hm, highestCoefficient, α.property, hn] at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: GenericRigidity/Exceptional/FiniteMinorCover.lean:146:46: unsolved goals
+n q s : ℕ
+R : MvPolynomial ((fun n q s => Fin q × JetIndex n s) n q s) ℝ
+a : Fin q
+α : JetIndex n s
+hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α
+z : (fun n q s => Fin q × JetIndex n s) n q (s + 1) → ℝ
+hn : (MvPolynomial.eval z) ((rename liftJetVariable) ((pderiv (a, α)) R)) ≠ 0
+t : ℕ := Finsupp.degree ↑α
+T : Finset (Fin n →₀ ℕ) := highestExponents n s t
+A : MvPolynomial (Fin n) ℝ := symbolOfCoefficients T (highestCoefficient R z a)
+hm : ↑α ∈ T
+hA : A ≠ 0
+hsub : A.support ⊆ T
+hdeg : ∀ β ∈ A.support, Finsupp.degree β = t
+y : Fin n → ℝ
+v : { γ // Finsupp.degree γ = t + 1 } → ℝ
+hv : (orderSymbolContraction A (t + 1)) v = y
+v' : Fin q × JetIndex n (s + 1) → ℝ := (highestVariation a t) v
+i : Fin n
+hinner :
+  ∀ (w : Fin q × JetIndex n s),
+    ∑ h,
+        (if nextJetVariable i w = ↑h then (MvPolynomial.eval z) ((rename liftJetVariable) ((pderiv w) R)) else 0) *
+          v' ↑h =
+      (MvPolynomial.eval z) ((rename liftJetVariable) ((pderiv w) R)) * v' (nextJetVariable i w)
+β : Fin n →₀ ℕ
+hb : β ∈ T
+⊢ (if h : Finsupp.degree β = t then highestCoefficient R z a β * v ⟨β + Finsupp.single i 1, ⋯⟩ else 0) =
+    if h : Finsupp.degree β = Finsupp.degree ↑α then highestCoefficient R z a β * v ⟨β + Finsupp.single i 1, ⋯⟩ else 0
+Some required targets logged failures:
+- GenericRigidity.Exceptional.FiniteMinorCover
+error: build failed

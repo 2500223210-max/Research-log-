@@ -27,6 +27,14 @@ public import GenericRigidity.Exceptional.AlgebraicClosureDimension
 public import GenericRigidity.Exceptional.AlgebraicProjectionRelations
 public import GenericRigidity.Exceptional.AlgebraicChartDimension
 public import GenericRigidity.Exceptional.CoordinateRelationProducts
+public import GenericRigidity.Exceptional.FiniteMinorCover
+public import GenericRigidity.Exceptional.JetEliminationChart
+public import GenericRigidity.Exceptional.ClosedCriticalDimension
+public import GenericRigidity.Exceptional.FiniteBadFamily
+public import GenericRigidity.Exceptional.RelationParameterAvoidance
+public import GenericRigidity.Exceptional.JetAmbientDimension
+public import GenericRigidity.Exceptional.PolynomialImageRelations
+public import GenericRigidity.Exceptional.CombinedBadSet
 
 /-! Public entry point for the dense-motion and exceptional-symbol contribution.
 The generic avoidance theorem and the main generic rigidity theorem remain separate.
