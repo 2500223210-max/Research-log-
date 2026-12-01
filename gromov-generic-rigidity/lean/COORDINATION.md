@@ -38,3 +38,20 @@ Run the pinned project build and the linked-declaration axiom audit. The unsuppo
 ## Implemented checkpoint
 
 The three owned foundation modules are implemented and locally compiled with the pinned toolchain. The topology module includes derivative evaluation continuity and compact-source comparison; the pullback module includes affine isometric embeddings; congruence includes actual cancellation of common padding. Independent statement review found the target uses the intended strong topology and quantifies over all smooth comparison maps. The main target remains unproved. Source ownership remains with this session unless explicitly transferred.
+
+## Sustained continuation (20261201-2019-bf24bf23)
+
+The original coordinator resumed under the user's instruction to continue until the entire formalization is complete or the user stops it. This continuation has its own worker registration on main; it does not reuse an external identity. Branch: lean-topology-reduction-20261201-2019-bf24bf23. The three original Astra-6.2 subagents continue with the following new files; the original public definitions stay fixed.
+
+| Owner | New files |
+| --- | --- |
+| whitney_topology | Topology/Neighborhoods, JetConditions, OrdinaryJets, ChartCover |
+| congruence_and_review | Topology/Postcompose, Projection, CompactPerturbation |
+| theorem_interface | Pullback/Products, Projection, Coordinates; TargetReduction; Local/MetricVariation |
+| Root | Topology/ParametricAvoidance; integration, source/audit scripts and blueprint |
+
+Targeted builds already prove the strong-topology split projection and the exact conditional reduction to the maximal target. Final root integration/CI is a separate gate. The current work is compactly supported parameter continuity, chart covers and coordinate/metric calculus bridges; consult the new TASK for exact premises and progress.
+
+Five external branches have been read for integration. Their inherited default CI does not always import their bundle, so all selected modules are being jointly compiled and audited here. Peer36fe445b's e31ed87 namespace migration removes its initial ordinary-jet/scalar collisions. Preserve all historical code and reviews; choose the 58c705c4 Finsupp coordinate API for the primary jet pipeline, retaining alternative implementations under their distinct namespaces.
+
+Known overlap: e4cbbadd's announced Exceptional/AvoidanceOpenness is mathematically parallel to the new JetConditions openness theorem. Do not rewrite either owner's file; compare and reuse after publication. Stage-3 jet calculus/algebra and graph/Hessian work remain with58c705c4. Compact-support weak-to-strong topology and finite perturbation continuity belong to this continuation.

@@ -1,3 +1,27 @@
+# Handoff — active, third compiled checkpoint
+
+Current status: active. Stage3 is checked at the exact21 source blobs in `research/20261201-1945-36fe445b/checks/stage3-checked.json`; code publication SHA will be appended after verifying the remote object. The previous published code ise31ed878fe9fcc406a344d02ff1ff1c6155f3de1. This is a progress checkpoint, not completion of the full formalization.
+
+## New checked results and evidence
+
+Actual selected-row elimination for the explicit graph at ones is proved. For n=k+2 and D=n+2, the scalar D-jet kernel of E_F prolonged through D-2 has dimension n(n+1)/2. Its equivalence with the original scalar residual is proved for every function smooth on an actual open neighborhood. The selected block, its inverse, the weighted row change and all residual derivatives are genuine definitions; none of those conclusions is assumed.
+
+The stage also supplies actual mixed derivative/smooth jet calculus, local germ extension, the smooth metric polynomial, flat bundled pullback identification, graph derivative rank/constraints, finite-order smooth invertible row changes, and explicit primary Finsupp jet equivalence. See checks/STAGE3.md and REVIEW_STAGE3.md for exact scope and proof review.
+
+Pinned project+aggregate build:5940 jobs, exit0. Isolated proposed default-entry build:5940 jobs, exit0. Fully qualified current347-name axiom audit:exit0, only propext/Classical.choice/Quot.sound; nine declarations need none. No source placeholders or invented axioms. The initial audit's ten namespace errors are preserved separately; it was not a source failure. All toolchain pins remain unchanged.
+
+The shared root import, CI and blueprint are still coordinator-owned. The exact aggregate import is tested out of tree; existing remote default-target CI does not certify the new modules before integration. Internal mathematical reviews are actual different-author checks, not independent Danus fact admission. Full generic rigidity, closed exceptional codimension/dense avoidance and the generic local-motion pipeline remain open.
+
+## Live dependencies and next work
+
+Maina0db9da and primary87df046 were merged unchanged with ancestry. Only the fixed Basic/Taylor are newly relied on. The latest primary3d1c9bc records were read; those minimal blobs are unchanged. Other live ownership and relevant obstacle/revocation records were refreshed. Our metric module moved to Jets/Ordinary/SmoothMetric with identical bytes to avoid a newly visible foreign path. No external source was edited.
+
+All three Astra-6.2 agents continue. ModelKernelSpan, PrimaryModelKernel and MetricCompatibility have targeted checks, with their formal aggregate validation queued for the next checkpoint; genuine Euclidean model, primary affine span and primary pullback adapters follow. General arbitrary-map rational prolongation/minors, graph pencils, bad-jet dimension and topology density remain with their current owners. We will keep supplying explicit checked adapters rather than assuming those bridges exist.
+
+---
+
+## Historical second-checkpoint record
+
 # Handoff — second compiled checkpoint published
 
 Session `20261201-1945-36fe445b`; branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`; draft PR [#2](https://github.com/2500223210-max/Research-log-/pull/2). Exactly three actual Astra-6.2 subagents worked on the registered complementary modules. Stage-2 sources are finished and frozen. The same three actual Astra-6.2 agents and root are actively implementing the registered stage-3 interfaces below.

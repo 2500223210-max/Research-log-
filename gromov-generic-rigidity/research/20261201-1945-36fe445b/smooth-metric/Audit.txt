@@ -1,0 +1,24 @@
+'GenericRigidity.Jets.Ordinary.smoothCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_eval_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_eval_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_iteratedTotalDerivative_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_metricCoefficient_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_smoothMetricCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient_eq_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
