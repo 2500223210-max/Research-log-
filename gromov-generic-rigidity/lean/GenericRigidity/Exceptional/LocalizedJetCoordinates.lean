@@ -69,6 +69,8 @@ theorem adjoin_localizedCoordinates_eq_top
   rw [hmul]
   exact B.mul_mem hmem (B.pow_mem ht k)
 
+set_option maxHeartbeats 1500000 in
+set_option backward.isDefEq.respectTransparency false in
 /-- The quotient of a localized chart by an ideal has coordinates
 satisfying the original equations, along with one generator for the inverse
 of the localization polynomial. -/

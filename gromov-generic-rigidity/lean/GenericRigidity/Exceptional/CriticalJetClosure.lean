@@ -61,6 +61,16 @@ theorem exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
   intro P hP
   exact hbound P hP.1.1
 
+private theorem card_le_sub_succ_of_lt_sub {t : Cardinal} {D k : ℕ}
+    (h : t < ((D - k : ℕ) : Cardinal)) :
+    t ≤ ((D - (k + 1) : ℕ) : Cardinal) := by
+  have hfin : t < Cardinal.aleph0 := h.trans Cardinal.natCast_lt_aleph0
+  have hcast : (t.toNat : Cardinal) = t := Cardinal.cast_toNat_of_lt_aleph0 hfin
+  rw [← hcast] at h
+  have hnat : t.toNat < D - k := by exact_mod_cast h
+  rw [← hcast]
+  exact_mod_cast (show t.toNat ≤ D - (k + 1) by omega)
+
 set_option maxHeartbeats 1000000 in
 /-- The closed exceptional fiber attached to a highest-order derivative
 step has codimension at least the source dimension plus one. -/
@@ -88,14 +98,7 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
     hvan _ (Ideal.subset_span (mem_insert _ _))
   have hD (i : Fin n) : aeval u (totalDerivative i R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert_of_mem _ ⟨i, rfl⟩))
-  have hlt := criticalChart_trdeg_lt_card (A := A ⧸ P) R z₀ hz₀ hmax u v hgen hR hD hv
-  let t := Algebra.trdeg ℝ (A ⧸ P)
-  have hfin : t < Cardinal.aleph0 := hlt.trans Cardinal.natCast_lt_aleph0
-  have hcast : (t.toNat : Cardinal) = t := Cardinal.cast_toNat_of_lt_aleph0 hfin
-  rw [← hcast] at hlt
-  have hnat : t.toNat < Fintype.card V - n := by exact_mod_cast hlt
-  change t ≤ ((Fintype.card V - (n + 1) : ℕ) : Cardinal)
-  rw [← hcast]
-  exact_mod_cast (show t.toNat ≤ Fintype.card V - (n + 1) by omega)
+  exact card_le_sub_succ_of_lt_sub
+    (criticalChart_trdeg_lt_card (A := A ⧸ P) R z₀ hz₀ hmax u v hgen hR hD hv)
 
 end GenericRigidity.Exceptional
