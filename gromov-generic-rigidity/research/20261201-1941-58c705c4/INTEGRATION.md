@@ -34,3 +34,7 @@ The namespaces in the table have prefix `GenericRigidity.`. Add links only for t
 ## File ownership
 
 All new source files, session records, checks and reports in this PR belong to session 20261201-1941-58c705c4. Existing foundation source, coordination, CI and blueprint files appear in history only through the preserved upstream merge. They are unchanged from the coordinator's version. The final documentation commit does not change the checked code blobs.
+
+## Stage 3 continuation
+
+Stage3 source/evidence is fixed in checks3/manifest.json (18 owned modules, 172 declarations from this session, plus the 58 unchanged external GlobalGluing declarations audited together). The exact proposed entry-import.patch adds JetAlgebra and GlobalGluing and passed ordinary lake build, 6140 jobs. This branch preserves the external e643240 history/source and does not edit its files. Phase3 contains actual smooth metric jets, total-derivative compatibility and the conditional critical-family density bridge; main theorem and generic avoidance remain unproved. Please use these exact theorem scopes when splitting blueprint nodes. No blanket completion marker is justified. The branch remains active, with further files uncommitted until their own checks pass.

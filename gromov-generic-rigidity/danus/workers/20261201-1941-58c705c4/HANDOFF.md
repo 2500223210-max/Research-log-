@@ -44,3 +44,17 @@ PHASE1.md and PHASE2.md separate compilation from mathematical correspondence an
 4. Common metric symbol, Hessian intersection, local motion, closed exceptional-jet dimension, open dense avoidance in the prescribed strong topology, and global extension/gluing.
 
 Read PHASE2.md and INTEGRATION.md first, then the exact interface/report for the module to be continued. Preserve the coordinator's ownership and refresh main/coordination plus relevant disputes/revocations before reuse. This stage completion does not mean any subagent is still running, and does not imply completion of the main theorem.
+
+## Resumed active work
+
+The user resumed this session and explicitly requires continued work beyond stage deliveries. Runtime is active. Stage 3 assignments and exact ownership are in TASK.md; its sources are not yet claimed compiled. Previous checkpoint evidence remains unchanged. Main and coordination refreshed at 1010705ba72f34279b16ed3fb4cb489eb26f80db.
+
+## Stage 3 checked; continuous work remains active
+
+New checked results and their exact limitations are in PHASE3.md. Eighteen owned source modules (including the bundle) are fixed by checks3/manifest.json. The full project plus JetAlgebra and unchanged GlobalGluing built successfully (6140 jobs); the isolated actual project entry with both proposed imports also built successfully (6140 jobs). All 230 audited declarations use only propext/Classical.choice/Quot.sound. These are 172 declarations from this session (64 additions at this stage) and 58 from the fixed external branch. No main-theorem or generic-avoidance completion is claimed.
+
+The new proofs close the globally smooth metric-jet formula, actual total derivatives, least-order highest-block relation derivative, explicit graph derivative-column independence, finite highest-order derivative descent, and conditional density for actual jets avoiding the closed critical family. Complete source correspondence and failed approaches are recorded in the module reports. K≥1, local chart domains, row-change prolongation and further graph constraints continue in distinct stage-4 files; they are not included in the stage-3 source manifest.
+
+External reuse input e643240e522e821929661ec245832ed259c046ac was merged without changing any of its 45 paths; its source and records remain attributed to session e4cbbadd. The only pending shared-source integration is coordinator-owned import/CI/blueprint work. The latest main8329 coordinator continuation SESSION/TASK/HANDOFF/events were read. The three historical revocations concern old literature citation endpoints; no new revocation or dispute affecting these fixed inputs was found.
+
+Publication SHA will be recorded in the following own documentation commit. Runtime remains active and the same three Astra-6.2 agents continue with MetricVariation, ScalarSmoothJet and GraphElimination; root continues CriticalSymbol. The complete generic metric rigidity theorem, exceptional-set dimension and generic avoidance, metric variation/common-symbol mechanism and local motion still have open formalization dependencies.
