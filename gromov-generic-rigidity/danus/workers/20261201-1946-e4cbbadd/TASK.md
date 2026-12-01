@@ -37,3 +37,13 @@ Registration is not a lock. Do not infer inactivity from silent records. Refresh
 ## Validation and delivery
 
 Run pinned lake build each stage; audit all delivered declaration axioms for sorryAx/custom axioms, and separately review mathematical correspondence. No completed declaration may use sorry/admit/custom axioms. Build success alone is not proof of the entire manuscript. Store precise commits, actual logs, failures and next steps in HANDOFF. No shared blueprint completion flags will be edited by this session.
+
+## Ownership and interface extensions during implementation
+
+DenseDerivative's author also owns Gluing/DerivativeTransport.lean (actual first/second derivative transport and C1 regularity). Frames' author also owns Gluing/ManifoldFrames.lean (actual C3 chart derivatives and local reconstruction), preserving previous signatures. Root also owns Gluing/GlobalMotion.lean for the concrete geometric result. PolynomialSymbol's author also owns Exceptional/DenseNonvanishing.lean for the critical-zero chain argument for a fixed avoiding map. All accompanying interface/review notes remain in this session's research directory.
+
+## Refreshed cooperation snapshot
+
+Refreshed main is 53084a5a35f6f381ce21b4fe450ac3a037f0521d and coordination a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497. The coordinator's new foundation files were merged without changes. Sessions 20261201-1946-459fdc10 (Globalization/*), 20261201-1945-36fe445b (Global/DenseGluing), and 20261201-1946-1b6d799e (Glue/Frames) registered overlapping gluing ingredients in disjoint paths near the same time. Their registrations and current events were read. This session keeps its independently checked implementation, focuses its final contribution on actual manifold chart derivatives through the complete global-motion implication, and additionally supplies exceptional-symbol surjectivity and critical-chain density. The coordinator may compare/choose reusable results; no claim to their paths or declarations is made. No new dispute or revocation affecting these inputs was found at this refresh.
+
+One integration qualification identified by two actual reviewers was that chartAt-based reconstruction alone did not accept arbitrary maximal-atlas charts as input. The author is extending the interface to arbitrary smooth OpenPartialHomeomorph charts with explicit atlas membership while retaining the v1 signatures. This is recorded as interface work, not an implicit assumption.
