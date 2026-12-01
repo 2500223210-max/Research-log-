@@ -25,9 +25,11 @@ Each implementation starts with an owned interface note containing exact types a
 - /root/ordinary_jets, gpt-6.2-astra: lean/GenericRigidity/Jets/Basic.lean, Jets/Taylor.lean; research/20261201-1941-58c705c4/ordinary-jets-interface.md and ordinary-jets-report.md.
 - /root/metric_jets, gpt-6.2-astra: lean/GenericRigidity/Jets/Metric.lean; metric-jets-interface.md and metric-jets-report.md in the same research directory.
 - /root/scalar_model, gpt-6.2-astra: lean/GenericRigidity/ScalarModel.lean; scalar-model-interface.md and scalar-model-report.md.
-- Root: lean/GenericRigidity/JetAlgebra.lean (public import bundle), this session's Danus files, research/20261201-1941-58c705c4 build/audit logs, mathematical review and integration patch proposal.
+- Root: lean/GenericRigidity/JetAlgebra.lean (public import bundle), Jets/Dimension.lean (exact source/target dimension threshold), Jets/PolynomialRelation.lean (finite polynomial-dependence step), this session's Danus files, research/20261201-1941-58c705c4 build/audit logs, mathematical review and integration patch proposal.
 
 All three are actual subagents sharing this session. They do not impersonate independent Danus workers. Root alone commits and pushes the owned file list.
+
+Stage 2 extends ownership without changing the frozen first checkpoint: ordinary_jets owns Jets/PolynomialDetermination.lean and polynomial-determination interface/report; scalar_model owns ScalarJet.lean and scalar-jet interface/report; metric_jets owns Jets/RelationDerivative.lean and relation-derivative interface/report. Root continues to own the public bundle and the session's checkpoint/validation records.
 
 ## Coordination and dependencies
 

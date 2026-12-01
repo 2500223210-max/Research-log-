@@ -13,5 +13,8 @@
   "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
-  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "last_code_commit": "59ba311c7bb3be04ffbfd0d0c1c51c0a70f379e6",
+  "last_checkpoint": "research/20261201-1941-58c705c4/PHASE1.md",
+  "pull_request": 1
 }

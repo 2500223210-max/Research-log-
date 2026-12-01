@@ -1,0 +1,8 @@
+--- a/gromov-generic-rigidity/lean/GenericRigidity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity.lean
+@@ -2,3 +2,5 @@
+ 
+ public import GenericRigidity.ScalarWeights
+ public import GenericRigidity.Reuse
++
++public import GenericRigidity.JetAlgebra
