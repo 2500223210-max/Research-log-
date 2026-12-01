@@ -1,0 +1,70 @@
+{
+  "status": "WIP-not-complete",
+  "parent": "806d42023de9cb5c217f64bd001cd0e51cc83744",
+  "validation_branch": "lean-jet-check-20261201-1941-58c705c4",
+  "timestamp": "2026-12-01T14:22:23.681053+00:00",
+  "sources": [
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/JetAlgebra.lean",
+      "blob": "3444b3d8767a7d74558c8445c2bf39cc794eb242"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/GraphDimensions.lean",
+      "blob": "d7fb8a3d41e0fe8111b74453007757a1708ca1f1"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/GraphNormalWeights.lean",
+      "blob": "971bd104481c8995c57fd3afc3911553175897fe"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/GraphPencilKernel.lean",
+      "blob": "d8f950dbf633413073803bdf1a9c6dfe135d1642"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/GramImmersion.lean",
+      "blob": "f9e7f80fe77c7f55349a51f492ae7bf203f3616b"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/JointPolynomial.lean",
+      "blob": "f981301a1b9ca8661e39cf774971499cbed2ef31"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/NormalPolynomial.lean",
+      "blob": "d382c9f6644441158d22640853a759e6a6aff573"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/CoordinateFrame.lean",
+      "blob": "e685291d0effc816e38e9c595f41bc419a558afd"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/FiniteJetConditions.lean",
+      "blob": "7ad36a89e36854007348ec8cfc047726bf55c724"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GenericElimination.lean",
+      "blob": "7115ec26252d151fb1ee972415aa51b676a427f4"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/GenericPencil.lean",
+      "blob": "e2efb99466e95c7a1c962faac2d330964f80a91e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PencilClearing.lean",
+      "blob": "5ecb19bdff4babc4614672e8f36e51bff8a1ef44"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/PolynomialMotion.lean",
+      "blob": "ca370d5f6eb99796f9fe0a0d6bc580636317a060"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ResidualElimination.lean",
+      "blob": "15a43044dfba5a6d571394bcb3e717de12b2ef0e"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarJetRecovery.lean",
+      "blob": "4278bfa00ed7d3e8f29db23c0f7e88549a4e86a1"
+    }
+  ],
+  "dependency_pr_checkout_tree": "e2d1bd4057c8a80ece0df49b67f3864060526f05",
+  "dependency_pr_checkout_equals_primary_head": true
+}

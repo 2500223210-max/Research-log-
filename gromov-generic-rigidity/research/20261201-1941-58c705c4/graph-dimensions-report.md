@@ -1,0 +1,9 @@
+# Graph index dimensions
+
+The actual source, vertical and combined coordinate labels have cardinalities n, N−n, and N at N=n(n+1)/2−1. The choice of enumerations is immaterial to the proved row-kernel statements. The symmetric row equivalence uses the proved cardinality of the independent entries. The canonical pivot/diagonal/AB ordering remains separately available from GraphPencilKernel. At n=2 the definitional indices use k=0, N=2 and r=0.
+
+The nine declarations are `graph_index_cards`, `modelSourceEquiv`, `modelVerticalEquiv`, `modelTargetEquiv`, `modelFormEquiv`, `exists_model_dimensions`, `model_order_eq`, `model_form_card`, `model_target_predecessor`.
+
+The first target-build attempt imported all of GraphPencilKernel. It started at 14:03:28 UTC, generated a 2 MB Lake setup at 14:05:43, and produced no subsequent compilation result by 14:08:43. The process was interrupted (exit 130) to release the shared compiler slot. This attempt is not counted as a proof check. The module was reworked to depend on GraphDerivatives, Local/PencilPolynomial and the Sym2 cardinality library.
+
+The lighter source is frozen for a dedicated remote pinned CI build at the root’s request. No local or remote pass is claimed for this draft by its author. Nine public declarations are listed for the common audit.

@@ -1,0 +1,11 @@
+{
+  "command": "LEAN_NUM_THREADS=1 PATH=<pinned Lean4.36.0>/bin:$PATH lake build GenericRigidity GenericRigidity.LocalRigidity GenericRigidity.Local.PencilClearing",
+  "execution_session": 63854,
+  "exit_code": 130,
+  "status": "interrupted-not-passed",
+  "reason": "No new output for over ten minutes after beginning JetAlgebra aggregate import; root sent Ctrl-C to avoid blocking the three serial single-module checks. Newly compiled dependency artifacts were retained.",
+  "last_completed": "GenericRigidity.Local.JetCoordinateEquiv",
+  "last_started_setup": "GenericRigidity.JetAlgebra",
+  "log": "dependency-build-first.log",
+  "recorded_at_utc": "2026-12-01T14:04:06.481139+00:00"
+}

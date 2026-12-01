@@ -41,6 +41,21 @@ public import GenericRigidity.GraphNormal
 public import GenericRigidity.GraphMinorRows
 public import GenericRigidity.GraphKernel
 
+public import GenericRigidity.GraphDimensions
+public import GenericRigidity.GraphNormalWeights
+public import GenericRigidity.GraphPencilKernel
+public import GenericRigidity.Jets.GramImmersion
+public import GenericRigidity.Jets.JointPolynomial
+public import GenericRigidity.Jets.NormalPolynomial
+public import GenericRigidity.Local.CoordinateFrame
+public import GenericRigidity.Local.FiniteJetConditions
+public import GenericRigidity.Local.GenericElimination
+public import GenericRigidity.Local.GenericPencil
+public import GenericRigidity.Local.PencilClearing
+public import GenericRigidity.Local.PolynomialMotion
+public import GenericRigidity.Local.ResidualElimination
+public import GenericRigidity.Local.ScalarJetRecovery
+
 /-! Ordinary coordinate jets, Taylor realization, the metric polynomial map,
 polynomial relations, actual smooth metric jets, the explicit scalar model,
 graph derivative rank, the actual prolonged scalar matrix and its complete model

@@ -1,0 +1,7 @@
+# Product of jet conditions of different orders
+
+For any finite family of polynomial conditions in map jets of respective orders tᵢ≤s, the lift renames the original variable into the same component and multi-index at order s. The inclusion is injective. Each lift has the same zero-polynomial criterion, and the product in the common polynomial ring is nonzero precisely when every factor is a nonzero polynomial. This algebraic criterion permits nonvanishing of individual factors to be established at different points.
+
+For a fixed numerical order-s jet, evaluation of the product tests exactly the restrictions of that one jet. On the jet of an actual map, those restrictions equal its actual lower-order jets without any smoothness hypothesis. The existing same-parameter polynomial nonvanishing theorem and smooth Taylor realization yield a single globally smooth map on which all factors are nonzero at the origin. The finite product and realization include the empty family. These statements leave genericity on a mapping space to the topology arguments.
+
+Frozen blob f981301a1b9ca8661e39cf774971499cbed2ef31. The pinned target build completed successfully (4915 jobs, JointPolynomial elaboration 395 seconds under contention). A fresh importer checked all nine public declarations and each reports exactly propext, Classical.choice and Quot.sound. Both commands were linked with shell success conditions. The importing audit completed and its temporary source was removed before an attempted interruption reached the process.

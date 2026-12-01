@@ -1,0 +1,5 @@
+# Local motions on a principal open set of ordinary map jets
+
+For each source dimension n ≥ 2 and N = n(n+1)/2−1, one polynomial R ≠ 0 in ordinary order-s map jet coordinates suffices. On any chart with locally smooth inverse and source model E ≃L[ℝ] (Fin n → ℝ), suppose f,g have the Euclidean target EuclideanSpace ℝ (Fin N) and equal standard pullback metrics. If R is nonzero on the order-s jet of the coordinate representation of f at the chart point, then g agrees on a neighborhood of that point with Q ∘ f + b for a linear isometry equivalence Q and a translation b. R depends only on dimension. No hypothesis of nonvanishing throughout a prescribed neighborhood or of rank/spanning of f is used. Dependencies are Local.FiniteJetConditions, Local.CoordinateFrame, Exceptional.TotalDerivative and Pullback.Coordinates.
+
+The output also retains the bound 2+(n−2+2) ≤ s supplied by the finite-jet theorem. In particular the subsequent construction of the combined bad set can use 2 ≤ s+1 at this same order.
