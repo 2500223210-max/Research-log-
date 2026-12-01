@@ -83,30 +83,12 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
     ((Fintype.card V - (n + 1) : ℕ) : Cardinal)
   intro P hP
   letI : P.IsPrime := hP
-  let ψ : L →ₐ[ℝ] (A ⧸ P) := (Ideal.Quotient.mkₐ ℝ P).comp (Ideal.Quotient.mkₐ ℝ I)
-  let u := localizedCoordinates (A := A ⧸ P) M ψ
-  let v := ψ (IsLocalization.Away.invSelf (S := L) M)
-  have hψ : Function.Surjective ψ :=
-    Ideal.Quotient.mk_surjective.comp Ideal.Quotient.mk_surjective
-  have hgen : Algebra.adjoin ℝ (range u ∪ {v}) = ⊤ := by
-    rw [union_comm, ← insert_eq]
-    exact adjoin_localizedCoordinates_eq_top (A := A ⧸ P) M ψ hψ
-  have hvan (p : MvPolynomial V ℝ) (hp : p ∈ criticalJetIdeal R) : aeval u p = 0 := by
-    have hz : (Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p) = 0 :=
-      Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.mem_map_of_mem _ hp)
-    calc
-      aeval u p = ψ (algebraMap (MvPolynomial V ℝ) L p) :=
-        aeval_localizedCoordinates (A := A ⧸ P) M ψ p
-      _ = 0 := by
-        change Ideal.Quotient.mkₐ ℝ P
-          ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
-        rw [hz, map_zero]
+  obtain ⟨u, v, hgen, hvan, hv⟩ := exists_localizedQuotient_coordinates M (criticalJetIdeal R) P
   have hR : aeval u (rename liftJetVariable R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert _ _))
   have hD (i : Fin n) : aeval u (totalDerivative i R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert_of_mem _ ⟨i, rfl⟩))
-  have hv : aeval u M * v = 1 := localizedCoordinates_mul_invSelf (A := A ⧸ P) M ψ
-  have hlt := criticalChart_trdeg_lt_card R z₀ hz₀ hmax u v hgen hR hD hv
+  have hlt := criticalChart_trdeg_lt_card (A := A ⧸ P) R z₀ hz₀ hmax u v hgen hR hD hv
   let t := Algebra.trdeg ℝ (A ⧸ P)
   have hfin : t < Cardinal.aleph0 := hlt.trans Cardinal.natCast_lt_aleph0
   have hcast : (t.toNat : Cardinal) = t := Cardinal.cast_toNat_of_lt_aleph0 hfin
