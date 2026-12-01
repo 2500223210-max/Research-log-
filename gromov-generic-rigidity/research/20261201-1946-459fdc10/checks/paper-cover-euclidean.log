@@ -1,0 +1,30 @@
+cwd: gromov-generic-rigidity/lean
+Lean: 4.36.0
+mathlib: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+ChartGluing Git blob: e40275a08c66f883ca6d77e7a8d13950df6cddba
+probe SHA256: 60a8e8aceb290d7cbe51999581c03b64724e9e7a412e57d6f57257c8267a7972
+command: lake env lean ../research/20261201-1946-459fdc10/checks/paper-cover-euclidean.lean
+exit status: 0
+
+'GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@exists_global_motion_of_dense_atlas : ∀ {ι : Type u_1} {E : Type u_2} {F : Type u_3} {M : Type u_4} [Finite ι]
+  [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [inst_2 : NormedAddCommGroup F] [inst_3 : NormedSpace ℝ F]
+  [FiniteDimensional ℝ F] [inst_5 : TopologicalSpace M] [inst_6 : ChartedSpace E M] {f g : M → F} {D : Set M}
+  [PreconnectedSpace M] (directions : ι → E),
+  ContMDiff 𝓘(ℝ, E) 𝓘(ℝ, F) 3 f →
+    ContMDiff 𝓘(ℝ, E) 𝓘(ℝ, F) 3 g →
+      Dense D →
+        (∀ (x : M),
+            ∃ e,
+              x ∈ e.source ∧
+                e ∈ IsManifold.maximalAtlas 𝓘(ℝ, E) 3 M ∧
+                  Submodule.span ℝ (range (derivativeColumn directions (f ∘ ↑e.symm) (↑e x))) = ⊤) →
+          (∀ y ∈ D, ∃ Q b, g =ᶠ[𝓝 y] fun z => Q (f z) + b) → ∃ Q b, ∀ (x : M), g x = Q (f x) + b

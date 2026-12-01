@@ -1,0 +1,42 @@
+✔ [5542/5547] Built GenericRigidity.Exceptional.MatrixRankDimension (4.4s)
+✖ [5544/5547] Building GenericRigidity.Exceptional.RankJet (3.4s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankJet.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RankJet.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/RankJet.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RankJet.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/RankJet.setup.json --json
+error: GenericRigidity/Exceptional/RankJet.lean:51:84: unsolved goals
+n s r d : ℕ
+pick : Fin r ↪ JetIndex n s
+S : Set (UnselectedJet d pick × (Fin r → Fin (d + 1) → ℝ)) := {p | (Matrix.of p.2).rank < d + 1}
+hsub : {u | (Matrix.of fun i a => u a (pick i)).rank < d + 1} ⊆ assembleSelectedJet pick '' S
+hcard : Fintype.card { j // j ∉ range ⇑pick } = (n + s).choose n - r
+⊢ Fintype.card { j // ∀ (x : Fin r), ¬pick x = j } = (n + s).choose n - r
+warning: GenericRigidity/Exceptional/RankJet.lean:52:52: This simp argument is unused:
+  hcard
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [UnselectedJet, Module.finrank_pi_fintype]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/RankJet.lean:71:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: GenericRigidity/Exceptional/RankJet.lean:71:2: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: GenericRigidity/Exceptional/RankJet.lean:71:6: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+error: GenericRigidity/Exceptional/RankJet.lean:76:63: Application type mismatch: The argument
+  h
+has type
+  (fun j => ⟨↑↑j, ⋯⟩) x✝¹ = (fun j => ⟨↑↑j, ⋯⟩) x✝
+but is expected to have type
+  ↑x✝¹ = ↑x✝
+in the application
+  congrArg Subtype.val h
+error: GenericRigidity/Exceptional/RankJet.lean:90:10: Unknown constant `Finsupp.degree_eq_zero_iff.mp`
+error: GenericRigidity/Exceptional/RankJet.lean:126:2: 'calc' expression has type
+  ?m.199 + (r - d) ≤ (d + 1) * (n + s).choose n
+but is expected to have type
+  dimH {u | (Matrix.of fun i a => u a (pick i)).rank < d + 1} + ↑(r - d) ≤ ↑((d + 1) * (n + s).choose n)
+Some required targets logged failures:
+- GenericRigidity.Exceptional.RankJet
+error: build failed

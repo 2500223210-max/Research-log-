@@ -1,4 +1,4 @@
-# Handoff — published conditional gluing checkpoint
+# Handoff — active continuous formalization
 
 Session 20261201-1946-e4cbbadd; branch lean-global-gluing-20261201-1946-e4cbbadd. Registration is on GitHub at 278775d8f0e04f8ef6f572d5245985cd879b52a5. Initial source b52eb4c8b694dd35e5acd546be7b85e9e52b7b56; integrated coordinator input a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497; publication parent and refreshed main/coordination 1010705ba72f34279b16ed3fb4cb489eb26f80db. Its additional changes are coordinator records only; the checked Lean foundation sources equal a70eb47.
 
@@ -43,3 +43,17 @@ Updated at 2026-12-01T12:11:03.904874+00:00. The documentation commit following 
 2026-12-01T12:42:07.463814+00:00: The public bundle now contains98 checked exports (40 added). Required build and isolated default entry each passed5916 jobs; every declaration passed the standard three-axiom audit. Exact source hashes and scopes: research/20261201-1946-e4cbbadd/checked-sources-stage3.json and PHASE3.md. Actual finite polynomial descent, real smooth-jet total derivatives, conditional augmented rank, strong finite-order avoidance openness, and finite closed-fiber avoidance⇒good-locus density are proved. The actual concrete polynomial rank and ordinary-model chart projection are queued as next modules.
 
 The full theorem and closed-fiber dimension/global avoidance remain open. The extra broad dependency build was interrupted for resources and is explicitly excluded from passed evidence. Source publication SHA will be appended after remote verification. Runtime stays active and all three Astra-6.2 agents continue the registered next scopes.
+
+Stage3 publication confirmed: **15ed2eb5d778726e734607acadde9fc5968a54e3**. Remote source blobs exactly match the13 implementation-module hashes in checked-sources-stage3.json. PR3 remains open against the coordination branch. Current runtime is active; stage4 actual rank/projection/manifold-density/dimension modules continue. The inherited remote CI entry still requires coordinator import before covering the bundle; local entry5916-job evidence covers the exact imported source.
+
+## Stage4 checked; continuous work remains active
+
+The new checked inventory contains **201 named top-level declarations in27 modules**, with101 additions in14 new modules. Exact statements, caveats, source blobs, all failures and next steps are in research/20261201-1946-e4cbbadd/PHASE4.md and checked-sources-stage4.json. The previous98-item inventory missed two attributed declarations in unchanged Frames code; both were already transitive dependencies and are now explicitly audited. Historical logs are preserved.
+
+The pinned project+bundle build passed6144 jobs; all201 listed declarations passed the standard three-axiom allowlist. The exact latest coordinator33b5523dc4709e2c9c72c82eea97a9a23e98461c entry, with only this session's checked source overlay, passed plain lake build6286 jobs. Its entry already imports GlobalGluing and was left unchanged. New remote CI status is not yet claimed.
+
+New checked scope: ordinary-jet projection in arbitrary original normed models; concrete strong-open critical-chain avoidance; actual prolonged polynomial derivative rank n+1; regular-level and raw critical dimension; actual rank-deficient jet deficit n+2 and its connection to one global motion from dense local motions; polynomial coordinate-relation criterion for ordinary closure; generic-point proof for explicit algebraic/rational charts; finite-chart closure bounds and addition of free coordinates.
+
+The actual closed critical fiber dimension is still outside this stage4 manifest: FiniteMinorCover, JetEliminationChart and root ClosedCriticalDimension are being assembled. RelationParameterAvoidance supplies a separate finite-dimensional incidence criterion. The coordinator owns supported Taylor families/recovery, strong-topology global approximation and root/CI/blueprint. Local metric-symbol/Hessian/generic-kernel connections and the full maximal-target theorem remain unfinished.
+
+A source refresh discovered remote RegularLevel/RankDimension paths despite a stale peer handoff. Our unpublished variants were renamed RegularFiberDimension/MatrixRankDimension, preserving all peer code. Latest classified records and historical revocations were reread; no relevant new mathematical withdrawal was found. Same three Astra-6.2 agents continue, no stage-end final response is intended. Stage4 publication SHA will be recorded after remote source verification.

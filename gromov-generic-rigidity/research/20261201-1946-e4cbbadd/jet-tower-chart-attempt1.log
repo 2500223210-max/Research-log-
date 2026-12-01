@@ -1,0 +1,71 @@
+✖ [5826/5829] Building GenericRigidity.Exceptional.JetTower (6.1s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetTower.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/JetTower.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/JetTower.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/JetTower.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/JetTower.setup.json --json
+error: GenericRigidity/Exceptional/JetTower.lean:111:32: Invalid field notation: Type of
+  k
+is not known; cannot resolve field `val`
+
+Hint: Consider replacing the field projection with a call to one of the following:
+  • `AddUnits.val`
+  • `Char.val`
+  • `DerivedWanted.val`
+  • `Fin.val`
+  • `Finset.val`
+  • `NonScalar.val`
+  • `PNat.val`
+  • `PreQuasiregular.val`
+  • `Subalgebra.val`
+  • `SubalgebraClass.val`
+  • `Subtype.val`
+  • `Units.val`
+  • `ZMod.val`
+  • `Array.Mem.val`
+  • `Lean.ExprStructEq.val`
+  • `OrderHom.Subtype.val`
+  • `ST.Out.val`
+  • `Vector.Mem.val`
+  • `Lean.Doc.WithSyntax.val`
+  • `Lean.Elab.FieldInfo.val`
+  • `Lean.Language.DynamicSnapshot.val`
+  • `Lean.Language.SyntaxGuarded.val`
+  • `Lean.Meta.InstanceEntry.val`
+  • `Lean.Server.WithRpcRef.val`
+  • `Std.Time.Timestamp.val`
+  • `Std.Time.WallTime.val`
+  • `Lean.Elab.Term.LetRecToLift.val`
+  • `Lean.Elab.Term.NamedArg.val`
+  • `Lean.Html.Syntax.AttrView.val`
+  • `Lean.Html.Syntax.ValAttrView.val`
+  • `Lean.Meta.Match.Example.val`
+  • `Lean.Meta.Match.Pattern.val`
+  • `Lean.Meta.SynthInstance.Instance.val`
+  • `Std.Time.Internal.UnitVal.val`
+  • `Lean.Meta.Try.Collector.InductionCandidate.val`
+  • `Mathlib.Tactic.Ring.Common.Result.val`
+error: GenericRigidity/Exceptional/JetTower.lean:140:6: Unknown identifier `derivativeTowerInCoordinates_iteratedFDeriv`
+error: GenericRigidity/Exceptional/JetTower.lean:133:64: unsolved goals
+n q : ℕ
+E : Type u_1
+F : Type u_2
+inst✝⁵ : NormedAddCommGroup E
+inst✝⁴ : NormedSpace ℝ E
+inst✝³ : NormedAddCommGroup F
+inst✝² : NormedSpace ℝ F
+M : Type u_3
+inst✝¹ : TopologicalSpace M
+inst✝ : ChartedSpace E M
+s : ℕ
+A : E ≃L[ℝ] Fin n → ℝ
+B : F ≃L[ℝ] Fin q → ℝ
+e : OpenPartialHomeomorph M E
+he : e ∈ IsManifold.maximalAtlas 𝓘(ℝ, E) ∞ M
+f : C^∞⟮𝓘(ℝ, E), M; 𝓘(ℝ, F), F⟯
+x : M
+hx : x ∈ e.source
+g : E → F := fun z => f (↑e.symm z)
+hg : ContDiffAt ℝ ∞ g (↑e x)
+hf' : ContDiffAt ℝ ∞ g (A.symm (A (↑e x)))
+⊢ (ordinaryJetProjection n q s) ((derivativeTowerInCoordinates s A B) fun k => iteratedFDeriv ℝ (↑k) g (↑e x)) =
+    jetAt s (fun y => B (f (↑e.symm (A.symm y)))) (A (↑e x))
+Some required targets logged failures:
+- GenericRigidity.Exceptional.JetTower
+error: build failed

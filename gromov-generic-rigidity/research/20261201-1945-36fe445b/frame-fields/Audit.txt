@@ -1,0 +1,19 @@
+'GenericRigidity.reconstructedFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.reconstructedFrame_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contMDiffOn_reconstructedFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_motion_of_dense_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contDiffOn_directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.eventuallyEq_directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.columnOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.columnOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_invertible_columnOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contMDiffOn_chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.eventuallyEq_chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_coordinate_partials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

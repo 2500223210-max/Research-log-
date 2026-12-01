@@ -1,0 +1,175 @@
+✔ [2807/2833] Built Mathlib.Order.Filter.Germ.OrderedMonoid (1.4s)
+✔ [2809/2845] Built Mathlib.Order.Filter.Ring (1.9s)
+✔ [2815/2941] Built Mathlib.Order.Filter.FilterProduct (2.1s)
+✔ [3547/3679] Built Mathlib.Combinatorics.Matroid.Minor.Restrict (5.4s)
+✔ [3657/3683] Built Mathlib.Combinatorics.Matroid.Constructions (2.0s)
+✔ [3659/3685] Built Mathlib.RingTheory.Polynomial.Content (3.6s)
+✔ [3663/3685] Built Mathlib.Combinatorics.Matroid.Map (3.1s)
+✔ [3664/3685] Built Mathlib.RingTheory.Polynomial.UniqueFactorization (2.4s)
+✔ [3667/3685] Built Mathlib.Algebra.Module.SpanRank (3.7s)
+✔ [3669/3685] Built Mathlib.Algebra.Polynomial.Laurent (4.6s)
+✔ [3670/3811] Built Mathlib.RingTheory.Algebraic.Basic (6.4s)
+✔ [3869/3907] Built Mathlib.Combinatorics.Matroid.Closure (8.3s)
+✔ [3875/3907] Built Mathlib.RingTheory.MatrixAlgebra (6.3s)
+✔ [3877/3907] Built Mathlib.RingTheory.PolynomialAlgebra (4.7s)
+✔ [3878/3907] Built Mathlib.Combinatorics.Matroid.Rank.Finite (1.6s)
+✔ [3883/3921] Built Mathlib.Combinatorics.Matroid.Circuit (3.4s)
+✔ [3892/3927] Built Mathlib.RingTheory.MatrixPolynomialAlgebra (3.8s)
+✔ [3899/3927] Built Mathlib.RingTheory.IntegralClosure.Algebra.Defs (2.5s)
+✔ [3900/3927] Built Mathlib.Combinatorics.Matroid.Loop (6.0s)
+✔ [3905/3927] Built Mathlib.Algebra.Polynomial.Identities (3.3s)
+✔ [3907/3927] Built Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Defs (2.2s)
+✔ [3908/3927] Built Mathlib.RingTheory.Polynomial.Nilpotent (3.0s)
+✔ [3909/3927] Built Mathlib.Combinatorics.Matroid.Rank.ENat (4.9s)
+✔ [3915/3931] Built Mathlib.Combinatorics.Matroid.Rank.Cardinal (2.8s)
+✔ [3917/3931] Built Mathlib.LinearAlgebra.Matrix.SchurComplement (4.8s)
+✔ [3919/3931] Built Mathlib.Algebra.Polynomial.Eval.Subring (2.1s)
+✔ [3921/3937] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Basic (5.0s)
+✔ [3924/3937] Built Mathlib.Algebra.Polynomial.Lifts (2.6s)
+✔ [3929/3953] Built Mathlib.Data.Nat.Choose.Vandermonde (2.1s)
+✔ [3934/3967] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff (5.8s)
+✔ [3937/3969] Built Mathlib.RingTheory.Polynomial.Subring (2.2s)
+✔ [3940/3969] Built Mathlib.RingTheory.Artinian.Algebra (2.3s)
+✔ [3941/3969] Built Mathlib.RingTheory.TensorProduct.MonoidAlgebra (9.1s)
+✔ [3944/3971] Built Mathlib.LinearAlgebra.Matrix.Charpoly.LinearMap (3.1s)
+✔ [3947/3971] Built Mathlib.RingTheory.Adjoin.Singleton (2.4s)
+✔ [3948/3979] Built Mathlib.Algebra.Polynomial.HasseDeriv (2.5s)
+✔ [3951/3979] Built Mathlib.RingTheory.TensorProduct.MvPolynomial (3.5s)
+✔ [3952/3979] Built Mathlib.RingTheory.IntegralClosure.Algebra.Basic (4.7s)
+✔ [3955/3979] Built Mathlib.LinearAlgebra.TensorProduct.RightExactness (7.7s)
+✔ [3956/3979] Built Mathlib.LinearAlgebra.TensorProduct.Quotient (13s)
+✔ [3959/3979] Built Mathlib.Algebra.Polynomial.Taylor (5.5s)
+✔ [3961/3981] Built Mathlib.Algebra.Polynomial.Splits (6.5s)
+✔ [3963/3995] Built Mathlib.RingTheory.Polynomial.ScaleRoots (2.4s)
+✔ [3967/3999] Built Mathlib.RingTheory.TensorProduct.Quotient (12s)
+✔ [3973/3999] Built Mathlib.RingTheory.EssentialFiniteness (2.5s)
+✔ [3977/4011] Built Mathlib.RingTheory.Polynomial.IntegralNormalization (3.9s)
+✔ [3984/4011] Built Mathlib.RingTheory.AlgebraicIndependent.Defs (1.0s)
+✔ [3992/4011] Built Mathlib.Algebra.MvPolynomial.Monad (2.8s)
+✔ [3994/4011] Built Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic (6.8s)
+✔ [3996/4011] Built Mathlib.RingTheory.AlgebraicIndependent.Basic (3.3s)
+✔ [3998/4011] Built Mathlib.RingTheory.Algebraic.MvPolynomial (3.5s)
+✔ [4000/4011] Built Mathlib.RingTheory.AlgebraicIndependent.Transcendental (2.8s)
+✔ [4002/4011] Built Mathlib.RingTheory.Algebraic.Integral (8.2s)
+✔ [4004/4011] Built Mathlib.FieldTheory.IntermediateField.Algebraic (4.1s)
+✔ [4006/4011] Built Mathlib.FieldTheory.IntermediateField.Adjoin.Algebra (7.5s)
+✔ [4008/4011] Built Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis (10s)
+✖ [4010/4011] Building GenericRigidity.Exceptional.AlgebraicProjectionRelations (4.3s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/AlgebraicProjectionRelations.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/AlgebraicProjectionRelations.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/AlgebraicProjectionRelations.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/AlgebraicProjectionRelations.setup.json --json
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:30:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:37:8: Type mismatch: After simplification, term
+  hx
+ has type
+  x ∈ {x | (eval (y x)) ↑P * (eval (y x)) ↑Q ≠ 0}
+but is expected to have type
+  (eval (y x)) ↑P * (eval (y x)) ↑Q ≠ 0
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:41:8: Type mismatch: After simplification, term
+  hx
+ has type
+  x ∈ {x | (eval (y x)) ↑P * (eval (y x)) ↑Q ≠ 0}
+but is expected to have type
+  (eval (y x)) ↑P * (eval (y x)) ↑Q ≠ 0
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:42:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:54:11: Tactic `rfl` failed: The left-hand side
+  (eval₂Hom ((Germ.coeRingHom U).comp (RingHom.pi fun x => RingHom.id ℝ)) fun j => ↑fun x => y x j) (C c)
+is not definitionally equal to the right-hand side
+  ↑fun x => (eval (y x)) (C c)
+
+case C
+X : Type u_1
+ι : Type u_2
+U : Filter X
+y : X → ι → ℝ
+c : ℝ
+⊢ (eval₂Hom ((Germ.coeRingHom U).comp (RingHom.pi fun x => RingHom.id ℝ)) fun j => ↑fun x => y x j) (C c) =
+    ↑fun x => (eval (y x)) (C c)
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:102:2: Type mismatch: After simplification, term
+  hcard
+ has type
+  ↑k + 1 ≤ ↑k
+but is expected to have type
+  False
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:134:19: unsolved goals
+case monomial
+k : ℕ
+L : Type u_1
+inst✝¹ : Field L
+inst✝ : Algebra ℝ L
+b : Fin k → L
+u y : L
+Q N D : Polynomial (MvPolynomial (Fin k) ℝ)
+hQ : chartPolynomialValue b u Q = 0
+hdQ : chartPolynomialValue b u (Polynomial.derivative Q) ≠ 0
+hD : chartPolynomialValue b u D ≠ 0
+hy : y * chartPolynomialValue b u D = chartPolynomialValue b u N
+B : Subalgebra ℝ L := Algebra.adjoin ℝ (range b)
+b' : Fin k → ↥B := fun j => ⟨b j, ⋯⟩
+liftP : Polynomial (MvPolynomial (Fin k) ℝ) → Polynomial ↥B := fun P => Polynomial.map (aeval b').toRingHom P
+coeff : ∀ (P : MvPolynomial (Fin k) ℝ), ↑((aeval b') P) = (aeval b) P
+n : ℕ
+c : MvPolynomial (Fin k) ℝ
+⊢ eval₂ ((algebraMap (↥B) L).comp (algebraMap ℝ ↥B)) (fun i => ↑(b' i)) c = (aeval b) c ∨ u = 0 ∧ ¬n = 0
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:134:57: This simp argument is unused:
+  coeff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [liftP, chartPolynomialValue, Polynomial.aeval_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:166:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+error: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:176:8: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (eval₂Hom ((Germ.coeRingHom ?U).comp (RingHom.pi fun x => RingHom.id ℝ)) fun j => ↑fun x => ?y x j) ?P
+in the target expression
+  (eval₂Hom (algebraMap ℝ ((↑U).Germ ℝ)) fun j => ↑fun x => b x j) c * ↑u ^ h =
+    ↑fun x => (eval₂Hom (algebraMap ℝ ℝ) (b x)) c * u x ^ h
+
+case monomial
+X : Type u_1
+U : Ultrafilter X
+k : ℕ
+b : X → Fin k → ℝ
+u : X → ℝ
+this : Algebra ℝ ((↑U).Germ ℝ) := ((Germ.coeRingHom ↑U).comp (RingHom.pi fun x => RingHom.id ℝ)).toAlgebra
+h : ℕ
+c : MvPolynomial (Fin k) ℝ
+⊢ (eval₂Hom (algebraMap ℝ ((↑U).Germ ℝ)) fun j => ↑fun x => b x j) c * ↑u ^ h =
+    ↑fun x => (eval₂Hom (algebraMap ℝ ℝ) (b x)) c * u x ^ h
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:194:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:197:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Some required targets logged failures:
+- GenericRigidity.Exceptional.AlgebraicProjectionRelations
+error: build failed

@@ -1,0 +1,72 @@
+✔ [1537/1549] Built GenericRigidity.ScalarWeights (1.0s)
+✔ [5834/5853] Built GenericRigidity.Topology.Defs (2.0s)
+✔ [5840/5859] Built GenericRigidity.Congruence (2.9s)
+✔ [5845/5859] Built GenericRigidity.Topology.Basic (2.6s)
+ℹ [5851/5859] Built GenericRigidity.Reuse (2.1s)
+info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+  (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+  {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+  iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+  {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+  [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+  (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+  iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+  {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+  ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+  {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+  [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+  {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+  {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+  ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+  [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+  (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+  [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+  {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+  ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+  {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+  [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+  (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+✔ [5853/5859] Built GenericRigidity.Pullback (2.2s)
+✔ [5855/5861] Built GenericRigidity.Jets.Basic (1.5s)
+✔ [5857/5881] Built GenericRigidity.Statement (3.2s)
+✔ [5879/5913] Built GenericRigidity.Jets.Taylor (2.9s)
+✔ [5909/5943] Built GenericRigidity.Jets.Dimension (2.7s)
+✔ [5919/5969] Built GenericRigidity.Jets.Metric (3.3s)
+✔ [6077/6101] Built GenericRigidity.Jets.PolynomialDetermination (4.0s)
+✔ [6083/6140] Built GenericRigidity.Jets.Truncation (2.8s)
+✔ [6084/6140] Built GenericRigidity.Gluing.DenseDerivative (3.2s)
+✔ [6085/6140] Built GenericRigidity.ScalarModel (2.7s)
+✔ [6086/6140] Built GenericRigidity.Gluing.DerivativeTransport (2.7s)
+✔ [6087/6140] Built GenericRigidity.Gluing.Frames (5.8s)
+✔ [6099/6140] Built GenericRigidity.Exceptional.PolynomialSymbol (2.6s)
+✔ [6101/6140] Built GenericRigidity.Exceptional.DenseNonvanishing (2.3s)
+✔ [6102/6140] Built GenericRigidity.ScalarJet (2.9s)
+✔ [6103/6140] Built GenericRigidity.Gluing.ManifoldFrames (2.4s)
+✔ [6109/6140] Built GenericRigidity.Gluing.LocalToGlobal (2.4s)
+✔ [6112/6140] Built GenericRigidity.Jets.SmoothJet (1.7s)
+✔ [6113/6140] Built GenericRigidity.GraphDerivatives (2.7s)
+✔ [6118/6140] Built GenericRigidity.Gluing.GlobalMotion (1.0s)
+✔ [6120/6140] Built GenericRigidity.Jets.SmoothMetric (3.2s)
+✔ [6121/6140] Built GenericRigidity.Jets.TotalDerivative (2.9s)
+✔ [6122/6140] Built GenericRigidity.GlobalGluing (1.8s)
+✔ [6123/6140] Built GenericRigidity.Jets.PolynomialRelation (2.3s)
+✔ [6128/6140] Built GenericRigidity.Jets.RelationDerivative (2.8s)
+✔ [6130/6140] Built GenericRigidity.Jets.TopOrderRelation (4.4s)
+✔ [6131/6140] Built GenericRigidity.Jets.PolynomialDescent (4.2s)
+✔ [6134/6140] Built GenericRigidity.Jets.PolynomialAvoidance (3.2s)
+✔ [6136/6140] Built GenericRigidity.JetAlgebra (2.5s)
+✔ [6138/6140] Built GenericRigidity (1.7s)
+Build completed successfully (6140 jobs).

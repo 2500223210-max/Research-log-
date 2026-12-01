@@ -1,0 +1,3 @@
+The first concurrent axiom audit and isolated entry build were interrupted with exit 130 after prolonged lack of output under shared compute load. They were not counted as passed. An auxiliary pinned lake-env health check timed out (124). Sequential reruns set LEAN_NUM_THREADS=1, and direct Lean also uses -j1. The 230-declaration audit then passed in full; the entry rerun is recorded separately when complete. This changes no toolchain or library pin.
+
+The sequential isolated actual-entry rerun completed successfully: 6140 jobs, exit 0. All 18 frozen own source blobs in that worktree match the audited primary tree byte-for-byte.

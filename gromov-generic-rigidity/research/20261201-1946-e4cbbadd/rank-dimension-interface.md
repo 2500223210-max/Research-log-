@@ -1,0 +1,7 @@
+# Rank-deficient matrix and jet-fiber dimension
+
+For a real r by (d+1) matrix in its entry-coordinate metric, prove that the Hausdorff dimension of deficient column rank is at most (r+1)d. More generally, an arbitrary additional free finite-dimensional real factor G contributes at most finrank G, yielding the same lower bound r−d on codimension for r≥d. The nonzero target case d+1≥1 includes the full manuscript range. Prove that the actual rank-deficient set is covered by explicit C∞ parameter maps from (Fin d → ℝ) × (Fin d → Fin r → ℝ), one for each possibly redundant column. This equals the normalized-annihilator parameterization with chosen coefficient one. Ambient jets still need their rank coordinates to be independent and split off by an appropriate equivalence. The work is complementary to the other session's Exceptional.Rank closedness.
+
+## Path correction after remote refresh
+
+The code initially built at the unused local path Exceptional/RankDimension.lean. A fresh inspection of peer commit 2da5153 found a published source of that name, despite that peer's task/handoff still listing the general rank dimension as future work. The coordinator directed relocation of this session's untracked file to `GenericRigidity/Exceptional/MatrixRankDimension.lean`. The peer path and declarations remain untouched. Our namespace is GenericRigidity.Exceptional and this module carries the independent normalized-column construction and arbitrary free-factor inequality used by our actual jet adapter. RankJet now imports the relocated path.

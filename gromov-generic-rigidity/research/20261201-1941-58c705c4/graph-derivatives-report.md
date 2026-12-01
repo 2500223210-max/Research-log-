@@ -1,0 +1,9 @@
+# Graph derivative columns at the all-ones point
+
+Fixed source: section “Two calculations on one polynomial graph”, paper blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1. Module GraphDerivatives blob cbefcfd5316ed434754ded17ae8e606187d23c96, project on Lean v4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+
+For n=k+2 the vertical labels are unordered two-element subsets (corresponding to Ax_ix_j), plus two copies of Fin k (Bx_i, ABx_i). verticalPolynomial directly uses the graphExponent of the existing polynomial kernel. verticalPolynomial_mem_graphSpace proves membership, and coordinatePolynomial adds the horizontal coordinate variables. hessian and gradient evaluate actual iterated formal partial derivatives at one. For distinct rows i,j the Hessian entry of a unit-coefficient monomial is the product of its two exponents, by the ordinary formal partial derivative rule.
+
+verticalHessian_linearIndependent eliminates the pair coefficients with their ordinary mixed entries, then ABx_i with the A-i entries, and finally Bx_i with B-i. The horizontal variables have zero Hessians and identity gradient block, giving graphColumns_linearIndependent for the complete first/second derivative columns. Both statements include k=0. The symmetric second derivative arrays use both orientations; the ensuing minor calculation explicitly selects one orientation per ordinary pair.
+
+lake build GenericRigidity.GraphDerivatives succeeded (4509 jobs), and fresh print-axioms queries for both independence theorems reported only propext, Classical.choice and Quot.sound. Early attempts to simplify a finite-set pair subset and to collapse the sum over a disjoint-union coordinate index required explicit subset witnesses and case splitting. These were fixed. No open-dense or general map-jet rank transfer is claimed.
