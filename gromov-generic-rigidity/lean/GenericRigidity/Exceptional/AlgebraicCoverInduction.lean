@@ -2,7 +2,7 @@ module
 
 public import GenericRigidity.Exceptional.CountableCover
 public import Mathlib.RingTheory.Nullstellensatz
-public import Mathlib.RingTheory.MvPolynomial.Noetherian
+public import Mathlib.RingTheory.Polynomial.Basic
 
 public section
 

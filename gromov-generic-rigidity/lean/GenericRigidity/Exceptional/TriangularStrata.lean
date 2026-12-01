@@ -84,7 +84,6 @@ theorem triangularPolynomialMap_partial_invertible
     fderiv ℝ (fun x => eval x (P i)) (adjoiningCoordinate i z)
       (adjoiningCoordinate i (0, w)) from rfl]
   rw [adjoiningCoordinate_inr, map_smul, Jets.fderiv_eval_single, smul_eq_mul, mul_comm]
-  rfl
 
 /-- The part of a triangular polynomial zero set where each dependent
 coordinate is a simple root admits a countable differentiable cover of
