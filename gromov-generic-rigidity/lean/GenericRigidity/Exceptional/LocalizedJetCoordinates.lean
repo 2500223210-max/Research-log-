@@ -3,6 +3,8 @@ module
 public import Mathlib.RingTheory.Localization.Away.Basic
 public import Mathlib.Algebra.MvPolynomial.Eval
 public import Mathlib.RingTheory.Ideal.Quotient.Operations
+public import Mathlib.RingTheory.Localization.Ideal
+public import Mathlib.RingTheory.Localization.Submodule
 public import Mathlib.Data.Real.Basic
 
 @[expose] public section
@@ -67,23 +69,47 @@ theorem adjoin_localizedCoordinates_eq_top
   rw [hmul]
   exact B.mul_mem hmem (B.pow_mem ht k)
 
-/-- Split the generators of a localization chart according to any
-partition of its ordinary coordinates. -/
-theorem adjoin_localizedCoordinates_partition_eq_top
-    (ψ : Localization.Away M →ₐ[ℝ] A) (hψ : Function.Surjective ψ) (S : Set V) :
-    Algebra.adjoin ℝ
-      (range (fun i : {i : V // i ∉ S} => localizedCoordinates M ψ i.val) ∪
-       range (fun j : Option S => j.elim
-         (ψ (IsLocalization.Away.invSelf (S := Localization.Away M) M))
-         (fun i => localizedCoordinates M ψ i.val))) = ⊤ := by
-  classical
-  apply top_unique
-  rw [← adjoin_localizedCoordinates_eq_top M ψ hψ]
-  apply Algebra.adjoin_mono
-  rintro _ (rfl | ⟨i, rfl⟩)
-  · exact Or.inr ⟨none, rfl⟩
-  · by_cases hi : i ∈ S
-    · exact Or.inr ⟨some ⟨i, hi⟩, rfl⟩
-    · exact Or.inl ⟨⟨i, hi⟩, rfl⟩
+/-- The quotient of a localized chart by an ideal has coordinates
+satisfying the original equations, along with one generator for the inverse
+of the localization polynomial. -/
+def LocalizedCoordinateData (J : Ideal (MvPolynomial V ℝ))
+    (B : Type*) [CommRing B] [Algebra ℝ B] : Prop :=
+  ∃ (u : V → B) (v : B), Algebra.adjoin ℝ (range u ∪ {v}) = ⊤ ∧
+    (∀ p ∈ J, aeval u p = 0) ∧ aeval u M * v = 1
+
+private theorem localizedCoordinateData_of_surjective
+    (J : Ideal (MvPolynomial V ℝ)) (ψ : Localization.Away M →ₐ[ℝ] A)
+    (hψ : Function.Surjective ψ)
+    (hJ : ∀ p ∈ J, ψ (algebraMap (MvPolynomial V ℝ) (Localization.Away M) p) = 0) :
+    LocalizedCoordinateData M J A := by
+  let u := localizedCoordinates M ψ
+  let v := ψ (IsLocalization.Away.invSelf (S := Localization.Away M) M)
+  refine ⟨u, v, ?_, ?_, localizedCoordinates_mul_invSelf M ψ⟩
+  · rw [union_comm, ← insert_eq]
+    exact adjoin_localizedCoordinates_eq_top M ψ hψ
+  · exact fun p hp => (aeval_localizedCoordinates M ψ p).trans (hJ p hp)
+
+/-- The ring of a polynomial chart with the indicated denominator inverted. -/
+abbrev localizedIdealQuotient (J : Ideal (MvPolynomial V ℝ)) :=
+  Localization.Away M ⧸ J.map (algebraMap (MvPolynomial V ℝ) (Localization.Away M))
+
+set_option maxHeartbeats 1500000 in
+theorem exists_localizedQuotient_coordinates
+    (J : Ideal (MvPolynomial V ℝ))
+    (P : Ideal (localizedIdealQuotient M J)) :
+    LocalizedCoordinateData M J (localizedIdealQuotient M J ⧸ P) := by
+  let L := Localization.Away M
+  let I : Ideal L := J.map (algebraMap (MvPolynomial V ℝ) L)
+  let B := (L ⧸ I) ⧸ P
+  let ψ : L →ₐ[ℝ] B := (Ideal.Quotient.mkₐ ℝ P).comp (Ideal.Quotient.mkₐ ℝ I)
+  have hψ : Function.Surjective ψ :=
+    Ideal.Quotient.mk_surjective.comp Ideal.Quotient.mk_surjective
+  refine localizedCoordinateData_of_surjective (A := B) M J ψ hψ ?_
+  intro p hp
+  have hz : (Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p) = 0 :=
+    Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.mem_map_of_mem _ hp)
+  change Ideal.Quotient.mkₐ ℝ P
+    ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
+  rw [hz, map_zero]
 
 end GenericRigidity.Exceptional
