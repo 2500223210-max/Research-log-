@@ -38,7 +38,11 @@ public import GenericRigidity.Exceptional.CombinedBadSet
 public import GenericRigidity.Exceptional.TranslatedJetAvoidance
 public import GenericRigidity.Gluing.FromCombinedAvoidance
 public import GenericRigidity.Local.FinitePencilTests
+public import GenericRigidity.Gluing.NonemptyChartCover
+public import GenericRigidity.Gluing.CombinedWhitneyAssembly
+public import GenericRigidity.Exceptional.CombinedDensity
+public import GenericRigidity.Gluing.MetricRigidity
 
-/-! Public entry point for the dense-motion and exceptional-symbol contribution.
-The generic avoidance theorem and the main generic rigidity theorem remain separate.
+/-! Public entry point for the dense-motion, exceptional-set and Whitney-assembly
+contributions. The individual conditional bridges retain their explicit hypotheses.
 -/

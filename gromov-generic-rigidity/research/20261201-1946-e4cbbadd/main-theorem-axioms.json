@@ -1,0 +1,20 @@
+{
+  "main_theorem": "GenericRigidity.Gluing.genericMetricRigidity",
+  "source_blob": "9b2b7c4babfc221d3207050d3df72f44b9cd061a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "observed_local_build": {
+    "exit_code": 0,
+    "jobs": 6448
+  },
+  "observed_local_all_project_audit": {
+    "exit_code": 0,
+    "declarations": 2553,
+    "modules": 160,
+    "seconds": 5.27
+  },
+  "evidence_status": "Observed actual local outputs; raw full logs remain in unavailable workspace. Remote CI replay pending."
+}
