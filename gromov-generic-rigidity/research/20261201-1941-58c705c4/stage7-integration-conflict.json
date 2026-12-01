@@ -1,0 +1,17 @@
+{
+  "detected_at_utc": "2026-12-01T14:52:53.802958+00:00",
+  "attempted_merge_parent": "469627c6538d99209c3f8da3bc9ecf1cd55ec225",
+  "incoming_commit": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianPencil.lean",
+  "current_blob": "5fe4ff8ac90b47c1d3af9f25130f6fe3ead15bc6",
+  "incoming_blob": "2793d800d3f89be5e2cf72e640b07219a551eba6",
+  "current_api": "GenericRigidity.LocalRigidity weighted Hessian space and principal-open intersection",
+  "incoming_api": "GenericRigidity determinant coefficient matrix and parameter transfer",
+  "current_explicit_owner": "20261201-1946-459fdc10/TASK.md local_coefficients",
+  "incoming_provenance": "jet-bridges commit d723c864a8b37cec76d3c273f01de84c9cb61391; explicit subagent ownership not inferred",
+  "independent_read_only_reviews": 3,
+  "resolution": "Aborted only this full-candidate merge. Kept unchanged fixed f4 dependency merge. No foreign source overwritten. Full candidate remains independently compiled at its original commit.",
+  "compatibility_next": "Owner/coordinator can preserve both source texts in separate modules and make the original path import both; then compile both public aggregates and audit. This session does not claim authority to edit that path.",
+  "proof_gap": false,
+  "integration_gap": true
+}

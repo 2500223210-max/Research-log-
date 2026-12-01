@@ -1,0 +1,1 @@
+Withdrawn, uncompiled duplicate. The required result is already proved by Exceptional.contDiffOn_eval_jetAt at fixed blob2bfe998ef77fba3d97dea9d02f717d093ce538bf. These archived texts are not imported, audited, or counted as completed declarations.

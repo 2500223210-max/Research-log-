@@ -1,0 +1,27 @@
+# Global assembly from the chart-polynomial motion
+
+Independent source-interface review at external commit f4f8aeeda605291de79a59c6664b1d59e189883a. Read the full proofs of Gluing/FromOrdinaryJets bf0bad46252f85cec69a08ed76f9684db0d5bc92, Exceptional/RankFrameBridge 925958bcfee85476bb5e1ce83d2f78aa263e9e84, Exceptional/ChartAvoidanceSet ff63157d74dd706aeb2d6a2687cdf2ede0dc418b, CombinedBadSet 03d6a23bc43a61325544a50b388cb314e0086b48 and FiniteBadFamily 68cbae56ae7fe235fce822c8fe000b38b1d48369. Read the cover construction in Topology/ChartCover 3d294cc32cc1ab22bf004e22d7a0eca981b0f4ee and the local source Local/PolynomialMotion ca370d5f6eb99796f9fe0a0d6bc580636317a060. This records the contract for assembly; it does not implement an external group's FromCombinedAvoidance module or certify a pending CI run.
+
+## Existing gluing endpoint
+
+For n≥2, put N=n*(n+1)/2−1, H=EuclideanSpace ℝ (Fin N), and t=PiLp.continuousLinearEquiv 2 ℝ (fun _ : Fin N => ℝ). The local theorem gives s,R with D≤s and R≠0 and a germ of a motion in the actual target H at every source point where the chart's order-s evaluation is nonzero. Its quantifiers allow any A : E ≃L[ℝ] (Fin n → ℝ), maps f and g smooth into H with pullbackMetric g = pullbackMetric f, compatible chart e and x∈e.source. Compatibility supplies contMDiffOn_symm_of_mem_maximalAtlas he. Indices, chart versions and metric are shared by taking B=t. The coordinate map in the gluing statement y ↦ t(f(e.symm(A.symm y))) is definitionally the same composition as in PolynomialMotion. The germ has the required orientation g =ᶠ[𝓝 x] fun y => Q (f y) + b.
+
+Use Gluing.exists_global_motion_of_dense_local_motion_and_chartTest_rank with rank order **s+1**, hs : 2≤s+1, A,t,f,g,c,hcover,hr,hd,hmotion. It assumes IsManifold 𝓘(ℝ,E) ∞ M and PreconnectedSpace M, with smooth f,g and c : ι → Whitney.ChartTest E M. Its remaining arguments, up to notation, are:
+```lean
+hcover : ∀ x, ∃ i, x ∈ (c i).carrier
+hr : ∀ i x, x ∈ (c i).carrier →
+  ¬ (Matrix.of (fun j a => jetAt (s+1) (fun y => t (f ((c i).chart.symm (A.symm y))))
+    (A ((c i).chart x)) a (firstSecondSelector n hs j))).rank < N
+hd : Dense good
+hmotion : ∀ x ∈ good, ∃ Q : H ≃ₗᵢ[ℝ] H, ∃ b : H,
+  (⇑g) =ᶠ[𝓝 x] fun y => Q (f y) + b
+```
+Its conclusion is ∃ Q : H ≃ₗᵢ[ℝ] H, ∃ b : H, ∀ x, g x = Q (f x) + b. Internally it chooses the chart witnessing rank and uses RankFrameBridge.span_derivativeColumnsInChart_of_jet_rank. That lemma converts rank of the actual first/second selected rows into all-target span via the ordinary-jet/tensor projection. It does not require polynomial nonvanishing at points where only the rank condition is available. The cover may be locally finite and infinite. No finite-chart-cover assumption is implied by noncompactness. CompactChartCover.interiors_cover and interior_subset supply hcover, hUc when using U i = interior (C.block i). Locally finite block tests are needed for strong openness independently of gluing.
+
+## One witnessed chain supplies all inputs
+
+After rewriting N=d+1 with d+2=n*(n+1)/2 (available via Graph.model_target_predecessor), apply Exceptional.exists_finite_critical_bad_family R hR once. It explicitly supplies a chain r, m≤R.totalDegree, hstart : r 0=R, and a nonzero constant a with r m=C a, as well as critical-fiber closedness and coordinate relations. Define Z=combinedBadFiber hs r m, with s the polynomial order. Use isClosed_combinedBadFiber and coordinateRelations_combinedBadFiber hs htarget r m hcrit for this very chain. The critical-fiber and coordinate-space dimension counts agree after Fintype.card_prod, Fintype.card_fin and card_jetIndex. Then dimH_closure_le_of_coordinate_relations and closedness bound dimH Z. This is the same construction used inside exists_combined_bad_family.
+
+Suppose f avoids Z on every carrier. Since Z is literally criticalChainBadFiber r m ∪ {z | rank(first/second z)<d+1}, the two consequences are discharging membership with Or.inl or Or.inr respectively. The first gives f ∈ criticalChainAvoidanceSet A t c (fun _ => r) (fun _ => m). The second yields exactly hr above, even outside the initial-polynomial good locus. Exceptional.open_dense_good_locus_of_mem_criticalChainAvoidanceSet A t c U hU hUc hcoverInterior (fun _=>r) (fun _=>m) (fun _=>a) ha hend f havoid provides IsOpen good ∧ Dense good, where good = ⋃ i, U i ∩ {x | eval(order-s coordinate jet of f) (r 0) ≠ 0}. For x∈good obtain i, hxU and the actual nonzero evaluation, rewrite with hstart, and apply the local polynomial motion theorem at e=(c i).chart, with (c i).subset_source (hUc i hxU) and the smooth inverse from compatibility. No condition on the comparison map other than smoothness and the common pullback metric enters.
+
+The existential result exists_combined_bad_family itself deliberately omits the nonzero terminal constant from its exported tuple. Using that opaque tuple and separately choosing a second critical chain would not identify their bad fibers. Either retain the single witness as above, or use its own coordinate-open closure conclusion and transport density across each chart before taking the union. The former uses the chart density theorem directly. The avoidance assumption on f is still an input to this gluing implication. Mapping-space open density of such f needs the perturbation/topology theorem, and lower ambient dimensions need their own target-reduction argument. Neither follows merely from density of the good source locus of one f.

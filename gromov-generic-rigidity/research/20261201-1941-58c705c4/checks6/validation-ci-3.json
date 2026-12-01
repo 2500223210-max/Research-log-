@@ -1,0 +1,22 @@
+{
+  "head": "3eb7482a992858fa196f577f67260d19008e0421",
+  "tree": "0ede7d363f166af2e89fc906ec2303366e49c328",
+  "run_id": 46670498268,
+  "attempt": 1,
+  "job_id": 142724071209,
+  "lake_build_exit": 0,
+  "lake_build_jobs": 6476,
+  "axiom_audit_exit": 0,
+  "project_declarations": 2058,
+  "project_modules": 123,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "workflow_conclusion": "failure",
+  "failure_step": "Install blueprint tools",
+  "failure_exit": 100,
+  "failure_reason": "Ubuntu package download resource/connection error for libcdt-dev; Lean build and axiom audit already succeeded",
+  "blueprint_generation_and_linked_check": "skipped; no new blueprint completion claim"
+}

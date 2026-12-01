@@ -1,0 +1,32 @@
+{
+  "checked_commit": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "tree": "f4a7dc573540ddbd57d510a54ab2dae1738a2974",
+  "run_id": 46669884206,
+  "attempt": 1,
+  "job_id": 142721882465,
+  "lake_build_exit": 0,
+  "lake_build_jobs": 6512,
+  "axiom_audit_exit": 0,
+  "project_declarations": 2461,
+  "project_modules": 153,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "full_theorem": "GenericRigidity.genericMetricRigidity",
+  "statement": "GenericRigidity.GenericMetricRigidity n q M",
+  "workflow_conclusion": "failure",
+  "failure_step": "Install blueprint tools",
+  "failure_exit": 100,
+  "failure_reason": "Ubuntu latexmk/libcdt-dev download resource/connection errors after successful proof and axiom steps",
+  "rerun_requested": true,
+  "rerun_status": "pending; no success claim",
+  "semantic_reviews": [
+    "stage7-full-candidate-local-review-ordinary.md",
+    "stage7-full-candidate-closed-review-scalar.md",
+    "stage7-external-target-review-metric.md",
+    "stage7-strong-assembly-review-root.md"
+  ],
+  "scope": "Full original formal statement proved and transitively audited at this external fixed revision; whole workflow not green on attempt1."
+}

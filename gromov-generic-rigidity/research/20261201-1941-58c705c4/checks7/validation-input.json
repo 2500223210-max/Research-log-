@@ -1,0 +1,18 @@
+{
+  "status": "uncompiled-candidate",
+  "timestamp_utc": "2026-12-01T14:52:53.802958+00:00",
+  "checked_previous_stage": "3eb7482a992858fa196f577f67260d19008e0421",
+  "fixed_dependency_merge_api_commit": "bf552ea5ca9c11b8f077e091813a0e8ed31fa6a5",
+  "fixed_dependency_parent": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+  "source_blobs": {
+    "gromov-generic-rigidity/lean/GenericRigidity/JetAlgebra.lean": "675c65a6a51f65e40e26b3a24563dec7b3481a83",
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/MaximalBadFiber.lean": "ce76a25c7166bbf9830d09d23b27b6471e49ed7a",
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/PolynomialAtlas.lean": "92f77d9599f0dc558ace4c4db24d6bbaa239fa65"
+  },
+  "new_statements": [
+    "GenericRigidity.Local.exists_maximal_bad_fiber",
+    "GenericRigidity.Local.exists_maximalTarget_atlasMotionPolynomial"
+  ],
+  "shared_root_or_ci_modified": false,
+  "root_import_route": "Existing coordinator root imports JetAlgebra; own bundle adds the two new leaves."
+}

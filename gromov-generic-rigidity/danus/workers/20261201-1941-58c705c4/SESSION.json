@@ -14,17 +14,17 @@
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
   "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "last_code_commit": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
-  "last_checkpoint": "research/20261201-1941-58c705c4/PHASE5.md",
+  "last_code_commit": "3eb7482a992858fa196f577f67260d19008e0421",
+  "last_checkpoint": "research/20261201-1941-58c705c4/PHASE6.md",
   "pull_request": 1,
-  "updated_at_utc": "2026-12-01T14:42:03.126889+00:00",
+  "updated_at_utc": "2026-12-01T14:52:53.802958+00:00",
   "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "coordination_source_merged": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
-  "completion_scope": "Five scoped compiled checkpoints; latest checks5 has43 owned modules and599 declarations. Full theorem unproved; runtime active.",
+  "completion_scope": "Six checked scoped proof stages. Full original theorem compiled/audited at external dc246270; its blueprint install failed. Own phase7 integration active.",
   "resumed_at_utc": "2026-12-01T12:13:46.335152+00:00",
   "continuation_instruction": "Continue actual formalization across checkpoints until the full target is proved or user explicitly stops.",
   "latest_coordination_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
-  "active_phase": "Stage6 validation round3; actual finite scalar conditions compiled; final local motion repair pending",
+  "active_phase": "Stage6 local polynomial compiled/audited; validating final bad-fiber and atlas adapters",
   "external_reuse_commit": "e643240e522e821929661ec245832ed259c046ac",
   "latest_external_observed": "15ed2eb5d778726e734607acadde9fc5968a54e3",
   "latest_globalization_input": "d0e87820c7107d3a74c3ec3a73ec9d4941524bf9",
@@ -54,5 +54,59 @@
     "status": "failure",
     "build_exit": 1
   },
-  "external_full_candidate": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0"
+  "external_full_candidate": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "last_stage6_ci": {
+    "head": "3eb7482a992858fa196f577f67260d19008e0421",
+    "tree": "0ede7d363f166af2e89fc906ec2303366e49c328",
+    "run_id": 46670498268,
+    "attempt": 1,
+    "job_id": 142724071209,
+    "lake_build_exit": 0,
+    "lake_build_jobs": 6476,
+    "axiom_audit_exit": 0,
+    "project_declarations": 2058,
+    "project_modules": 123,
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "workflow_conclusion": "failure",
+    "failure_step": "Install blueprint tools",
+    "failure_exit": 100,
+    "failure_reason": "Ubuntu package download resource/connection error for libcdt-dev; Lean build and axiom audit already succeeded",
+    "blueprint_generation_and_linked_check": "skipped; no new blueprint completion claim"
+  },
+  "external_full_proof": {
+    "checked_commit": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+    "tree": "f4a7dc573540ddbd57d510a54ab2dae1738a2974",
+    "run_id": 46669884206,
+    "attempt": 1,
+    "job_id": 142721882465,
+    "lake_build_exit": 0,
+    "lake_build_jobs": 6512,
+    "axiom_audit_exit": 0,
+    "project_declarations": 2461,
+    "project_modules": 153,
+    "axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "full_theorem": "GenericRigidity.genericMetricRigidity",
+    "statement": "GenericRigidity.GenericMetricRigidity n q M",
+    "workflow_conclusion": "failure",
+    "failure_step": "Install blueprint tools",
+    "failure_exit": 100,
+    "failure_reason": "Ubuntu latexmk/libcdt-dev download resource/connection errors after successful proof and axiom steps",
+    "rerun_requested": true,
+    "rerun_status": "pending; no success claim",
+    "semantic_reviews": [
+      "stage7-full-candidate-local-review-ordinary.md",
+      "stage7-full-candidate-closed-review-scalar.md",
+      "stage7-external-target-review-metric.md",
+      "stage7-strong-assembly-review-root.md"
+    ],
+    "scope": "Full original formal statement proved and transitively audited at this external fixed revision; whole workflow not green on attempt1."
+  }
 }

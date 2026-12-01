@@ -1,0 +1,5 @@
+# Maximal target exceptional fiber
+
+The sole public declaration is `GenericRigidity.Local.exists_maximal_bad_fiber`. Given natural numbers n,s with 2≤n and 1≤s, any nonzero R on order-s ordinary jets with target dimension N=n(n+1)/2−1 admits a single closed subset B of the next ordinary jet fiber. The theorem returns coordinate relations of dimension card(J)−(n+1), the corresponding Hausdorff-dimension bound, and both pointwise full first/second matrix rank N and density in the source open set of points where R is nonzero, for every smooth map whose order-(s+1) jet avoids B throughout that open set. J=Fin N × JetIndex n (s+1). The set is chosen before the map or open set.
+
+External reference is f4f8aeeda605291de79a59c6664b1d59e189883a, CombinedBadSet.lean blob 03d6a23bc43a61325544a50b388cb314e0086b48, FiniteBadFamily.lean blob 68cbae56ae7fe235fce822c8fe000b38b1d48369, ClosedCriticalDimension.lean blob c517495864c7a205fbee2aaddb9cbf0d926fe0df. The external theorem takes a target Fin (d+1) and an explicit triangular equation d+2=n(n+1)/2. The adapter uses Graph.model_target_predecessor from the lightweight GraphDimensions draft.
