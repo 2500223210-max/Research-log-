@@ -1,0 +1,9 @@
+{
+  "audit_session": 17770,
+  "state": "still_running",
+  "accidental_overlap_build_session": 35754,
+  "overlap_action": "interrupted build with exit130 to restore serialized compiler queue",
+  "build_log": "combined-whitney-attempt1.log",
+  "not_counted_as_pass": true,
+  "note": "A premature audit log count assertion failed while output was still empty; no validation manifest was marked passed."
+}

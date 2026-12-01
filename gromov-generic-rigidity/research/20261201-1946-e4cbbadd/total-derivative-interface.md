@@ -6,4 +6,4 @@ Let Vₛ = Fin q × Jets.JetIndex n s. Export totalDerivative i R : MvPolynomial
 
 The checked open-chart theorem is `fderiv_eval_jetAt_single_on hU hf R hx i`, with `hf : ContDiffOn ℝ ∞ f U`. It has the same derivative equality restricted to x ∈ U. The methods `contDiffOn_jetAt hU hf s` and `contDiffOn_eval_jetAt hU hf R` supply smoothness on that open domain. For finite abstract coordinates, `fderiv_eval_apply R x v` gives the ordinary pderiv Jacobian paired with any fiber variation v. Source hash, compile and audit evidence appear in the report.
 
-Its immediate consumers are the polynomial critical-set density implication and the finite fiber Jacobian calculation. The separate regular-level proof will be tracked in RegularLevel.
+Its immediate consumers are the polynomial critical-set density implication and the finite fiber Jacobian calculation. The separate regular-level proof will be tracked in RegularFiberDimension.

@@ -1,0 +1,7 @@
+# Algebraic relations for the actual deficient ordinary-jet matrix
+
+For polynomial maps of k variables, the rational chart criterion applies to the dummy variable u=0 with equation X=0 and constant derivative 1. Renaming parameter variables by their equivalence with Fin k allows MvPolynomial indices to be arbitrary finite types. A finite cover multiplies the relations for each fixed coordinate projection.
+
+For selected ordinary-jet rows the finite charts are indexed by a dependent output column. The parameters are all unused jet entries, the d coefficients of its dependence on the other columns, and the r×d entries in those columns. The omitted column is quadratic in the parameters, and every other slot is a single variable. Coverage follows from the proved normalized dependence parameterization. For first and second rows the parameter count is ambient−(n+2) at the manuscript target N=n(n+1)/2−1. Weakening to any larger cutoff allows a union with the scalar critical chain. These relations can serve directly in the finite parameter recovery input.
+
+The first kernel attempt identified a missing explicit dependent motive for Fin.insertNth. The corrected module built cleanly in 5.9 seconds in the 6095-job combined-bad-attempt1.log run, together with the combined critical-and-rank bad set. SHA-256 13eb1b66d021bcee7ed16c05126a198979b6548ffadf6b80604d96127e6d7ec1. The coordinator will audit the final declarations in the aggregate.

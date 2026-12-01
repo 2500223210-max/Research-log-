@@ -1,0 +1,24 @@
+✖ [5788/5791] Building GenericRigidity.Local.FinitePencilTests (7.7s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Local/FinitePencilTests.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/FinitePencilTests.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/FinitePencilTests.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/FinitePencilTests.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/FinitePencilTests.setup.json --json
+warning: GenericRigidity/Local/FinitePencilTests.lean:17:0: automatically included section variable(s) unused in theorem `GenericRigidity.Local.dualCoannihilator_span_test_range`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+error: GenericRigidity/Local/FinitePencilTests.lean:32:46: Application type mismatch: The argument
+  Basis.span hi
+has type
+  @Basis κ ℝ (↥(Submodule.span ℝ (range (L ∘ p)))) Real.instDivisionRing.toSemiring
+    (Submodule.span ℝ (range (L ∘ p))).addCommMonoid (Submodule.span ℝ (range (L ∘ p))).module
+but is expected to have type
+  @Basis ?m.114 ?m.109 ?m.110 DivisionRing.toRing.toSemiring AddCommGroup.toAddCommMonoid ?m.113
+in the application
+  FiniteDimensional.fintypeBasisIndex (Basis.span hi)
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  Real.instZero ↦ 4
+✔ [5790/5791] Built GenericRigidity.Exceptional.TranslatedJetAvoidance (10s)
+Some required targets logged failures:
+- GenericRigidity.Local.FinitePencilTests
+error: build failed

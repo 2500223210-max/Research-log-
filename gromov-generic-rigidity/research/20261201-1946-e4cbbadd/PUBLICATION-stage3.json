@@ -1,0 +1,11 @@
+{
+  "published_code_commit": "15ed2eb5d778726e734607acadde9fc5968a54e3",
+  "tree": "4f1d3736d95c7ca071bf67828fb3283609cd10b9",
+  "branch": "lean-global-gluing-20261201-1946-e4cbbadd",
+  "pull_request": 3,
+  "declarations": 98,
+  "remote_source_hashes_match": true,
+  "runtime_state": "active",
+  "next_stage": "Actual prolonged differential, coordinate tower, chart dense loci, regular/rank dimensions",
+  "coordinator_import": "pending"
+}

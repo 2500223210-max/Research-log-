@@ -1,0 +1,57 @@
+✔ [6075/6081] Built GenericRigidity.Exceptional.FiniteMinorCover (7.6s)
+⚠ [6078/6081] Built GenericRigidity.Exceptional.JetEliminationChart (10s)
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:194:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:194:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:198:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: GenericRigidity/Exceptional/JetEliminationChart.lean:198:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✖ [6080/6081] Building GenericRigidity.Exceptional.ClosedCriticalDimension (4.5s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ClosedCriticalDimension.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/ClosedCriticalDimension.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/ClosedCriticalDimension.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/ClosedCriticalDimension.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/ClosedCriticalDimension.setup.json --json
+error: GenericRigidity/Exceptional/ClosedCriticalDimension.lean:64:27: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (eliminationMatrix e R).map ⇑(eliminationEval e z)
+in the target expression
+  ((eliminationEval e z).mapMatrix (eliminationMatrix e R)).det ≠ 0
+
+n q s : ℕ
+R : MvPolynomial ((fun n q s => Fin q × JetIndex n s) n q s) ℝ
+a : Fin q
+α : JetIndex n s
+hmax : ∀ w ∈ R.vars, w.1 = a → Finsupp.degree ↑w.2 ≤ Finsupp.degree ↑α
+k : ℕ := Fintype.card ((fun n q s => Fin q × JetIndex n s) n q (s + 1)) - (n + 1)
+Labels : Type :=
+  { e //
+    e (liftJetVariable (a, α)) = Sum.inr none ∧
+      ∀ (j : Fin n),
+        (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = Finsupp.degree ↑α + 1 }
+z : (fun n q s => Fin q × JetIndex n s) n q (s + 1) → ℝ
+hz : z ∈ rawCriticalFiber R ((pderiv (a, α)) R)
+c : Fin n ↪ { h // h.1 = a ∧ Finsupp.degree ↑h.2 = Finsupp.degree ↑α + 1 }
+hc : ((highestShiftMatrix R a α z).submatrix id ⇑c).det ≠ 0
+c' : Fin n ↪ (fun n q s => Fin q × JetIndex n s) n q (s + 1) :=
+  c.trans (Function.Embedding.subtype fun h => h.1 = a ∧ Finsupp.degree ↑h.2 = Finsupp.degree ↑α + 1)
+hell : liftJetVariable (a, α) ∉ range ⇑c'
+e :
+  (fun n q s => Fin q × JetIndex n s) n q (s + 1) ≃
+    Fin (Fintype.card ((fun n q s => Fin q × JetIndex n s) n q (s + 1)) - (n + 1)) ⊕ Option (Fin n)
+he : e (liftJetVariable (a, α)) = Sum.inr none
+hep : ∀ (j : Fin n), e (c' j) = Sum.inr (some j)
+hinv : ∀ (j : Fin n), e.symm (Sum.inr (some j)) = ↑(c j)
+hhigh :
+  ∀ (j : Fin n),
+    (e.symm (Sum.inr (some j))).1 = a ∧ Finsupp.degree ↑(e.symm (Sum.inr (some j))).2 = Finsupp.degree ↑α + 1
+hmatrix : (eliminationMatrix e R).map ⇑(eliminationEval e z) = (highestShiftMatrix R a α z).submatrix id ⇑c
+⊢ ((eliminationEval e z).mapMatrix (eliminationMatrix e R)).det ≠ 0
+Some required targets logged failures:
+- GenericRigidity.Exceptional.ClosedCriticalDimension
+error: build failed

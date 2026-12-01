@@ -1,0 +1,3 @@
+# Finite independent pencil tests
+
+For an arbitrary index type I and linear functionals L : I → E* on a finite-dimensional real vector space E, let H be their common kernel. The output is an injection from Fin (finrank ℝ (E ⧸ H)) into I, giving independent selected functionals with the same common kernel H. An index type can be a subtype of covectors in any specified nonempty basic open. Zero tests are allowed, including the case H=E where the selected family is empty. This consumes supplied functionals and does not construct a determinant or the graph pencils. Main mathlib inputs at fc4f59e5 are exists_linearIndependent', coe_dualCoannihilator_span and finrank_add_finrank_dualCoannihilator_eq in Dual/Lemmas.

@@ -1,0 +1,3 @@
+# Hausdorff dimension of the raw exceptional locus
+
+`rawCriticalFiber R S` is the set cut out by evaluation of the lifted R = 0, lifted S ≠ 0 and all n total derivatives of R = 0 in the next-order fiber. Its topological closure is definitionally `criticalBadFiber R S`. For a maximal-order selected partial in its component the Hausdorff dimension of this raw set is at most the natural number q·choose(n+(s+1), n)−(n+1). The dependency `dimH_regular_level_le` gives this estimate from the smoothness and surjectivity of the prolonged equation checked in HighestOrderBlock. A separate corollary consumes the existential per-step witness shape of PolynomialDescent.

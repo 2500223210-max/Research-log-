@@ -1,0 +1,29 @@
+{
+  "main_theorem": "GenericRigidity.Gluing.genericMetricRigidity",
+  "source_blob": "9b2b7c4babfc221d3207050d3df72f44b9cd061a",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "observed_local_build": {
+    "exit_code": 0,
+    "jobs": 6448
+  },
+  "observed_local_all_project_audit": {
+    "exit_code": 0,
+    "declarations": 2553,
+    "modules": 160,
+    "seconds": 5.27
+  },
+  "evidence_status": "Observed local exact main axiom set; full published-tree imported-project allowlist independently passed remote CI. Complete fresh CI job log archived; detailed per-declaration remote reports are in artifact 15509076926. Original complete raw local logs remain unavailable.",
+  "published_source_commit": "6594ff332b77f2981d3176f32e38acd68c31c397",
+  "remote_ci": {
+    "run_id": 46685638161,
+    "conclusion": "success",
+    "audited_declarations": 2553,
+    "project_modules": 160,
+    "scope": "Transitive allowlist for all project declarations imported by the ordinary entry, including the final theorem's module.",
+    "receipt": "ci-stage8-evidence.json"
+  }
+}

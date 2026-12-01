@@ -1,0 +1,5 @@
+# FiniteMinorCover v1
+
+For a rectangular real matrix A : Matrix (Fin n) H ℝ of finite column set and surjective A.mulVec, exists_column_minor_of_surjective gives c : Fin n ↪ H with (A.submatrix id c).det ≠ 0. surjective_subset_minor_cover gives the corresponding finite indexed union for parameterized matrices.
+
+For J=Fin q × JetIndex n (s+1), H={h:J // h.1=a ∧ h.2.val.degree=α.val.degree+1}, highestShiftMatrix R a α z has entries ∑ w, if nextJetVariable i w = h.val then eval z (rename liftJetVariable (pderiv w R)) else 0. exists_highestShiftMinor selects c : Fin n ↪ H with nonzero square submatrix under the known maximum-order and selected-partial nonzero conditions. exists_equiv_fin_sum_option extends any embedding Fin n ↪ J and distinguished lower coordinate outside its range to J ≃ Fin (Fintype.card J-(n+1)) ⊕ Option (Fin n), prescribing its values at every selected column and distinguished lower coordinate. These are pointwise selection theorems; the index of possible choices in a finite ambient fiber is finite.

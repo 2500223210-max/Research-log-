@@ -1,0 +1,10 @@
+⚠ [5776/5777] Built GenericRigidity.Exceptional.AlgebraicClosureDimension (8.1s)
+warning: GenericRigidity/Exceptional/AlgebraicClosureDimension.lean:179:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Build completed successfully (5777 jobs).
