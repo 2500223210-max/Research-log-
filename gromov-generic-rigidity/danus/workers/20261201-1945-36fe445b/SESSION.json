@@ -15,5 +15,12 @@
   "paper_commit": "98f2a08cd9771f65dffec2af562e912dc3ec6385",
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
-  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "phase": "second_code_checkpoint_compiled",
+  "last_updated_at_utc": "2026-12-01T12:18:54.318043+00:00",
+  "latest_published_code_commit": "a14665f9279663657b4a04e735eb835655d1db75",
+  "latest_checked_coordination_commit": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "pull_request": "https://github.com/2500223210-max/Research-log-/pull/2",
+  "claimed_main_theorem_proved": false,
+  "entry_integration": "pending coordinator; isolated proposed import passed default lake build"
 }

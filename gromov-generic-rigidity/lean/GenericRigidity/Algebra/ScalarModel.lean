@@ -11,7 +11,7 @@ ordered distinct pairs for its symmetric mixed derivatives. -/
 
 @[expose] public noncomputable section
 
-namespace GenericRigidity.ScalarModel
+namespace GenericRigidity.Algebra.ScalarModel
 
 open MvPolynomial
 open scoped BigOperators
@@ -256,4 +256,4 @@ instance finiteGraphExponents (k : ℕ) : Finite (graphExponents (k := k)) := by
 instance finiteSolutionSpace (k : ℕ) : Module.Finite ℝ (solutionSpace k) :=
   Module.Finite.of_basis (basisRestrictSupport ℝ graphExponents)
 
-end GenericRigidity.ScalarModel
+end GenericRigidity.Algebra.ScalarModel

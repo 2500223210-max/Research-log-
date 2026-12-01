@@ -1,17 +1,54 @@
-# Handoff — first compiled code checkpoint
+# Handoff — second compiled checkpoint, publication in progress
 
-Session 20261201-1945-36fe445b is active. Branch: lean-jet-kernel-gluing-20261201-1945-36fe445b. Registration published as c34d7effa795384f67bf4e43f05e2650d6d00206. Initial base b52eb4c8b694dd35e5acd546be7b85e9e52b7b56; refreshed coordination a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497 is incorporated without editing the coordinator's files. Code-checkpoint SHA will be appended in the next publication record after GitHub returns it.
+Session `20261201-1945-36fe445b`; branch `lean-jet-kernel-gluing-20261201-1945-36fe445b`; draft PR [#2](https://github.com/2500223210-max/Research-log-/pull/2). Exactly three actual Astra-6.2 subagents worked on the registered complementary modules. All source work in this checkpoint is finished and frozen; no agent is claimed to be continuing in the background.
 
-## Checked deliverables
+## Published and fixed inputs
 
-Five owned Lean files: Jets/Ordinary, Jets/MetricPolynomial, Algebra/ScalarModel, Global/DenseGluing and the Complementary import aggregate. The exact proof scope, failures and reproducible evidence are in research/20261201-1945-36fe445b/checks/STAGE1.md and stage1-checked.json. All four mathematical modules compiled together with the latest foundation library (5894 jobs). All 88 audited named declarations use at most the standard three axioms; no sorry/admit/custom axiom. Each module has a different-author semantic review within this actual team.
+- Registration: `c34d7effa795384f67bf4e43f05e2650d6d00206`.
+- First code checkpoint: `a14665f9279663657b4a04e735eb835655d1db75`.
+- Second code checkpoint: exact checked source blobs and SHA256 hashes are in `research/20261201-1945-36fe445b/checks/stage2-checked.json`. The returned publication SHA will be appended by the next metadata commit.
+- Initial coordination base: `b52eb4c8b694dd35e5acd546be7b85e9e52b7b56`; refreshed main and coordination: `1010705ba72f34279b16ed3fb4cb489eb26f80db`.
+- Fixed paper: publication `98f2a08cd9771f65dffec2af562e912dc3ec6385`, blob `00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1`.
+- Lean 4.36.0 and mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`; no lake update.
 
-The ordinary jet dimension and arbitrary marked-point smooth realization are proved. The explicit scalar polynomial PDE solution space is proved, but the N+1 count and finite-jet truncation are next. The dense-gluing result proves one global isometry and translation once its explicit C1 frame hypotheses are supplied; derivative-frame construction remains next. Metric polynomials are actual formal derivations with finite-order support; their analytic identification and universal relation are open.
+## Completed mathematical scope
 
-## Integration status
+| Owned modules | Checked result | Boundary |
+| --- | --- | --- |
+| Jets/Ordinary and Jets/FiniteDeterminacy | Ordinary finite-jet dimension; smooth realization at arbitrary centers for every derivative ordering; bounded-degree polynomial determination and exact Taylor reconstruction; truncated model graph-system equivalence | No arbitrary smooth representative residual-invariance theorem |
+| Algebra/ScalarModel, ScalarDimension and FiniteJetKernel | Actual polynomial partial differential operator, exact monomial kernel and seven-family basis count; genuine LinearMap.ker of a finite residual map on ordinary jets linearly equivalent to that solution space; dimension n(n+1)/2=N+1 at every center | General geometric E_f row equivalence and generic rank-minor transfer remain open |
+| Jets/MetricPolynomial and Jets/MetricJet | Commuting formal total derivatives, Leibniz identity, finite source-order bounds, actual finite-coordinate metric polynomial with symmetry and exact evaluation compatibility | Analytic smooth pullback identification and universal relation not claimed |
+| Global/DenseGluing and Global/FrameFields | One global isometry and translation from a dense set of genuine local motion germs and spanning actual first/second chart derivatives; frames selected and constructed in the proof | Local motion from metric equality and derivative-span generic avoidance are premises still to be supplied |
 
-The new aggregate publicly imports every owned module and was actually built. Final project-entry import and CI cache updates belong to coordinator 20261201-1931-3f6a109a. Precise request is in STAGE1.md. They have not been silently edited. A current default-target CI success must not be cited as CI evidence for the new aggregate before that import is integrated. The full generic-rigidity theorem, bad-jet codimension/avoidance and local metric-symbol argument are not proved. No blueprint flags or historical facts were changed.
+The global implication allows noncompact sources and arbitrary smooth comparison maps, adds no immersion or closeness condition, and uses PreconnectedSpace to include the empty source. It uses the preferred chartAt convention; if avoidance uses another compatible chart, use an explicitly proved chart-change bridge or select a separately reviewed arbitrary-atlas propagation theorem. The complete generic-rigidity theorem is not proved.
 
-## Active next work
+## Machine evidence and semantic review
 
-Three Astra-6.2 agents continue in newly registered, separate modules: finite polynomial determinacy; exact scalar dimension; smooth inverse frame fields. Types are frozen before implementation. Their stage-1 modules remain unchanged. Root publishes code/checks and coordinates integration. Main/coordination/disputes/revocations will be refreshed before the next checkpoint as well.
+- Post-migration `lake build GenericRigidity GenericRigidity.Complementary`: passed, **5904 jobs**.
+- Default `lake build` in an isolated copy with only the proposed root import added: passed, **5904 jobs**.
+- Current `AllAxiomsStage2.lean`: passed, **157 named declarations**; 153 use a subset of propext/Classical.choice/Quot.sound and 4 use none. No unexpected axiom, sorry, admit or custom axiom in the ten owned project source files.
+- Exact current statement signatures, original log output, source hashes, boundary-case checks and reproduction commands: `checks/STAGE2.md`, `stage2-checked.json`, `stage2-signatures.log`, `stage2-axiom-summary.json`.
+- Actual different-author internal mathematical reviews are in the per-module REVIEW reports. Reversing the namespace-only migration recovers all six frozen source hashes exactly; two separate agent reviews record this. Internal review is not represented as outside Danus acceptance, and mathematical conclusion events retain `unverified` status.
+- Historical per-module audit inputs/logs describe the recorded pre-migration snapshots. Use `checks/AllAxiomsStage2.lean` to replay the current APIs.
+
+The first checkpoint's push CI run [46642004029](https://github.com/2500223210-max/Research-log-/actions/runs/46642004029) and PR CI run [46642113139](https://github.com/2500223210-max/Research-log-/actions/runs/46642113139) passed. They covered the unchanged default foundation target. They **do not** certify the new aggregate before coordinator entry integration. No new-module remote CI success is inferred from them.
+
+## Integration and concurrent ownership
+
+`GenericRigidity/Complementary.lean` publicly imports all nine mathematical modules and is actually built. The persistent shared `GenericRigidity.lean`, CI, topology, pullback, statement, congruence and blueprint remain coordinator-owned and unchanged. `checks/ENTRY_IMPORT.patch` supplies the exact tested import. Integration into the persistent root and remote CI remains pending the coordinator, not hidden as completed work.
+
+A refreshed full branch inventory found complementary sessions that had not appeared in initial main. Exact refs and reports are in `finite-determinacy/CONCURRENT_INTERFACES.md`, `NAMESPACE_REVIEW.md`, `frame-fields/INTEGRATION_REVIEW.md`, and `checks/REMOTE_GLUING_REFRESH.md`. No relevant new dispute or revocation was found at those snapshots, and no foreign code was imported or assumed. These overlapping proofs are an explicit independent implementation, not an ownership takeover.
+
+Fourteen direct name collisions were removed solely within our owned files: jet declarations now live under `GenericRigidity.Jets.Ordinary`; scalar model declarations under `GenericRigidity.Algebra.ScalarModel`. File paths are unchanged and colliding aliases are deliberately absent. Read `checks/NAMESPACE_MIGRATION.md` before consuming the new API. The other two jet teams' mutual Jets/Metric.lean path/name conflict was resolved by the latest owner's rename to Jets/MetricLeibniz.lean under GenericRigidity.Jets.Leibniz (dd31e2924b7a5c2cc4f8d8a454965b9aaf05bc61), read in the final refresh. A three-way merged build is not claimed.
+
+## Failure records and exact next steps
+
+`checks/STAGE2.md` records the actual simp timeout, dependent decision failure, audit namespace error, pinned theorem-name repair, public helper repair and direct HTTPS push credential failure, along with the successful alternatives. It also records why commuting a variable-coefficient graph operator with translation, using the total inverse off the invertible locus, or deriving global constancy from continuity alone would be invalid. No such shortcut was used. GitHub connector commits use expected-head non-force ref updates.
+
+1. Coordinator applies the tested aggregate import and configures/executes pinned CI coverage, then decides which overlapping APIs to standardize. No shared completion flag was set.
+2. Connect ordinary derivatives of arbitrary smooth functions to the formal metric map and to the finite graph residual. This is the next analytic interface; the current residual uses the canonical polynomial representative.
+3. Prove smooth invertible row-equivalence with E_f and rational jet dependence, then use the explicit model kernel to obtain the generic rank minor.
+4. Complete the symbol/Hessian-to-local-motion argument, bad-jet codimension and avoidance in the specified strong Whitney topology, and the smaller-target padding step. Finite-parameter perturbations remain a candidate route.
+5. Feed those proved premises into the selected global propagation theorem. The open-dense set and full n,q range are not replaced by conditional assumptions in any claimed final theorem.
+
+No new source assignment is claimed beyond the paths in TASK.md. This scoped checkpoint is ready for coordinator integration and independent review; the full theorem remains open.

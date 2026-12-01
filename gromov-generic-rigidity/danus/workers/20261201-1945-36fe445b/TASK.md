@@ -45,3 +45,11 @@ Stage 1 code is frozen for publication and cross-review. Its code hashes are rec
 - root retains metric polynomial and aggregate ownership. A further standard finite-coordinate identification may be added after freezing its interface in metric-polynomial/INTERFACE.md.
 
 The refreshed integration branch a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497 was merged without modifying the coordinator-owned modules. Its latest handoff and ownership were read. The project build plus Complementary target passed together (5894 jobs).
+
+Root additionally owns `lean/GenericRigidity/Jets/MetricJet.lean` and `research/20261201-1945-36fe445b/metric-jet/` in stage 2. It connects the fixed bounded formal coordinate ring to the existing finite OrdinaryJet coordinates. Exact types and nonclaims are frozen in metric-jet/INTERFACE.md.
+
+Stage-2 completion extension: scalar_kernel additionally owns `lean/GenericRigidity/Algebra/FiniteJetKernel.lean` and `research/20261201-1945-36fe445b/finite-jet-kernel/`. Using frozen FiniteDeterminacy and ScalarDimension, prove the linear finite-jet kernel form and its exact N+1 dimension. Define the tested subspace by the actual truncated graph residual equations on the unique Taylor representative; do not define it by the desired solution-space equality. Freeze the exact linear maps and prerequisites before implementation. General-jet E_f rank transfer and arbitrary smooth representative invariance remain independent obligations.
+
+## Concurrent-interface adjustment
+
+Read newly visible concurrent registrations and events at refs recorded in checks/NAMESPACE_MIGRATION.md and finite-determinacy/CONCURRENT_INTERFACES.md. Overlapping mathematical work is explicitly maintained as independent implementation, not a takeover. Namespace-only migration of our own colliding declarations is specified in NAMESPACE_MIGRATION.md before edits. No other branch source or shared import table is changed.

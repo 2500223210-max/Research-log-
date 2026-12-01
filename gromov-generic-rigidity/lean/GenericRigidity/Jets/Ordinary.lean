@@ -17,7 +17,7 @@ public import Mathlib.LinearAlgebra.Dimension.Constructions
 
 @[expose] public section
 
-namespace GenericRigidity.Jets
+namespace GenericRigidity.Jets.Ordinary
 
 open scoped BigOperators ContDiff
 
@@ -234,4 +234,4 @@ theorem exists_contDiff_realizing_jet_at (J : OrdinaryJet n q s) (c : Fin n → 
   simp only [partialWord_translate w (fun x => f x a), sub_self]
   exact partialWord_taylorPolynomial J a α w hw
 
-end GenericRigidity.Jets
+end GenericRigidity.Jets.Ordinary
