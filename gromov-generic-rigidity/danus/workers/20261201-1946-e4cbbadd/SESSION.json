@@ -53,19 +53,21 @@
     "lean/GenericRigidity/Exceptional/CombinedBadSet.lean",
     "lean/GenericRigidity/Exceptional/TranslatedJetAvoidance.lean",
     "lean/GenericRigidity/Gluing/FromCombinedAvoidance.lean",
-    "lean/GenericRigidity/Local/FinitePencilTests.lean"
+    "lean/GenericRigidity/Local/FinitePencilTests.lean",
+    "lean/GenericRigidity/Gluing/NonemptyChartCover.lean",
+    "lean/GenericRigidity/Gluing/CombinedWhitneyAssembly.lean"
   ],
   "integration_input_commit": "a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497",
   "latest_observed_main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "stage_completed_at_utc": "2026-12-01T12:11:03.904874+00:00",
   "publication_parent_commit": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
-  "published_code_commit": "6b73286e261ef24884c97e134b69c51a687f3e57",
+  "published_code_commit": "a897bc6968f0e4d8911031181109c26e014457fc",
   "pull_request_url": "https://github.com/2500223210-max/Research-log-/pull/5",
   "stage_scope": "Actual closed critical-fiber dimension, rank-coordinate relations and the combined closed exceptional fiber; finite-dimensional recovery avoidance criterion. Main generic rigidity and global strong density remain open.",
   "resumed_at_utc": "2026-12-01T12:21:11.802830+00:00",
   "continuation_directive": "Continue the same work until the full formalization is complete or the user stops it.",
   "jet_dependency_commit": "87df046f42e62460684752d3eba177b4ca66ab14",
-  "published_stage": 4,
+  "published_stage": 5,
   "latest_observed_jet_bridges": "2da5153ec9c4065a5936a2aa0a63c81468de29e3",
   "latest_observed_jet_algebra": "833c2b9",
   "latest_checked_stage": 5,
@@ -76,5 +78,8 @@
   "latest_observed_coordination": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "latest_observed_globalization": "5a283de",
   "stage5_checked_at_utc": "2026-12-01T13:45:58.285430+00:00",
-  "stage5_publication": "pending"
+  "stage5_publication": "confirmed",
+  "stage6_local_build": "passed6308",
+  "stage6_axiom_audit": "pending CI; interrupted local attempts retained",
+  "observed_full_proof_candidate": "71d3ad5aa1f0e0d1bdb33f4e1895bdd11e53a7d0"
 }

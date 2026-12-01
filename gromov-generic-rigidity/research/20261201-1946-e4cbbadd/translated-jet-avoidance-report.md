@@ -1,0 +1,5 @@
+# Parameter density for the explicit translated jet field
+
+The public theorem dense_avoiding_translatedJet proves dense parameter avoidance for the jet field b(x)+translateJet(x,a), for an arbitrary differentiable base field on an arbitrary subset. Actual Taylor translation by −x of the observed jet minus b(x) recovers a. The recovery map is differentiable on the full incidence domain, and the numerical strict inequality follows from the finite jet count when q>0. No perturbation extension or mapping-space topology enters this theorem.
+
+The successful targeted leaf build is recorded in stage6-consumers-attempt2.log (10s). The parallel sibling target FinitePencilTests failed in that run. This module had no errors or warnings. Earlier attempts needed explicit product projection domains and decomposition of the differentiability proof into typed maps so Lean could elaborate within its default heartbeat limit. Source SHA-256 9eb3f6a690974bd771b9b45e67113bdd488a94a5bc9421c5b1805126fa4d91a2. The coordinator will run the aggregate axiom audit.

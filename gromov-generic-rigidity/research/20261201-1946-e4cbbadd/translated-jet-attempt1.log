@@ -1,0 +1,26 @@
+✖ [5788/5789] Building GenericRigidity.Exceptional.TranslatedJetAvoidance (21s)
+trace: .> LEAN_PATH=/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/GenericRigidity/Exceptional/TranslatedJetAvoidance.lean -o /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/TranslatedJetAvoidance.olean -i /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Exceptional/TranslatedJetAvoidance.ilean -c /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/TranslatedJetAvoidance.c --setup /workspace/scratch/c6eebd08eb6a/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Exceptional/TranslatedJetAvoidance.setup.json --json
+error: GenericRigidity/Exceptional/TranslatedJetAvoidance.lean:36:46: Application type mismatch: The argument
+  differentiable_snd
+has type
+  @Differentiable ?m.279 ?m.280 (?m.281 × ?m.284) Prod.instAddCommGroup Prod.instModule instTopologicalSpaceProd ?m.284
+    NormedAddCommGroup.toAddCommGroup NormedSpace.toModule PseudoMetricSpace.toUniformSpace.toTopologicalSpace Prod.snd
+but is expected to have type
+  @Differentiable ?m.262 ?m.263 ?m.264 NormedAddCommGroup.toAddCommGroup NormedSpace.toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace ?m.267 NormedAddCommGroup.toAddCommGroup NormedSpace.toModule
+    PseudoMetricSpace.toUniformSpace.toTopologicalSpace ?m.276
+in the application
+  Differentiable.comp ?m.278 differentiable_snd
+error: GenericRigidity/Exceptional/TranslatedJetAvoidance.lean:37:10: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+error: GenericRigidity/Exceptional/TranslatedJetAvoidance.lean:15:0: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Some required targets logged failures:
+- GenericRigidity.Exceptional.TranslatedJetAvoidance
+error: build failed

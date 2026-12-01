@@ -1,0 +1,25 @@
+{
+  "full_audit_attempts": [
+    {
+      "log": "axioms-stage6-legacy-interrupted.log",
+      "exit_code": 130,
+      "outcome": "interrupted while no diagnostic output was returned; no theorem rejection or pass claimed"
+    },
+    {
+      "log": "axioms-stage6-j1-interrupted.log",
+      "exit_code": 130,
+      "outcome": "interrupted while no diagnostic output was returned; no theorem rejection or pass claimed"
+    },
+    {
+      "log": "axioms-stage6-no-setup-interrupted.log",
+      "exit_code": 130,
+      "outcome": "interrupted while no diagnostic output was returned; no theorem rejection or pass claimed"
+    },
+    {
+      "log": "axioms-stage6-setup-interrupted.log",
+      "exit_code": 130,
+      "outcome": "interrupted while no diagnostic output was returned; no theorem rejection or pass claimed"
+    }
+  ],
+  "delta_justification": "All247 old source hashes unchanged and audited in exact successful stage5 cloud CI; inspect each of11 additions transitively, then CI all-project audit on the published checkpoint. No need to repeat identical old proof audits locally."
+}

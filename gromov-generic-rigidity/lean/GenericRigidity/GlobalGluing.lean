@@ -35,6 +35,9 @@ public import GenericRigidity.Exceptional.RelationParameterAvoidance
 public import GenericRigidity.Exceptional.JetAmbientDimension
 public import GenericRigidity.Exceptional.PolynomialImageRelations
 public import GenericRigidity.Exceptional.CombinedBadSet
+public import GenericRigidity.Exceptional.TranslatedJetAvoidance
+public import GenericRigidity.Gluing.FromCombinedAvoidance
+public import GenericRigidity.Local.FinitePencilTests
 
 /-! Public entry point for the dense-motion and exceptional-symbol contribution.
 The generic avoidance theorem and the main generic rigidity theorem remain separate.
