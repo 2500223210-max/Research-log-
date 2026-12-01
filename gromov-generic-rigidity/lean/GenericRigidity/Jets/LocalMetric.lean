@@ -1,7 +1,8 @@
 module
 
 public import GenericRigidity.Jets.SmoothMetric
-public import Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension
+public import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
+public import Mathlib.Analysis.InnerProductSpace.EuclideanDist
 
 /-! The metric jet comparison on open coordinate domains. -/
 
@@ -177,8 +178,24 @@ theorem contDiffOn_jetAt (s : ℕ) {U : Set (Fin n → ℝ)} (hU : IsOpen U)
     hgf.symm.eventuallyEq_nhds.mono fun _ h => jetAt_eventuallyEq h
   exact ((contDiff_jetAt s hg).contDiffAt.congr_of_eventuallyEq hjet).contDiffWithinAt
 
+/-- Additivity of ordinary jets for maps smooth on an open coordinate domain. -/
+theorem jetAt_add_of_contDiffOn (s : ℕ) {U : Set (Fin n → ℝ)} (hU : IsOpen U)
+    {f g : (Fin n → ℝ) → Fin q → ℝ} (hf : ContDiffOn ℝ ∞ f U) (hg : ContDiffOn ℝ ∞ g U)
+    {x : Fin n → ℝ} (hx : x ∈ U) :
+    jetAt s (f + g) x = jetAt s f x + jetAt s g x := by
+  obtain ⟨F, hF, hFf⟩ := exists_contDiff_eventuallyEq_of_contDiffOn hU hf hx
+  obtain ⟨G, hG, hGg⟩ := exists_contDiff_eventuallyEq_of_contDiffOn hU hg hx
+  have hsum : F + G =ᶠ[𝓝 x] f + g := by
+    filter_upwards [hFf, hGg] with y hy hz
+    simp only [Pi.add_apply, hy, hz]
+  rw [← jetAt_eventuallyEq (s := s) hsum, ← jetAt_eventuallyEq (s := s) hFf,
+    ← jetAt_eventuallyEq (s := s) hGg]
+  exact jetAt_add s hF hG x
+
 end
 end GenericRigidity.Jets
+
+
 
 
 

@@ -127,7 +127,31 @@ names = [
     "GenericRigidity.Local.exists_affineJetMatching_of_finrank_ker_le",
     "GenericRigidity.polynomialGraphCombination_hessian",
     "GenericRigidity.polynomial_graph_hessian_span_iff",
-    "GenericRigidity.polynomial_graph_hessian_recovery"
+    "GenericRigidity.polynomial_graph_hessian_recovery",
+    "GenericRigidity.Jets.jetAt_add_taylorPolynomial",
+    "GenericRigidity.exists_differentiable_level_graph",
+    "GenericRigidity.exists_countable_differentiable_cover_of_regular_level",
+    "GenericRigidity.Jets.jetAt_add",
+    "GenericRigidity.Jets.jetAt_add_of_contDiffOn",
+    "GenericRigidity.Local.contDiff_euclideanMap",
+    "GenericRigidity.Local.vectorCoordinatePartials_comp_clm",
+    "GenericRigidity.Local.vectorCoordinatePartials_scalar",
+    "GenericRigidity.Local.euclideanMap_coordinatePartial_eq",
+    "GenericRigidity.Local.jetAt_eq_coordinatePartials",
+    "GenericRigidity.Local.span_coordinateDirections",
+    "GenericRigidity.Local.euclideanPartials_eq_of_affineJetMatching",
+    "GenericRigidity.Local.span_positiveJetEvaluations_of_span_derivatives",
+    "GenericRigidity.Local.exists_euclideanPartials_matching_of_residual",
+    "GenericRigidity.Local.exists_euclideanMotion_of_residual_chart",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow_mul_of_firstJet_zero",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_hessian",
+    "GenericRigidity.Local.MetricSymbol.exists_affine_pairing_field",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_hessian_at_base",
+    "GenericRigidity.Local.MetricSymbol.tangentCovector_tangentFrame_surjective",
+    "GenericRigidity.Local.MetricSymbol.exists_tangent_hessian_symbol",
+    "GenericRigidity.Local.MetricSymbol.coeff_symbolPolynomial",
+    "GenericRigidity.Local.MetricSymbol.eval_symbolPolynomial",
+    "GenericRigidity.Local.MetricSymbol.exists_nonzero_metric_symbol"
 ]
 if not names:
     raise SystemExit("No worker Lean declarations were listed")

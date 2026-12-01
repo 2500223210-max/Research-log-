@@ -38,6 +38,7 @@ structure DirectionalDerivatives (direction : ι → E) (chart : Set E) (f : E �
   second_eq : ∀ x ∈ chart, ∀ i j, dSecond i x (direction j) = second i j x
 
 /-- The directional derivative fields of a smooth function in fixed chart directions. -/
+@[expose]
 noncomputable def DirectionalDerivatives.ofContDiff {f : E → F}
     (direction : ι → E) (chart : Set E) (hf : ContDiff ℝ ∞ f) :
     DirectionalDerivatives direction chart f := by

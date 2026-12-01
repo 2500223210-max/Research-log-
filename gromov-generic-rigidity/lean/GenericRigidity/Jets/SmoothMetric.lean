@@ -287,8 +287,18 @@ theorem eval_inducedMetricJet_of_relation {f : (Fin n → ℝ) → Fin q → ℝ
     from funext (inducedMetricJet_eq_eval_metricJetFamily hf x)]
   simpa only [MvPolynomial.aeval_eq_eval] using h
 
+/-- Smooth coordinate jets are additive. -/
+theorem jetAt_add (s : ℕ) {f g : (Fin n → ℝ) → Fin q → ℝ}
+    (hf : ContDiff ℝ ∞ f) (hg : ContDiff ℝ ∞ g) (x : Fin n → ℝ) :
+    jetAt s (f + g) x = jetAt s f x + jetAt s g x := by
+  funext a α
+  simpa only [jetAt, Pi.add_apply] using
+    congrFun (coordinatePartials_add (f := fun y => f y a) (g := fun y => g y a)
+      ((contDiff_pi.mp hf) a) ((contDiff_pi.mp hg) a) α.val.toMultiset.toList) x
+
 end
 end GenericRigidity.Jets
+
 
 
 

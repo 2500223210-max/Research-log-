@@ -66,7 +66,6 @@ theorem translateJet_neg_left (x : Fin n → ℝ) (u : OrdinaryJet n q s) :
   rw [ht, shift_neg_shift, polynomialCoordinate_taylorPolynomial]
 
 
-
 /-- Evaluation of a Taylor polynomial is smooth jointly in its coefficient
 parameters and its coordinate argument. -/
 theorem contDiff_eval_taylorPolynomial_parameter :
@@ -90,12 +89,21 @@ theorem contDiff_eval_taylorPolynomial_parameter :
   exact (contDiff_pi.mp hx i).pow (α.val i)
 
 
-
 theorem contDiff_translateJet :
     ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
       translateJet z.1 z.2) := by
   exact (contDiff_jetAt_withParameter s contDiff_eval_taylorPolynomial_parameter).comp
     (contDiff_snd.prodMk contDiff_fst)
+
+theorem jetAt_add_taylorPolynomial
+    {u : Set (Fin n → ℝ)} (hu : IsOpen u)
+    {g : (Fin n → ℝ) → Fin q → ℝ} (hg : ContDiffOn ℝ ∞ g u)
+    {x : Fin n → ℝ} (hx : x ∈ u) (a : OrdinaryJet n q s) :
+    jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x =
+      jetAt s g x + translateJet x a := by
+  have hp : ContDiff ℝ ∞ (fun y b => eval y (taylorPolynomial a b)) :=
+    contDiff_pi.mpr fun b => contDiff_eval (taylorPolynomial a b)
+  exact jetAt_add_of_contDiffOn s hu hg hp.contDiffOn hx
 
 /-- For a smooth background map on a coordinate region, Taylor perturbations
 with arbitrarily small coefficient parameters avoid any bad subset that
@@ -113,7 +121,8 @@ theorem dense_avoiding_taylor_jet_of_cover
     (hcover : B ⊆ ⋃ i, f i '' v i)
     {d : ℕ} (hd : ∀ i, n + Module.finrank ℝ (E i) ≤ d)
     (hlt : d < Module.finrank ℝ (OrdinaryJet n q s)) :
-    Dense {a : OrdinaryJet n q s | ∀ x ∈ u, jetAt s g x + translateJet x a ∉ B} := by
+    Dense {a : OrdinaryJet n q s | ∀ x ∈ u,
+      jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B} := by
   classical
   have hjet := (contDiffOn_jetAt s hu hg).differentiableOn (by simp)
   have hr : DifferentiableOn ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
@@ -122,6 +131,14 @@ theorem dense_avoiding_taylor_jet_of_cover
     exact differentiable_fst.neg.differentiableOn.prodMk
       (differentiable_snd.differentiableOn.sub
         (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1))
+  have he : {a : OrdinaryJet n q s | ∀ x ∈ u,
+      jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B} =
+      {a | ∀ x ∈ u, jetAt s g x + translateJet x a ∉ B} := by
+    ext a
+    change (∀ x ∈ u, jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B) ↔ _
+    exact forall_congr' fun x => forall_congr' fun hx => by
+      rw [jetAt_add_taylorPolynomial hu hg hx a]
+  rw [he]
   refine GenericRigidity.dense_avoiding_of_parameter_recovery
     (fun x a => jetAt s g x + translateJet x a)
     (fun z : (Fin n → ℝ) × OrdinaryJet n q s => translateJet (-z.1) (z.2 - jetAt s g z.1))

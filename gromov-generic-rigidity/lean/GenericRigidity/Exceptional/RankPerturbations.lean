@@ -17,14 +17,14 @@ abbrev DerivativeRows (n : ℕ) := Fin n ⊕ Sym2 (Fin n)
 constant Hessian. The first block changes by the Hessian applied to the base
 point, and the second block is constant. -/
 @[expose] def translateQuadraticRows {n q : ℕ} (x : Fin n → ℝ)
-    (A : Matrix (DerivativeRows n) (Fin q) ℝ) :
-    Matrix (DerivativeRows n) (Fin q) ℝ :=
+    (A : (DerivativeRows n → Fin q → ℝ)) :
+    (DerivativeRows n → Fin q → ℝ) :=
   fun r a => match r with
     | .inl i => A (.inl i) a + ∑ j, x j * A (.inr (Sym2.mk i j)) a
     | .inr ij => A (.inr ij) a
 
 theorem translateQuadraticRows_neg_left {n q : ℕ} (x : Fin n → ℝ)
-    (A : Matrix (DerivativeRows n) (Fin q) ℝ) :
+    (A : (DerivativeRows n → Fin q → ℝ)) :
     translateQuadraticRows (-x) (translateQuadraticRows x A) = A := by
   ext r a
   cases r with
@@ -73,10 +73,12 @@ theorem dense_row_spanning_quadratic_perturbations {n q : ℕ} (hq : 0 < q)
     rankDeficient_eq_iUnion_range_rankChart
   have hr : DifferentiableOn ℝ (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
       translateQuadraticRows (-z.1) (z.2 - jet z.1)) (u ×ˢ B) := by
-    apply (contDiff_translateQuadraticRows.differentiable (by simp)).comp_differentiableOn
-    exact differentiable_fst.neg.differentiableOn.prodMk
-      (differentiable_snd.differentiableOn.sub
-        (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1))
+    simpa only [Function.comp_apply] using
+      ((contDiff_translateQuadraticRows (n := n) (q := q)).differentiable (by simp))
+        .comp_differentiableOn
+        (differentiable_fst.neg.differentiableOn.prodMk
+          (differentiable_snd.differentiableOn.sub
+            (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1)))
   have hd := dense_avoiding_of_parameter_recovery
     (fun x A => jet x + translateQuadraticRows x A)
     (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>

@@ -2,9 +2,12 @@ module
 
 public import GenericRigidity.Jets.Metric
 public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Algebra.MvPolynomial.Funext
 public import Mathlib.Analysis.Calculus.Deriv.Add
 public import Mathlib.Analysis.Calculus.Deriv.Mul
 public import Mathlib.Data.Finsupp.Weight
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.Tactic.Linarith
 public import Mathlib.Tactic.Positivity
 public import Mathlib.Tactic.Ring
 
@@ -391,5 +394,353 @@ theorem principalSymbol_metric_tangent {q : ℕ} (P : MvPolynomial (MetricVariab
   have hK' : (2 * (K+1 : ℝ)) ≠ 0 := by positivity
   exact (mul_eq_zero.mp h).resolve_left (mul_ne_zero hK' hK)
 
+/-- Ordinary coordinates of a power times a factor whose first jet vanishes. -/
+theorem polynomialCoordinate_linearForm_pow_mul_of_firstJet_zero (ξ : Fin n → ℝ)
+    (Q : SourcePolynomial n) (α : MultiIndex n) (hα : order α ≤ K + 1)
+    (hQ : ∀ β : MultiIndex n, order β ≤ 1 → polynomialCoordinate Q β = 0) :
+    polynomialCoordinate (linearForm ξ ^ K * Q) α = 0 := by
+  rw [polynomialCoordinate_mul]
+  apply Finset.sum_eq_zero
+  intro t ht
+  have ht' := Finset.mem_antidiagonal.mp ht
+  have heq := (order_add t.1 t.2).symm.trans (congrArg order ht')
+  by_cases h : order t.1 < K
+  · simp [polynomialCoordinate_linearForm_pow ξ K t.1 h.le, h.ne]
+  · rw [hQ t.2 (by omega)]
+    simp
+
+private theorem tensorJet_sub (H J : Sym2 (Fin n) → SourcePolynomial n) :
+    tensorJet (K := K) (fun p => H p - J p) = tensorJet H - tensorJet J := by
+  funext z
+  simp [tensorJet, coordinate_sub]
+
+/-- The pairing of a polynomial vector field with the first derivatives of a map. -/
+def pairingCovector {q : ℕ} (f V : Fin q → SourcePolynomial n) (i : Fin n) :
+    SourcePolynomial n :=
+  ∑ a, V a * pderiv i (f a)
+
+/-- The symmetrized second derivative paired against the vector field. -/
+def pairedSecondDerivatives {q : ℕ} (f V : Fin q → SourcePolynomial n) (i j : Fin n) :
+    SourcePolynomial n :=
+  ∑ a, V a * (pderiv i (pderiv j (f a)) + pderiv j (pderiv i (f a)))
+
+private theorem variationEntries_mul {q : ℕ} (f V : Fin q → SourcePolynomial n)
+    (φ : SourcePolynomial n) (i j : Fin n) :
+    variationEntries f (fun a => φ * V a) (Sym2.mk i j) =
+      pderiv i (φ * pairingCovector f V j) + pderiv j (φ * pairingCovector f V i) -
+        φ * pairedSecondDerivatives f V i j := by
+  simp only [variationEntries, Sym2.lift_mk, pderiv_mul, pairingCovector,
+    pairedSecondDerivatives, Finset.mul_sum, map_sum, ← Finset.sum_add_distrib,
+    ← Finset.sum_sub_distrib]
+  apply Finset.sum_congr rfl
+  intro a _
+  ring
+
+/-- The scalar metric variation for the target component numbered `b`. -/
+private theorem variationEntries_single {q : ℕ} (g : Fin q → SourcePolynomial n)
+    (b : Fin q) (φ : SourcePolynomial n) (i j : Fin n) :
+    variationEntries g (fun a => if a = b then φ else 0) (Sym2.mk i j) =
+      pderiv i φ * pderiv j (g b) + pderiv i (g b) * pderiv j φ := by
+  simp only [variationEntries, Sym2.lift_mk]
+  rw [Finset.sum_eq_single b]
+  · simp
+  · intro a _ hab
+    simp [hab]
+  · simp
+
+/-- The scalar Hessian with the second derivative of the common metric frame
+subtracted. If the pairing field is tangent at the base point and pairs with the
+first derivatives as `du`, its value there is the covariant Hessian. -/
+def correctedHessian {q : ℕ} (f V : Fin q → SourcePolynomial n) (u : SourcePolynomial n) :
+    Sym2 (Fin n) → SourcePolynomial n :=
+  Sym2.lift ⟨fun i j => C (1 / 2) *
+    (pderiv i (pderiv j u) + pderiv j (pderiv i u) - pairedSecondDerivatives f V i j),
+    fun i j => by simp only [pairedSecondDerivatives, add_comm]⟩
+
+private theorem variationEntries_difference {q : ℕ}
+    (f g V : Fin q → SourcePolynomial n) (b : Fin q) (φ : SourcePolynomial n) (i j : Fin n) :
+    variationEntries f (fun a => φ * V a) (Sym2.mk i j) -
+      variationEntries g (fun a => if a = b then φ else 0) (Sym2.mk i j) =
+    φ * (C 2 * correctedHessian f V (g b) (Sym2.mk i j)) -
+      pderiv i (φ * (pderiv j (g b) - pairingCovector f V j)) -
+      pderiv j (φ * (pderiv i (g b) - pairingCovector f V i)) := by
+  rw [variationEntries_single, variationEntries_mul]
+  simp only [correctedHessian, Sym2.lift_mk]
+  rw [← mul_assoc (C 2), ← map_mul, show (2 : ℝ) * (1 / 2) = 1 by norm_num,
+    map_one, one_mul]
+  simp only [mul_sub, map_sub, pderiv_mul]
+  ring
+
+/-- The relation gives a Hessian constraint for polynomial maps with a common
+metric jet. The polynomial field `V` only has to match `du` through first order,
+which is the amount of matching used in this test. -/
+theorem principalSymbol_metric_hessian {q : ℕ} (P : MvPolynomial (MetricVariable n K) ℝ)
+    (hP : aeval (metricJetFamily q K) P = 0) (f g V : Fin q → SourcePolynomial n) (b : Fin q)
+    (hm : tensorJet (K := K) (polynomialMetricEntries g) =
+      tensorJet (polynomialMetricEntries f))
+    (hV : ∀ i (α : MultiIndex n), order α ≤ 1 →
+      polynomialCoordinate (pderiv i (g b) - pairingCovector f V i) α = 0)
+    (ξ : Fin n → ℝ) :
+    principalSymbol (linearization P (tensorJet (polynomialMetricEntries f))) ξ
+      (fun p => polynomialCoordinate (correctedHessian f V (g b) p) 0) = 0 := by
+  let φ := linearForm ξ ^ K
+  let Hg := variationEntries g (fun a => if a = b then φ else 0)
+  let Hf := variationEntries f (fun a => φ * V a)
+  let H := correctedHessian f V (g b)
+  let L := linearization P (tensorJet (polynomialMetricEntries f))
+  have hHg : L (tensorJet Hg) = 0 :=
+    linearization_annihilates_metric_variation P hP g _ _ hm
+  have hHf : L (tensorJet Hf) = 0 :=
+    linearization_annihilates_metric_variation P hP f _ _ rfl
+  have hd : tensorJet (K := K) (fun p => Hf p - Hg p) =
+      tensorJet (fun p => φ * (C 2 * H p)) := by
+    funext z
+    obtain ⟨p, α⟩ := z
+    refine Sym2.inductionOn p (fun i j => ?_)
+    have he (i j : Fin n) :
+        polynomialCoordinate (pderiv i (φ * (pderiv j (g b) - pairingCovector f V j)))
+          α.val = 0 := by
+      rw [polynomialCoordinate_pderiv]
+      apply polynomialCoordinate_linearForm_pow_mul_of_firstJet_zero
+      · rw [order_add, order_single]
+        exact Nat.add_le_add_right α.property 1
+      · exact hV j
+    simp only [tensorJet, Hg, Hf, H, variationEntries_difference, coordinate_sub, he, sub_zero]
+  have ht : L (tensorJet (fun p => φ * (C 2 * H p))) = 0 := by
+    rw [← hd, tensorJet_sub, map_sub, hHg, hHf, sub_zero]
+  have ht' := principalSymbol_annihilates_hessian L ξ (fun p => C 2 * H p) ht
+  have hsym :
+      symbolJet (K := K) ξ (fun p => polynomialCoordinate (C 2 * H p) 0) =
+        (2 : ℝ) • symbolJet ξ (fun p => polynomialCoordinate (H p) 0) := by
+    funext z
+    simp only [symbolJet, coordinate_C_mul, Pi.smul_apply, smul_eq_mul]
+    split <;> ring
+  rw [principalSymbol, hsym, map_smul, smul_eq_mul] at ht'
+  exact (mul_eq_zero.mp ht').resolve_left (by norm_num)
+
+private theorem order_le_one_cases (α : MultiIndex n) (hα : order α ≤ 1) :
+    α = 0 ∨ ∃ i, α = Finsupp.single i 1 := by
+  by_cases h0 : α = 0
+  · exact Or.inl h0
+  · right
+    obtain ⟨i, hi⟩ : ∃ i, α i ≠ 0 := by
+      by_contra! h
+      apply h0
+      ext i
+      exact h i
+    have hdecomp : Finsupp.single i (α i) + α.erase i = α := Finsupp.single_add_erase i α
+    have horder := congrArg order hdecomp
+    rw [order_add, show order (Finsupp.single i (α i)) = α i from Finsupp.degree_single _ _] at horder
+    have hsingle : α i = 1 := by omega
+    have herase : α.erase i = 0 := order_eq_zero (by omega)
+    exact ⟨i, by simpa [hsingle, herase] using hdecomp.symm⟩
+
+/-- Match the scalar differential through first order by an affine polynomial
+field, with any prescribed compatible value at the base point. -/
+theorem exists_affine_pairing_field {q : ℕ} (f : Fin q → SourcePolynomial n)
+    (u : SourcePolynomial n) (A : Fin q → ℝ) (hspan : Function.Surjective (tangentCovector f))
+    (hA : ∀ i, tangentCovector f A i = polynomialCoordinate (pderiv i u) 0) :
+    ∃ V : Fin q → SourcePolynomial n,
+      (∀ a, polynomialCoordinate (V a) 0 = A a) ∧
+      ∀ i (α : MultiIndex n), order α ≤ 1 →
+        polynomialCoordinate (pderiv i u - pairingCovector f V i) α = 0 := by
+  classical
+  let target (j i : Fin n) := polynomialCoordinate (pderiv j (pderiv i u)) 0 -
+    ∑ a, A a * polynomialCoordinate (pderiv j (pderiv i (f a))) 0
+  choose B hB using fun j => hspan (target j)
+  let V : Fin q → SourcePolynomial n := fun a => C (A a) + linearForm (fun j => B j a)
+  have hVc (a : Fin q) : constantCoeff (V a) = A a := by
+    simp [V, linearForm]
+  have hV₀ (a : Fin q) : polynomialCoordinate (V a) 0 = A a := by
+    rw [polynomialCoordinate_zero, hVc]
+  have hV₁ (a : Fin q) (j : Fin n) : pderiv j (V a) = C (B j a) := by
+    simp [V, pderiv_linearForm]
+  refine ⟨V, hV₀, ?_⟩
+  intro i α hα
+  rcases order_le_one_cases α hα with h0 | ⟨j, hj⟩
+  · subst α
+    rw [coordinate_sub, sub_eq_zero, ← hA i]
+    simp [tangentCovector, pairingCovector, polynomialCoordinate_zero, hVc]
+  · subst α
+    rw [show Finsupp.single j 1 = (0 : MultiIndex n) + Finsupp.single j 1 by rw [zero_add],
+      ← polynomialCoordinate_pderiv]
+    simp only [map_sub, coordinate_sub, sub_eq_zero, pairingCovector, map_sum, pderiv_mul, hV₁]
+    have hb := congrFun (hB j) i
+    simp only [tangentCovector, target] at hb
+    simp only [polynomialCoordinate_zero] at hb
+    simp only [polynomialCoordinate_zero, map_sum, map_add, map_mul, constantCoeff_C,
+      Finset.sum_add_distrib, hVc]
+    linarith
+
+/-- The Hessian constraint depends on the value of the pairing field only.
+Choose this value in the tangent span to obtain the covariant Hessian. -/
+theorem principalSymbol_metric_hessian_at_base {q : ℕ}
+    (P : MvPolynomial (MetricVariable n K) ℝ) (hP : aeval (metricJetFamily q K) P = 0)
+    (f g : Fin q → SourcePolynomial n) (b : Fin q)
+    (hm : tensorJet (K := K) (polynomialMetricEntries g) =
+      tensorJet (polynomialMetricEntries f))
+    (hspan : Function.Surjective (tangentCovector f)) (A : Fin q → ℝ)
+    (hA : ∀ i, tangentCovector f A i = polynomialCoordinate (pderiv i (g b)) 0)
+    (ξ : Fin n → ℝ) :
+    principalSymbol (linearization P (tensorJet (polynomialMetricEntries f))) ξ
+      (fun p => polynomialCoordinate (correctedHessian f (fun a => C (A a)) (g b) p) 0) = 0 := by
+  obtain ⟨V, hV, hdu⟩ := exists_affine_pairing_field f (g b) A hspan hA
+  have hVc (a : Fin q) : constantCoeff (V a) = A a := by
+    rw [← polynomialCoordinate_zero, hV]
+  have hval : (fun p => polynomialCoordinate (correctedHessian f V (g b) p) 0) =
+      (fun p => polynomialCoordinate (correctedHessian f (fun a => C (A a)) (g b) p) 0) := by
+    funext p
+    refine Sym2.inductionOn p (fun i j => ?_)
+    simp [correctedHessian, pairedSecondDerivatives, polynomialCoordinate_zero, hVc]
+  rw [← hval]
+  exact principalSymbol_metric_hessian P hP f g V b hm hdu ξ
+
+/-- Express an ambient tangent vector in the source coordinate frame. -/
+def tangentFrame {q : ℕ} (f : Fin q → SourcePolynomial n) (weights : Fin n → ℝ) : Fin q → ℝ :=
+  fun a => ∑ i, weights i * polynomialCoordinate (pderiv i (f a)) 0
+
+/-- The Gram pairing on the tangent frame is surjective when the ambient pairing
+is surjective. In particular a compatible `A` can be chosen tangent. -/
+theorem tangentCovector_tangentFrame_surjective {q : ℕ} (f : Fin q → SourcePolynomial n)
+    (hspan : Function.Surjective (tangentCovector f)) :
+    Function.Surjective (fun weights => tangentCovector f (tangentFrame f weights)) := by
+  classical
+  let G : (Fin n → ℝ) →ₗ[ℝ] (Fin n → ℝ) :=
+    { toFun := fun weights => tangentCovector f (tangentFrame f weights)
+      map_add' := by
+        intro x y
+        funext i
+        simp [tangentCovector, tangentFrame, add_mul, Finset.sum_add_distrib]
+      map_smul' := by
+        intro c x
+        funext i
+        simp only [tangentCovector, tangentFrame, Pi.smul_apply, smul_eq_mul]
+        rw [Finset.mul_sum]
+        apply Finset.sum_congr rfl
+        intro a _
+        simp only [mul_assoc, ← Finset.mul_sum, RingHom.id_apply] }
+  change Function.Surjective G
+  apply LinearMap.injective_iff_surjective.mp
+  rw [← LinearMap.ker_eq_bot, Submodule.eq_bot_iff]
+  intro weights hweights
+  have hg : tangentCovector f (tangentFrame f weights) = 0 := hweights
+  have hp (A : Fin q → ℝ) :
+      ∑ i, weights i * tangentCovector f A i = ∑ a, tangentFrame f weights a * A a := by
+    simp only [tangentCovector, tangentFrame, Finset.mul_sum, Finset.sum_mul]
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro a _
+    apply Finset.sum_congr rfl
+    intro i _
+    ring
+  have hs : (∑ a, tangentFrame f weights a * tangentFrame f weights a) = 0 := by
+    rw [← hp, hg]
+    simp
+  have hzero (a : Fin q) : tangentFrame f weights a = 0 := by
+    have ha : tangentFrame f weights a * tangentFrame f weights a = 0 :=
+      (Finset.sum_eq_zero_iff_of_nonneg (fun a _ => mul_self_nonneg _)).mp hs a
+        (Finset.mem_univ a)
+    exact (mul_eq_zero.mp ha).elim id id
+  funext i
+  obtain ⟨A, hA⟩ := hspan (Pi.single i 1)
+  simpa [hA, hzero, Pi.single_apply, mul_ite] using hp A
+
+/-- Every component of a map with the same metric has an annihilated Hessian
+after correcting its second derivatives with a tangent ambient vector. -/
+theorem exists_tangent_hessian_symbol {q : ℕ} (P : MvPolynomial (MetricVariable n K) ℝ)
+    (hP : aeval (metricJetFamily q K) P = 0)
+    (f g : Fin q → SourcePolynomial n) (b : Fin q)
+    (hm : tensorJet (K := K) (polynomialMetricEntries g) =
+      tensorJet (polynomialMetricEntries f))
+    (hspan : Function.Surjective (tangentCovector f)) :
+    ∃ weights : Fin n → ℝ,
+      (∀ i, tangentCovector f (tangentFrame f weights) i =
+        polynomialCoordinate (pderiv i (g b)) 0) ∧
+      ∀ ξ, principalSymbol (linearization P (tensorJet (polynomialMetricEntries f))) ξ
+        (fun p => polynomialCoordinate
+          (correctedHessian f (fun a => C (tangentFrame f weights a)) (g b) p) 0) = 0 := by
+  obtain ⟨weights, hweights⟩ := tangentCovector_tangentFrame_surjective f hspan
+    (fun i => polynomialCoordinate (pderiv i (g b)) 0)
+  refine ⟨weights, congrFun hweights, ?_⟩
+  exact principalSymbol_metric_hessian_at_base P hP f g b hm hspan _ (congrFun hweights)
+
+/-- Symbol polynomial for one metric component. Each power records an exact-order
+coordinate of the linearization, with no multiplicity for a symmetric pair. -/
+def symbolPolynomial (P : MvPolynomial (MetricVariable n K) ℝ)
+    (m : MetricJetEntries n K) (p : Sym2 (Fin n)) : SourcePolynomial n :=
+  ∑ α : JetIndex n K, if order α.val = K then
+    monomial α.val (eval m (pderiv (p, α) P)) else 0
+
+theorem coeff_symbolPolynomial (P : MvPolynomial (MetricVariable n K) ℝ)
+    (m : MetricJetEntries n K) (p : Sym2 (Fin n)) (α : JetIndex n K) (hα : order α.val = K) :
+    (symbolPolynomial P m p).coeff α.val = eval m (pderiv (p, α) P) := by
+  classical
+  let c : JetIndex n K → SourcePolynomial n := fun β => if order β.val = K then
+    monomial β.val (eval m (pderiv (p, β) P)) else 0
+  change (∑ β, c β).coeff α.val = _
+  calc
+    _ = ∑ β, (c β).coeff α.val := MvPolynomial.coeff_sum Finset.univ c α.val
+    _ = _ := by
+      rw [Finset.sum_eq_single α]
+      · simp [c, hα]
+      · intro β _ hβα
+        by_cases hβ : order β.val = K
+        · simp [c, hβ, coeff_monomial, show β.val ≠ α.val from fun h => hβα (Subtype.ext h)]
+        · simp [c, hβ]
+      · simp
+
+theorem eval_symbolPolynomial (P : MvPolynomial (MetricVariable n K) ℝ)
+    (m : MetricJetEntries n K) (p : Sym2 (Fin n)) (ξ : Fin n → ℝ) :
+    eval ξ (symbolPolynomial P m p) =
+      principalSymbol (linearization P m) ξ (Pi.single p 1) := by
+  classical
+  simp only [symbolPolynomial, map_sum, principalSymbol, linearization, LinearMap.coe_mk,
+    AddHom.coe_mk, Fintype.sum_prod_type]
+  rw [Finset.sum_eq_single p]
+  · apply Finset.sum_congr rfl
+    intro α _
+    by_cases h : order α.val = K
+    · simp [h, symbolJet, covectorPower, eval_monomial,
+        Finsupp.prod_fintype, mul_comm]
+    · simp [h, symbolJet]
+  · intro r _ hr
+    apply Finset.sum_eq_zero
+    intro α _
+    simp [symbolJet, Pi.single_eq_of_ne hr]
+  · simp
+
+/-- A nonzero pullback of a highest-order partial yields a jet where the
+corresponding principal symbol is nonzero as a polynomial in the covector. -/
+theorem exists_nonzero_metric_symbol {q : ℕ}
+    (P : MvPolynomial (MetricVariable n K) ℝ) (z : MetricVariable n K)
+    (hz : order z.2.val = K) (hP : aeval (metricJetFamily q K) (pderiv z P) ≠ 0) :
+    ∃ u : OrdinaryJet n q (K+1), ∃ ξ : Fin n → ℝ,
+      let m : MetricJetEntries n K :=
+        fun r => eval (Function.uncurry u) (metricJetFamily q K r)
+      principalSymbol (linearization P m) ξ (Pi.single z.1 1) ≠ 0 := by
+  classical
+  have h₁ : ∃ v : JetVariable n q (K+1) → ℝ,
+      eval v (aeval (metricJetFamily q K) (pderiv z P)) ≠ 0 := by
+    by_contra! h
+    exact hP (MvPolynomial.funext fun v => by simpa using h v)
+  obtain ⟨v, hv⟩ := h₁
+  let u : OrdinaryJet n q (K+1) := fun a α => v (a, α)
+  let m : MetricJetEntries n K := fun r => eval (Function.uncurry u) (metricJetFamily q K r)
+  have hm : eval m (pderiv z P) ≠ 0 := by
+    have huv : Function.uncurry u = v := by funext ⟨a, α⟩; rfl
+    simpa only [m, huv, ← aeval_eq_eval, ← comp_aeval_apply] using hv
+  have hpoly : symbolPolynomial P m z.1 ≠ 0 := by
+    intro h
+    apply hm
+    rw [← coeff_symbolPolynomial P m z.1 z.2 hz, h, coeff_zero]
+  have h₂ : ∃ ξ : Fin n → ℝ, eval ξ (symbolPolynomial P m z.1) ≠ 0 := by
+    by_contra! h
+    exact hpoly (MvPolynomial.funext fun ξ => by simpa using h ξ)
+  obtain ⟨ξ, hξ⟩ := h₂
+  refine ⟨u, ξ, ?_⟩
+  change principalSymbol (linearization P m) ξ (Pi.single z.1 1) ≠ 0
+  rwa [← eval_symbolPolynomial]
+
 end
 end GenericRigidity.Local.MetricSymbol
+
