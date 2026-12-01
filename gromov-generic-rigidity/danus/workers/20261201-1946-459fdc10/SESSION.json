@@ -24,5 +24,13 @@
   "resumed_at_utc": "2026-12-01T12:32:55.801032+00:00",
   "active_task_key": "lean-local-motion-from-third-order-jets-and-polynomial-rank",
   "current_instruction": "Continue until the entire formalization is complete or the user explicitly stops; checkpoint reports do not end the task.",
-  "current_code_base": "1010705ba72f34279b16ed3fb4cb489eb26f80db"
+  "current_code_base": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "latest_checked_stage": 3,
+  "latest_checked_sources": "gromov-generic-rigidity/research/20261201-1946-459fdc10/sources-stage3.json",
+  "latest_checked_declarations": 58,
+  "new_checked_declarations": 30,
+  "latest_checked_scope": "conditional local motion from pointwise actual three-jet matches, standard metric chart transfer, and generic polynomial/rational matrix kernel rank",
+  "current_work": "scalar/ordinary jet bridges, polynomial prolonged row elimination, metric variation and principal-symbol tests, normal-Hessian recovery",
+  "draft_pr": "https://github.com/2500223210-max/Research-log-/pull/4",
+  "last_checked_at_utc": "2026-12-01T13:03:50.737802+00:00"
 }

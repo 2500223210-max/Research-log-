@@ -49,3 +49,26 @@ Three actual new gpt-6.2-astra agents work on complementary Section3 and finite-
 - Root owns lean/GenericRigidity/Local/FromJets.lean and LocalRigidity.lean public bundle, plus integration/review/session records. Root composes pointwise 3-jet linear matching with real frame construction, coefficient constancy and metric orthogonality to produce actual local motion germs. The subsequent local-jet algebra must prove the pointwise matching input; the full theorem is not assumed.
 
 Namespace for these new modules: GenericRigidity.LocalRigidity. Exact signatures are frozen in corresponding interface notes before consumption. Existing Globalization modules, other groups' files and coordinator-owned import/CI/blueprint remain preserved. Root handles git operations, publishes checkpoints, reassigns further open proofs, and does not terminate at module milestones.
+
+## Continuous follow-on ownership after the first local proofs
+
+The same three agents continue without ending the stage. Latest jet-kernel branch 9d26a4e explicitly leaves general E_f elimination and row equivalence open; its new SmoothCoordinates, SmoothResidual, GraphGeometry and JetCongruence ownership was read. Root does not alter those modules.
+
+- local_coefficients additionally owns `lean/GenericRigidity/Local/SpanningNeighborhood.lean` and spanning-interface/report notes: use a finite independent subfamily to prove the actual spanning condition persists near a point, then specialize to first/second derivatives.
+- local_orthogonality additionally owns `lean/GenericRigidity/Local/MetricSecondOrder.lean` and metric-second-order-interface/report notes: derive the genuine Koszul second/first inner-product identity from differentiated tangent Gram functions and transfer it across metric equality.
+- polynomial_rank additionally owns `lean/GenericRigidity/Local/RowElimination.lean` and row-elimination-interface/report notes: normalize a full-rank column matrix using a selected invertible square block; prove the residual/kernel equivalence and an actual cleared polynomial formula. Model geometry and jet prolongation remain with their registered owners.
+
+Registration/unchanged-foundation merge was published as 6fb1fe4aab0981b4e6c2e67a4199220dd0b5a970. Draft integration PR is https://github.com/2500223210-max/Research-log-/pull/4. These are active ownership notes, not completion claims.
+
+## Further explicit interfaces and owned paths
+
+Root additionally owns Local/Charts.lean (shared pullback to genuine chart Gram equality and local/global motion wrappers; compiled stage3), Local/HessianRecovery.lean (normal-Hessian representative plus constructed tangent lift gives ordinary first/second matching), their interface/report notes, and this session's evidence.
+
+The same active agents additionally own the following new paths and their matching named interface/report notes under this session's research directory:
+- local_coefficients: Local/ScalarToVector.lean, Local/HessianPencil.lean, Local/JetCoordinateEquiv.lean, Local/OrdinaryToWord.lean. Actual scalar finite-word jet span to one vector CLM; independent weighted-pencil polynomial calculation; explicit equivalence between the two published ordinary-jet representations; actual ordinary-jet to word-jet span transfer.
+- local_orthogonality: Local/TangentVariation.lean, Local/ComponentVariation.lean, Local/MetricVariationJets.lean, Local/PurePowerJets.lean, Local/MetricSymbolTests.lean. Construct inverse-Gram tangent lift and canonical correction, compute genuine tangent/component variations and all spatial jets, and evaluate the pure-power principal-order tests.
+- polynomial_rank: Local/PolynomialProlongation.lean, Local/TruncatedRowEquivalence.lean in addition to RowElimination.lean. Actual polynomial entries of the cleared prolonged residual on factorial-normalized Taylor jets; the truncated quotient unit argument and genuine row-system equivalence at the model.
+
+Coordination refresh: main a0db9dac09ea6ec01172ec5395abc9c8d91689c9, coordinator1010705, primary jet-algebra3d1c9bc24f120f00d380fc9cc2269d733cef6851 (codef4e0ff83), alternate jet-kernel9d26a4e704ec726d140f9ba49c6787352cdd5aaf, exceptional15ed2eb5d778726e734607acadde9fc5968a54e3. Their latest TASK/HANDOFF and new scopes were read. Coordinator now owns Pullback/Coordinates and Local/MetricVariation; primary jet group owns Jets/MetricVariation, Jets/MetricSymbol, GraphPencil, Local/JetElimination and Local/KernelTransfer. Mathematical overlap with some independent LocalRigidity proofs is explicitly acknowledged. No external path is taken over or edited, and no unpublished external proof is assumed. The coordinator may reuse/consolidate the distinct fixed implementations.
+
+The primary pipeline uses Jets.Basic/Taylor with Finsupp indices. PolynomialProlongation uses the independent Ordinary function-index representation; JetCoordinateEquiv explicitly proves the required representation equivalence. Frozen dependency blobs before reuse: primary Basic a3f92886e01930d941024dcdd94ed2e1181cb58d, Taylor9cccd070cd09b31dce4a2196c78b13b85812469a from87df046; alternate Ordinary37a7f08d7838531001e02b42a16f01e1d01c742d from9d26a4e. The dependency authors retain ownership. Before aggregate consumption, root will merge their published history unchanged and run a combined entry build.
