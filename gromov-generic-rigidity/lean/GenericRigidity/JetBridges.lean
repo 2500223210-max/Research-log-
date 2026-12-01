@@ -7,3 +7,4 @@ public import GenericRigidity.ScalarKernel
 public import GenericRigidity.Glue.Frames
 public import GenericRigidity.Exceptional.Rank
 public import GenericRigidity.Jets.RelationDimension
+public import GenericRigidity.Exceptional.RankDimension
