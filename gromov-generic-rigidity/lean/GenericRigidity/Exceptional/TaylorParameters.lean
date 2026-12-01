@@ -92,9 +92,13 @@ theorem contDiff_eval_taylorPolynomial_parameter :
 theorem contDiff_translateJet :
     ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
       translateJet z.1 z.2) := by
-  exact (contDiff_jetAt_withParameter s contDiff_eval_taylorPolynomial_parameter).comp
-    (contDiff_snd.prodMk contDiff_fst)
+  have hs : ContDiff ℝ ∞ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
+      (z.2, z.1)) := contDiff_snd.prodMk contDiff_fst
+  have hparam := contDiff_jetAt_withParameter (P := OrdinaryJet n q s) s
+    (contDiff_eval_taylorPolynomial_parameter (n := n) (q := q) (s := s))
+  exact hparam.comp hs
 
+set_option maxHeartbeats 800000 in
 theorem jetAt_add_taylorPolynomial
     {u : Set (Fin n → ℝ)} (hu : IsOpen u)
     {g : (Fin n → ℝ) → Fin q → ℝ} (hg : ContDiffOn ℝ ∞ g u)
@@ -108,6 +112,7 @@ theorem jetAt_add_taylorPolynomial
 /-- For a smooth background map on a coordinate region, Taylor perturbations
 with arbitrarily small coefficient parameters avoid any bad subset that
 admits the indicated countable low-dimensional cover. -/
+set_option maxHeartbeats 800000 in
 theorem dense_avoiding_taylor_jet_of_cover
     {ι : Type*} [Countable ι] {E : ι → Type*}
     [∀ i, NormedAddCommGroup (E i)] [∀ i, NormedSpace ℝ (E i)]
@@ -127,10 +132,15 @@ theorem dense_avoiding_taylor_jet_of_cover
   have hjet := (contDiffOn_jetAt s hu hg).differentiableOn (by simp)
   have hr : DifferentiableOn ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
       translateJet (-z.1) (z.2 - jetAt s g z.1)) (u ×ˢ B) := by
-    apply (contDiff_translateJet.differentiable (by simp)).comp_differentiableOn
-    exact differentiable_fst.neg.differentiableOn.prodMk
-      (differentiable_snd.differentiableOn.sub
-        (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1))
+    have htr : Differentiable ℝ (fun z : (Fin n → ℝ) × OrdinaryJet n q s =>
+        translateJet z.1 z.2) := contDiff_translateJet.differentiable (by simp)
+    have hdomain : MapsTo
+        (Prod.fst : (Fin n → ℝ) × OrdinaryJet n q s → (Fin n → ℝ))
+        (u ×ˢ B) u := fun _ hz => hz.1
+    have hjet' := hjet.comp differentiable_fst.differentiableOn hdomain
+    exact htr.comp_differentiableOn
+      (differentiable_fst.neg.differentiableOn.prodMk
+        (differentiable_snd.differentiableOn.sub hjet'))
   have he : {a : OrdinaryJet n q s | ∀ x ∈ u,
       jetAt s (g + fun y b => eval y (taylorPolynomial a b)) x ∉ B} =
       {a | ∀ x ∈ u, jetAt s g x + translateJet x a ∉ B} := by
@@ -140,6 +150,8 @@ theorem dense_avoiding_taylor_jet_of_cover
       rw [jetAt_add_taylorPolynomial hu hg hx a]
   rw [he]
   refine GenericRigidity.dense_avoiding_of_parameter_recovery
+    (ι := ι) (E := E) (F := OrdinaryJet n q s) (X := Fin n → ℝ)
+    (J := OrdinaryJet n q s) (d := d)
     (fun x a => jetAt s g x + translateJet x a)
     (fun z : (Fin n → ℝ) × OrdinaryJet n q s => translateJet (-z.1) (z.2 - jetAt s g z.1))
     u B ?_ hr f v hf hmem hcover ?_ hlt

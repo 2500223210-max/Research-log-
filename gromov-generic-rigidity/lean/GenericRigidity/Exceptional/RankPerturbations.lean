@@ -77,10 +77,13 @@ theorem dense_row_spanning_quadratic_perturbations {n q : ℕ} (hq : 0 < q)
         (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>
           translateQuadraticRows z.1 z.2) :=
       (contDiff_translateQuadraticRows (n := n) (q := q)).differentiable (by simp)
+    have hdomain : MapsTo
+        (Prod.fst : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) → (Fin n → ℝ))
+        (u ×ˢ B) u := fun _ hz => hz.1
+    have hjet' := hjet.comp differentiable_fst.differentiableOn hdomain
     exact htr.comp_differentiableOn
       (differentiable_fst.neg.differentiableOn.prodMk
-        (differentiable_snd.differentiableOn.sub
-          (hjet.comp differentiable_fst.differentiableOn fun _ hz => hz.1)))
+        (differentiable_snd.differentiableOn.sub hjet'))
   have hd := dense_avoiding_of_parameter_recovery
     (fun x A => jet x + translateQuadraticRows x A)
     (fun z : (Fin n → ℝ) × (DerivativeRows n → Fin q → ℝ) =>

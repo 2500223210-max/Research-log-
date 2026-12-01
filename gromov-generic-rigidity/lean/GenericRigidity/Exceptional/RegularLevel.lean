@@ -32,8 +32,11 @@ theorem exists_differentiable_level_graph
   let φ : X → X × Y := fun x => (x, ψ x)
   refine ⟨W ∩ Prod.fst ⁻¹' V, V, φ, hWo.inter (hVo.preimage continuous_fst),
     ⟨hzW, hzV⟩, hVo, hzV, ?_, ?_⟩
-  · exact differentiable_id.differentiableOn.prodMk (fun x hx =>
-      ((hVV hx).differentiableAt (by decide)).differentiableWithinAt)
+  · have hlocal : DifferentiableOn ℝ ψ V := by
+      intro x hx
+      have hpoint : ContDiffAt ℝ 1 ψ x := hVV hx
+      exact (hpoint.differentiableAt (by decide)).differentiableWithinAt
+    exact differentiable_id.differentiableOn.prodMk hlocal
   · intro p hp
     have hiff : f p = f z ↔ ψ p.1 = p.2 := hWW hp.1
     rw [hiff]

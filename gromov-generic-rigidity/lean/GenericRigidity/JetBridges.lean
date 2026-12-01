@@ -22,3 +22,16 @@ public import GenericRigidity.Jets.ParametricJet
 public import GenericRigidity.Local.JetMatching
 public import GenericRigidity.Local.HessianGraphPolynomial
 public import GenericRigidity.Local.JetMotion
+public import GenericRigidity.Exceptional.RankPerturbations
+public import GenericRigidity.Exceptional.TaylorParameters
+public import GenericRigidity.Exceptional.RegularLevel
+public import GenericRigidity.Exceptional.LocallyFinitePatch
+public import GenericRigidity.Exceptional.CompactPerturbation
+public import GenericRigidity.Exceptional.JetRankProjection
+public import GenericRigidity.Local.HessianPencil
+public import GenericRigidity.Local.MetricPencil
+public import GenericRigidity.Local.MetricJetSymbol
+public import GenericRigidity.Local.MetricHessianRecovery
+public import GenericRigidity.Local.RankMinor
+public import GenericRigidity.Local.EliminatedRows
+public import GenericRigidity.Jets.RelationGoodSet
