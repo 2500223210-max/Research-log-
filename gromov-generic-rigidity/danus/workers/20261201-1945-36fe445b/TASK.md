@@ -1,0 +1,36 @@
+# Complementary Lean implementation
+
+Session: 20261201-1945-36fe445b. Task key: `lean-ordinary-jet-scalar-kernel-dense-gluing`.
+Main observed: `c713617e4980869f8d6fe55b5250f2b26b25518d`.
+Coordination branch/base: `lean-formalization-20261201` / `b52eb4c8b694dd35e5acd546be7b85e9e52b7b56`.
+Implementation branch: `lean-jet-kernel-gluing-20261201-1945-36fe445b`.
+Paper: `98f2a08cd9771f65dffec2af562e912dc3ec6385`, blob `00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1` (hash checked locally; complete text read).
+Lean 4.36.0, mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`; no lake update.
+
+## Ownership
+
+Three actual gpt-6.2-astra subagents are requested for this session. They will share this session's branch and registration, without impersonating separate reviewers.
+
+- ordinary_jets: `lean/GenericRigidity/Jets/Ordinary.lean`; corresponding notes under this session's research/ordinary-jets/.
+- scalar_kernel: `lean/GenericRigidity/Algebra/ScalarModel.lean`; notes under research/scalar-kernel/.
+- dense_gluing: `lean/GenericRigidity/Global/DenseGluing.lean`; notes under research/dense-gluing/.
+- root: `lean/GenericRigidity/Complementary.lean`, optionally `lean/GenericRigidity/Jets/MetricPolynomial.lean`, this session's records and research/checks/.
+
+All paths are relative to gromov-generic-rigidity. No ownership of existing Topology, Pullback, Statement, Congruence, root GenericRigidity.lean, CI or blueprint. The coordinator owns integration imports. This team will provide an importable aggregate and exact integration request in HANDOFF, and will build both the default library and the new aggregate. A pending root import will remain explicitly pending.
+
+## Interface version 0: expected declarations, before implementation
+
+1. Ordinary coordinate jets: finite multi-indices `alpha : Fin n -> Nat` with total degree <= s; ordinary derivative data, with factorial-normalized Taylor coefficients in standard `MvPolynomial`. Expected lemmas: finite representation and coordinate projection, exact Taylor coefficient recovery and injectivity, then derivative/Taylor realization as supported by actual mathlib APIs. A formal coefficient identity is not yet smooth derivative realization. Keep these distinctions explicit. No dependencies on shared topology.
+2. Scalar model: use standard `MvPolynomial` on variables x_i, A, B and standard polynomial partial derivatives, or explicitly documented coefficient diagonalization before the bridge is proved. Expected identities: on multiaffine monomials, the actual operator `2 sum x_i*x_j*partial_i*partial_j - sum A*x_i*partial_A*partial_i + A*B*partial_A*partial_B` has eigenvalue `d*(d-1)-a*d+a*b`; zero-eigenvalue classification and finite-dimensional kernel statement. Do not present a diagonal surrogate as the differential operator without proving the bridge.
+3. Dense gluing: standard normed-space/manifold calculus and continuity. Expected bridge: a C1 map whose derivative vanishes on a dense set has zero derivative everywhere and is constant on a preconnected domain; agreement of continuous local frame fields on a dense subset extends globally. Clearly distinguish these general tools from construction of derivative frames and the full global-motion theorem.
+4. Root metric-polynomial task, if time permits: universal finite Leibniz formula in ordinary jet coordinates, with explicit source-order bounds and polynomial evaluation; no claim of algebraic dependence/minimality until proved.
+
+Each agent must freeze precise Lean declaration types and prerequisites in its own notes before making dependent implementations. Interface changes are versioned in these notes. Initial signatures above are intended scopes, not assumptions or completed facts.
+
+## Collaboration review
+
+Read latest main/coordination refs, all required rules, coordinator SESSION/TASK/HANDOFF, coordinator plan events, article handoff, and revocation logs on 2026-12-01. New fact revocation log is absent; legacy revocations concern three older bibliographic endpoints. No currently registered Lean owner claims these new modules. Historic STATUS is not a live progress report. Registration is not a lock and silence never transfers ownership.
+
+## Acceptance and limits
+
+Real pinned compilation, axiom inspection, and paper correspondence are recorded separately. No sorry/admit/custom axioms in completed code. Preserve n >= 2, all target dimensions, arbitrary smooth comparison maps, noncompact sources, and strong Whitney scope in any claimed contribution to the final target. Intermediate algebra and calculus lemmas may be more general, but are not the final theorem. We will not alter old papers or old research directories.
