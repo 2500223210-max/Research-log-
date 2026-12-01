@@ -1,0 +1,4 @@
+'GenericRigidity.Local.ScalarManifold.local_signed_motion_in_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Local.ScalarManifold.local_signed_motion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+import GenericRigidity.Local.ScalarTarget
+
+#print axioms GenericRigidity.Local.ScalarTarget.local_motion_of_fderiv_products
+#print axioms GenericRigidity.Local.ScalarTarget.local_motion_of_pullbackMetric

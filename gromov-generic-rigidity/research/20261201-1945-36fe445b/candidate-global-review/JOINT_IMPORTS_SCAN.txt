@@ -1,0 +1,19 @@
+closure sizes 130 160 common 82
+PATH GenericRigidity 4661d77ec35fefffc94269d35355af4a99f8f153 260d47e03c7c3e2c1b24e0b8ea4f4ea2d3cecbba
+  imports only primary []
+  imports only candidate ['GenericRigidity.BridgeLocalRigidity']
+  clients primary []
+  clients candidate []
+PATH GenericRigidity.JetAlgebra b960a5fd3f3876a4ed21785fad3ac1146e8df52a 855006675dd8cc1d1af445d5a9acfc73441fdb18
+  imports only primary ['GenericRigidity.GraphConstraints', 'GenericRigidity.GraphElimination', 'GenericRigidity.GraphKernel', 'GenericRigidity.GraphMinorRows', 'GenericRigidity.GraphNormal', 'GenericRigidity.GraphPencil', 'GenericRigidity.Jets.CriticalSymbol', 'GenericRigidity.Jets.CriticalTruncation', 'GenericRigidity.Jets.GramHessian', 'GenericRigidity.Jets.HessianSymbol', 'GenericRigidity.Jets.LocalSmoothJet', 'GenericRigidity.Jets.MetricSymbol', 'GenericRigidity.Jets.MetricVariation', 'GenericRigidity.Jets.MetricZeroOrder', 'GenericRigidity.Jets.NormalHessian', 'GenericRigidity.Jets.PolynomialTruncation', 'GenericRigidity.Jets.Prolongation', 'GenericRigidity.Jets.SymbolPolynomial', 'GenericRigidity.Local.EliminationKernel', 'GenericRigidity.Local.JetElimination', 'GenericRigidity.Local.KernelTransfer', 'GenericRigidity.Local.PencilPolynomial', 'GenericRigidity.Local.PencilSymbol', 'GenericRigidity.Local.ProlongedElimination', 'GenericRigidity.ScalarSmoothJet']
+  imports only candidate []
+  clients primary ['GenericRigidity']
+  clients candidate ['GenericRigidity']
+PATH GenericRigidity.Local.HessianPencil 5fe4ff8ac90b47c1d3af9f25130f6fe3ead15bc6 2793d800d3f89be5e2cf72e640b07219a551eba6
+  imports only primary []
+  imports only candidate ['GenericRigidity.Local.HessianSymbol']
+  clients primary ['GenericRigidity.LocalRigidity']
+  clients candidate ['GenericRigidity.BridgeLocalRigidity', 'GenericRigidity.Local.MetricPencil']
+NAME GenericRigidity.Local.DerivativeRow ['GenericRigidity.Local.JetElimination'] ['GenericRigidity.Local.GraphResidualWitness']
+NAME GenericRigidity.Local.affineJetFamily_linearIndependent ['GenericRigidity.Local.KernelTransfer'] ['GenericRigidity.Local.JetMatching']
+NAME GenericRigidity.Local.constantOneJet ['GenericRigidity.Local.KernelTransfer'] ['GenericRigidity.Local.JetMotion']

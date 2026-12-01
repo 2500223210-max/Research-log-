@@ -1,0 +1,17 @@
+'GenericRigidity.Algebra.PrimaryModelKernel.PrimaryResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.residualEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.mem_kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.kernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.finrank_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.scalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.scalarJet_transport_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.residual_scalarJet_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelKernel.eliminated_vanishes_iff_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

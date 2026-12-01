@@ -1,0 +1,10 @@
+{
+  "commit": "7b4279540923b975508c75df963c3e57c1656076",
+  "tree": "c465e8104e95f7cc39c47f9e118acc2b441e620a",
+  "parent": "225c21809325c26a7e738d9aeea32c1d23935131",
+  "verified_at_utc": "2026-12-01T14:56:03.650192+00:00",
+  "all_changed_entries_match": 33,
+  "all56_implementation_source_hashes_unchanged": true,
+  "full_theorem_verified_source": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "force": false
+}

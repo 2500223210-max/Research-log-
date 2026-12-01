@@ -1,0 +1,7 @@
+import GenericRigidity.Jets.PullbackCoordinates
+
+open GenericRigidity.Jets.Ordinary
+
+#print axioms contDiff_euclideanCoordinates
+#print axioms pullbackMetric_flat_coordinate
+#print axioms formalMetricJet_pullbackMetric_flat

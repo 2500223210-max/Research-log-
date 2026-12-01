@@ -1,0 +1,5 @@
+import GenericRigidity.Jets.PrimaryPullback
+
+#print axioms GenericRigidity.Jets.Ordinary.primaryMetricJet_pullbackMetric_flat
+#print axioms GenericRigidity.Jets.Ordinary.eval_primaryMetricJetPoly_pullbackMetric_flat
+#print axioms GenericRigidity.Jets.Ordinary.primaryMetricJet_eq_of_pullbackMetric_eq_flat

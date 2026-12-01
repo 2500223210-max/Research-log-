@@ -1,0 +1,13 @@
+import GenericRigidity.Jets.LocalGerms
+
+#print axioms GenericRigidity.Jets.Ordinary.coordinatePartial_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.partialWord_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.smoothJetAt_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.graphScalarJet_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.exists_global_smooth_of_contDiffOn
+#print axioms GenericRigidity.Jets.Ordinary.smoothGraphL_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.smoothGraphResidual_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.smoothMetricCoefficient_congr_germ
+#print axioms GenericRigidity.Jets.Ordinary.smoothGraphResidual_eq_finiteGraphResidual_on
+#print axioms GenericRigidity.Jets.Ordinary.localResidualJets_eq_ker
+#print axioms GenericRigidity.Jets.Ordinary.formalMetricJet_smoothJetAt_on

@@ -1,0 +1,256 @@
+{
+  "frozen_at_utc": "2026-12-01T13:52:26.114288+00:00",
+  "stage4_published": "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+  "primary_merged": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
+  "source_parent": "bdf999afa7fa49eaaa1e942a2b0272c5d19f9451",
+  "source_count": 49,
+  "sources": {
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary.lean": {
+      "sha256": "71bb0d7d8a114e13c123da1ac6b02095f4048d5bf44d5854c4599ada148b306a",
+      "git_blob": "37a7f08d7838531001e02b42a16f01e1d01c742d",
+      "lines": 237
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricPolynomial.lean": {
+      "sha256": "3f8d71afd102ce4dc46037ffaccd468fd02c02d0e3cd648a22f5b69ba0a1f6c7",
+      "git_blob": "15c439caf4ef88d68427310fe70db3948f41e6a6",
+      "lines": 181
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarModel.lean": {
+      "sha256": "40a4986d2de6cc6b8696d514f25380a879b147e719c5f0298a9c74c1991fae48",
+      "git_blob": "8a458c255614e1c328c4e0b9aa8611a9f7114fd1",
+      "lines": 259
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/DenseGluing.lean": {
+      "sha256": "dd23ff26841e6fffdc5235dc4cd8174ab56ecdd63d65081f79167e72f0f093af",
+      "git_blob": "6de073d9f46e67d9dc3ea17cf451e59f3d047fa7",
+      "lines": 178
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/FiniteDeterminacy.lean": {
+      "sha256": "3b843603a32defbb4c782eea03183eddeb5d1365eb974c13532ac7b00139cacd",
+      "git_blob": "6d4fdf698e324711dbbe9b3613b6dfe9881abfd8",
+      "lines": 251
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ScalarDimension.lean": {
+      "sha256": "a4050fd0cb0c76c77284d592ade65f5148801ed914625820a6217961ca784fa2",
+      "git_blob": "d9d31a6bd9f2fff20bdc1c30b06cadcd4f6f4926",
+      "lines": 140
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/FrameFields.lean": {
+      "sha256": "75064f6bbcd9f8bd10436aa8f092d7a36bdeb9af7d2e0b3c3f3a5a8b6df827d8",
+      "git_blob": "ddcef02fbb367447743edb41a2eddfe93c50fc0a",
+      "lines": 222
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricJet.lean": {
+      "sha256": "c17d17baac4b4e39b74addc60df24905ca72c5d1159a52ecf1f45f78a1ffcd7e",
+      "git_blob": "54ef9f866d2105575870f113a21573e9cd8b6bb1",
+      "lines": 114
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/FiniteJetKernel.lean": {
+      "sha256": "132afd7529bba0e61438c9ed6dfc43c0f686642636e89bb850eb7c1cc02e3a76",
+      "git_blob": "466da779d218e52121a6c0317fed1fa6e83b6179",
+      "lines": 139
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothCoordinates.lean": {
+      "sha256": "6289cab6c98828e96f10d5ce58b4d84cd229663a1c286ac676c33066b29e622f",
+      "git_blob": "f3cfed09e9dfd4869064e933a08ddd3d7aa28846",
+      "lines": 89
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetCongruence.lean": {
+      "sha256": "409786b0770e0daf20f65e5b7ab6821095f2f64f24ac8479c0b7e4279e4b620d",
+      "git_blob": "b48ffed02b34e6d4ba51669b0642e14c293ee945",
+      "lines": 174
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/SmoothResidual.lean": {
+      "sha256": "66911560a2eb3d413b88bc341d40deff142856c9426e411683207c19dc6e9b66",
+      "git_blob": "25c75907907dbf67711036cb824ed221f49ccf95",
+      "lines": 243
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary/SmoothMetric.lean": {
+      "sha256": "33c59cdf9a4b77822762642909545e9e87f5d4d9d597a3ba9fed1e480f12c6f0",
+      "git_blob": "5c66c81997adcd1b75442941985f95e9634dfb00",
+      "lines": 128
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/GraphGeometry.lean": {
+      "sha256": "30182bc7e834834a0a03599a46f997e1da087c731b8b45e7ba8726d7c9824015",
+      "git_blob": "b3fef77801cd5277807d2a8e6f6c04c6c24a9230",
+      "lines": 514
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/RowElimination.lean": {
+      "sha256": "0096016af0b4a7cab0d9f815579525766f6f0c27c36e9559ffc21b97408677ea",
+      "git_blob": "f903d2de488a47d7d8b7cc8adb59667d34cb10ed",
+      "lines": 109
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalGerms.lean": {
+      "sha256": "16ad6c4bf9a173da6350688c3b1e09199b5cb8edec98164774616260cac0ea0e",
+      "git_blob": "a103cc3e400b1df617751c51871a785518c20037",
+      "lines": 136
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MatrixVanishing.lean": {
+      "sha256": "ae3668f5b1b5072c58e015c4b84780f48146bcc3cd725f4294e4a4e2cd4543d4",
+      "git_blob": "c350f6c0014180954f6220af832d313fdd067ac4",
+      "lines": 169
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelElimination.lean": {
+      "sha256": "c17b5892b5bc8ea49eccb8efd6322d3c09ecda0aa42a6105caf5cd7f2517eaca",
+      "git_blob": "8463f511bbd54c6328daa80acf214e23a7d145d8",
+      "lines": 313
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryAdapter.lean": {
+      "sha256": "376769315b724bd6cfc7e311a4a75d59121e630dd60af10dfd385e3400c01ea6",
+      "git_blob": "0643c4ea3a3f21217b1e0568d47a7fb933caf519",
+      "lines": 71
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PullbackCoordinates.lean": {
+      "sha256": "0c10ee85b6a31630820a19a68e4549263995edd41398a62a592e4fb6ddc1182c",
+      "git_blob": "2f0ddd519d1c5f902052e62ebd8438b095a27088",
+      "lines": 60
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelKernelSpan.lean": {
+      "sha256": "3f92d9247bcfa1645c748e4a09feb8543407e5a20afe7b11e18520a6aaf19e16",
+      "git_blob": "36efbae361f17cc20b479adaa10f23ec0e3e4698",
+      "lines": 108
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelKernel.lean": {
+      "sha256": "af24bcbc6597cfa9796030f47d6281de52119dc65788f7fac20d876034c18002",
+      "git_blob": "807ac08d7784eae8d5915af3479c06acb2afcf4c",
+      "lines": 92
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricCompatibility.lean": {
+      "sha256": "a43bbe7b1b777abe9ab161fd9c0033afa5c09dadb91ca1dfec1c6d1f711535c4",
+      "git_blob": "9010bdce2325a1eed24387769f8724d50d230327",
+      "lines": 57
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryModelSpan.lean": {
+      "sha256": "4935d028af7de1d5e253255e1bdc47ec98388ab376396fbc213be352b7a16ac3",
+      "git_blob": "28d55d3caf03b006c6e13ad712081198a8ca16f6",
+      "lines": 61
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryPullback.lean": {
+      "sha256": "b9c8b6460eb06fda67b15a052e42808796bc68d4d93877bae0db0fe95866632f",
+      "git_blob": "1bfd348b0536680af806f0dfb875fc820dcf4649",
+      "lines": 51
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanModel.lean": {
+      "sha256": "1e8b8c24708b359f7e6b5df2795daccaf603d875141db0f1d2c7c0dbc01a4208",
+      "git_blob": "bcb0cab14742bb296cdca029a08890fc4329ad24",
+      "lines": 115
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/CanonicalModel.lean": {
+      "sha256": "778ea2687b02f8a1c43a88a82a929fe59d9b4688e5ac29fe1f442b08d3265f24",
+      "git_blob": "c56e1727ffcba425a6fe05b8fcc626020a76c6e4",
+      "lines": 103
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialParameters.lean": {
+      "sha256": "3e071285739d37b695a797a979584a8c4ae46d3772198dea2138fcb63bc4a848",
+      "git_blob": "5deeebb0cb439a0b4dd36c8796cfd6ab3c8b8ea2",
+      "lines": 104
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetEvaluation.lean": {
+      "sha256": "804c333e574c739ea878e65384629c0b7ed6ca14549e78b13a3ba2a8c2336f27",
+      "git_blob": "5863e286542842a02957aecb8dfa8b69e329f5f3",
+      "lines": 71
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialTrivialization.lean": {
+      "sha256": "3ab479e6f4544d1dae0bc7e3454b87c68a49adfbb49b7134bdbd51a38052982f",
+      "git_blob": "4c0151566a87aedd51d300c19568e8a7aff17bb4",
+      "lines": 85
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/BadParameterImage.lean": {
+      "sha256": "5ddc1e64c33aba22a790ee88fe6b86926c5096d7e35b0291a8c57a723cca4103",
+      "git_blob": "f26f643b4b3b0d41b880c0664263ff366689a85e",
+      "lines": 34
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/EuclideanSourceModel.lean": {
+      "sha256": "cb141b3088d2df590bb28b534f18a8998c8f70b8804f2b8afcbca776fe7dd1ed",
+      "git_blob": "af39f0740b551d011683623a837540333425f2b3",
+      "lines": 98
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/CoordinatorTaylorAdapter.lean": {
+      "sha256": "3f50978aa86460d9dbd982306ed3ec493976f4c6cd4a8ce09944b686d99826fd",
+      "git_blob": "e366553eef62c8adc92f0d1bc493845690b026d6",
+      "lines": 89
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/SaturationClosure.lean": {
+      "sha256": "62e27a686f6443e27edc84b825b86d6cd7300331fc0d77cdf77a6b05e14d4cb3",
+      "git_blob": "15a54af2e4599422daae7552e5e6c7283d4bf55b",
+      "lines": 66
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelCoefficientEquiv.lean": {
+      "sha256": "cb44b7ac51726bc06adb74e230a87b9deceee236945c553f9ace1240d2ddd6d1",
+      "git_blob": "76af4ae562c064be3026b4bf52d96f4674283317",
+      "lines": 54
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelWitness.lean": {
+      "sha256": "25074a4d20ccf8a9d0a75c865d6fb7138d952897059bd539bd4af7c941c496ca",
+      "git_blob": "2d3339fe578701334115ce060a7a5a3b826d0af0",
+      "lines": 43
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularZeroCover.lean": {
+      "sha256": "36ad48f8847d8e85bd7dcc19e18040d4faac0905e0a1f3a30c060dc57a364063",
+      "git_blob": "16afe1e7cb640d295b8ede89c3e16f801701c031",
+      "lines": 55
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarTarget.lean": {
+      "sha256": "a52b6beccfc30dd53249776ac8ed89f76520937949479050ec21ba7fddc934ac",
+      "git_blob": "a6d193bd95bcefb800e6a3f6b3b399911a09de32",
+      "lines": 78
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/ScalarManifold.lean": {
+      "sha256": "3d5891cf248453d6a568e039d1c3d5160fdcdd0804e6b9091716f7cd64c2f9cd",
+      "git_blob": "4bcef9562a7dd323acdad00e4ea6722429ccb11b",
+      "lines": 57
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/ScalarRegularLocus.lean": {
+      "sha256": "dee6de48137a4850990446276171bcdfffb69563c4700f1edb725edebf9171d7",
+      "git_blob": "c88055ca09b336f396b2050315e0c6776e82b30d",
+      "lines": 58
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/ScalarRigidity.lean": {
+      "sha256": "bd295adc20fa0bde1be9153254281d396ed04bb33a95201a4db26734415d543a",
+      "git_blob": "103b3c5cbd12a4331debc8a5fffa658ae1ed9d98",
+      "lines": 31
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Global/EuclideanScalarRigidity.lean": {
+      "sha256": "a8b8b98bd72d5d9f305f4906810a37a486eb7ff5f0534f7775b40223505a6877",
+      "git_blob": "d146114ecee02e6a84ffddc9c8aad09c74054684",
+      "lines": 65
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelSpecialization.lean": {
+      "sha256": "4ce2d9c4a4c1ab5fbd9744d57f8136a6eb4f893d93cfdb80012449a3485557be",
+      "git_blob": "2943768f1f98bf634e57bb464213f20fc7ee7d02",
+      "lines": 135
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryRowEquiv.lean": {
+      "sha256": "a1a047a6be9eb7031f9d181226e513f39075ad3c5c0aa31328435eca13540555",
+      "git_blob": "82c54c2400c83b49c2d92a6a84a59cd1836c8c3e",
+      "lines": 155
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryScalarGerm.lean": {
+      "sha256": "a6269cd078d81685f09e071836436b6dd140defe8be025a60723f0db1ace8816",
+      "git_blob": "9569b4da910a7542beefbe1ae707b1dd8d5d12df",
+      "lines": 79
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Algebra/PrimaryEliminatedKernel.lean": {
+      "sha256": "e22e0c62d507af66ab88a57bfbe8aaaa75749dbbfd30a924277a5af53d728416",
+      "git_blob": "3eec6345dc608f32f77fbb2f466b7351f98555a8",
+      "lines": 35
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/ScalarCriticalJet.lean": {
+      "sha256": "faffe1ff6db347f049739425615693d26921fec415bb4673ba3182b930a802f0",
+      "git_blob": "215798de3bf3a56b3b283dbb6dc9db1594b8c1e8",
+      "lines": 149
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Jets/ScalarParameterAvoidance.lean": {
+      "sha256": "a6a81268d6b9b269cc03e0bcfb05f12e7ae65ec7895f2a6d2bc49e766d256b4a",
+      "git_blob": "fa8b2b98ca1c77a2157d67ce284a5a49daf0b5ef",
+      "lines": 121
+    },
+    "gromov-generic-rigidity/lean/GenericRigidity/Complementary.lean": {
+      "sha256": "66ca5aff5a047caec2a589008b791a304319090422feb6a183d842cd2b9663d5",
+      "git_blob": "eb515ea48577bdff3e5f1093c15c0cb8a5342847",
+      "lines": 50
+    }
+  },
+  "status": "actual default entry build passed 6532 jobs, exit0; source hashes unchanged; further scalar assembly additions pending expanded entry build and full audit",
+  "base_build_checked_at_utc": "2026-12-01T14:24:52.454266+00:00"
+}

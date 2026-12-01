@@ -1,0 +1,4 @@
+'GenericRigidity.dense_scalar_regular_of_spanning_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.scalar_motion_of_spanning_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]

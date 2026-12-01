@@ -1,0 +1,17 @@
+'GenericRigidity.Algebra.PrimaryModelComparison.packScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelComparison.selectedDet_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelComparison.matrix_kernel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryModelComparison.matrix_kernel_iff_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+matrix_kernel_iff_unique
+  0 : ∀ (b : GenericRigidity.Jets.JetIndex (0 + 2) (2 + (0 + 2)) → ℝ),
+  (GenericRigidity.Local.evaluatedProlongation (GenericRigidity.Algebra.PrimaryRowEquiv.selector 0) (0 + 2)
+            (GenericRigidity.Algebra.ModelSpecialization.mapJet (2 + (0 + 2)) fun x => 1)).mulVec
+        b =
+      0 ↔
+    ∃! a, (GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis 0) a = packScalar b

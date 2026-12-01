@@ -1,0 +1,11 @@
+'GenericRigidity.Jets.Ordinary.contDiff_primaryJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_parameterJetEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_parameterJetEquiv_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.solveParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.jetAt_solveParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.solveParameter_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_solveParameter' depends on axioms: [propext, Classical.choice, Quot.sound]

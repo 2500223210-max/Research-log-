@@ -1,0 +1,10 @@
+Fetching the pinned cache for 89 direct Mathlib imports
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 4 already-cached file(s) (3105 already decompressed)
+Attempting to download 4 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/4 = 25%, 0 KB/s][KDownloaded: 4 file(s) [attempted 4/4 = 100%, 0 KB/s][K
+Still decompressing downloaded files...
+Decompressed 4 file(s)
+Decompressed 4 already-cached file(s)
+Completed successfully in 13830 ms!

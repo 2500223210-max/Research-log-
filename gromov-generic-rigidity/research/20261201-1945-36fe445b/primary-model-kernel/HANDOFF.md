@@ -1,0 +1,7 @@
+# Primary model kernel
+
+Source SHA256 af24bcbc6597cfa9796030f47d6281de52119dc65788f7fac20d876034c18002. The pinned target build completed successfully (5921 jobs). The companion Audit.lean compiled using lake env lean, including the k=0, n=2 check of dimension 3. Audit.txt records the standard three axioms for the ten public declarations. Inputs include PrimaryAdapter SHA256 376769315b724bd6cfc7e311a4a75d59121e630dd60af10dfd385e3400c01ea6 and ModelElimination SHA256 c17b5892b5bc8ea49eccb8efd6322d3c09ecda0aa42a6105caf5cd7f2517eaca.
+
+The primary jet component is indexed by Fin 1 and carries ordinary derivative values. Both input and output use bounded Finsupp exponents. For the explicit polynomial graph's diagonal and L equations, residual_scalarJet_on describes the full finite residual array at arbitrary centers, with only smoothness on an open neighborhood. The proof transfers extraction under a local smooth extension using eventual equality of iterated Fréchet directional derivatives. finrank_kernel is n(n+1)/2 at every center, n=k+2. For the actual eliminated system, eliminated_vanishes_iff_on identifies vanishing of the prolonged E_F rows at ones with membership of the extracted primary scalar jet in this same computed kernel.
+
+The general-chart rational prolonged operator and its nonzero minor still need a separate construction. No ambient map f other than the explicit model is quantified in this module.

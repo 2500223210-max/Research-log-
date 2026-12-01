@@ -64,3 +64,55 @@ User explicitly instructed sustained work until the full formalization is comple
 - root owns new `lean/GenericRigidity/Jets/JetCongruence.lean` and `research/20261201-1945-36fe445b/jet-congruence/`: equality of all actual partial words through a finite order, its algebra and preservation under multiplication by smooth coefficients. Root continues to own the aggregate and session records.
 
 The full paper proofs and their prerequisites are read for these bridges. Exact interfaces are written before implementation. The generic E_f elimination and row equivalence remain distinct obligations; no declaration will assume the target theorem. Frozen stage-2 module files are not changed without a new compatibility record.
+
+Stage-3 extensions, after the preceding core compiled: ordinary_jets additionally owns `Jets/SmoothMetric.lean` and own research/smooth-metric/ to identify this session's formal metric polynomial map with actual smooth derivative-product metrics; root additionally owns `Algebra/RowElimination.lean` and own research/row-elimination/ to prove the abstract block row-system factorization. Interfaces are frozen before source implementation. No coordinator-owned module changes.
+
+## Current coordinator API selection and further owned bridges
+
+Main a0db9dac09ea6ec01172ec5395abc9c8d91689c9 was fetched; its full changed coordinator registration, events and COORDINATION.md were read and merged unchanged. The coordinator selects session58c705c4's Finsupp ordinary jets for the primary pipeline. This session retains its checked independent model proofs and will supply an explicit linear equivalence, rather than silently replacing the selected definitions.
+
+Minimal foreign dependencies reviewed completely by ordinary_jets: at 87df046f42e62460684752d3eba177b4ca66ab14, Jets/Basic.lean blob a3f92886e01930d941024dcdd94ed2e1181cb58d and Jets/Taylor.lean blob9cccd070cd09b31dce4a2196c78b13b85812469a. These immutable sources will be incorporated by an ordinary merge preserving their author history; no foreign file is edited or reassigned. Other files carried by that merge are not treated as new proof inputs merely because they exist in the checkout. Existing root entry remains coordinator-owned.
+
+- ordinary_jets additionally owns `Jets/PullbackCoordinates.lean` (flat finite-jet adapter only; general chart pullback identity belongs to coordinator Pullback/Coordinates) and `Jets/PrimaryAdapter.lean`, plus notes pullback-coordinates/ and primary-adapter/. The latter maps primary Finsupp jets linearly to this session's bounded coordinate arrays, with factorial/Taylor/actual extraction compatibility; exact interface is frozen before coding.
+- scalar_kernel additionally owns `Jets/LocalGerms.lean` and `Algebra/ModelElimination.lean`, plus local-germs/ and model-elimination/: actual chart-neighborhood smooth extension and local residual compatibility, then the explicit selected-row model elimination and its prolonged kernel. General arbitrary-map rational prolongation stays with58c.
+- dense_gluing additionally owns `Jets/MatrixVanishing.lean` and matrix-vanishing/: a smooth locally invertible row system preserves finite derivative vanishing, with no global smooth inverse assumption.
+
+The abstract RowElimination module and the checked independent graph model are used only through their fixed-source statements. No extra graph/pencil or generic-jet calculus extension is claimed here after the coordinator's allocation. The exact graph model endpoint and generic matrix lemma will connect through the primary-jet adapter.
+
+
+## Stage 3 checked snapshot and stage 4 continuation
+
+The stage3 manifest freezes twenty mathematical modules plus Complementary. The current SmoothMetric path is `Jets/Ordinary/SmoothMetric.lean`; old `Jets/SmoothMetric.lean` in this TASK is historical and was never published by us. This avoids a live foreign-owned path with no declaration or proof-content change. The current aggregate/default-entry builds and347-name audit passed; sources introduced after that freeze are not covered until the next manifest.
+
+- scalar_kernel owns new `Algebra/ModelKernelSpan.lean` and model-kernel-span/: identify the exact affine graph jet generators, independence and span of the actual E_F kernel; then `Algebra/EuclideanModel.lean` and euclidean-model/: actual bundled Euclidean graph, derivative injection and exact target dimension. These are fixed explicit-model wrappers, not generic rank/pencil work.
+- dense_gluing owns new `Algebra/PrimaryModelKernel.lean`, `Algebra/PrimaryModelSpan.lean` and primary-model-kernel/, primary-model-span/: transport actual model residuals, their kernel, local analytic equality and explicit affine generators to the coordinator-selected Finsupp API. Also conducts an independent fixed-source topology/statement review in own records; this grants no ownership of shared definitions.
+- ordinary_jets owns new `Jets/MetricCompatibility.lean`, `Jets/PrimaryPullback.lean` and metric-compatibility/, primary-pullback/: prove equality of both finite metric polynomials after variable renaming, then the primary actual bundled pullback derivative and arbitrary-comparison consequence. No general manifold chart file is taken over.
+
+Interfaces are frozen in each notes directory before code dependencies. Exactly the same three actual Astra-6.2 agents remain in use. Root retains publication, aggregate and own records. Full formalization is not complete; the user's instruction requires continuing beyond this checkpoint.
+
+
+Further finite-parameter adapter scope, frozen before implementation: ordinary_jets owns `Jets/PolynomialParameters.lean` and polynomial-parameters/, for the genuine joint-smooth Taylor family and its fixed-center jet evaluation as a continuous linear equivalence. dense_gluing owns `Jets/JetEvaluation.lean` and jet-evaluation/, for the affine evaluation around an arbitrary smooth background and actual parameter-derivative right inverse. These are finite-dimensional analytic interfaces only; no generic avoidance, strong-topology perturbation or transversality theorem is assumed proved. They do not edit the coordinator's CompactPerturbation or ParametricAvoidance.
+
+
+## Current actual-entry checkpoint and next owned interfaces
+
+Stage4 fixes37 own source files and466 named public declarations. Coordinator33b5523 is now main/coordination and was merged unchanged; its root imports our aggregate. The actual default entry and whole-project audit passed. Root additionally owns Algebra/ModelCoefficientEquiv.lean and model-coefficients/ for the actual coefficient LinearEquiv and ∃! jet coefficients. scalar_kernel additionally owns Algebra/CanonicalModel.lean, EuclideanSourceModel.lean, ModelWitness.lean and corresponding notes, constructing the full n≥2 standard-Euclidean explicit witness. ordinary_jets additionally owns Jets/PolynomialTrivialization.lean and CoordinatorTaylorAdapter.lean with their notes. dense_gluing additionally owns Jets/BadParameterImage.lean and Exceptional/SaturationClosure.lean with their notes. Precise prior interfaces are recorded before dependent use.
+
+Next-stage scopes, not included in the stage4 manifest:
+- scalar_kernel owns Algebra/ModelSpecialization.lean and model-specialization/: explicit specialization of the newly published primary Local/JetElimination to the fixed graph, with actual row/column labels and derived pivot invertibility. Its first dependency is exact primary commit833c2b9c16526a78200609a5dd4a2cb609429310; it is initially compiled in an isolated byte-exact overlay and not yet adopted by the main project. Other workers retain their ModelPivot/polynomial prolongation files.
+- dense_gluing owns Exceptional/RegularZeroCover.lean and regular-zero-cover/: the finite regular-piece cover of a polynomial zero locus from a genuine derivative descent; no closure codimension claim. It also owns Global/ScalarRegularLocus.lean and Global/ScalarRigidity.lean plus scalar-rigidity/ for the q=1 conditional dense-regular-locus and global motion consequence of actual derivative-span hypotheses.
+- ordinary_jets owns Local/ScalarTarget.lean, Local/ScalarManifold.lean and scalar-target/, scalar-manifold/: actual local signed motion at regular points for real scalar targets, including compatible manifold charts. This is a labelled scalar-target branch, not a replacement for the full n,q theorem.
+
+Root maintains all publication/review records. No other session's implementation is modified. Internal different-author reviews retain their exact scope and do not masquerade as outside-session verification.
+
+### Active Stage5 exact ownership after Stage4 publication
+
+ordinary_jets owns Algebra/PrimaryScalarGerm.lean and Jets/ScalarParameterAvoidance.lean plus primary-scalar-germ/ and scalar-parameter-avoidance/ notes. scalar_kernel owns Algebra/PrimaryRowEquiv.lean, PrimaryEliminatedKernel.lean, PrimaryModelComparison.lean plus their exact interface/review notes. dense_gluing owns Global/EuclideanScalarRigidity.lean, Jets/ScalarCriticalJet.lean, Global/ScalarJetRigidity.lean and their notes. Root owns Complementary import aggregation and its own validation/registration/publication files. Stage4 remains fixed by its checked manifest.
+
+Primary37fbd3c is merged unchanged for Local/JetElimination and the actual numerical evaluatedProlongation API. Its GenericElimination, NormalPolynomial, GraphPencilKernel and PencilClearing work remains its owners'. e4 RankJet/RankFrameBridge/RankDimension are not taken over. Our scalar coordinate splitting and its adapters use the true primary coordinates; they do not claim general critical-set closure dimension or replace the target topology.
+
+Root additionally owns Global/ScalarJetOpenness.lean and Global/ScalarGenericRigidity.lean, with scalar-generic-rigidity/INTERFACE.md fixing exact types before implementation. These specialize the unchanged topology to the actual q=1 main specification; no general q claim. Pending compilation.
+
+## Stage5 final ownership and checked scope
+
+The final56-file list in checks/stage5-checked.json is the explicit owned implementation manifest. ordinary_jets additionally owns Jets/ScalarSupportedAvoidance.lean and Jets/HessianRowExpansion.lean; dense_gluing additionally owns Global/ScalarJetInvariance.lean. Their exact interfaces preceded use and the default entry now compiles them. Root ScalarJetOpenness/ScalarGenericRigidity are no longer pending: complete q=1 specification,6546-job entry,2655-declaration full audit. Generalq is still active. New independent reviews stay under this session's candidate-local-review, candidate-topology-review, candidate-global-review and general-avoidance-review. Proposed isolated fixes for foreign candidate sources are review artifacts only and do not transfer module ownership.

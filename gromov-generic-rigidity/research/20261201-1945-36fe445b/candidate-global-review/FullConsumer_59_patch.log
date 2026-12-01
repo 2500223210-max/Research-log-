@@ -1,0 +1,7 @@
+genericMetricRigidity : ∀ (n q : ℕ) (M : Type u_1) [inst : TopologicalSpace M]
+  [inst_1 : ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [inst_2 : IsManifold 𝓘(ℝ, EuclideanSpace ℝ (Fin n)) ∞ M]
+  [inst_3 : T2Space M] [inst_4 : SecondCountableTopology M] [inst_5 : PreconnectedSpace M], GenericMetricRigidity n q M
+'GenericRigidity.genericMetricRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTargetConsumer.all_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTargetConsumer.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullTargetConsumer.empty_source' depends on axioms: [propext, Classical.choice, Quot.sound]

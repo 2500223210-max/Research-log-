@@ -1,0 +1,14 @@
+'GenericRigidity.Jets.ScalarParameterAvoidance.constantSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarParameterAvoidance.range_constantSlot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarParameterAvoidance.parameterDimension_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarParameterAvoidance.badChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarParameterAvoidance.badParameters_eq_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarParameterAvoidance.dense_nonzero_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

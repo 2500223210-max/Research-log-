@@ -1,0 +1,6 @@
+'GenericRigidity.Jets.Ordinary.formalMetricJet_primaryJetEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.rename_metricJetPolynomial_primary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

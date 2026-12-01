@@ -1,0 +1,18 @@
+GenericRigidity.Whitney.strongTopology_eq_iInf_atOrder.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] : Whitney.strongTopology E M F = ⨅ r, Whitney.strongTopologyAtOrder E M F r
+GenericRigidity.Whitney.strongTopology_eq_weakTopology.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+  [NormedSpace ℝ F] [CompactSpace M] : Whitney.strongTopology E M F = Whitney.weakTopology E M F
+GenericRigidity.genericMetricRigidity_of_isEmpty.{u_1} (n q : ℕ) (M : Type u_1) [TopologicalSpace M]
+  [ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) M]
+  [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M] [IsEmpty M] : GenericMetricRigidity n q M
+GenericRigidity.pullbackMetric_eq_iff.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+  [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M]
+  [ChartedSpace E M] {G : Type u_4} [NormedAddCommGroup G] [InnerProductSpace ℝ G]
+  (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+  (g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ G) M G ↑⊤) :
+  pullbackMetric f = pullbackMetric g ↔
+    ∀ (x : M) (v w : TangentSpace (modelWithCornersSelf ℝ E) x),
+      inner ℝ ((d% ⇑f x) v) ((d% ⇑f x) w) = inner ℝ ((d% ⇑g x) v) ((d% ⇑g x) w)
+'GenericRigidity.Algebra.PrimaryModelSpan.kernel_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]

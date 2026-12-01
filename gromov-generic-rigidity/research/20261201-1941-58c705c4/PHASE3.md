@@ -25,3 +25,7 @@ The per-module commands and actual failed elaborations are in the corresponding 
 ## Work continuing after this checkpoint
 
 The three original Astra-6.2 subagents remain assigned to actual proof work in distinct new modules: MetricZeroOrder for positivity of least relation order; LocalSmoothJet/Prolongation for local chart domains and invariance of prolonged equations under smooth invertible row changes; GraphConstraints for the exact pointwise graph Hessian constraints. Root continues the highest-order critical-symbol/finite-coordinate bridge and integration. Semialgebraic dimension, strong-topology avoidance, the metric variation/common-symbol argument, and local rigidity remain material gaps. They are not replaced by target assumptions or weaker statements.
+
+## Stage-3 publication confirmation
+
+Checked source commit: **f4e0ff83c9b223911e6e3ae03e3aa1de6540d75d**; exact tree1dc6d73a11760b4e83d952cd064b741da92a2ab1. Remote branch fetched and matched against the local checked tree. The parents preserve own87df046 and external e643240 history. Latest main a0db9dac and coordination1010705 registrations/events were read; there was no relevant new revocation. Draft PR #1 remains the integration vehicle. The shared import table remains coordinator-owned; its proposed imports were actually built in the isolated entry worktree. Work continues; no complete theorem is claimed.

@@ -1,0 +1,5 @@
+# Finite-dimensional parameter evaluation
+
+JetEvaluation.lean SHA256 804c333e574c739ea878e65384629c0b7ed6ca14549e78b13a3ba2a8c2336f27. PolynomialParameters input SHA256 3e071285739d37b695a797a979584a8c4ae46d3772198dea2138fcb63bc4a848. Pinned target build completed cleanly (5077 jobs). All four public declarations passed the audit with propext, Classical.choice and Quot.sound only. Audit.lean also checks the zero-dimensional, zero-target, order-zero instance.
+
+For f smooth on an open neighborhood of c, u ↦ jˢ(f+Pᵤ)(c) is the affine map u ↦ jˢf(c)+E꜀u with E꜀ the continuous linear equivalence from PolynomialParameters. Its Fréchet derivative at every u is E꜀ and the parameter reaching target t is uniquely E꜀⁻¹(t−jˢf(c)). Local jet additivity is proved directly on the open set by induction on the actual primary derivative word, using equality of Fréchet derivatives of functions agreeing near the point. The same polynomial parameter family works for all c. Simultaneous interpolation, small parameter estimates, and density/avoidance of bad jets are separate claims.

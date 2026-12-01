@@ -1,0 +1,6 @@
+import GenericRigidity.Global.EuclideanScalarRigidity
+#print axioms GenericRigidity.Local.ScalarTarget.local_motion_of_fderiv_products
+#print axioms GenericRigidity.Local.ScalarManifold.local_signed_motion_in_chart
+#print axioms GenericRigidity.scalar_motion_of_spanning_derivatives
+#print axioms GenericRigidity.directionalColumn_comp_linearIsometryEquiv
+#print axioms GenericRigidity.euclideanScalar_motion_of_spanning_derivatives

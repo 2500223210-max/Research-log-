@@ -1,0 +1,108 @@
+ℹ [5841/5951] Replayed GenericRigidity.Reuse
+info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+  [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+  (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+  [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+  {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+  iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+  {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+  [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+  (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+  iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+  {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+  (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+  ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+  {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+  {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+  [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+  {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+  {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+  ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+  {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+  [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+  (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+  [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+  {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+  ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+  {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+  [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+  (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+✔ [6110/6133] Built GenericRigidity.Jets.LocalSmoothJet (4.2s)
+✔ [6113/6141] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn (7.1s)
+✔ [6115/6141] Built Mathlib.Algebra.Star.UnitaryStarAlgAut (2.0s)
+✔ [6117/6141] Built Mathlib.Analysis.Normed.Group.NullSubmodule (2.1s)
+✔ [6118/6141] Built GenericRigidity.Jets.Prolongation (2.4s)
+✔ [6124/6145] Built Mathlib.Topology.Algebra.Module.PerfectPairing (2.4s)
+✔ [6126/6145] Built Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv (3.5s)
+✔ [6129/6145] Built Mathlib.Analysis.Normed.Algebra.UnitizationL1 (5.2s)
+✔ [6133/6145] Built Mathlib.Analysis.InnerProductSpace.Dual (4.6s)
+✔ [6137/6145] Built Mathlib.Analysis.Real.Spectrum (2.7s)
+✔ [6140/6147] Built Mathlib.Analysis.Calculus.LagrangeMultipliers (3.0s)
+✔ [6143/6151] Built Mathlib.Algebra.Algebra.Subalgebra.IsSimpleOrder (2.3s)
+✔ [6145/6153] Built Mathlib.Algebra.Polynomial.GroupRingAction (2.4s)
+✔ [6147/6153] Built Mathlib.Algebra.Ring.Action.Field (1.3s)
+✔ [6149/6159] Built Mathlib.Algebra.Ring.Action.Invariant (1.4s)
+✔ [6151/6159] Built Mathlib.FieldTheory.Galois.Notation (1.5s)
+✔ [6153/6167] Built Mathlib.FieldTheory.Minpoly.Field (4.9s)
+✔ [6155/6167] Built Mathlib.FieldTheory.Normal.Defs (6.5s)
+✔ [6157/6167] Built Mathlib.LinearAlgebra.SModEq.Basic (2.8s)
+✔ [6159/6173] Built Mathlib.RingTheory.PowerBasis (5.9s)
+✔ [6161/6173] Built Mathlib.FieldTheory.Separable (4.1s)
+✔ [6163/6173] Built Mathlib.RingTheory.MvPolynomial.Tower (1.0s)
+✔ [6165/6183] Built Mathlib.RingTheory.Ideal.Quotient.Noetherian (1.0s)
+✔ [6167/6183] Built Mathlib.Analysis.InnerProductSpace.Adjoint (37s)
+✔ [6169/6191] Built Mathlib.FieldTheory.Fixed (7.6s)
+✔ [6171/6191] Built Mathlib.RingTheory.FinitePresentation (7.5s)
+✔ [6173/6191] Built Mathlib.RingTheory.Adjoin.Dimension (2.9s)
+✔ [6175/6197] Built Mathlib.RingTheory.Polynomial.Ideal (3.7s)
+✔ [6177/6197] Built Mathlib.RingTheory.TensorProduct.Finite (5.2s)
+✔ [6179/6207] Built Mathlib.RingTheory.Norm.Defs (3.1s)
+✔ [6181/6213] Built Mathlib.RingTheory.Polynomial.Quotient (8.5s)
+✔ [6183/6213] Built Mathlib.RingTheory.Localization.Ideal (4.7s)
+✔ [6185/6213] Built Mathlib.Topology.Algebra.Module.Spaces.WeakBilin (4.5s)
+✔ [6187/6221] Built Mathlib.RingTheory.Localization.Algebra (8.7s)
+✔ [6189/6221] Built Mathlib.Topology.Algebra.Module.Spaces.WeakDual (8.0s)
+✔ [6191/6225] Built Mathlib.RingTheory.AdjoinRoot (31s)
+✔ [6193/6225] Built Mathlib.RingTheory.Localization.Integral (10s)
+✔ [6194/6225] Built Mathlib.Topology.Sets.VietorisTopology (18s)
+✔ [6196/6231] Built Mathlib.Topology.Algebra.Module.Spaces.CharacterSpace (4.4s)
+✔ [6199/6231] Built Mathlib.FieldTheory.KummerPolynomial (8.9s)
+✔ [6200/6231] Built Mathlib.LinearAlgebra.Eigenspace.Basic (16s)
+✔ [6201/6231] Built Mathlib.RingTheory.Adjoin.Field (6.5s)
+✔ [6205/6231] Built Mathlib.Analysis.Normed.Operator.Compact.Basic (6.7s)
+✔ [6206/6231] Built Mathlib.Topology.UniformSpace.Closeds (6.8s)
+✔ [6209/6235] Built Mathlib.Data.Fin.Tuple.Sort (4.4s)
+✔ [6210/6235] Built Mathlib.FieldTheory.SplittingField.IsSplittingField (5.7s)
+✔ [6213/6235] Built Mathlib.FieldTheory.Perfect (8.1s)
+✔ [6215/6235] Built Mathlib.Topology.Semicontinuity.Hemicontinuity (6.7s)
+✔ [6217/6235] Built Mathlib.Analysis.Normed.Operator.Compact.FiniteDimension (12s)
+✔ [6219/6243] Built Mathlib.LinearAlgebra.Charpoly.Basic (6.4s)
+✔ [6221/6243] Built Mathlib.LinearAlgebra.Charpoly.ToMatrix (8.5s)
+✔ [6222/6245] Built Mathlib.FieldTheory.IntermediateField.Adjoin.Basic (19s)
+✔ [6225/6249] Built Mathlib.LinearAlgebra.TensorProduct.Finiteness (11s)
+✔ [6227/6249] Built Mathlib.RingTheory.TensorProduct.Free (10s)
+✔ [6229/6251] Built Mathlib.LinearAlgebra.Charpoly.BaseChange (9.3s)
+✔ [6231/6253] Built Mathlib.LinearAlgebra.Contraction (35s)
+✔ [6233/6257] Built Mathlib.FieldTheory.Extension (38s)
+✔ [6235/6257] Built Mathlib.LinearAlgebra.Eigenspace.Minpoly (25s)
+✔ [6236/6259] Built Mathlib.LinearAlgebra.Trace (27s)
+✔ [6239/6259] Built Mathlib.LinearAlgebra.Eigenspace.ContinuousLinearMap (29s)
+✔ [6240/6261] Built Mathlib.Analysis.Normed.Operator.Compact.FredholmAlternative (41s)
+✔ [6243/6265] Built Mathlib.Analysis.Matrix.Hermitian (46s)
+✔ [6245/6289] Built Mathlib.FieldTheory.IsAlgClosed.Basic (64s)
+✔ [6249/6303] Built Mathlib.LinearAlgebra.Eigenspace.Matrix (70s)
+✔ [6250/6343] Built Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs (109s)
+✔ [6254/6343] Built Mathlib.FieldTheory.IsAlgClosed.Spectrum (76s)
+✔ [6256/6343] Built GenericRigidity.GraphConstraints (210s)
+✔ [6257/6343] Built GenericRigidity.Jets.MetricVariation (239s)
+✔ [6263/6393] Built GenericRigidity.Local.JetElimination (65s)
+✔ [6265/6393] Built GenericRigidity.Jets.PolynomialTruncation (64s)
+✔ [6280/6393] Built Mathlib.LinearAlgebra.Eigenspace.Charpoly (39s)

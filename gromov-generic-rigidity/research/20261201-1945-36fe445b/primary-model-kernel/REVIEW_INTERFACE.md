@@ -1,0 +1,1 @@
+Independent review will inspect the fixed ModelKernelSpan source, derive the n=2 generator labels, test local quantifiers, and compare fixed coordinator Topology, Statement and Pullback definitions with the paper's topology and quantifiers. Only own research files will be written. A formal consequence will be distinguished from a descriptive interpretation of the definitions.

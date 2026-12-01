@@ -1,0 +1,15 @@
+{
+  "commit": "225c21809325c26a7e738d9aeea32c1d23935131",
+  "tree": "32795cb59158d80d0309c526dcc2dab7cb38c92f",
+  "parents": [
+    "bc8fe52cc8529bbc43facbe8b1f879a29ad0828a",
+    "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a"
+  ],
+  "verified_at_utc": "2026-12-01T14:44:40.009265+00:00",
+  "all_payload_entries_match": 285,
+  "all_frozen_source_hashes_match": 56,
+  "force": false,
+  "build_scope": "6546-job default entry; full2655 declaration audit,56 source files frozen in stage5-checked.json",
+  "ci": "pending observation after publication",
+  "receipt_write_retry": "first attempt verified every hash, then failed on full workspace before receipt write; runtime cache relocation preserved all content and allowed this successful retry"
+}

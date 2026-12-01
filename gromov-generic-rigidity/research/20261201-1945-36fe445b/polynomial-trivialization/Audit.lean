@@ -1,0 +1,9 @@
+import GenericRigidity.Jets.PolynomialTrivialization
+open GenericRigidity.Jets.Ordinary
+#print axioms contDiff_primaryJetAt
+#print axioms contDiff_parameterJetEquiv_apply
+#print axioms contDiff_parameterJetEquiv_symm_apply
+#print axioms solveParameter
+#print axioms jetAt_solveParameter
+#print axioms solveParameter_jetAt
+#print axioms contDiff_solveParameter

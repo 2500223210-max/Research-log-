@@ -1,0 +1,13 @@
+Extracted from the actual passed1734-declaration full-project audit, not a separate invocation.
+GenericRigidity.Algebra.ModelCoefficientEquiv.Coefficients | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.Kernel | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv_apply | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.existsUnique_coefficients | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.existsUnique_coefficients_of_vanishes_on | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.range_synthesis | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis_injective | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv._proof_1 | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.coefficientEquiv._proof_2 | propext,Classical.choice,Quot.sound
+GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis.eq_1 | propext,Classical.choice,Quot.sound

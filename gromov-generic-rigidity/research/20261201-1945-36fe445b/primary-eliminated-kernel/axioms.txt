@@ -1,0 +1,19 @@
+'GenericRigidity.Algebra.PrimaryEliminatedKernel.vanishes_iff_mem_kernel_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryEliminatedKernel.vanishes_iff_unique_coefficients_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+vanishes_iff_unique_coefficients_on
+  (of_decide_eq_true
+    (id
+      (Eq.refl
+        true))) : IsOpen ?m.6 →
+  (fun x => 1) ∈ ?m.6 →
+    ∀ (u : GenericRigidity.Jets.Ordinary.GraphDomain 0 → ℝ),
+      ContDiffOn ℝ (↑⊤) u ?m.6 →
+        (GenericRigidity.Jets.Ordinary.VanishesThrough (0 + 2) (fun x => 1)
+            (GenericRigidity.Algebra.PrimaryScalarGerm.originalResidual ⋯ u) ↔
+          ∃! a,
+            (GenericRigidity.Algebra.ModelCoefficientEquiv.synthesis 0) a =
+              GenericRigidity.Algebra.PrimaryModelKernel.scalarJet (0 + 4) (fun x => 1) u)

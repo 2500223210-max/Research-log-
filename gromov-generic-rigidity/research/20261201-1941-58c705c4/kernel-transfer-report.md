@@ -1,0 +1,11 @@
+# Determinantal comparison for kernels
+
+Comparison target: the rank-minor transfer argument immediately following E_f in paper 98f2a08c, blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1. Lean 4.36.0 and mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+
+For a rectangular real matrix M on a finite-dimensional coordinate domain, a square minor of size t with nonzero determinant forces rank(M)≥t. Suppose a known subspace W is contained in its kernel. If the domain dimension is at most t+dim W, rank-nullity gives the opposite dimension inequality for the kernel. Finite-dimensional subspace equality proves ker(M)=W. The family version specializes W to the span of an independent family annihilated by M.
+
+For the actual candidate kernel, use the jet of the constant one (one in the zero-order coordinate and zero elsewhere) and one scalar jet per component of the map F. A nonzero selected determinant of the first and second derivatives gives linear independence of those jets. Evaluating a hypothetical dependence on the derivative rows eliminates the constant and forces every component coefficient to vanish. The zeroth jet coordinate then forces the remaining constant coefficient to vanish. Thus the family version can be applied using the selected derivative determinant rather than an additional axiom of independence.
+
+The final specialization takes an explicit candidate matrix on scalar jet coordinates and two checkable determinant hypotheses plus annihilation of these indicated columns. This does not manufacture the claimed prolonged rational matrix M from smooth jets, certify a model witness for its minor, or show a polynomial genericity condition. Those separate obligations are needed to apply the transfer in the rigidity proof.
+
+The pinned single-threaded Lake build completed cleanly (3833 jobs including cached dependencies). All seven explicit public declarations in this module and all 17 in JetElimination reported only propext, Classical.choice and Quot.sound on individual axiom queries. The public independent Local/PolynomialRank lane at commit 459fdc10 was identified while this work was in progress. This file supplies a complementary concrete ordinary-jet independence and kernel specialization for our selector/jet definitions. No ownership of the other lane's parametric rank-persistence results is claimed.

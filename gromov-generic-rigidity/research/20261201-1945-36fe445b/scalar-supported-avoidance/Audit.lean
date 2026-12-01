@@ -1,0 +1,5 @@
+import GenericRigidity.Jets.ScalarSupportedAvoidance
+open GenericRigidity.Jets.ScalarSupportedAvoidance
+#print axioms dense_block_parameters
+#print axioms exists_supported_small
+#print axioms mem_closure_supported

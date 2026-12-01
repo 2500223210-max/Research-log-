@@ -1,0 +1,7 @@
+import GenericRigidity.Algebra.PrimaryScalarGerm
+open GenericRigidity.Algebra.PrimaryScalarGerm
+#print axioms scalarDerivativeColumn_primaryRow
+#print axioms originalResidual
+#print axioms originalResidual_eqOn
+#print axioms originalResidual_germ
+#print axioms vanishesThrough_originalResidual_iff

@@ -1,0 +1,7 @@
+{
+  "time_utc": "2026-12-01T14:06:06.068060+00:00",
+  "initial_exit": 130,
+  "reason": "New fixed primary imports triggered slow uncached mathlib compilation under host contention; interrupt only this build, retrieve unchanged pinned cache with coordinator script, and rerun actual default build.",
+  "pins_changed": false,
+  "initial_log": "../research/20261201-1945-36fe445b/checks/stage5-entry-build-initial-interrupted.log"
+}

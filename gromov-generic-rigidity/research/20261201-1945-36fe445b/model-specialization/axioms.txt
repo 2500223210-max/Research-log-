@@ -1,0 +1,25 @@
+'GenericRigidity.Algebra.ModelSpecialization.primaryRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.mapJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.matrix_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.Rest' does not depend on any axioms
+'GenericRigidity.Algebra.ModelSpecialization.orderedRow' does not depend on any axioms
+'GenericRigidity.Algebra.ModelSpecialization.packedInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.orderedMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.orderedMatrix_entry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.orderedMatrix_mulVec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.complementRow' depends on axioms: [propext, Quot.sound]
+'GenericRigidity.Algebra.ModelSpecialization.rowResidual_eq_eliminated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+rowResidual_eq_eliminated (of_decide_eq_true (id (Eq.refl true)))
+  (GenericRigidity.Algebra.ModelElimination.one_mem_torus
+    0) : ∀ (t : GenericRigidity.Algebra.GraphGeometry.Data 0) (r : Rest 0),
+  GenericRigidity.Local.rowResidual (orderedMatrix ⋯ fun x => 1) Function.Embedding.inl (packedInput t)
+      (complementRow r) =
+    (GenericRigidity.Algebra.ModelElimination.eliminated
+        ((fun x => 1) ∘ ⇑(GenericRigidity.Jets.Ordinary.graphCoordinates 0)))
+      t r

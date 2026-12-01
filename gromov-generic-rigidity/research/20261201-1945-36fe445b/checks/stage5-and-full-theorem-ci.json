@@ -1,0 +1,62 @@
+{
+  "observed_at_utc": "2026-12-01T14:56:47.421908+00:00",
+  "own_source_commit": "225c21809325c26a7e738d9aeea32c1d23935131",
+  "own_runs": [
+    {
+      "id": 46670384298,
+      "job": 142723662968,
+      "event": "push",
+      "conclusion": "success"
+    },
+    {
+      "id": 46670402413,
+      "job": 142723724697,
+      "event": "pull_request",
+      "conclusion": "success"
+    }
+  ],
+  "own_log_verified": [
+    "Build completed successfully (6546 jobs).",
+    "PASS: 2655 declarations in 146 project modules",
+    "PASS: 69 linked declarations exist and pass the axiom allowlist"
+  ],
+  "full_theorem_source_commit": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "full_theorem_run": 46669884206,
+  "full_theorem_attempt1": {
+    "job": 142721882465,
+    "proof_build": "success (6512 jobs)",
+    "axiom_audit": "success (2461 declarations in153 modules)",
+    "overall": "failure",
+    "failure_step": "Install blueprint tools",
+    "failure_reason": "Ubuntu apt failed downloading latexmk and libcdt-dev; resource/network errors; process exit100 after proof build/audit success"
+  },
+  "full_theorem_attempt2": {
+    "job": 142728878432,
+    "status": "completed",
+    "conclusion": "success",
+    "proof_build": "success6512jobs",
+    "axiom_audit": "success2461declarations153modules",
+    "blueprint_web": "success",
+    "blueprint_print": "success",
+    "linked_declarations": "success69",
+    "artifacts": "success"
+  },
+  "archives": {
+    "dc24627-ci-attempt1.log": {
+      "gzip": "dc24627-ci-attempt1.log.gz",
+      "sha256": "9b77dc738ef4a4d0b6062db276d00f8c6a7caa6726c037b2479184f86005eed8",
+      "bytes": 99831
+    },
+    "stage5-push-ci.log": {
+      "gzip": "stage5-push-ci.log.gz",
+      "sha256": "f06b74e0482603db23bfc6dbf55936e8759df9a0abbed85e2d7e730dc3d1bbf2",
+      "bytes": 161463
+    },
+    "dc24627-ci-success.log": {
+      "gzip": "dc24627-ci-success.log.gz",
+      "sha256": "8d90ca3bb1fd605a2808c899e50a95ebfee69790b10438dd1ffb0b113bb8e65d",
+      "bytes": 201208
+    }
+  },
+  "full_theorem_overall": "success"
+}

@@ -1,0 +1,19 @@
+GenericRigidity/Global/ScalarJetOpenness.lean:47:4: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  iteratedFDeriv ℝ ?m.263 (h ∘ ⇑↑A) ?m.262
+in the target expression
+  ((iteratedFDeriv ℝ l.length h y) fun t => A (wordDirections l t)).ofLp a =
+    (B.compContinuousMultilinearMap (iteratedFDeriv ℝ l.length (h ∘ ⇑A) y.ofLp)) (wordDirections l)
+
+n : ℕ
+h : V n → V 1
+hh : ContDiff ℝ ∞ h
+y : V n
+a : Fin 1
+j : JetIndex n 2
+A : (Fin n → ℝ) ≃L[ℝ] PiLp 2 fun x => ℝ := (PiLp.continuousLinearEquiv 2 ℝ fun x => ℝ).symm
+B : (PiLp 2 fun x => ℝ) →L[ℝ] ℝ := PiLp.proj 2 (fun x => ℝ) a
+l : List (Fin n) := (Finsupp.toMultiset ↑j).toList
+hc : ContDiff ℝ ∞ (h ∘ ⇑A)
+hb : ContDiff ℝ ∞ (⇑B ∘ h ∘ ⇑A)
+⊢ ((iteratedFDeriv ℝ l.length h y) fun t => A (wordDirections l t)).ofLp a =
+    (B.compContinuousMultilinearMap (iteratedFDeriv ℝ l.length (h ∘ ⇑A) y.ofLp)) (wordDirections l)

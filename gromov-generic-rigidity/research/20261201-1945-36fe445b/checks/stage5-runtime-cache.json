@@ -1,0 +1,8 @@
+{
+  "generated_files_relocated": 8841,
+  "bytes_relocated": 359798889,
+  "location": "/tmp/rigidity-36fe445b-generated-cache",
+  "source_files_or_pins_changed": false,
+  "criterion": "Owned C/ilean/server cache files last modified more than120seconds earlier; copied metadata-preserving then atomically replaced by symlink after unchanged-size/mtime check.",
+  "reason": "Workspace volume low; preserve all generated cache contents while allowing current pinned build to finish."
+}

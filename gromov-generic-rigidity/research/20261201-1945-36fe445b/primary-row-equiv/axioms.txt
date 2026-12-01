@@ -1,0 +1,24 @@
+'GenericRigidity.Algebra.PrimaryRowEquiv.primaryRow_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.rowEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.orderEquiv' does not depend on any axioms
+'GenericRigidity.Algebra.PrimaryRowEquiv.orderedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.restEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.scalarData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.packed_scalarData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.rowResidual_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.PrimaryRowEquiv.eliminatedJet_original' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+eliminatedJet_original (of_decide_eq_true (id (Eq.refl true)))
+  (GenericRigidity.Algebra.ModelElimination.one_mem_torus
+    0) : ∀ (u : GenericRigidity.Jets.JetIndex (0 + 2) 2 → ℝ) (r : GenericRigidity.Algebra.ModelSpecialization.Rest 0),
+  GenericRigidity.Local.eliminatedJet ⋯ (selector 0) (GenericRigidity.Algebra.ModelSpecialization.mapJet 2 fun x => 1) u
+      ((restEquiv 0) r) =
+    (GenericRigidity.Algebra.ModelElimination.eliminated
+        ((fun x => 1) ∘ ⇑(GenericRigidity.Jets.Ordinary.graphCoordinates 0)))
+      (scalarData (GenericRigidity.Local.derivativeColumn ⋯ u)) r

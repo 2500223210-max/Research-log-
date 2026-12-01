@@ -1,0 +1,9 @@
+'GenericRigidity.Jets.ScalarSupportedAvoidance.dense_block_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarSupportedAvoidance.exists_supported_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarSupportedAvoidance.mem_closure_supported' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,23 @@
+'GenericRigidity.Jets.ScalarCriticalJet.Selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.Free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.free_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.span_ne_top_iff_mem_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.rank_lt_one_iff_mem_critical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.freeExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.freeExtension_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.freeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.freeExtension_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.range_freeExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.quotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.degreeSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.selectedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.finrank_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.ScalarCriticalJet.codim_gt' depends on axioms: [propext, Classical.choice, Quot.sound]

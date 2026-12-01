@@ -1,0 +1,8 @@
+import GenericRigidity.Jets.CoordinatorTaylorAdapter
+open GenericRigidity.Jets.Ordinary
+#print axioms parameterPolynomial_eq_taylorValue
+#print axioms parameterJetEquiv_eq_translateJet
+#print axioms solveParameter_eq_translateJet
+#print axioms blockChartMap
+#print axioms blockChartMap_perturbation_germ
+#print axioms jetAt_blockChartMap_perturbation

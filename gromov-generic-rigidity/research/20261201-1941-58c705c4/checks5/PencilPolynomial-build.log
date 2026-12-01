@@ -1,0 +1,113 @@
+✔ [2663/2693] Built Mathlib.Algebra.MvPolynomial.CommRing (2.1s)
+✖ [3290/3291] Building GenericRigidity.Local.PencilPolynomial (4.8s)
+trace: .> LEAN_PATH=/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/GenericRigidity/Local/PencilPolynomial.lean -o /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilPolynomial.olean -i /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/PencilPolynomial.ilean -c /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilPolynomial.c --setup /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/PencilPolynomial.setup.json --json
+warning: GenericRigidity/Local/PencilPolynomial.lean:7:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+error: GenericRigidity/Local/PencilPolynomial.lean:40:23: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?f (det ?M)
+in the target expression
+  (MvPolynomial.map f) ({ toFun := fun b => (A.updateCol j fun i => C (b i)).det, map_add' := ⋯, map_smul' := ⋯ } b) =
+    (detColumnLinear (A.map ⇑(MvPolynomial.map f)) j) fun i => f (b i)
+
+R : Type u_1
+S : Type u_2
+σ : Type u_3
+ι : Type u_4
+inst✝³ : CommRing R
+inst✝² : CommRing S
+inst✝¹ : Fintype ι
+inst✝ : DecidableEq ι
+f : R →+* S
+A : Matrix ι ι (MvPolynomial σ R)
+j : ι
+b : ι → R
+⊢ (MvPolynomial.map f) ({ toFun := fun b => (A.updateCol j fun i => C (b i)).det, map_add' := ⋯, map_smul' := ⋯ } b) =
+    (detColumnLinear (A.map ⇑(MvPolynomial.map f)) j) fun i => f (b i)
+error: GenericRigidity/Local/PencilPolynomial.lean:63:92: Invalid field `det`: The environment does not contain `Function.det`, so it is not possible to project the field `det` from an expression
+  fun i j => Sum.elim (fun a => B a i) (fun j_1 => ?m.17) j
+of type
+  PencilIndex r n → PencilIndex r n → R
+error: GenericRigidity/Local/PencilPolynomial.lean:67:2: No applicable extensionality theorem found for type
+  R
+
+Note: Extensionality theorems can be registered by marking them with the `[ext]` attribute
+error: GenericRigidity/Local/PencilPolynomial.lean:80:91: unsolved goals
+case mk
+R : Type u_1
+S : Type u_2
+σ : Type u_3
+inst✝¹ : CommRing R
+inst✝ : CommRing S
+r n : ℕ
+f : R →+* S
+B : Fin r → PencilIndex r n → R
+L : Fin n → PencilIndex r n → MvPolynomial σ R
+b : PencilIndex r n → R
+i : PencilIndex r n
+toFun✝ : σ → ℕ
+val✝ : Multiset σ
+a : List σ
+nodup✝ : Multiset.Nodup (Quot.mk (⇑(List.isSetoid σ)) a)
+mem_support_toFun✝ : ∀ (a_1 : σ), a_1 ∈ { val := Quot.mk (⇑(List.isSetoid σ)) a, nodup := nodup✝ } ↔ toFun✝ a_1 ≠ 0
+⊢ ((detColumnLinear ((pencilMatrix B L).map ⇑(MvPolynomial.map f)) (Sum.inr (Sum.inr ()))) (Pi.single i 1)).coeff
+      { support := { val := ↑a, nodup := ⋯ }, toFun := toFun✝, mem_support_toFun := ⋯ } =
+    ((pencilLinear (fun a i => f (B a i)) fun a i => (MvPolynomial.map f) (L a i)) (Pi.single i 1)).coeff
+      { support := { val := ↑a, nodup := ⋯ }, toFun := toFun✝, mem_support_toFun := ⋯ }
+warning: GenericRigidity/Local/PencilPolynomial.lean:84:38: This simp argument is unused:
+  pencilMatrix
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Local/PencilPolynomial.lean:89:8: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: GenericRigidity/Local/PencilPolynomial.lean:89:10: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+error: GenericRigidity/Local/PencilPolynomial.lean:115:30: Type mismatch
+  rfl
+has type
+  ?m.67 = ?m.67
+but is expected to have type
+  (fun i => (x✝¹ • x✝) (e i)) = ?m.50 x✝¹ • fun i => x✝ (e i)
+error: GenericRigidity/Local/PencilPolynomial.lean:120:2: Type mismatch
+  pencilLinear_basisColumn ?m.14 ?m.15 a
+has type
+  (pencilLinear ?m.14 ?m.15) (?m.14 a) = 0
+but is expected to have type
+  (formPencilLinear e B) (B a) = 0
+error: GenericRigidity/Local/PencilPolynomial.lean:127:2: 'change' tactic failed, pattern
+  (MvPolynomial.map f) ((pencilLinear ?m.37 ?m.38) ?m.40) = ?m.42
+is not definitionally equal to target
+  (MvPolynomial.map f) ((formPencilLinear e B) b) = (formPencilLinear e fun a i => f (B a i)) fun i => f (b i)
+error: GenericRigidity/Local/PencilPolynomial.lean:148:4: Tactic `apply` failed: could not unify the conclusion of `@funext`
+  ?f = ?g
+with the goal
+  ((formPencilLinear e fun a i => (eval (Function.uncurry B)) (X (a, i))) fun i =>
+      (eval (Function.uncurry B)) (Pi.single j 1 i)) =
+    (formPencilLinear e B) (Pi.single j 1)
+
+Note: The full type of `@funext` is
+  ∀ {α : Sort ?u.52} {β : α → Sort ?u.51} {f g : (x : α) → β x}, (∀ (x : α), f x = g x) → f = g
+
+r n : ℕ
+e : PencilIndex r n ≃ Sym2 (Fin n)
+B : Fin r → Sym2 (Fin n) → ℝ
+α : Fin n →₀ ℕ
+j : Sym2 (Fin n)
+⊢ ((formPencilLinear e fun a i => (eval (Function.uncurry B)) (X (a, i))) fun i =>
+      (eval (Function.uncurry B)) (Pi.single j 1 i)) =
+    (formPencilLinear e B) (Pi.single j 1)
+error: GenericRigidity/Local/PencilPolynomial.lean:150:2: No goals to be solved
+Some required targets logged failures:
+- GenericRigidity.Local.PencilPolynomial
+error: build failed

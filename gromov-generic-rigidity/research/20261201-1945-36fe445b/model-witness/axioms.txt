@@ -1,0 +1,6 @@
+'GenericRigidity.Algebra.ModelWitness.E' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelWitness.N' does not depend on any axioms
+'GenericRigidity.Algebra.ModelWitness.ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelWitness.derivativeRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelWitness.target_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelWitness.exists_model' depends on axioms: [propext, Classical.choice, Quot.sound]
