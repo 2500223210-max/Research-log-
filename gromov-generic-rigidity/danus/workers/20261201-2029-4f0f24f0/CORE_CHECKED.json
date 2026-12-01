@@ -1,0 +1,274 @@
+{
+  "code_commit": "80caae4df3bd97b77d66894bf09aef91c87159cb",
+  "validation_commit": "a0a6dad13e7cdfc7435cb250d8c2191d700a0ca2",
+  "refreshed_heads": [
+    "a0db9dac09ea6ec01172ec5395abc9c8d91689c9",
+    "1010705ba72f34279b16ed3fb4cb489eb26f80db"
+  ],
+  "ci_run": 46652942525,
+  "ci_job": 142661674578,
+  "lake_build": "passed",
+  "transitive_axiom_audit": "passed",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "modules": [
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Padding.lean",
+      "sha": "f18bddb85dcb019474fc6c1d53a12378f70c2c4f"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Coordinates.lean",
+      "sha": "d91ef8c99d27ddc2c7b4f487d8acbfac714e5097"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MetricLeibniz.lean",
+      "sha": "538dd196dbd4fead25e629fd2a5ed98875151242"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarKernel.lean",
+      "sha": "fcb20707ba486bb1b01295d4183353beb340b2e1"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Glue/Frames.lean",
+      "sha": "a0042df0aee6fc462768f7603d9be92df6ce0a1d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/Rank.lean",
+      "sha": "5b94b333cb6708ab676bb56fa3afb5d07f4f69a4"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationDimension.lean",
+      "sha": "4204cf1e2ed94e863f93cb92177abe7f5ccafb98"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankDimension.lean",
+      "sha": "8b1824559524fd9068b2e6249ae83c6f170591a3"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankCharts.lean",
+      "sha": "3062724e0bf2d7450f00b7e26420c6060f5a630d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianSymbol.lean",
+      "sha": "aec40303ead79ffb1f41b6e05bab2ff0e3275722"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/HighestRelation.lean",
+      "sha": "3651572d32e50d781150334820cd83d9dffd1dbd"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothMetric.lean",
+      "sha": "51a640960a64cbc529eb2da8488f779ecd2d0fd6"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/AffineMotion.lean",
+      "sha": "e978b4c7bccb8f0cf9c15d9a6aaa9c1001141299"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/Coefficient.lean",
+      "sha": "1fa8abb7d2480ba063e331dc4a03370694685b33"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/MetricSymbol.lean",
+      "sha": "31a443eb9e141b4b5d4f86009ed8b83077f3d409"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/OrderZero.lean",
+      "sha": "22bf94e3e2c3dc62982e8c27a83ebe4ab5225891"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalMetric.lean",
+      "sha": "aa3f74a0a62acf52a15957d4032d24f3259dbe52"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/ParametricJet.lean",
+      "sha": "77d2ea583d9de818de1a37856d1f26cfae79d352"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetMatching.lean",
+      "sha": "73cc4128babe89445f3da7c367636d023fdb7667"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/HessianGraphPolynomial.lean",
+      "sha": "be02f7c98fa5ba2d310a45b7b1fe1818ca37111d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Local/JetMotion.lean",
+      "sha": "bbe76a0e294d5dd26999757e721e8316f4509730"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/JetAlgebra.lean",
+      "sha": "81beea1d1725006bd5b25b59bcbbb74533a14275"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Basic.lean",
+      "sha": "a3f92886e01930d941024dcdd94ed2e1181cb58d"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Dimension.lean",
+      "sha": "b23df18bb506b0efd77cdcb7a2d7a56a2c6d0b0f"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Metric.lean",
+      "sha": "1791c2a56c410770b4356f6760c0483c4acd5dc3"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialDetermination.lean",
+      "sha": "08be07c2c668d8368b0232bf6b45cb155219b467"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PolynomialRelation.lean",
+      "sha": "c257294b80a96039997cf21d8699987f0d2eacbe"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/RelationDerivative.lean",
+      "sha": "41400b299f6d3dbdbefd5277201f4ef0dcc8bc25"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Taylor.lean",
+      "sha": "9cccd070cd09b31dce4a2196c78b13b85812469a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarJet.lean",
+      "sha": "5d43b02783a058def5e5e40e65ccec09d3bfdd47"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/ScalarModel.lean",
+      "sha": "645f03b60645b022349460a841a194d347940329"
+    }
+  ],
+  "audited_theorems": [
+    "GenericRigidity.isOpenMap_of_covering_sections",
+    "GenericRigidity.isOpen_dense_image_of_covering_sections",
+    "GenericRigidity.dist_eq_of_dist_withLp_pair_eq",
+    "GenericRigidity.MultiIndex.entry_le_order",
+    "GenericRigidity.MultiIndex.exponent_apply",
+    "GenericRigidity.MultiIndex.exponent_injective",
+    "GenericRigidity.MultiIndex.card_eq_choose",
+    "GenericRigidity.MultiIndex.factorial_ne_zero",
+    "GenericRigidity.JetCoordinates.truncate_surjective",
+    "GenericRigidity.JetCoordinates.coeff_taylorPolynomial",
+    "GenericRigidity.JetCoordinates.taylorPolynomial_recovers",
+    "GenericRigidity.JetCoordinates.taylorPolynomial_injective",
+    "GenericRigidity.JetCoordinates.totalDegree_taylorPolynomial_le",
+    "GenericRigidity.JetCoordinates.taylorPolynomial_ofTaylorPolynomial",
+    "GenericRigidity.JetCoordinates.finrank_eq",
+    "GenericRigidity.Jets.Leibniz.map_splitSum",
+    "GenericRigidity.Jets.Leibniz.eval_metricJetPolynomial",
+    "GenericRigidity.Jets.Leibniz.coordinateDerivatives_mul",
+    "GenericRigidity.Jets.Leibniz.coordinateDerivatives_metric_eq",
+    "GenericRigidity.Jets.Leibniz.coordinateDerivatives_inducedMetric_eq",
+    "GenericRigidity.scalarGraphWeight_eq_zero_iff",
+    "GenericRigidity.SquarefreeGraphMonomial.card_xSupport_le",
+    "GenericRigidity.squarefreeGraphMonomial_exponents_iff",
+    "GenericRigidity.scalarMonomialWeight_eq_formula",
+    "GenericRigidity.scalarMonomialWeight_eq_zero_iff",
+    "GenericRigidity.scalarMixedCoefficient_kernel",
+    "GenericRigidity.Glue.linearMap_eq_of_agreeOn_spanning_frame",
+    "GenericRigidity.Glue.eq_of_eqOn_dense",
+    "GenericRigidity.Glue.constant_of_fderiv_eq_zero_on_dense",
+    "GenericRigidity.Glue.constantOn_of_fderiv_eq_zero_on_dense",
+    "GenericRigidity.Glue.exists_affineOn_of_dense_local_affine",
+    "GenericRigidity.isClosed_rankDeficientByMinors",
+    "GenericRigidity.gram_det_eq_zero_iff_rank_lt",
+    "GenericRigidity.isClosed_rankDeficient",
+    "GenericRigidity.isClosed_rankDeficient_preimage",
+    "GenericRigidity.isClosed_not_spanning_rows",
+    "GenericRigidity.jet_dimension_lt",
+    "GenericRigidity.exists_polynomial_relation",
+    "GenericRigidity.exists_jet_polynomial_relation",
+    "GenericRigidity.exists_least_jet_polynomial_relation",
+    "GenericRigidity.dimH_le_of_countable_differentiable_cover",
+    "GenericRigidity.isOpen_dense_compl_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_image_snd_le_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_le_of_countable_differentiableOn_cover",
+    "GenericRigidity.dense_avoiding_of_parameter_recovery",
+    "GenericRigidity.rank_lt_iff_exists_rankChart",
+    "GenericRigidity.rankDeficient_eq_iUnion_range_rankChart",
+    "GenericRigidity.contDiff_rankChart",
+    "GenericRigidity.finrank_rankChartParameters",
+    "GenericRigidity.eq_zero_of_eval_eq_zero_on_basicOpen",
+    "GenericRigidity.laurent_ratio_coefficients_eq_zero",
+    "GenericRigidity.hessianCovectorProduct_diag",
+    "GenericRigidity.weightedHessianEntries_covectorProduct",
+    "GenericRigidity.weighted_hessian_decomposition_iff",
+    "GenericRigidity.weighted_hessian_recovery",
+    "GenericRigidity.hessianGraphWeight_symm",
+    "GenericRigidity.hessianGraphWeight_diag",
+    "GenericRigidity.hessianGraphWeight_neighbor",
+    "GenericRigidity.hessian_graph_recovery",
+    "GenericRigidity.Jets.exists_relation_pderiv_ne_zero_in_block",
+    "GenericRigidity.Jets.exists_metricJet_highest_relation",
+    "GenericRigidity.dimH_prod_univ_le_of_countable_differentiable_cover",
+    "GenericRigidity.dimH_rankDeficient_rows_le",
+    "GenericRigidity.rankChart_dimension_sub",
+    "GenericRigidity.hessianCovectorProduct_eq_zero_of_diag",
+    "GenericRigidity.hessianGraphForm_exists_iff",
+    "GenericRigidity.hessianGraphForm_injective",
+    "GenericRigidity.hessian_graph_pencil_nonzero",
+    "GenericRigidity.Jets.coordinatePartials_perm",
+    "GenericRigidity.Jets.coordinatePartials_inducedMetric_polynomial_at_zero",
+    "GenericRigidity.Jets.coordinatePartials_inducedMetric_eq_metricJet",
+    "GenericRigidity.Jets.inducedMetricJet_eq_eval_metricJetFamily",
+    "GenericRigidity.Local.DirectionalDerivatives.ofContDiff_second_comm",
+    "GenericRigidity.Local.coefficient_eqOn_of_matching",
+    "GenericRigidity.Local.exists_translation_of_first_matching",
+    "GenericRigidity.Local.preserves_inner_of_metric",
+    "GenericRigidity.Local.exists_motion_of_matching",
+    "GenericRigidity.Local.differentiableOn_coefficient_of_spanning",
+    "GenericRigidity.Local.exists_motion_of_pointwise_matching",
+    "GenericRigidity.Local.MetricSymbol.pderiv_linearForm",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow_mul",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_power_test",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_power_succ_test",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_annihilates_hessian",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_tangent_test",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_annihilates_tangent",
+    "GenericRigidity.Local.MetricSymbol.linearization_annihilates_curve",
+    "GenericRigidity.Local.MetricSymbol.linearization_annihilates_metric_variation",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_zero",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_tangent",
+    "GenericRigidity.Jets.metricJetFamily_order_zero_injective",
+    "GenericRigidity.Jets.exists_maximal_metricJet_highest_relation",
+    "GenericRigidity.Jets.eval_inducedMetricJet_of_relation",
+    "GenericRigidity.Jets.coordinatePartials_eventuallyEq",
+    "GenericRigidity.Jets.jetAt_eventuallyEq",
+    "GenericRigidity.Jets.inducedMetricJet_eventuallyEq",
+    "GenericRigidity.Jets.exists_contDiff_eventuallyEq_of_contDiffOn",
+    "GenericRigidity.Jets.inducedMetricJet_eq_eval_metricJetFamily_of_contDiffOn",
+    "GenericRigidity.Jets.eval_inducedMetricJet_of_relation_of_contDiffOn",
+    "GenericRigidity.Jets.coordinateMetricJet_eq_inducedMetricJet_of_eventuallyEq",
+    "GenericRigidity.Jets.eval_coordinateMetricJet_of_isometric_of_contDiffOn",
+    "GenericRigidity.Jets.contDiff_coordinatePartials",
+    "GenericRigidity.Jets.contDiff_jetAt",
+    "GenericRigidity.Jets.contDiffOn_jetAt",
+    "GenericRigidity.Jets.contDiff_jetAt_withParameter",
+    "GenericRigidity.Local.affineJetFamily_linearIndependent",
+    "GenericRigidity.Local.exists_affineJetMatching_of_finrank_ker_le",
+    "GenericRigidity.polynomialGraphCombination_hessian",
+    "GenericRigidity.polynomial_graph_hessian_span_iff",
+    "GenericRigidity.polynomial_graph_hessian_recovery",
+    "GenericRigidity.Jets.jetAt_add",
+    "GenericRigidity.Jets.jetAt_add_of_contDiffOn",
+    "GenericRigidity.Local.contDiff_euclideanMap",
+    "GenericRigidity.Local.vectorCoordinatePartials_comp_clm",
+    "GenericRigidity.Local.vectorCoordinatePartials_scalar",
+    "GenericRigidity.Local.euclideanMap_coordinatePartial_eq",
+    "GenericRigidity.Local.jetAt_eq_coordinatePartials",
+    "GenericRigidity.Local.span_coordinateDirections",
+    "GenericRigidity.Local.euclideanPartials_eq_of_affineJetMatching",
+    "GenericRigidity.Local.span_positiveJetEvaluations_of_span_derivatives",
+    "GenericRigidity.Local.exists_euclideanPartials_matching_of_residual",
+    "GenericRigidity.Local.exists_euclideanMotion_of_residual_chart",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow_mul_of_firstJet_zero",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_hessian",
+    "GenericRigidity.Local.MetricSymbol.exists_affine_pairing_field",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_hessian_at_base",
+    "GenericRigidity.Local.MetricSymbol.tangentCovector_tangentFrame_surjective",
+    "GenericRigidity.Local.MetricSymbol.exists_tangent_hessian_symbol",
+    "GenericRigidity.Local.MetricSymbol.coeff_symbolPolynomial",
+    "GenericRigidity.Local.MetricSymbol.eval_symbolPolynomial",
+    "GenericRigidity.Local.MetricSymbol.exists_nonzero_metric_symbol"
+  ]
+}
