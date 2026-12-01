@@ -1,0 +1,241 @@
+This blueprint fixes the proof dependencies of the reviewed English manuscript.
+It is a collaboration aid, not a completed formalization. A Lean declaration is
+linked only when a corresponding declaration has been written; completion flags
+are added only after compilation and review. Statements without links are tasks.
+The comparison map is always arbitrary, not assumed generic.
+
+\section{Local jet algebra}
+
+\begin{definition}[Ordinary coordinate jets]
+\label{def:jets}
+For $s\geq 0$, the vector space $J^s(n,q)$ has coordinates $f^a_\alpha$,
+where $1\leq a\leq q$ and $|\alpha|\leq s$. A smooth map on a coordinate
+domain gives such a jet at each point by its ordinary partial derivatives.
+\end{definition}
+
+\begin{lemma}[Jet realization and dimension]
+\label{lem:realization}
+\uses{def:jets}
+Every coordinate jet is realized at a marked point by a Taylor polynomial,
+and $\dim J^s(n,q)=q\binom{n+s}{n}$.
+\end{lemma}
+\begin{proof}
+Use factorial-normalized monomials; count the multi-indices of degree at most $s$.
+The implementation must also prove the total-derivative and product rules for
+these coordinates.
+\end{proof}
+
+\begin{lemma}[Universal metric relation]
+\label{lem:relation}
+\uses{def:jets}
+Put $p=n(n+1)/2$ and $N=p-1$. For some $K\geq1$ there is a nonzero
+polynomial $P$ in the metric jet coordinates of order at most $K$
+which vanishes on all $j^K(f^*\delta)$ for maps to $\R^N$.
+One partial derivative in the variables of order $K$ has nonzero pullback
+to $J^{K+1}(n,N)$.
+\end{lemma}
+\begin{proof}
+\uses{lem:realization}
+The jet map is quadratic; for large $K$ it has fewer input coordinates than
+output coordinates. Count formal monomials to obtain a relation. Minimize its
+order, then its degree in the highest-order block.
+\end{proof}
+
+\begin{lemma}[Common metric symbol]
+\label{lem:symbol}
+\uses{lem:relation}
+At an immersion point of $f$ with $f^*\delta=g^*\delta=m$, the principal
+symbol $T_m(\xi)$ of the linearized relation annihilates
+$\xi\odot\eta$ and the covariant Hessian of every component of $f$ and $g$.
+\end{lemma}
+\begin{proof}
+Vary tangentially by a field dual to a one-form $v$, and separately vary a
+single component $u$ by $\phi$. Subtract the two linearizations for $v=\phi\,du$.
+Evaluate on pure powers of a linear function centered at the point.
+\end{proof}
+
+\begin{lemma}[Recovering the normal Hessian span]
+\label{lem:hessian}
+\uses{def:jets}
+For generic immersion two-jets into $\R^N$, let $H_f$ be the span of the
+component covariant Hessians. For generic $\xi$ the spaces
+$H_f+\xi\odot(\R^n)^*$ are hyperplanes, and their intersection is $H_f$,
+even after restriction to a smaller nonempty Zariski open set of covectors.
+\end{lemma}
+\begin{proof}
+Use the graph $F=(X,Z)$, with $X=(x_1,\ldots,x_{n-2},A,B)$ and vertical
+coordinates $Ax_ix_j$ ($i<j$), $Bx_i$, $ABx_i$.
+At the all-ones point the Hessian span has zero diagonal and one weighted
+off-diagonal constraint. Compare the Laurent coefficients
+$\xi_J/\xi_I$, then express the intersection by the coefficient matrix of
+a determinant and a nonzero minor.
+\end{proof}
+
+\begin{lemma}[Integer weights in the scalar equation]
+\label{lem:weights}
+\lean{GenericRigidity.weight_zero,GenericRigidity.weight_one_zero,GenericRigidity.weight_one_one}
+For $d\in\mathbb Z$, the zero sets of $d(d-1)$, $d(d-1)-d$, and
+$d(d-1)-d+1$ are respectively $\{0,1\}$, $\{0,2\}$, and $\{1\}$.
+\end{lemma}
+\begin{proof}
+Factor them as $d(d-1)$, $d(d-2)$, and $(d-1)^2$.
+\end{proof}
+
+\begin{lemma}[Finite scalar kernel]
+\label{lem:kernel}
+\uses{def:jets}
+Let $J_f$ have rows $f_i,f_{ij}$, and let $E_f(u)=0$ express the condition
+that the column of first and second derivatives of $u$ is in its image.
+For $D=n+2$, on a nonempty polynomial nonvanishing set of $D$-jets,
+the kernel of $j^D u\mapsto j^{D-2}E_f(u)$ is precisely the span of
+$j^D1,j^Df^1,\ldots,j^Df^N$.
+\end{lemma}
+\begin{proof}
+\uses{lem:hessian,lem:weights,lem:realization}
+On the same graph, the equations are $u_{II}=0$ and
+$Lu=2\sum_{i<j}x_ix_j u_{ij}-\sum_i Ax_i u_{Ai}+ABu_{AB}=0$.
+For the finite Taylor polynomial, the diagonal equations eliminate all
+repeated powers; $L$ is diagonal on the surviving monomials with eigenvalue
+$d(d-1)-ad+ab$. The degree bound makes the finite truncation exact.
+Pass to general jets by a rank minor of the prolonged linear system.
+\end{proof}
+
+\begin{proposition}[Local motion on good jets]
+\label{prop:local}
+\uses{def:jets}
+There is a finite order $s$ and a nonzero polynomial $R$ on $J^s(n,N)$
+such that, wherever $R(j^sf)$ is nonzero, every smooth map $g$ with
+$f^*\delta=g^*\delta$ is locally $Qf+b$ for constant $Q\in O(N)$ and $b$.
+\end{proposition}
+\begin{proof}
+\uses{lem:relation,lem:symbol,lem:hessian,lem:kernel}
+Combine the nonzero polynomials in free jet coordinates. The symbol forces
+the Hessian of each component of $g$ into $H_f$; adding the tangent part gives
+$E_f(u)=0$. The finite kernel matches third derivatives with the same
+coefficient vector. Differentiate the matching identities to make the
+coefficients constant. Use the differentiated metric identity and the
+spanning property of $f_i,f_{ij}$ to show the constant matrix is orthogonal.
+\end{proof}
+
+\section{Global generality}
+
+\begin{definition}[Strong smooth topology]
+\label{def:topology}
+On the smooth maps of a fixed manifold into Euclidean space, use the
+strong Whitney smooth topology, given by derivative bounds of finite
+orders on locally finite families of compact coordinate sets.
+On compact sources this is the usual smooth topology.
+The exact Lean definition and equivalence to this description must be reviewed.
+\end{definition}
+
+\begin{lemma}[Cutoff]
+\label{lem:cutoff}
+\lean{GenericRigidity.exists_smooth_cutoff}
+For a closed subset $S$ of a finite-dimensional real normed space with
+$S\subset\operatorname{int} T$, there is a smooth function to $[0,1]$ equal
+to $1$ near $S$ and zero outside $T$.
+\end{lemma}
+\begin{proof}
+Use the bundled smooth cutoff theorem in mathlib and forget the bundle.
+\end{proof}
+
+\begin{lemma}[Low-dimensional image]
+\label{lem:lowdim}
+\lean{GenericRigidity.dense_compl_low_dim_range}
+A differentiable map between finite-dimensional real normed spaces whose
+source dimension is strictly smaller than its target dimension has dense
+complement of its range.
+\end{lemma}
+\begin{proof}
+Use the Hausdorff-dimension estimate in mathlib. This does not assert
+the full Sard theorem.
+\end{proof}
+
+\begin{lemma}[Locally finite coordinate cover]
+\label{lem:cover}
+A second-countable boundaryless finite-dimensional smooth manifold has a
+countable locally finite family of compact coordinate sets whose interiors
+cover it, with slightly larger coordinate neighborhoods.
+\end{lemma}
+\begin{proof}
+Use local compactness, a basis of relatively compact coordinate neighborhoods
+and locally finite refinements. The nested cover and all chart domain
+conditions still need to be formalized.
+\end{proof}
+
+\begin{lemma}[Closed exceptional jets]
+\label{lem:bad}
+\uses{def:jets}
+For the polynomial $R$ of the local motion criterion there are finitely many
+closed exceptional sets in the $(s+1)$-jet fiber of codimension at least
+$n+1$ whose avoidance on a ball implies that its good points are dense.
+The set where $f_i,f_{ij}$ fail to span $\R^N$ is closed of codimension $n+2$.
+\end{lemma}
+\begin{proof}
+\uses{prop:local}
+Repeatedly differentiate $R$ with respect to an occurring maximal-order
+coordinate until a nonzero constant is reached. For consecutive $R_j,R_{j+1}$
+consider the closure of the locus $R_j=0$, $R_{j+1}\ne0$ and all $n$ total
+derivatives of $R_j$ zero. Independence in the highest derivative variables
+follows by multiplication of polynomials. The manuscript invokes
+semialgebraic dimension and smooth decomposition for the closures.
+The rank-deficient locus is determinantal.
+\end{proof}
+
+\begin{proposition}[Open dense avoidance]
+\label{prop:avoid}
+\uses{def:topology,lem:bad}
+For $q=N$ there is an open dense set of smooth maps for which good points
+are dense and the first and second derivative vectors span the target
+everywhere.
+\end{proposition}
+\begin{proof}
+\uses{lem:cover,lem:cutoff,lem:lowdim,lem:bad}
+The manuscript uses jet transversality and Baire category.
+A proposed alternative for Lean is finite-parameter Taylor perturbations
+with cutoffs, and avoidance via low-dimensional images, followed by
+locally finite patching. This is a task, not an established replacement:
+the closed exceptional sets, codimension and global approximation
+estimates must all be justified.
+\end{proof}
+
+\begin{lemma}[Global motion]
+\label{lem:glue}
+\uses{prop:local}
+On a connected source, if the local motion conclusion holds on a dense
+open set and $f_i,f_{ij}$ span the target everywhere, one motion works on
+the entire source.
+\end{lemma}
+\begin{proof}
+Choose a locally invertible matrix of derivative columns $F_0$ and the
+corresponding $G_0$. The smooth field $G_0F_0^{-1}$ is locally constant
+orthogonal on the dense open set. Extend the identities by continuity
+and glue the fields; connectedness makes the matrix and translation constant.
+\end{proof}
+
+\begin{lemma}[Reduction of target dimension]
+\label{lem:padding}
+\uses{def:topology}
+If the rigidity conclusion with arbitrary comparison maps holds on an open
+dense subset for target dimension $N$, it holds for every $1\leq q<N$.
+\end{lemma}
+\begin{proof}
+Projection of the larger mapping space is continuous, open and surjective.
+Choose a common padding map $h$, apply the larger theorem to $(f,h)$ and
+$(g,h)$, and cancel the padding from squared chord lengths. Polarization
+extends the resulting isometry of spans to an orthogonal transformation.
+\end{proof}
+
+\begin{theorem}[Generic metric rigidity]
+\label{thm:rigidity}
+\uses{def:topology}
+For a connected, second-countable smooth $n$-manifold $V$ without boundary,
+$n\geq2$, and $1\leq q<n(n+1)/2$, there is an open dense subset
+$\mathcal O\subset C^\infty(V,\R^q)$ such that for every $f\in\mathcal O$
+and every smooth $g:V\to\R^q$, equality $f^*\delta=g^*\delta$ implies
+$g=Qf+b$ for some $Q\in O(q)$ and $b\in\R^q$.
+\end{theorem}
+\begin{proof}
+\uses{prop:avoid,lem:glue,lem:padding}
+First apply the local and global results for $q=N$ and then reduce the target.
+\end{proof}
