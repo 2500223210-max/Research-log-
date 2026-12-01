@@ -32,7 +32,7 @@ theorem genericMetricRigidity_maximal_of_localPolynomial
     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n qmax (s + 1)))
     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
-      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))
+      ((Fin qmax × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))))
     (hlocal : ∀ {U : Set (Fin n → ℝ)} {f g : (Fin n → ℝ) → Fin qmax → ℝ}
       {x : Fin n → ℝ}, IsOpen U → ContDiffOn ℝ ∞ f U → ContDiffOn ℝ ∞ g U →
       x ∈ U → (∀ i j, EqOn (ChartBridge.inducedMetricCoeff f i j)

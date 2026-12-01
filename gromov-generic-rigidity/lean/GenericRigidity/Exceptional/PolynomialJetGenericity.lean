@@ -51,7 +51,7 @@ private theorem dense_chartPolynomialGood_of_avoids (C : CompactChartCover ι E 
     change WithLp.toLp 2 (X (e p)) ∈ e.target
     exact e.map_source (hs hp)
   have hf := (contDiffOn_euclideanChartCoordinates e (C.compatible i) f).mono hsub
-  have havoid' j hj : ∀ z ∈ U,
+  have havoid' (j : ℕ) (hj : j < m) : ∀ z ∈ U,
       Function.uncurry (jetAt (s + 1) (euclideanChartCoordinates e f) z) ∉
         criticalBadFiber (r j) (r (j + 1)) := by
     rintro _ ⟨_, ⟨p, hp, rfl⟩, rfl⟩
@@ -81,7 +81,7 @@ theorem _root_.GenericRigidity.Whitney.CompactChartCover.exists_open_dense_chart
     {a : ℝ} (ha : a ≠ 0) (hend : r m = MvPolynomial.C a)
     (hcodim : n + d < Module.finrank ℝ (OrdinaryJet n q (s + 1)))
     (hcover : ∀ j < m, Nonempty (CountableDifferentiableCover.{0,0}
-      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1)))) :
+      ((Fin q × JetIndex n (s + 1)) → ℝ) d (criticalBadFiber (r j) (r (j + 1))))) :
     ∃ O : Set SmoothMap, (strongTopology E M F).IsOpen O ∧
       @Dense _ (strongTopology E M F) O ∧
       ∀ f ∈ O, Dense (chartPolynomialGood C f (r 0)) := by

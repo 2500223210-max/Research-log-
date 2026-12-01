@@ -71,18 +71,19 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
       ((Fin q × JetIndex n (s + 1)) → ℝ)
       (Fintype.card (Fin q × JetIndex n (s + 1)) - (n + 1))
       (criticalBadFiber R (pderiv z₀ R))) := by
-  apply exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
-  intro P hP
   classical
   let V := Fin q × JetIndex n (s + 1)
   let M : MvPolynomial V ℝ := rename liftJetVariable (pderiv z₀ R)
   let L := Localization.Away M
   let I : Ideal L := (criticalJetIdeal R).map (algebraMap (MvPolynomial V ℝ) L)
   let A := L ⧸ I
-  let P' : Ideal A := P
-  letI : P'.IsPrime := hP
-  let ψ : L →ₐ[ℝ] (A ⧸ P') := (Ideal.Quotient.mkₐ ℝ P').comp (Ideal.Quotient.mkₐ ℝ I)
-  let u := localizedCoordinates M ψ
+  apply exists_countable_cover_criticalBadFiber_of_localized_prime_bounds
+  change ∀ P : Ideal A, P.IsPrime → Algebra.trdeg ℝ (A ⧸ P) ≤
+    ((Fintype.card V - (n + 1) : ℕ) : Cardinal)
+  intro P hP
+  letI : P.IsPrime := hP
+  let ψ : L →ₐ[ℝ] (A ⧸ P) := (Ideal.Quotient.mkₐ ℝ P).comp (Ideal.Quotient.mkₐ ℝ I)
+  let u := localizedCoordinates (A := A ⧸ P) M ψ
   let v := ψ (IsLocalization.Away.invSelf (S := L) M)
   have hψ : Function.Surjective ψ :=
     Ideal.Quotient.mk_surjective.comp Ideal.Quotient.mk_surjective
@@ -93,7 +94,7 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
     rw [aeval_localizedCoordinates]
     have hz : (Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p) = 0 :=
       Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.mem_map_of_mem _ hp)
-    change Ideal.Quotient.mkₐ ℝ P' ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
+    change Ideal.Quotient.mkₐ ℝ P ((Ideal.Quotient.mk I) (algebraMap (MvPolynomial V ℝ) L p)) = 0
     rw [hz, map_zero]
   have hR : aeval u (rename liftJetVariable R) = 0 :=
     hvan _ (Ideal.subset_span (mem_insert _ _))
@@ -101,7 +102,7 @@ theorem exists_countable_cover_criticalBadFiber_pderiv
     hvan _ (Ideal.subset_span (mem_insert_of_mem _ ⟨i, rfl⟩))
   have hv : aeval u M * v = 1 := localizedCoordinates_mul_invSelf M ψ
   have hlt := criticalChart_trdeg_lt_card R z₀ hz₀ hmax u v hgen hR hD hv
-  let t := Algebra.trdeg ℝ (A ⧸ P')
+  let t := Algebra.trdeg ℝ (A ⧸ P)
   have hfin : t < Cardinal.aleph0 := hlt.trans Cardinal.natCast_lt_aleph0
   have hcast : (t.toNat : Cardinal) = t := Cardinal.cast_toNat_of_lt_aleph0 hfin
   rw [← hcast] at hlt
