@@ -33,3 +33,13 @@ The coordinator retains GenericRigidity.lean, CI and blueprint. Add public impor
 The complete generic rigidity theorem remains unformalized. Other contemporaneous gluing implementations occupy different paths; this independent implementation and their sources may be compared for reuse without taking over files. The latest read records contained no dispute/revocation invalidating the fixed inputs.
 
 Updated at 2026-12-01T12:11:03.904874+00:00. The documentation commit following the code checkpoint changes only this session's publication records, not Lean sources.
+
+## Work resumed
+
+2026-12-01T12:21:11.802830+00:00: The user requested continuous work on the same task. Runtime is active; the previous stage-end record is historical. New exceptional-chain, actual-jet derivative, augmented-rank and strong-openness modules are in progress as specified in TASK.md. No new theorem is yet marked compiled.
+
+## Stage3 checked; work remains active
+
+2026-12-01T12:42:07.463814+00:00: The public bundle now contains98 checked exports (40 added). Required build and isolated default entry each passed5916 jobs; every declaration passed the standard three-axiom audit. Exact source hashes and scopes: research/20261201-1946-e4cbbadd/checked-sources-stage3.json and PHASE3.md. Actual finite polynomial descent, real smooth-jet total derivatives, conditional augmented rank, strong finite-order avoidance openness, and finite closed-fiber avoidance⇒good-locus density are proved. The actual concrete polynomial rank and ordinary-model chart projection are queued as next modules.
+
+The full theorem and closed-fiber dimension/global avoidance remain open. The extra broad dependency build was interrupted for resources and is explicitly excluded from passed evidence. Source publication SHA will be appended after remote verification. Runtime stays active and all three Astra-6.2 agents continue the registered next scopes.

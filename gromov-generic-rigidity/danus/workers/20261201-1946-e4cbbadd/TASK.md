@@ -47,3 +47,36 @@ DenseDerivative's author also owns Gluing/DerivativeTransport.lean (actual first
 Refreshed main is 53084a5a35f6f381ce21b4fe450ac3a037f0521d and coordination a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497. The coordinator's new foundation files were merged without changes. Sessions 20261201-1946-459fdc10 (Globalization/*), 20261201-1945-36fe445b (Global/DenseGluing), and 20261201-1946-1b6d799e (Glue/Frames) registered overlapping gluing ingredients in disjoint paths near the same time. Their registrations and current events were read. This session keeps its independently checked implementation, focuses its final contribution on actual manifold chart derivatives through the complete global-motion implication, and additionally supplies exceptional-symbol surjectivity and critical-chain density. The coordinator may compare/choose reusable results; no claim to their paths or declarations is made. No new dispute or revocation affecting these inputs was found at this refresh.
 
 One integration qualification identified by two actual reviewers was that chartAt-based reconstruction alone did not accept arbitrary maximal-atlas charts as input. The author is extending the interface to arbitrary smooth OpenPartialHomeomorph charts with explicit atlas membership while retaining the v1 signatures. This is recorded as interface work, not an implicit assumption.
+
+## Resumed continuation: exceptional jets and open avoidance
+
+The user explicitly resumed this same session and requested continued work until the full formalization is complete or they stop it. The previous compiled checkpoint remains valid; its completed runtime state referred only to that past stage. The current runtime is active.
+
+Main and coordination were refreshed to 1010705ba72f34279b16ed3fb4cb489eb26f80db. Related branches, latest worker TASK/HANDOFF/classified events and historical revocations were read. No relevant new revocation was found. Ordinary jet dependencies are merged unchanged with original parent history from 87df046f42e62460684752d3eba177b4ca66ab14 (code 051c0bf39cb3e888c8a4df2e1ee64739193cf2dc). Their ownership is not transferred.
+
+New owned files and contracts:
+- exceptional_symbol: Exceptional/PolynomialDescent.lean. A nonzero characteristic-zero multivariate polynomial admits a finite chain of nonzero partial derivatives ending at a nonzero constant. Each selected variable has maximal derivative order among the occurring variables of its chosen target component.
+- dense_derivative: Exceptional/TotalDerivative.lean. Actual ordinary jets from the pinned Jets.Basic/Taylor API respect differentiation and ordering; a polynomial total derivative evaluates to the actual coordinate derivative along a smooth map. This closes a known gap in that dependency; it does not modify its modules.
+- derivative_frames: Exceptional/AugmentedSymbol.lean. The already proved surjective highest-order block plus a nonzero low-order dR direction gives joint surjectivity of (dR,dD_iR), with rank n+1. Concrete coefficient specialization must keep the lower/highest-order roles explicit.
+- root: Exceptional/AvoidanceOpenness.lean. For a fixed finite order, closed-fiber avoidance over a locally finite family of compact compatible chart blocks is open in the existing strong Whitney topology. This is an application of the fixed topology, not a redefinition. A derivative-tower representation is to be linked to ordinary finite jets explicitly.
+
+All three are the same actual gpt-6.2-astra collaborators. Exact declaration types are frozen in module-specific interface notes before cross-use. Shared root, CI, topology, blueprint and other workers' modules remain untouched. Compiler checking, mathematical correspondence, final genericity, and pending coordinator import remain distinct.
+
+### Continuation scopes after first new proofs compiled
+
+- root additionally owns Exceptional/PolynomialBadSet.lean and ChartBadSet.lean: actual closed ordinary-jet fibers, density of the good locus from their avoidance on arbitrary open chart pieces, and the direct strong-open ordinary-jet version.
+- exceptional_symbol additionally owns Exceptional/HighestOrderBlock.lean: identify derivatives of the actual total-derivative polynomial with the highest-order symbol, not a supplied block identity.
+- derivative_frames additionally owns Exceptional/JetTower.lean: continuous linear ordinary-coordinate projection from genuine Fréchet derivative towers and its holonomic equality.
+- dense_derivative additionally owns Exceptional/RegularLevel.lean: local finite-dimensional regular-level parametrization from the existing analysis implicit function theorem. Mathlib's manifold surjective-derivative-to-submersion implication remains a TODO; no such theorem is assumed.
+
+All prior ownership is preserved. PolynomialSymbol gained only the compatible orderSymbolContraction_apply theorem, with author authorization; its previous definitions and statement types are unchanged.
+
+### Refreshed coordination and next dimension modules
+
+Refreshed main a0db9da (coordinator continuation), bridge695866c, dense-globalization6fb1fe4 and jet-kernel9d26a4e. Main changes were merged unchanged and consist of coordination/worker records. New coordinator Topology/JetConditions and OrdinaryJets mathematically overlap our already implemented AvoidanceOpenness/JetTower. The scopes are explicitly independent fixed-interface applications; neither worker changes the other's file. Our projection is identified with actual Jets.jetAt and transports arbitrary normed source/target coordinates. Reuse/consolidation belongs to the coordinator after publication.
+
+- exceptional_symbol additionally owns Exceptional/RawCriticalDimension.lean: instantiate actual prolonged rank and regular-level Hausdorff dimension on the raw nonclosed critical locus. Closure is not silently substituted.
+- dense_derivative additionally owns Exceptional/AlgebraicClosureDimension.lean: investigate the sufficient condition that every d+1-coordinate projection satisfies a nonzero polynomial relation; derive a Hausdorff bound for the closure if proved. The actual exceptional locus meeting that sufficient condition remains a separate algebraic dependence task.
+- derivative_frames additionally owns Exceptional/RankDimension.lean: polynomial parametrizations of rank-deficient rectangular matrices by all other columns plus dependence coefficients, followed by a concrete Hausdorff upper bound; retain other workers' Rank closedness file untouched.
+
+Build resource issue: an extra full JetAlgebra bundle build was interrupted with exit130 during unused field-theory dependencies, as concurrent default-thread Lean processes consumed resources. The required default library plus GlobalGluing target was then rebuilt successfully using LEAN_NUM_THREADS=2 (5916 jobs). The complete98-export axiom audit passed with direct pinned Lean -j1 and explicit package LEAN_PATH. All interrupted aggregate/audit invocations are distinguished from the successful checks; no Lean or mathlib version changed.

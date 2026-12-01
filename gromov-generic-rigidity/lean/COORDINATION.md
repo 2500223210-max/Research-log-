@@ -45,9 +45,9 @@ The original coordinator resumed under the user's instruction to continue until 
 
 | Owner | New files |
 | --- | --- |
-| whitney_topology | Topology/Neighborhoods, JetConditions, OrdinaryJets, ChartCover |
-| congruence_and_review | Topology/Postcompose, Projection, CompactPerturbation |
-| theorem_interface | Pullback/Products, Projection, Coordinates; TargetReduction; Local/MetricVariation |
+| whitney_topology | Topology/Neighborhoods, JetConditions, OrdinaryJets, ChartCover, LocallyFiniteApproximation, CanonicalJets; Jets/LocalAdditivity |
+| congruence_and_review | Topology/Postcompose, Projection, CompactPerturbation, TaylorTranslation, TaylorPerturbation, TaylorIncidence; actual one-block approximation |
+| theorem_interface | Pullback/Products, Projection, Coordinates; TargetReduction; Local/MetricVariation, MetricJetVariation, TangentialLift |
 | Root | Topology/ParametricAvoidance; integration, source/audit scripts and blueprint |
 
 Targeted builds already prove the strong-topology split projection and the exact conditional reduction to the maximal target. Final root integration/CI is a separate gate. The current work is compactly supported parameter continuity, chart covers and coordinate/metric calculus bridges; consult the new TASK for exact premises and progress.
@@ -55,3 +55,8 @@ Targeted builds already prove the strong-topology split projection and the exact
 Five external branches have been read for integration. Their inherited default CI does not always import their bundle, so all selected modules are being jointly compiled and audited here. Peer36fe445b's e31ed87 namespace migration removes its initial ordinary-jet/scalar collisions. Preserve all historical code and reviews; choose the 58c705c4 Finsupp coordinate API for the primary jet pipeline, retaining alternative implementations under their distinct namespaces.
 
 Known overlap: e4cbbadd's announced Exceptional/AvoidanceOpenness is mathematically parallel to the new JetConditions openness theorem. Do not rewrite either owner's file; compare and reuse after publication. Stage-3 jet calculus/algebra and graph/Hessian work remain with58c705c4. Compact-support weak-to-strong topology and finite perturbation continuity belong to this continuation.
+
+
+The integrated peer snapshots now include canonical jet stage3 f4e0ff8, complementary9d26a4e, globalization6fb1fe4, exceptional/gluing15ed2eb, and bridge45cf761. Exact blobs are in the continuation peer-input manifest. These have been copied without source edits. Canonical ordinary derivatives and metric jets now have proved globally smooth compatibility; open-domain and further symbol modules continue in peer-owned paths.
+
+Continuation Local/MetricVariation and MetricJetVariation are distinct from the canonical peer's announced Jets/MetricVariation and MetricSymbol. The former provide vector-valued Fréchet bilinear-field identities; the latter supplies polynomial-relation/symbol extraction. TangentialLift constructs the actual local Gram-inverse dual field. Closed exceptional-fiber dimension is still a shared central dependency; regular-level, rank-matrix and algebraic-closure work is registered on the exceptional and bridge branches. Avoid duplicating their files.
