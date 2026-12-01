@@ -1,0 +1,18 @@
+{
+  "head": "58474d2d9496d45a81048e3c445aa6887b34a5d3",
+  "tree": "16b1e871fd96e1c3c57c0ac8330c8ab8ebb4f971",
+  "run_id": 46669257570,
+  "job_id": 142719646145,
+  "status": "failure",
+  "build_exit": 1,
+  "audit": "skipped because build failed",
+  "failed_modules": {
+    "GenericRigidity.Local.PolynomialMotion": "Tactic apply reordered remaining obligations: first goal is ordinary jet spans, second is chart-target inclusion; explicit refinements required."
+  },
+  "new_targets_built": [
+    "GenericRigidity.GraphDimensions",
+    "GenericRigidity.Local.CoordinateFrame",
+    "GenericRigidity.Local.FiniteJetConditions"
+  ],
+  "next": "Keep statement unchanged; name or explicitly order proof obligations and rerun pinned full entry."
+}

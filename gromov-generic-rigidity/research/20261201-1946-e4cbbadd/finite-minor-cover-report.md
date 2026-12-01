@@ -1,0 +1,15 @@
+# FiniteMinorCover
+
+The generic column lemma selects an independent spanning subfamily of the actual columns and uses the real dimension of the codomain to enumerate it by Fin n. Determinant nonvanishing follows from independence of the columns of the resulting square matrix. The indexed union of nonvanishing minors covers every surjective matrix in a parameter family, including n=0 when the unique selected minor has determinant one.
+
+The high block uses only one component and exactly degree t+1. Its entries use actual coefficients of the ordinary shifted jet coordinates with equality indicator; these are the coefficients required by the elimination chart. To prove surjectivity on that specific block, the proof forms the polynomial symbol from actual partials at z, proves it is nonzero from the selected lower partial, and uses surjectivity on the exact symmetric degree t+1. The numeric matrix acts on the corresponding high variation by the exact row sum, as checked by regrouping the finite matrix sum by source jet and applying both highestVariation evaluation formulas. Full surjectivity of the augmented equation alone does not establish independence for a prescribed degree block.
+
+The finite coordinate equivalence extends the pivot injection by adjoining the distinguished scalar as the none entry, splits off its image, and enumerates the complement with precisely card(J)−(n+1) entries. No orientation, continuity or globally consistent selection of an individual minor on the whole fiber is assumed. Each injection is used as its own patch.
+
+Validation currently awaits serialized build diagnostics.
+
+The first check accepted both the generic minor selection and proposed exact-size equivalence. Its concrete proof needed explicit types for a polynomial-coefficient projection and the ambient high-variable sum. The second check accepted the entire finite regrouping and both evaluations of the ordinary derivative. It found one remaining definitional normalization mismatch between the local abbreviation t and the degree of α in the final dependent conditional. The next version limits rewriting to the intended symbol coefficient; no statement changed.
+
+The serial pinned compilation of the final FiniteMinorCover source passed without warnings in 7.6 seconds, job 6075 of closed-critical-attempt1.log. The combined command later produced a diagnostic in a separate downstream module; that later diagnostic is not a failure of the minor proof. Frozen source SHA256 a5f33f71aac310ef3bdbb5e7bb3a4ebe4fc1a9c6919d403abd3a57263f0ec0d1, Git blob 9744e1b78db37a7856d7e946afd0f9c10e12ff46. A separate centralized #print axioms audit is pending.
+
+Central #print axioms in axioms-stage5.log: exists_column_minor_of_surjective [propext, Classical.choice, Quot.sound]. surjective_subset_minor_cover [propext, Classical.choice, Quot.sound]. exists_equiv_fin_sum_option [propext, Classical.choice, Quot.sound]. highestShiftMatrix [propext, Classical.choice, Quot.sound]. exists_highestShiftMinor [propext, Classical.choice, Quot.sound].

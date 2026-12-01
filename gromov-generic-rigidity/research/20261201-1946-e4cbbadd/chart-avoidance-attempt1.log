@@ -1,0 +1,28 @@
+⚠ [5828/5831] Built GenericRigidity.Exceptional.ChartBadSet (9.6s)
+warning: GenericRigidity/Exceptional/ChartBadSet.lean:112:8: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.chartInLinearCoordinates_source`:
+  [ChartedSpace E M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ChartedSpace E M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/ChartBadSet.lean:114:34: This simp argument is unused:
+  OpenPartialHomeomorph.trans_source
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [chartInLinearCoordinates]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Exceptional/ChartBadSet.lean:116:8: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.chartInLinearCoordinates_apply`:
+  [ChartedSpace E M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ChartedSpace E M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: GenericRigidity/Exceptional/ChartBadSet.lean:119:8: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.chartInLinearCoordinates_symm_apply`:
+  [ChartedSpace E M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ChartedSpace E M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [5830/5831] Built GenericRigidity.Exceptional.ChartAvoidanceSet (2.4s)
+Build completed successfully (5831 jobs).

@@ -17,12 +17,25 @@
   "completed_scope": "conditional dense-motion continuation with chosen-atlas interface; main generic rigidity theorem remains unformalized",
   "implementation_commits": [
     "73993efb270584a039ee2e75dd3ae331974e634b",
-    "8fc6c63ad7820a3e6aa1c4796ba995a594d6f2f8"
+    "8fc6c63ad7820a3e6aa1c4796ba995a594d6f2f8",
+    "2de01dfff17effe4b5418341a715c36493f83d73"
   ],
   "integration_base_checked": "a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497",
   "coordinator_integration": "pending shared root import and CI; actual isolated default entry build passed",
   "resumed_at_utc": "2026-12-01T12:32:55.801032+00:00",
   "active_task_key": "lean-local-motion-from-third-order-jets-and-polynomial-rank",
   "current_instruction": "Continue until the entire formalization is complete or the user explicitly stops; checkpoint reports do not end the task.",
-  "current_code_base": "1010705ba72f34279b16ed3fb4cb489eb26f80db"
+  "current_code_base": "13559c596a55e7259b1f43b70fcd0558d02a783d",
+  "latest_checked_stage": 4,
+  "latest_checked_sources": "gromov-generic-rigidity/research/20261201-1946-459fdc10/sources-stage4.json",
+  "latest_checked_declarations": 193,
+  "new_checked_declarations": 135,
+  "latest_checked_scope": "actual metric-variation principal-order tests; polynomial prolonged residual/model-kernel comparison; ordinary finite-jet spans to local/global motion",
+  "current_work": "actual polynomial relation common-symbol adapter, explicit graph pivot instantiation, canonical normal-Hessian range and further generic local-rigidity assembly",
+  "draft_pr": "https://github.com/2500223210-max/Research-log-/pull/4",
+  "last_checked_at_utc": "2026-12-01T13:23:43.561756+00:00",
+  "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "latest_primary_observed": "6b48a4bf22553b5d2850da9a9f2e81b687981bb1",
+  "latest_alternative_observed": "854be95577608ffec3be1871f5e45bb92e232de8",
+  "claimed_main_theorem_proved": false
 }

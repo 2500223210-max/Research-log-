@@ -1,0 +1,3 @@
+# From rank avoidance of an actual jet to the gluing derivative frame
+
+For s≥2, coordinates A : E ≃L[ℝ] (Fin n → ℝ), B : F ≃L[ℝ] (Fin q → ℝ), a smooth chart e, a smooth map f and x in e.source, use the genuine jet u = jetAt s (fun y => B (f (e.symm (A.symm y)))) (A (e x)). For the matrix of all first and second ordinary derivative rows selected by firstSecondSelector n hs, failure of rank < q implies span ℝ (range fun v => derivativeColumnsInChart e f v x) = ⊤. The identity for each row will use the order-one and order-two tensor formulas and account for the exact A, B coordinates and chosen ordering; no derivative-frame compatibility is assumed. Module GenericRigidity.Exceptional.RankFrameBridge.

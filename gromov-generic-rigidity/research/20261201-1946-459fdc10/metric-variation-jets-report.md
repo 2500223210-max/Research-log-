@@ -1,0 +1,9 @@
+# Actual metric-variation jet conversion
+
+The exact dependence of a pullback metric coefficient on an affine variation parameter is quadratic. The paired tangent/component variation on their common base metric therefore has scalar coefficient difference tL+t²Q. Here L=2φ(D²u−duΓ) was previously obtained from differentiation of the real metric families, and Q is the difference of the metrics of the actual two variation fields. Uniqueness of the derivative identifies the linear term in the quadratic expansion with L. Both fields L and Q are smooth on the input immersion region.
+
+Using equality on the open region, germ congruence of actual iterated Fréchet derivatives and their linearity transfer the exact expansion to any spatial derivative order k and every ordered tuple of k directions, including k=0. Differentiation of the resulting one-variable polynomial at zero gives `hasDerivAt_iteratedFDeriv_coordinateGramVariationsSub`. The proof never trades parameter and source differentiations under an unproved mixed derivative interchange.
+
+Pinned Lean build succeeded without warnings, 5225 work items. An importing module printed the signatures' dependencies on all nine public declarations and the endpoint's full quantifiers. All nine depend only on propext, Classical.choice and Quot.sound. Three initial proof expressions needed explicit pointwise-function types for addition/scalar multiplication in the reduction rules; these were corrected. A preliminary direct check while its dependency ComponentVariation was still building failed on the missing olean; the finished build checked the dependency correctly.
+
+This work overlaps the general one-family metric variations independently being developed by the coordination team, with its own distinct paired-family conclusion for the genuine covariant Hessian. It does not prove that a universal polynomial relation has a nontrivial symbol or construct the graph/hyperplane rank conditions.

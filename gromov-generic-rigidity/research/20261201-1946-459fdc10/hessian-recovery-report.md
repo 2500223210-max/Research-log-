@@ -1,0 +1,9 @@
+# Ordinary derivatives from the normal Hessian
+
+Root implemented Local/HessianRecovery.lean at blob 35a7f1fe3885fcd8e97a8f2299f37a08f2fa6666. The input is an injective actual fderiv of f at x, together with one normal ambient vector representing the scalar covariant Hessian of u against the canonical normal residual of f. This is precisely the normal-space step immediately preceding equation (ordinary) in Section 2 of manuscript blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1.
+
+The proof constructs the metric tangent lift T of du, already available from the Gram-inverse definition. The lift pairs with df to give du and lies in the tangent range. The canonical second-derivative residual is normal, so pairing T with it gives zero. Adding the given normal vector to T therefore matches every first and second ordinary derivative with one continuous linear functional. Adding u(x)-L(f(x)) gives the actual value as well. The second theorem transports derivatives of the resulting affine postcomposition and checks every order from zero through two. Only this transport uses ContDiffAt2 of f; no smoothness or genericity of the comparison u is smuggled into the pointwise algebraic hypothesis.
+
+The two public declarations were built in the actual pinned project, then through the stage4 isolated ordinary entry, and are included in its 193-name axiom audit. Only propext, Classical.choice and Quot.sound occur. The separate different-author review is hessian-recovery-review.md; it also checked a constant scalar input without losing the zero-order condition. The build uses Lean4.36.0 and mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+
+An initial rewrite of real_inner_comm selected the wrong occurrence; an explicit calc chain fixed the orientation without changing the statement. The normal representative must still be produced by the generic common-symbol/pencil argument. This module does not assert third-order matching, genericity, or the complete theorem.

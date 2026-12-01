@@ -1,0 +1,529 @@
+'GenericRigidity.Jets.Ordinary.MultiIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.boundedCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.OrdinaryJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exponent_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.multiFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.multiFactorial_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.taylorPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_taylorPolynomial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coeff_taylorPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.recover_ordinary_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.taylorPolynomial_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.slackEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.card_multiIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finrank_ordinaryJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.hasDerivAt_eval_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.wordExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.wordExponent_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.prod_factorial_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eval_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_taylorPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.count_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exists_contDiff_realizing_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exists_contDiff_realizing_jet_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.Var' does not depend on any axioms
+'GenericRigidity.Algebra.ScalarModel.Poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.Exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.x' does not depend on any axioms
+'GenericRigidity.Algebra.ScalarModel.A' does not depend on any axioms
+'GenericRigidity.Algebra.ScalarModel.B' does not depend on any axioms
+'GenericRigidity.Algebra.ScalarModel.degreeX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.graphIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.weight_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.L_eq_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.coeff_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.coeff_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.L_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.kernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.diagonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.graph_system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.graphExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.solutionSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.mem_solutionSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.solutionSpace_eq_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.finiteGraphExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.finiteSolutionSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.eqOn_of_dense_inter_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.mapsTo_of_dense_inter_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.fderiv_eq_zero_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_const_of_dense_fderiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.isLocallyConstant_of_dense_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_const_of_dense_eventuallyEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_const_of_dense_compatible_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_motion_of_dense_local_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.Coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.Polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.totalDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.totalDerivative_X' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.totalDerivative_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.metricCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.metricCoefficient_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.eval_metricCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.totalDerivative_metricCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.iteratedTotalDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.iteratedTotalDerivative_nil' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.iteratedTotalDerivative_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.iteratedTotalDerivative_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.metricDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.coordinatesThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.orderAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.orderAlgebra_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.totalDerivative_mem_orderAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.metricCoefficient_mem_orderAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.iteratedTotalDerivative_mem_orderAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.metricDerivative_mem_orderAlgebra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.finiteMetricDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.MetricPolynomial.rename_finiteMetricDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.translatePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_translatePolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.translatePolynomial_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_translatePolynomial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_translatePolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.eq_zero_of_partialWord_zero_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.eq_zero_of_partialWord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eval_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.eq_of_partialWord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.polynomialJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.reconstruct_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.scalarJetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_pderiv_le_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphJetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphResidualVanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphResidualVanishes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_le_of_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.totalDegree_graph_L_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finite_graph_system_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finite_graph_jet_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.card_graphExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.finrank_solutionSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ScalarModel.finrank_solutionSpace_eq_target_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.reconstructedFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.reconstructedFrame_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contMDiffOn_reconstructedFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_motion_of_dense_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contDiffOn_directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.eventuallyEq_directionalColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.columnOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.columnOperator_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_invertible_columnOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.contMDiffOn_chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.eventuallyEq_chartDerivativeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.exists_motion_of_dense_local_motion_of_spanning_coordinate_partials' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.boundedCoordinateEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.boundedCoordinateFintype' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.card_boundedCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.length_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.metricDerivative_mem_of_multiIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.metricJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.metricJetPolynomial_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.ordinaryCoordinateInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.rename_metricJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_metricJetPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.scalarTaylorLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphJetRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphJetRepresentative_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.mixedLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphLLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphLLinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.evalWordLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.evalWordLinear_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphResidualCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphResidualCoordinates_eq_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.GraphResidualList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finiteGraphResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finiteGraphResidual_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.mem_finiteGraphKernel_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.degree_solution_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finiteGraphKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.finrank_finiteGraphKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_eq_fderiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_coordinatePartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_partialWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eq_smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.indexOfWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_eq_smoothJetAt_indexOfWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.partial_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_add_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_neg_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_mul_of_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_add_of_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_neg_of_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.mul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.SameDerivatives.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.GraphDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphPartial_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphMixed_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphL_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphEval_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_graphEval_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphScalarJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphScalarJet_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smooth_graphEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_graphScalarJet_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_graphPartial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_graphAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_smoothGraphMixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphL_eq_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exists_smooth_solution_of_mem_finiteGraphKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_eq_finiteGraphResidual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothResidualJets_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_eval_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_eval_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_iteratedTotalDerivative_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.eval_metricCoefficient_smoothCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_smoothMetricCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient_eq_fderiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_smoothJetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.PairIndex' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.Vertical' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.Component' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.verticalPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.verticalHessians_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphDerivativeColumns_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.card_pairIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.card_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.finrank_graphDerivativeColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphPolynomial_solves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.HessianRow' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.rowPair' does not depend on any axioms
+'GenericRigidity.Algebra.GraphGeometry.packedHessian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedHessians_linearIndependent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mixedConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mixedConstraint_packedHessian' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianConstraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.hessianConstraints_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.span_verticalHessians_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalAtOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalLift_normalAtOne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.normalHessianImage_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedDerivativeColumn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.mem_graphDerivativeSpan_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.Data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.packedDerivativeAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.scaleData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.scaleData_graphColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphColumnMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.range_graphColumnMap_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.coordinatePartial_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.coordinatePartial_twice_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_packedDerivativeAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphConstraintMap_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.GraphGeometry.graphColumnMap_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.eliminate_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.ker_eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_annihilates_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_ker_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.remainingRows_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.RowElimination.rowEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.rowEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.factor_of_ker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.RowElimination.inverse_factor_of_ker_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartial_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.partialWord_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothJetAt_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.graphScalarJet_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exists_global_smooth_of_contDiffOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphL_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothMetricCoefficient_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothGraphResidual_eq_finiteGraphResidual_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.localResidualJets_eq_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_smoothJetAt_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.VanishesThrough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_congr_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.sameDerivatives_rowSum_zero_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_clm_apply_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_iff_basis_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_iff_coordinates_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_clm_apply_iff_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_iff_multiIndex_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_iff_smoothJetAt_eq_zero_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.vanishesThrough_iff_of_rowChange_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.smoothJetAt_eq_zero_iff_of_rowChange_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.splitRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selected_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.selectedEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_eq_scaled_eliminated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawPolynomial_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiff_rawPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.isOpen_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.one_mem_torus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.lastProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.undoWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiffOn_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.undoWeight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminated_eq_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial_eq_undoWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedPolynomial_vanishes_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedJetKernel_eq_ker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.finrank_eliminatedJetKernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.smoothData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.rawSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.raw_smoothData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.contDiff_rawSmooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_congr_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_vanishes_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Algebra.ModelElimination.eliminatedSmooth_vanishes_iff_on' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryJetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryIndex_multiFactorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.exponent_primaryIndexEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.taylorPolynomial_primaryJetEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.coordinatePartials_eq_partialWord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.primaryJetEquiv_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.contDiff_euclideanCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Jets.Ordinary.pullbackMetric_flat_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Jets.Ordinary.formalMetricJet_pullbackMetric_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

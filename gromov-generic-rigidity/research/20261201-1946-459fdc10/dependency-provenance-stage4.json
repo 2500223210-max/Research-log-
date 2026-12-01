@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-01T13:23:43.561756+00:00",
+  "merges": [
+    {
+      "merge_commit": "056a4f2ab19f2d66e97311d6a495bc59e37e19b5",
+      "published_dependency_parent": "3d1c9bc24f120f00d380fc9cc2269d733cef6851",
+      "incoming_paths": 122,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "52aea3c630ae0ad2a10e6323e89e9fccef873181"
+    },
+    {
+      "merge_commit": "13559c596a55e7259b1f43b70fcd0558d02a783d",
+      "published_dependency_parent": "9d26a4e704ec726d140f9ba49c6787352cdd5aaf",
+      "incoming_paths": 91,
+      "every_incoming_blob_equals_parent": true,
+      "tree": "7e68692af2adc773379928a981d3809866b0ab96"
+    }
+  ],
+  "foreign_source_edits": false
+}

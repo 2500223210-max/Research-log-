@@ -16,13 +16,16 @@
   "paper_blob": "00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1",
   "lean_version": "4.36.0",
   "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-  "phase": "stage3-smooth-jet-and-graph-geometry",
-  "last_updated_at_utc": "2026-12-01T12:27:58.246016+00:00",
+  "phase": "stage3-checked-stage4-adapters-active",
+  "last_updated_at_utc": "2026-12-01T13:09:08.650272+00:00",
   "latest_published_code_commit": "e31ed878fe9fcc406a344d02ff1ff1c6155f3de1",
   "latest_checked_coordination_commit": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
   "pull_request": "https://github.com/2500223210-max/Research-log-/pull/2",
   "claimed_main_theorem_proved": false,
   "entry_integration": "pending coordinator; isolated proposed import passed default lake build",
-  "latest_main_observed": "8329c57d82e55c8982d2005d97825b64ce93c8c4",
-  "continuation_policy": "User explicitly requires sustained work until full formalization is completed or user stops it; checkpoints are progress, not a final return."
+  "latest_main_observed": "a0db9dac09ea6ec01172ec5395abc9c8d91689c9",
+  "continuation_policy": "User explicitly requires sustained work until full formalization is completed or user stops it; checkpoints are progress, not a final return.",
+  "primary_api_commit": "87df046f42e62460684752d3eba177b4ca66ab14",
+  "latest_primary_api_observed": "3d1c9bc24f120f00d380fc9cc2269d733cef6851",
+  "latest_checked_manifest": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-checked.json"
 }

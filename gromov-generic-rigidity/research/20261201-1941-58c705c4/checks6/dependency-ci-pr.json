@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "source_head": "806d42023de9cb5c217f64bd001cd0e51cc83744",
+  "checkout_commit": "4c1f4360dc88e02a5bd9804514a75febff2fec94",
+  "run_id": 46664969145,
+  "job_id": 142704304851,
+  "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46664969145",
+  "command": "lake build; python3 scripts/audit_project.py",
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "jobs": 6430,
+  "audited_declarations": 1841,
+  "audited_project_modules": 100,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "raw_log": "dependency-ci-pr.log",
+  "scope": "Actual merged root entry including all stage5 modules; new uncommitted stage6 candidates excluded. Local interrupted attempt remains separately recorded."
+}

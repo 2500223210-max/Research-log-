@@ -1,0 +1,12 @@
+✔ [5960/5965] Built GenericRigidity.Exceptional.AlgebraicClosureDimension (4.2s)
+⚠ [5962/5965] Built GenericRigidity.Exceptional.AlgebraicProjectionRelations (4.1s)
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:37:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean:41:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [5964/5965] Built GenericRigidity.Exceptional.AlgebraicChartDimension (1.8s)
+Build completed successfully (5965 jobs).

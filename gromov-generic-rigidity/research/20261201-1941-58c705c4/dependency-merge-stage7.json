@@ -1,0 +1,1166 @@
+{
+  "timestamp_utc": "2026-12-01T14:44:12.887062+00:00",
+  "primary_parent": "3eb7482a992858fa196f577f67260d19008e0421",
+  "local_identical_tree_parent": "75f558b84b999e83766074c3d30dd534ec9ace42",
+  "dependency_parent": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+  "incoming_paths": [
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/conclusion.jsonl",
+      "blob": "5d33f0591fad9d1ddc36809ab2494c550c019685",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/direction.jsonl",
+      "blob": "2d235cdf58915c54593629afee9bba8f91c47bd0",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/obstacle.jsonl",
+      "blob": "ea319db4c5120296d73dbfb6f726427953cdbb34",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/plan.jsonl",
+      "blob": "453d64a43b417f8b880850a49ff3526b902b91b3",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1945-36fe445b/verification.jsonl",
+      "blob": "b5eadb4f1418e140150fa92099d76558f0613e53",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1946-e4cbbadd/conclusion.jsonl",
+      "blob": "ee7c1bba23825ef02f02b9173e037b5aee21076e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1946-e4cbbadd/obstacle.jsonl",
+      "blob": "405b07b030e5a8fc216010d1fbcd965f5016301a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1946-e4cbbadd/plan.jsonl",
+      "blob": "1d00aa14c3ebffe149a935247f77375fda6032aa",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/global_memory/20261201-1946-e4cbbadd/verification.jsonl",
+      "blob": "284e3542c8816ca2edb3f9f7ee951e7e206eaab7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/HANDOFF.md",
+      "blob": "bb9de8bc90f976d493e8e6b2e67a0eb02208aefc",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/SESSION.json",
+      "blob": "08c6043d44b982c62b9a3ff4d5760fd2bdd48ff1",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/TASK.md",
+      "blob": "3d4cf23648e7b0978559df79b02da30405f8d404",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1945-36fe445b/local_memory/events.jsonl",
+      "blob": "f7ee9ec110c4b66e2ff57dc6e718c47a2f9d0bd2",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1946-e4cbbadd/HANDOFF.md",
+      "blob": "32dc6758e3c7f23097f17b5d8f54f8383dbd4bf3",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1946-e4cbbadd/SESSION.json",
+      "blob": "ada1e81310ef889f5912096184c2881f08343ddd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1946-e4cbbadd/TASK.md",
+      "blob": "a8883d8603f38d4de57b0f569fb49daabb924eb7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/danus/workers/20261201-1946-e4cbbadd/local_memory/events.jsonl",
+      "blob": "1f16fba59a0bf39238c037c6bbf51b7f89fefc69",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/GraphGeometry.lean",
+      "blob": "b3fef77801cd5277807d2a8e6f6c04c6c24a9230",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/ModelElimination.lean",
+      "blob": "8463f511bbd54c6328daa80acf214e23a7d145d8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/RowElimination.lean",
+      "blob": "f903d2de488a47d7d8b7cc8adb59667d34cb10ed",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Algebra/SmoothResidual.lean",
+      "blob": "25c75907907dbf67711036cb824ed221f49ccf95",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Complementary.lean",
+      "blob": "46d685e82dd091bd18d322f93f57233f7f6edcc4",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicChartDimension.lean",
+      "blob": "3a960c80efe4cc28df90b8a1cfa0edb286943203",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicClosureDimension.lean",
+      "blob": "aa9722536fb2a44c486e61ae89dd2b7ae8b25afb",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/AlgebraicProjectionRelations.lean",
+      "blob": "0ab43e2611f23b89f79afd4b7451f77be64188c5",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartAvoidanceSet.lean",
+      "blob": "ff63157d74dd706aeb2d6a2687cdf2ede0dc418b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ChartBadSet.lean",
+      "blob": "e9d0d098e411121690b3dcf8224cab4fdb69e78b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/ClosedCriticalDimension.lean",
+      "blob": "c517495864c7a205fbee2aaddb9cbf0d926fe0df",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CombinedBadSet.lean",
+      "blob": "03d6a23bc43a61325544a50b388cb314e0086b48",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/CoordinateRelationProducts.lean",
+      "blob": "5d551df8cd7e60631cf93784c8ef3632b26d3b31",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteBadFamily.lean",
+      "blob": "68cbae56ae7fe235fce822c8fe000b38b1d48369",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/FiniteMinorCover.lean",
+      "blob": "9744e1b78db37a7856d7e946afd0f9c10e12ff46",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/HighestOrderBlock.lean",
+      "blob": "8522834626d0e517658baaeb7a5c52fe9de91577",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetAmbientDimension.lean",
+      "blob": "1d26e5bc5e6a554cb279998aea13e39b811eb274",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetEliminationChart.lean",
+      "blob": "268c75e72ad165eb196e674e70329163e5dcdecd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/JetTower.lean",
+      "blob": "2fdf56eceb9ac527bdf6a04a33f71cc1e1c322c2",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/MatrixRankDimension.lean",
+      "blob": "f4495c1aa07ee618b897f0627dc9098ba1e63a1c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/PolynomialImageRelations.lean",
+      "blob": "b581ddeeaee0498b3496afe2a3dcdf6eefb9b9b2",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankFrameBridge.lean",
+      "blob": "925958bcfee85476bb5e1ce83d2f78aa263e9e84",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RankJet.lean",
+      "blob": "1f72adff88274dd6a64f43c63473d833a99fb19e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RawCriticalDimension.lean",
+      "blob": "2fae38f3cb5c35b6faf2867074aeb124b6acb881",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RegularFiberDimension.lean",
+      "blob": "69a8c5f57a083489aa1030474e6df55b1e54730d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Exceptional/RelationParameterAvoidance.lean",
+      "blob": "85a53a0ea35c5937a4c2b876a83d3084270b00ff",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/GlobalGluing.lean",
+      "blob": "2470ed3c30802b2e79bcb335bda7338c095cbe21",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Gluing/FromOrdinaryJets.lean",
+      "blob": "bf0bad46252f85cec69a08ed76f9684db0d5bc92",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/JetCongruence.lean",
+      "blob": "b48ffed02b34e6d4ba51669b0642e14c293ee945",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/LocalGerms.lean",
+      "blob": "a103cc3e400b1df617751c51871a785518c20037",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/MatrixVanishing.lean",
+      "blob": "c350f6c0014180954f6220af832d313fdd067ac4",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/Ordinary/SmoothMetric.lean",
+      "blob": "5c66c81997adcd1b75442941985f95e9634dfb00",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PrimaryAdapter.lean",
+      "blob": "0643c4ea3a3f21217b1e0568d47a7fb933caf519",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/PullbackCoordinates.lean",
+      "blob": "2f0ddd519d1c5f902052e62ebd8438b095a27088",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/lean/GenericRigidity/Jets/SmoothCoordinates.lean",
+      "blob": "f3cfed09e9dfd4869064e933a08ddd3d7aa28846",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/AllAxiomsStage3.lean",
+      "blob": "21a23cc3d3f469a603c4dba67be07f438b976f56",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/REVIEW_STAGE3.md",
+      "blob": "55f25e8d6673a880f35d0426c61942d725a9957a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/STAGE3.md",
+      "blob": "d042fbab865f3627a8a89df55c3380f02788fb25",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-audited-names.json",
+      "blob": "387ebd1209805c47a5784e2ad1e8a7b3aeadf35d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axiom-summary.json",
+      "blob": "fa8dcd541556d3f8ad6f648b922cd8e35150796e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axioms-initial.log",
+      "blob": "7938e58d82e2167249df5d8baa6b4811acb2a8a3",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-axioms.log",
+      "blob": "65b882618b63baf81567ac712ba1f7043e59094f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-build.log",
+      "blob": "899f9d544b222eb88afda0142712f43e929668b0",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-checked.json",
+      "blob": "b7c7958b70dee368025e89098165ba9bef1a7d06",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-entry-build.log",
+      "blob": "ef921e136f94d3c8c3d7e525dbe710a850b76300",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-publication-files.json",
+      "blob": "38a255ea89d22caf0c828fa30c328456e3e61ef5",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/checks/stage3-renamed-build.log",
+      "blob": "8a379c32bdfbd981177cd7f9f9856545cb318acb",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/euclidean-model/INTERFACE.md",
+      "blob": "dc30dcc4324e84dd6256a8892c4c905b2233e662",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Audit.lean",
+      "blob": "61bc54c39fd2080fb617f5a32dd17c300ffea57d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Audit.txt",
+      "blob": "d134ae262a820a64dc589783fbe5523b4a27cc6b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/HANDOFF.md",
+      "blob": "8705fc882abb3b7783df3fb74b19e26482d33589",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/INTERFACE.md",
+      "blob": "86aa9d1f1ce36364a2f401eba731f3953a3af732",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/Neighborhood.lean",
+      "blob": "b882db7cad9fdd2e224515928fee4cf135d60c4c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_PRIMARY_ADAPTER.md",
+      "blob": "8c521e05de48b9ea2ff887478ec8a1591150ea2b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_ROOT_MODEL.md",
+      "blob": "6c89ea92b85632243daa36aad0d6e8d8ac393b35",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/graph-geometry/REVIEW_ROW_ELIMINATION.md",
+      "blob": "cd57deba0bc8ed0fdbfa39e2608fa461d6c7f40b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/Audit.lean",
+      "blob": "1bdaf661417c6590ecd9ed72193f3cfa4c53fde9",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/Audit.txt",
+      "blob": "408320a446147870ad9a529c784e0b58a680cec3",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/HANDOFF.md",
+      "blob": "cfdf9a102917b7127e9c66b3797c56df7afa3b2f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/build.log",
+      "blob": "864c3260e4f261533f6e8cd055f02dbfba40696c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/direct-build.log",
+      "blob": "8890034b93a7fa01bb79cf5931dedd46924caf76",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-congruence/helper-rebuild.log",
+      "blob": "1c250e60ef234c83d6ccbe120ce86e6365e28c77",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/jet-evaluation/INTERFACE.md",
+      "blob": "def793eaad55ea92d2260e17851c6a8c416ad41c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/Audit.lean",
+      "blob": "8f0dbad150eebcaf78c956ae686fb212c6e31f94",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/HANDOFF.md",
+      "blob": "2e8da5d10a863d4e57428b9bfc06d8234e54c246",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/INTERFACE.md",
+      "blob": "b006273f78036bc75cd5ee1644ccc5a8e397dc1e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/local-germs/axioms.txt",
+      "blob": "49d14a5a4b3de5f0dafac5800de8a8af202a5f64",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/Audit.lean",
+      "blob": "ba68b234e0f354ca682eed11a7a435c8cb474468",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/Audit.txt",
+      "blob": "1d642f76057f698d99d3f9ffa9bea1c0e2e1e517",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/HANDOFF.md",
+      "blob": "fc2c7764695f90607139fdfe40ee8523ba447d7f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/INTERFACE.md",
+      "blob": "cfa11c0f3b92b3f8927a7a861d1c8e26cb2c6701",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/matrix-vanishing/LocalTest.lean",
+      "blob": "5de7fc2c3b4d9d769bdca3a6a60926d4c1c2e815",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/metric-compatibility/INTERFACE.md",
+      "blob": "8829323b852b5df79775d2d7ceece7b417680d09",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/Audit.lean",
+      "blob": "db34828e92f49abc71a05c9606674917725e42e0",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/HANDOFF.md",
+      "blob": "a06bdc2f675178e9c6c459c11b3e2911b29ca8ca",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/INTERFACE.md",
+      "blob": "0cfa6545b11203515fecd265ff3ec2274ed7e926",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/REVIEW_MATRIX_VANISHING.md",
+      "blob": "f2378a7c6f2ed11214dee1468f521bfc5c57d83e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-elimination/axioms.txt",
+      "blob": "18b8a680cc256462137060e1a8efd60039d24c0c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/model-kernel-span/INTERFACE.md",
+      "blob": "07e6c0786dbb2e657aa6c801fb1ff99d2f75c7b6",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/polynomial-parameters/INTERFACE.md",
+      "blob": "1a82d11871cfed095528e5c79848ffce5d459508",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/Audit.lean",
+      "blob": "4f4bd56110dd6e98cb3aece6d503b99d0cd06d07",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/Audit.txt",
+      "blob": "856146c08cd920dd66830dd778d56f28202785c7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/HANDOFF.md",
+      "blob": "cc198d4a35aff0d6726abe3bf3a32cb2e3e7bde8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/INTERFACE.md",
+      "blob": "e67cfff1adf782b01d52eeb7ba727d88b65978ed",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/build-primary.log",
+      "blob": "22939582fb75f9466e039477aea2b9e7a6c29edb",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-adapter/build.log",
+      "blob": "a6cb97d9a547e97312258e48de724b8b176dfdb8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-model-kernel/INTERFACE.md",
+      "blob": "b8ecad314cef48a1b1659e10141d5d1cd508836e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-model-span/INTERFACE.md",
+      "blob": "27d21e19877b2025f1d74f8804232f01a8922a2b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/primary-pullback/INTERFACE.md",
+      "blob": "9885c25787c7a422e37164a9761440254fa92c54",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/Audit.lean",
+      "blob": "1796056fca5f115333ea15dfe0d65cff4b2bf72b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/Audit.txt",
+      "blob": "b89f65a7869e4bd2e37d56c3381f13cfbbbceaae",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/HANDOFF.md",
+      "blob": "2d5384bf2b1b4ac86c6ac80e99accb7055a93309",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/INTERFACE.md",
+      "blob": "518ae55ab3f201cd7e8487ef32987eb8d3cfb6cc",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/PRIMARY_ADAPTER.md",
+      "blob": "5eb2f00df939e781c5574f57e928b8bd3b75086d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/pullback-coordinates/build.log",
+      "blob": "5c9edfc72f765d1bcf0f6f021ee0370c86a5bc6a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/Audit.lean",
+      "blob": "c26efd7b43c17ed634852f7b50b5da9bb986f11f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/Audit.txt",
+      "blob": "499d617a30563636bd97980e33cbf1becd88d543",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/HANDOFF.md",
+      "blob": "4fe0a6469b4c41fd73dee09cac18eabf94eb4e06",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/INTERFACE.md",
+      "blob": "df0e4389b37ed1b1ec8284f376ac0c3626944dc9",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/row-elimination/build.log",
+      "blob": "0e0005a8050f20daa362d49d8e7d8ae95fc33cc1",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/Audit.lean",
+      "blob": "eac9da209bc320a8efaa2b7f8629a5a98e56c14f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/Audit.txt",
+      "blob": "6a584f4dc8bd8cad714aba46119c9fc2dea52baa",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/HANDOFF.md",
+      "blob": "3ce5d82cf1152c7b1ebf5301a53d7ee1ecac7001",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-coordinates/INTERFACE.md",
+      "blob": "cb21f8245d93fa50232d1375c266ea360619bc23",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/Audit.lean",
+      "blob": "dfb9aecac605a3041f9b467aa5e8d3127c854621",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/Audit.txt",
+      "blob": "9cb33aa7311560638db2cecdb6fba29934f452c7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/HANDOFF.md",
+      "blob": "84041d7c5044d7a30e52111f9eb37b251aa3b64b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/INTERFACE.md",
+      "blob": "676faf6a7bf7532dbec7db7f684377c3859e132a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/REVIEW_JET_CONGRUENCE.md",
+      "blob": "e320a4fea7cfc33232feea4198db48a762bccc52",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-metric/build.log",
+      "blob": "80987c6c96a705109c13694d18ababfff1271cbd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/Audit.lean",
+      "blob": "a6114e8ea937bd129062f8674db2f1c8149a5883",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/HANDOFF.md",
+      "blob": "040c28f39255780a1e519515dc61b8252aa9ae4c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/REVIEW_SMOOTH_METRIC.md",
+      "blob": "bb6be5f3991f48209c6507570f253c66dabae627",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1945-36fe445b/smooth-residual/axioms.txt",
+      "blob": "2b835e2e936d79a5fd7632d1c3cce12ba8672555",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/Audit-stage4.lean",
+      "blob": "239c4bc6cb86fd58243e7588e8a1fce848aeb245",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/Audit-stage5.lean",
+      "blob": "2413618c6d675dbc46d1720516e9efcc70b8b635",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/PHASE4.md",
+      "blob": "0c92871f492184aaf89fd22da33423b78a315c22",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/PHASE5.md",
+      "blob": "e76807648b1585cd64f5a83ff9c5649323d4e53e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/PUBLICATION-stage3.json",
+      "blob": "6b0e64d1ef3ddb20fb218e66f20147e204c4f473",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/PUBLICATION-stage4.json",
+      "blob": "bbab6417c691bb94b1e1b0a624169e60a8a031f4",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-chart-attempt1.log",
+      "blob": "71ba388a6b1a43dbe66c3567faeaa8e5b0c6f608",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-chart-dimension-interface.md",
+      "blob": "f490cba2ba35268ab6a6a42e17cae1ec2eca3e22",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-chart-dimension-report.md",
+      "blob": "ac01874a7373af7940a0e26a7f03e7b2a736a7ba",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-closure-attempt1.log",
+      "blob": "a34f8ad454f3891b1a001ae5d56b0088ee63b1c6",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-closure-attempt2.log",
+      "blob": "e13a4b0e757bc1d44322f5719262eacb1ce3e4d5",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-closure-dimension-interface.md",
+      "blob": "a19f3d4f599acddbd5cfb964e430d6f23b764850",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-closure-dimension-report.md",
+      "blob": "3e348907063b2d42c5294946cd1878659c27fde2",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-projection-attempt1.log",
+      "blob": "cefd2292ae6dafb4c8e61de848094d09bf781dbf",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-projection-relations-interface.md",
+      "blob": "08ed47f9611ff8bf7edf75b3e5ab562fda0bf08a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/algebraic-projection-relations-report.md",
+      "blob": "43b44a0abb2976de5fc7d763f79d5d06510c9a0d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/axioms-stage4.log",
+      "blob": "85995c0d08d63d91b3612b74eb11377fea1ee3f2",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/axioms-stage5.log",
+      "blob": "86fd74a93e8b61c2058e5956109769db71c594fd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/build-stage4.log",
+      "blob": "5f132dce7819a657bc6cac8b6929e3345278d392",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/build-stage5.log",
+      "blob": "cf238511ee8e75019c742a11f9c99d459b62d890",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/chart-avoidance-attempt1.log",
+      "blob": "1799a85ccd6b8ee941f4f994ba4602acf382f45c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/chart-avoidance-set-interface.md",
+      "blob": "19895ead75a3b806ecf70a6ef043c5e9af580d60",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/chart-bad-set-interface.md",
+      "blob": "552019735e248fedcdf19e7d490f5dadacec7d9f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/chart-highest-attempt1.log",
+      "blob": "73cc471ce7ea37b5134ae1f8041933fc3f855a22",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/checked-sources-stage4.json",
+      "blob": "fdec42138980854f5fefed0e04ed87465cec1d5d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/checked-sources-stage5.json",
+      "blob": "f5a665a379951ff9b6c00b204639b730387c6f08",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/ci-stage4-confirmation.json",
+      "blob": "fc8728a669bda4a3d70491f7c8de8c06220b4b60",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/closed-critical-attempt1.log",
+      "blob": "d8672d293b1e9f05200be6bd0173949044876ba8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/closed-critical-attempt2.log",
+      "blob": "6f05619120ab54979de168c1ee93ea8c5b92b9e7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/closed-critical-dimension-interface.md",
+      "blob": "9c65a934dd1fab0dc9201f818b1ca23b3c62eb27",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/combined-bad-attempt1.log",
+      "blob": "600c1a8f2bac26c61067bf8b0121ae411777f22e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/combined-bad-set-interface.md",
+      "blob": "8c41e6523b5747b5f6a13a8a73b78f246db144eb",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/combined-bad-set-report.md",
+      "blob": "42cd052201e258a593c7c2d5fe112e0524649451",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/coordinate-products-attempt1.log",
+      "blob": "e7ef91b511e4502941029db0cf0af35db5fba089",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/coordinate-products-attempt2.log",
+      "blob": "7a2842709ff6740aed3770ff0251543e10e859bd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/coordinate-relation-products-interface.md",
+      "blob": "1a8b8766f201efe59cc5ee0be0edd2ddca292096",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/dimensions-attempt1.log",
+      "blob": "857f9dce5286d0033cf3398d0f07bb9a3cb78838",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/dimensions-chart-attempt2.log",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/entry-input-stage4.json",
+      "blob": "200ddf299ba42e88db4b7d428c870f9a7720a08d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-bad-family-attempt1.log",
+      "blob": "3bd10c11355d6bd09348d8ad21a0983b58561df3",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-bad-family-interface.md",
+      "blob": "c701b68a491524de18a869d68c31e87a79f6d5f7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-bad-family-report.md",
+      "blob": "febc6dc3d1ffcd7e889373bae03ffb23a224674c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-minor-attempt1.log",
+      "blob": "c03d40bd0e5100709150c0d1696e570e0b04b08d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-minor-attempt2.log",
+      "blob": "55f99b674e4f02d621d3bc6db1c74bf10071af8b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-minor-cover-interface.md",
+      "blob": "458e51a69a524656429dd682e53c2f9af6a5e062",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/finite-minor-cover-report.md",
+      "blob": "6d0fff03b6bc43905248218ebe19219496da6e45",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/frame-author-closed-fiber-review.md",
+      "blob": "0b8a48bd3744bac45a7ed63402cba176aeafc797",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/from-ordinary-jets-attempt1.log",
+      "blob": "03edd57d6eb12ae2b762b56ad32119c186f560c1",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/gluing-from-ordinary-jets-interface.md",
+      "blob": "882cdb81f2529b78e37afa866e56458463871d68",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/gluing-from-ordinary-jets-report.md",
+      "blob": "6b3abac45acd41e609a3be5a2f6d8bb5a3ce11b7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/highest-order-block-interface.md",
+      "blob": "9da93686c01b4697f7c58cb3800b75d6d0b80c59",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/highest-order-block-report.md",
+      "blob": "bb2d8598a847c67fa277b06c1b7054ab36850291",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-algebraic-projection-review.md",
+      "blob": "e78ad0bb7d6494f9b2d57e6b6f5a0f14339da253",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-chart-bad-set-review.md",
+      "blob": "66c4b83414e4776d1a54f1a46bf14137d658d1f5",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-closed-critical-dimension-review.md",
+      "blob": "53e387f467410694c8e3caa14f796c36d8b7ca3f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-combined-bad-set-review.md",
+      "blob": "ba29b4355a14c322ec69e96d9a6452592c8964ee",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-coordinate-relation-products-review.md",
+      "blob": "174e7d5d5b83e6b7d70314845c75c1dc28f655b5",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-highest-order-block-review.md",
+      "blob": "429294a800da4c85993cb56531669c47ef6cbc1f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-main-topology-interface-review.md",
+      "blob": "8e761033e27131453a7647989a0af6765d7201b7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-parameter-avoidance-ambient-review.md",
+      "blob": "553f74a1d50acb909366e7bb1450b3bc01350924",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-raw-critical-dimension-review.md",
+      "blob": "be1c0f74ef5945f58b973fdbcb7a6a4bcb48de47",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/independent-regular-level-closure-dimension-review.md",
+      "blob": "3336c52c9fff96f290525d9f5b472e83519058a4",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/integrated-entry-stage4.log",
+      "blob": "8999cdd5d3265832cc47561182aaaa730f7090a0",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-ambient-attempt1.log",
+      "blob": "e6ac69765bc33bccffa9675da33c57ecb7ee57c6",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-ambient-dimension-interface.md",
+      "blob": "e1ec1ffbba197b131c05e84b1d43aec871077333",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-ambient-dimension-report.md",
+      "blob": "889052615c654f6e1718901ad29a4df4663c42f8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-elimination-attempt1.log",
+      "blob": "53888b537f6fd5eb2d1258de6373c6da2d5ff834",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-elimination-attempt2.log",
+      "blob": "eb92fb6766e8bf4d9029a3415741aeb70d3a8451",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-elimination-chart-interface.md",
+      "blob": "6bfffcc86a2d80694f9930668ce54814db6ccb6e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-elimination-chart-report.md",
+      "blob": "a81d99616a330d6360c931d5c4dd037ea4c70bef",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-tower-chart-attempt1.log",
+      "blob": "a4d2254c95006ed3c6b55b45e45467d4a2162028",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-tower-chart-attempt2.log",
+      "blob": "72bf74fdb440b80db716b0daf576b001914dc000",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-tower-interface.md",
+      "blob": "47ae523e6f39409c5c29800067463cec2e77234f",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/jet-tower-report.md",
+      "blob": "bfe7c956e7a6bbe38d91d12a386d92b780728395",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/pinned-algebra-cache-import.json",
+      "blob": "b3540a2e26ab6651516def438d623e6ff27203d0",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/polynomial-image-attempt1.log",
+      "blob": "399aaea6818e8756e7202738c01c2ebb8191fd5b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/polynomial-image-relations-interface.md",
+      "blob": "ec267aa6e0cdcee7abac4e8f9c99b6b8238776a7",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/polynomial-image-relations-report.md",
+      "blob": "5f8f6309038be3dbbe3f791a5783719f2669b1ec",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-dimension-attempt2.log",
+      "blob": "6b666876d640475e1962d061414c1de3c3e7f3f1",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-dimension-interface.md",
+      "blob": "5795612bd6e24284d693f4854db2db1d6ee8812d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-dimension-report.md",
+      "blob": "69b01b9c027b17641e1da3f889b17692b40edc88",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-frame-attempt1.log",
+      "blob": "b8466373362bb7c91bce90f0a2f637a984493e42",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-frame-bridge-interface.md",
+      "blob": "b2c9ddbbddcea5dd3da0bffc89ea756d382c84ac",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-frame-bridge-report.md",
+      "blob": "6db547a11e7e6e45f7435ccebc1e1c1068869c2a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-jet-interface.md",
+      "blob": "0243c62412731411f1d3eec6c4ca5975004e2922",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/rank-jet-report.md",
+      "blob": "764d95b586e2bd670fb913f110da187fffcb55a4",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/raw-critical-dimension-attempt1.log",
+      "blob": "7b605d9ad2ac1dd9d184907f52b0c05d4218502a",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/raw-critical-dimension-interface.md",
+      "blob": "087eb524df4f6be5cf0572fa97220af7d02a049b",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/raw-critical-dimension-report.md",
+      "blob": "d91e1b499b5d5c325b63ee145b284325d261a6e8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/regular-level-attempt3.log",
+      "blob": "97f88e709982d8fc3a948512d90a12a9a7408acb",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/regular-level-interface.md",
+      "blob": "435525ba6f164a9ce4a911df4f259ec9ec73a074",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/regular-level-report.md",
+      "blob": "4708605591776124d29d458f37410878dd07780d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/relation-parameter-attempt1.log",
+      "blob": "dd18f04f642f800ad85ec547e47f61bf02fecd5c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/relation-parameter-avoidance-interface.md",
+      "blob": "d492fe764fe8f6bfa21c25da9682ba7bddebc28d",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/relation-parameter-avoidance-report.md",
+      "blob": "634882e90c348a8bc4f934114a2d0e72868cb2f8",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/remote-refresh-stage4.json",
+      "blob": "42582630e5e5cf977106ceee5f00c190171d085c",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/remote-refresh-stage5.json",
+      "blob": "0c5090d271228e883a17694099cf5b98bb2384be",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/root-stage4-review.md",
+      "blob": "2c6cc36e5191dedb30e2a1c30f0614cf26a23b15",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/stage5-final-leaves.log",
+      "blob": "a3111ac4c9122b362a65057e640ea9ca1d4e787e",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    },
+    {
+      "path": "gromov-generic-rigidity/research/20261201-1946-e4cbbadd/total-derivative-interface.md",
+      "blob": "8fff482dbc14f8b92525a36a9d76d57f0c6bc4fd",
+      "original_commit": "f4f8aeeda605291de79a59c6664b1d59e189883a"
+    }
+  ],
+  "all_incoming_blobs_unchanged": true,
+  "validation": "pending full entry for the merged tree; previous CI3 still running",
+  "environment_obstacle": "First receipt fetch failed with no space left on device. No source lost; retry succeeded after shared free space recovered. No cache was removed during this attempt. Local API-metadata alignment deferred until merge publication because a no-commit merge was already pending."
+}

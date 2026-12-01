@@ -1,0 +1,19 @@
+# From the scalar kernel span to a vector comparison
+
+Session 20261201-1946-459fdc10. Published manuscript 98f2a08cd9771f65dffec2af562e912dc3ec6385, TeX blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1, Section 2 equation (kernel) and Section 3 passage from a scalar component u to a single matrix of comparisons. The module `GenericRigidity/Local/ScalarToVector.lean` has Git blob 5c0456bb37264c05a4b9c22cde7d7425c5528f7d and SHA-256 214203d12b2615bd845eacac9c797f43f3c21777eca54db6b561b8527949c069.
+
+Fix a basis of the source. The actual scalar derivative values through D on all ordered tuples of basis vectors form `basisWordJet`, including the value at order zero. The coordinate-index sets for each vector target are supplied by a continuous linear isomorphism with a real tuple space. Standard finite Euclidean coordinates satisfy this requirement.
+
+For each scalar component of g, assume its full word jet belongs to the linear span of the word jet of one and those of the scalar components of f. Span induction constructs a continuous linear functional on the target of f which represents that scalar component's derivative evaluations in every positive order. The constant generator gives the zero functional because positive derivatives of one vanish. Each component generator gives its coordinate projection by composition of derivatives with a fixed continuous linear map. Addition and scalar multiplication preserve the representation with the same new functional at all orders.
+
+The row functionals assemble into a continuous linear map L by taking their product and applying the inverse coordinate isomorphism. Composing the tensor of g with each coordinate projection and using the scalar matching yields equality between the derivative tensor of g and L postcomposed with that of f on every source-basis word. The multilinear extension lemma `Module.Basis.ext_multilinear` then yields equality on every tuple of source vectors. A separate entry theorem handles componentwise equality with the jets of explicit affine functions, eliminating the translation in positive orders. The theorems work at a single point with Cᴰ regularity and impose no regularity on choices of the row coefficients. The comparison g need not be generic or close to f.
+
+This resolves the row-assembly and basis-to-all-directions passage once the scalar kernel yields word-jet membership. The proof of that membership from the prolonged equations remains upstream. Ordinary multi-index jets have one entry per multiplicity vector. The word jet may have repeated entries for reordered directions; connecting those two representations is a separate requirement. No rank or dimension estimate for the prolonged equations follows from the assembly result.
+
+## Checks
+
+Lean 4.36.0, mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. The direct source elaboration and `lake build GenericRigidity.Local.ScalarToVector` exited 0. The named build comprised 4985 jobs, with 8.0 seconds for this module and no warnings. An importing probe printed the axioms for the one definition and the three public theorems. Each reported exactly propext, Classical.choice and Quot.sound.
+
+A second theorem in the same probe instantiated both target coordinate maps with `EuclideanSpace.equiv (Fin q) ℝ`, assumed word-jet span at every point of an open set and D ≥ 3, and obtained a local Euclidean motion at a center with full two-jet rank by applying `exists_local_motion_of_pointwise_matches_at`. Its metric premise was inner-product equality on all source directions. The proof compiled without any restriction on g beyond regularity and the given metric and span premises.
+
+The initial proof required explicit reduction of continuous linear evaluation after applying inverse coordinates, and the concrete jet needed generalization before span induction. Both elaboration issues were corrected before the final checks.

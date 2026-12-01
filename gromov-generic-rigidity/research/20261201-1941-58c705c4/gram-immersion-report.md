@@ -1,0 +1,7 @@
+# Immersion criterion for the common Gram denominator
+
+Frozen Jets/GramImmersion.lean blob f9e7f80fe77c7f55349a51f492ae7bf203f3616b. For a real q-by-n matrix J, the proof identifies the kernels of JᵀJ and J and uses the determinant criterion for the square matrix JᵀJ. This gives both directions in all finite dimensions, including empty indices. For a numerical ordinary two-jet Y, evaluation of the common polynomial denominator is nonzero exactly when the first-derivative matrix is injective. For a differentiable map at x this is equivalent to injectivity of its actual Fréchet derivative. The locally smooth open-domain statement follows directly and allows a later nonzero polynomial hypothesis to recover the immersion assumption.
+
+The map from all ordinary two-jets onto rectangular first-derivative matrices is surjective by assigning the independent first-coordinate slots. Taking a Jacobian whose first n rows are the identity proves that normalJetDenominator n q is a nonzero polynomial whenever n ≤ q. Neither the witness nor the equivalence introduces any restriction on a comparison map.
+
+Pinned direct elaboration passed without diagnostics. The target build passed with 6073 jobs. The six public theorems were audited in an importing file and each reports exactly propext, Classical.choice, Quot.sound. Intermediate checks required making the linear-map coercion explicit in the kernel equivalence and writing the leading-identity matrix entrywise to simplify its finite sums. These corrections are in the frozen source.

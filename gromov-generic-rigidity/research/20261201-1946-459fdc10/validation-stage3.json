@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-12-01T12:59:28.275566+00:00",
+  "integration_base": "1010705ba72f34279b16ed3fb4cb489eb26f80db",
+  "entry_imports": [
+    "public import GenericRigidity.Globalization",
+    "public import GenericRigidity.LocalRigidity"
+  ],
+  "entry_import_in_isolated_copy_only": true,
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "jobs": 5918,
+      "log": "build-stage3.log"
+    },
+    {
+      "input": "audit-stage3.lean",
+      "exit_code": 0,
+      "log": "axioms-stage3.log",
+      "seconds": 45.35,
+      "module_system": true
+    },
+    {
+      "input": "signatures-stage3.lean",
+      "exit_code": 0,
+      "log": "signatures-stage3.log",
+      "seconds": 32.08,
+      "module_system": true
+    }
+  ],
+  "ci": "not claimed for new bundle; actual pinned local build and audit",
+  "axiom_allowlist_passed": true,
+  "audited_public_declarations": 58,
+  "new_public_declarations": 30,
+  "placeholder_scan_passed": true,
+  "source_hashes_matched": true,
+  "failed_checks": [
+    {
+      "attempt": "legacy-import audit and signatures with lake env lean",
+      "result": "interrupted exit130 after prolonged zero-output import"
+    },
+    {
+      "attempt": "direct pinned lean -j1 legacy audit",
+      "result": "60-second timeout; longer repeat interrupted"
+    },
+    {
+      "attempt": "lake env printenv LEAN_PATH probe",
+      "result": "timeout exit124 at25seconds"
+    }
+  ],
+  "successful_audit_mode": "module/public import/public section; direct pinned lean -j1 with explicit dependency LEAN_PATH"
+}

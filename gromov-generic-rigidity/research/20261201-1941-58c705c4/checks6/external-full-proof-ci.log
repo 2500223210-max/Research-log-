@@ -1,0 +1,1084 @@
+﻿2026-12-01T14:39:26.9006161Z Current runner version: '2.338.2'
+2026-12-01T14:39:26.9026328Z ##[group]Runner Image Provisioner
+2026-12-01T14:39:26.9026977Z Hosted Compute Agent
+2026-12-01T14:39:26.9027415Z Version: 20261111.635
+2026-12-01T14:39:26.9027902Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T14:39:26.9028425Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T14:39:26.9029632Z Worker ID: {787b1df8-ce94-44b2-9318-40546c2b8b2b}
+2026-12-01T14:39:26.9030160Z Region: us-east-1
+2026-12-01T14:39:26.9030566Z Cloud: AWS
+2026-12-01T14:39:26.9030980Z ##[endgroup]
+2026-12-01T14:39:26.9032067Z ##[group]Operating System
+2026-12-01T14:39:26.9032507Z Ubuntu
+2026-12-01T14:39:26.9032885Z 26.04.1
+2026-12-01T14:39:26.9033262Z LTS
+2026-12-01T14:39:26.9033675Z ##[endgroup]
+2026-12-01T14:39:26.9034052Z ##[group]Runner Image
+2026-12-01T14:39:26.9034465Z Image: ubuntu-26.04
+2026-12-01T14:39:26.9034879Z Version: 20261122.9.1
+2026-12-01T14:39:26.9036017Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T14:39:26.9037170Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T14:39:26.9037893Z ##[endgroup]
+2026-12-01T14:39:26.9038916Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T14:39:26.9040754Z Contents: read
+2026-12-01T14:39:26.9041190Z Metadata: read
+2026-12-01T14:39:26.9041578Z ##[endgroup]
+2026-12-01T14:39:26.9043124Z Secret source: Actions
+2026-12-01T14:39:26.9043778Z Cache mode: write
+2026-12-01T14:39:26.9044345Z Prepare workflow directory
+2026-12-01T14:39:26.9282631Z Prepare all required actions
+2026-12-01T14:39:26.9335673Z Getting action download info
+2026-12-01T14:39:27.2505805Z Download action repository 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-01T14:39:28.7409589Z Download action repository 'leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-01T14:39:28.8467958Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T14:39:29.1246349Z Getting action download info
+2026-12-01T14:39:29.2773565Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-01T14:39:29.4663051Z Complete job name: verify
+2026-12-01T14:39:29.5338576Z ##[group]Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+2026-12-01T14:39:29.5339937Z with:
+2026-12-01T14:39:29.5340359Z   persist-credentials: false
+2026-12-01T14:39:29.5340836Z   repository: 2500223210-max/Research-log-
+2026-12-01T14:39:29.5344251Z   token: ***
+2026-12-01T14:39:29.5344652Z   ssh-strict: true
+2026-12-01T14:39:29.5345063Z   ssh-user: git
+2026-12-01T14:39:29.5345543Z   clean: true
+2026-12-01T14:39:29.5345951Z   sparse-checkout-cone-mode: true
+2026-12-01T14:39:29.5346476Z   fetch-depth: 1
+2026-12-01T14:39:29.5346887Z   fetch-tags: false
+2026-12-01T14:39:29.5347327Z   show-progress: true
+2026-12-01T14:39:29.5347749Z   lfs: false
+2026-12-01T14:39:29.5348133Z   submodules: false
+2026-12-01T14:39:29.5348572Z   set-safe-directory: true
+2026-12-01T14:39:29.5349229Z   allow-unsafe-pr-checkout: false
+2026-12-01T14:39:29.5349879Z ##[endgroup]
+2026-12-01T14:39:33.3304042Z Syncing repository: 2500223210-max/Research-log-
+2026-12-01T14:39:33.3306504Z ##[group]Getting Git version info
+2026-12-01T14:39:33.3307279Z Working directory is '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:39:33.3308180Z [command]/usr/bin/git version
+2026-12-01T14:39:33.3308900Z git version 2.56.1
+2026-12-01T14:39:33.3311636Z ##[endgroup]
+2026-12-01T14:39:33.3322260Z Temporarily overriding HOME='/home/runner/work/_temp/06d621e0-1fa9-4657-9b37-5e93e60594dd' before making global git config changes
+2026-12-01T14:39:33.3323315Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:39:33.3325708Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:39:33.3421704Z Deleting the contents of '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:39:33.3424504Z ##[group]Initializing the repository
+2026-12-01T14:39:33.3428252Z [command]/usr/bin/git init /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:39:33.4164965Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T14:39:33.4165628Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T14:39:33.4166395Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T14:39:33.4166852Z hint: call:
+2026-12-01T14:39:33.4167105Z hint:
+2026-12-01T14:39:33.4167445Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T14:39:33.4167762Z hint:
+2026-12-01T14:39:33.4168138Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T14:39:33.4168819Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T14:39:33.4169260Z hint:
+2026-12-01T14:39:33.4169536Z hint: 	git branch -m <name>
+2026-12-01T14:39:33.4169826Z hint:
+2026-12-01T14:39:33.4170253Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T14:39:33.4190114Z Initialized empty Git repository in /home/runner/work/Research-log-/Research-log-/.git/
+2026-12-01T14:39:33.4201699Z [command]/usr/bin/git remote add origin https://github.com/2500223210-max/Research-log-
+2026-12-01T14:39:33.4268567Z ##[endgroup]
+2026-12-01T14:39:33.4269299Z ##[group]Disabling automatic garbage collection
+2026-12-01T14:39:33.4271174Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T14:39:33.4295427Z ##[endgroup]
+2026-12-01T14:39:33.4295915Z ##[group]Setting up auth
+2026-12-01T14:39:33.4299985Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:39:33.4323289Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:39:33.8206887Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:39:33.8232930Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:39:33.8428129Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:39:33.8453005Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:39:33.8639426Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T14:39:33.8666304Z ##[endgroup]
+2026-12-01T14:39:33.8666996Z ##[group]Fetching the repository
+2026-12-01T14:39:33.8673197Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dc246270d876ee35706cf3fa43d4a02ad2c0ceb0:refs/remotes/origin/lean-check-integrated-local-20261201-2029-4f0f24f0
+2026-12-01T14:39:34.9082892Z From https://github.com/2500223210-max/Research-log-
+2026-12-01T14:39:34.9083653Z  * [new ref]         dc246270d876ee35706cf3fa43d4a02ad2c0ceb0 -> origin/lean-check-integrated-local-20261201-2029-4f0f24f0
+2026-12-01T14:39:34.9086663Z ##[endgroup]
+2026-12-01T14:39:34.9087130Z ##[group]Determining the checkout info
+2026-12-01T14:39:34.9089477Z ##[endgroup]
+2026-12-01T14:39:34.9093911Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T14:39:34.9149604Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T14:39:34.9169997Z ##[group]Checking out the ref
+2026-12-01T14:39:34.9173952Z [command]/usr/bin/git checkout --progress --force -B lean-check-integrated-local-20261201-2029-4f0f24f0 refs/remotes/origin/lean-check-integrated-local-20261201-2029-4f0f24f0
+2026-12-01T14:39:35.2473329Z Switched to a new branch 'lean-check-integrated-local-20261201-2029-4f0f24f0'
+2026-12-01T14:39:35.2480918Z branch 'lean-check-integrated-local-20261201-2029-4f0f24f0' set up to track 'origin/lean-check-integrated-local-20261201-2029-4f0f24f0'.
+2026-12-01T14:39:35.2492258Z ##[endgroup]
+2026-12-01T14:39:35.2546173Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T14:39:35.2565696Z dc246270d876ee35706cf3fa43d4a02ad2c0ceb0
+2026-12-01T14:39:35.2589833Z ##[group]Removing auth
+2026-12-01T14:39:35.2590337Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:39:35.2597653Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:39:35.2791815Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:39:35.2809003Z http.https://github.com/.extraheader
+2026-12-01T14:39:35.2814737Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T14:39:35.2841872Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:39:35.3023100Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:39:35.3045532Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:39:35.3225507Z ##[endgroup]
+2026-12-01T14:39:35.3579896Z ##[group]Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+2026-12-01T14:39:35.3580274Z with:
+2026-12-01T14:39:35.3580553Z   lake-package-directory: gromov-generic-rigidity/lean
+2026-12-01T14:39:35.3580886Z   auto-config: false
+2026-12-01T14:39:35.3581131Z   build: false
+2026-12-01T14:39:35.3581358Z   test: false
+2026-12-01T14:39:35.3581554Z   lint: false
+2026-12-01T14:39:35.3581814Z   use-mathlib-cache: false
+2026-12-01T14:39:35.3582074Z   use-github-cache: false
+2026-12-01T14:39:35.3582322Z   mk_all-check: false
+2026-12-01T14:39:35.3582563Z   check-reservoir-eligibility: false
+2026-12-01T14:39:35.3582815Z   leanchecker: false
+2026-12-01T14:39:35.3583065Z   lean4checker: false
+2026-12-01T14:39:35.3583302Z   nanoda: false
+2026-12-01T14:39:35.3583530Z   nanoda-allow-sorry: true
+2026-12-01T14:39:35.3583774Z   axiom-audit: false
+2026-12-01T14:39:35.3584052Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-01T14:39:35.3584517Z   reinstall-transient-toolchain: false
+2026-12-01T14:39:35.3584871Z ##[endgroup]
+2026-12-01T14:39:35.3643485Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-01T14:39:35.3679989Z ##[group]Run : Install Elan
+2026-12-01T14:39:35.3680358Z [36;1m: Install Elan[0m
+2026-12-01T14:39:35.3680686Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-01T14:39:35.7917867Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:39:35.7918290Z ##[endgroup]
+2026-12-01T14:39:35.8025416Z ##[group]Elan Installation Output
+2026-12-01T14:39:35.8633213Z info: downloading installer
+2026-12-01T14:39:36.2403763Z info: downloading https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+2026-12-01T14:39:41.2306387Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0
+2026-12-01T14:39:47.0358940Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:39:47.0713832Z Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+2026-12-01T14:39:47.0733295Z ##[endgroup]
+2026-12-01T14:39:47.0733490Z 
+2026-12-01T14:39:47.0753007Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=11710]
+2026-12-01T14:39:47.0755842Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-01T14:39:47.0775077Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.0782495Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-01T14:39:47.0918872Z ##[group]Run : Configure Lean Action
+2026-12-01T14:39:47.0919344Z [36;1m: Configure Lean Action[0m
+2026-12-01T14:39:47.0919620Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-01T14:39:47.0953253Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:39:47.0953837Z env:
+2026-12-01T14:39:47.0954084Z   AUTO_CONFIG: false
+2026-12-01T14:39:47.0954366Z   BUILD: false
+2026-12-01T14:39:47.0954595Z   TEST: false
+2026-12-01T14:39:47.0954803Z   LINT: false
+2026-12-01T14:39:47.0955020Z ##[endgroup]
+2026-12-01T14:39:47.1070739Z ##[group]Configure lean-action
+2026-12-01T14:39:47.1140226Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=35]
+2026-12-01T14:39:47.1142491Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-01T14:39:47.1146868Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1149447Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-01T14:39:47.1152988Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1154607Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-01T14:39:47.1158113Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1160099Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-01T14:39:47.1180581Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1200591Z ##[start-action display=build 2500223210-max/Research-log-;id=__leanprover_lean-action.build]
+2026-12-01T14:39:47.1205474Z ##[end-action id=__leanprover_lean-action.build;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1208272Z ##[start-action display=test 2500223210-max/Research-log-;id=__leanprover_lean-action.test]
+2026-12-01T14:39:47.1212969Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1215435Z ##[start-action display=lint 2500223210-max/Research-log-;id=__leanprover_lean-action.lint]
+2026-12-01T14:39:47.1220007Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1221980Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-01T14:39:47.1231494Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1233799Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-01T14:39:47.1237494Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1240522Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-01T14:39:47.1245482Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1247431Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-01T14:39:47.1251015Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1253281Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-01T14:39:47.1256880Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:39:47.1318157Z ##[group]Run lean --version
+2026-12-01T14:39:47.1318433Z [36;1mlean --version[0m
+2026-12-01T14:39:47.1318890Z [36;1mpython3 scripts/get_mathlib_cache.py[0m
+2026-12-01T14:39:47.1350523Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:39:47.1350794Z ##[endgroup]
+2026-12-01T14:39:47.1729587Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:39:47.2016778Z Fetching the pinned cache for 122 direct Mathlib imports
+2026-12-01T14:39:47.2374148Z info: mathlib: materializing new dependency
+2026-12-01T14:39:47.2888317Z info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4
+2026-12-01T14:39:48.3942931Z info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+2026-12-01T14:39:59.4298451Z info: plausible: materializing new dependency
+2026-12-01T14:39:59.4976831Z info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+2026-12-01T14:39:59.7936154Z info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+2026-12-01T14:40:00.2950949Z info: LeanSearchClient: materializing new dependency
+2026-12-01T14:40:00.3162498Z info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+2026-12-01T14:40:00.6049670Z info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+2026-12-01T14:40:01.1728522Z info: importGraph: materializing new dependency
+2026-12-01T14:40:01.1893094Z info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+2026-12-01T14:40:01.5786873Z info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+2026-12-01T14:40:02.1546964Z info: proofwidgets: materializing new dependency
+2026-12-01T14:40:02.1669791Z info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+2026-12-01T14:40:02.3586267Z info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+2026-12-01T14:40:03.3521314Z info: aesop: materializing new dependency
+2026-12-01T14:40:03.3672856Z info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+2026-12-01T14:40:03.6007595Z info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+2026-12-01T14:40:04.0536007Z info: Qq: materializing new dependency
+2026-12-01T14:40:04.0662947Z info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+2026-12-01T14:40:04.2314183Z info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+2026-12-01T14:40:04.5820735Z info: batteries: materializing new dependency
+2026-12-01T14:40:04.5937207Z info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+2026-12-01T14:40:04.8915197Z info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+2026-12-01T14:40:05.2915974Z info: Cli: materializing new dependency
+2026-12-01T14:40:05.3036267Z info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+2026-12-01T14:40:05.4450003Z info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+2026-12-01T14:40:06.1430489Z ✔ [5/62] Built Cache.Cli (233ms)
+2026-12-01T14:40:06.1450275Z ✔ [7/62] Built Cache.Lean (289ms)
+2026-12-01T14:40:06.2411161Z ✔ [9/62] Built Cache.Env (287ms)
+2026-12-01T14:40:06.2450116Z ✔ [11/62] Built Cache.Cli:c.o (122ms)
+2026-12-01T14:40:06.3410477Z ✔ [12/62] Built Cache.Lean:c.o (163ms)
+2026-12-01T14:40:06.4421092Z ✔ [13/62] Built Cache.Env:c.o (168ms)
+2026-12-01T14:40:06.5408214Z ✔ [14/62] Built Cache.Infra (248ms)
+2026-12-01T14:40:06.6412001Z ✔ [16/62] Built Cache.Infra:c.o (148ms)
+2026-12-01T14:40:06.7441206Z ✔ [17/62] Built Batteries.Tactic.OpenPrivate (743ms)
+2026-12-01T14:40:06.8441130Z ✔ [19/62] Built Cache.Location (315ms)
+2026-12-01T14:40:07.0449408Z ✔ [21/62] Built Cache.Location:c.o (226ms)
+2026-12-01T14:40:07.5444244Z ✔ [22/62] Built Batteries.Tactic.OpenPrivate:c.o (856ms)
+2026-12-01T14:40:07.7446771Z ✔ [23/62] Built Cache.IO (980ms)
+2026-12-01T14:40:08.0470769Z ✔ [25/62] Built Cache.Hashing (365ms)
+2026-12-01T14:40:08.5445676Z ✔ [27/62] Built Cache.Hashing:c.o (527ms)
+2026-12-01T14:40:08.9451244Z ✔ [28/62] Built Cache.IO:c.o (1.3s)
+2026-12-01T14:40:09.4446178Z ✔ [29/62] Built Cache.Requests (1.4s)
+2026-12-01T14:40:09.6481000Z ✔ [31/62] Built Cache.Marker (212ms)
+2026-12-01T14:40:09.8471157Z ✔ [33/62] Built Cache.Marker:c.o (207ms)
+2026-12-01T14:40:09.9470875Z ✔ [34/62] Built Cache.Upload.Curl (349ms)
+2026-12-01T14:40:10.0530391Z ✔ [36/62] Built Cache.Upload.Rclone (375ms)
+2026-12-01T14:40:10.1531651Z ✔ [38/62] Built Cache.Upload.Curl:c.o (203ms)
+2026-12-01T14:40:10.3537550Z ✔ [39/62] Built Cache.Upload.Azure (317ms)
+2026-12-01T14:40:10.3569908Z ✔ [41/62] Built Cache.Query (550ms)
+2026-12-01T14:40:10.4565561Z ✔ [43/62] Built Cache.Upload.Rclone:c.o (255ms)
+2026-12-01T14:40:10.5590498Z ✔ [44/62] Built Cache.Upload.Azure:c.o (135ms)
+2026-12-01T14:40:10.6566967Z ✔ [45/62] Built Cache.Query:c.o (264ms)
+2026-12-01T14:40:10.7620601Z ✔ [46/62] Built Cache.Upload.S3 (447ms)
+2026-12-01T14:40:10.9620517Z ✔ [48/62] Built Cache.Warning (412ms)
+2026-12-01T14:40:11.0604223Z ✔ [50/62] Built Cache.Upload.S3:c.o (310ms)
+2026-12-01T14:40:11.1607375Z ✔ [51/62] Built Cache.Upload.Defs (365ms)
+2026-12-01T14:40:11.1620251Z ✔ [53/62] Built Cache.Warning:c.o (287ms)
+2026-12-01T14:40:11.2607555Z ✔ [54/62] Built Cache.Upload.Defs:c.o (151ms)
+2026-12-01T14:40:11.3630722Z ✔ [55/62] Built Cache.Upload (248ms)
+2026-12-01T14:40:11.4610431Z ✔ [57/62] Built Cache.Upload:c.o (111ms)
+2026-12-01T14:40:11.9614946Z ✔ [58/62] Built Cache.Main (589ms)
+2026-12-01T14:40:11.9615432Z ✔ [60/62] Built Cache.Requests:c.o (2.5s)
+2026-12-01T14:40:12.6625922Z ✔ [61/62] Built Cache.Main:c.o (673ms)
+2026-12-01T14:40:13.2640603Z ✔ [62/62] Built cache:exe (561ms)
+2026-12-01T14:40:14.6495609Z Note: curl 8.18 runs parallel downloads without retries.
+2026-12-01T14:40:14.6496168Z Current branch: HEAD
+2026-12-01T14:40:14.6496522Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-12-01T14:40:14.6497218Z Attempting to download 3088 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+2026-12-01T14:40:14.7937789Z 
+2026-12-01T14:40:14.9220404Z Downloaded: 1 file(s) [attempted 1/3088 = 0%, 173 KB/s]
+2026-12-01T14:40:15.0220204Z Downloaded: 116 file(s) [attempted 116/3088 = 3%, 513 KB/s]
+2026-12-01T14:40:15.1213857Z Downloaded: 187 file(s) [attempted 187/3088 = 6%, 185 KB/s]
+2026-12-01T14:40:15.2247703Z Downloaded: 278 file(s) [attempted 278/3088 = 9%, 2904 KB/s]
+2026-12-01T14:40:15.3222318Z Downloaded: 432 file(s) [attempted 432/3088 = 13%, 3740 KB/s]
+2026-12-01T14:40:15.4236296Z Downloaded: 567 file(s) [attempted 567/3088 = 18%, 804 KB/s]
+2026-12-01T14:40:15.5269839Z Downloaded: 719 file(s) [attempted 719/3088 = 23%, 957 KB/s]
+2026-12-01T14:40:15.6262276Z Downloaded: 862 file(s) [attempted 862/3088 = 27%, 323 KB/s]
+2026-12-01T14:40:15.7318065Z Downloaded: 1001 file(s) [attempted 1001/3088 = 32%, 5544 KB/s]
+2026-12-01T14:40:15.8340940Z Downloaded: 1110 file(s) [attempted 1110/3088 = 35%, 291 KB/s]
+2026-12-01T14:40:15.9463878Z Downloaded: 1276 file(s) [attempted 1276/3088 = 41%, 4723 KB/s]
+2026-12-01T14:40:16.0463826Z Downloaded: 1396 file(s) [attempted 1396/3088 = 45%, 199 KB/s]
+2026-12-01T14:40:16.1469715Z Downloaded: 1467 file(s) [attempted 1467/3088 = 47%, 1596 KB/s]
+2026-12-01T14:40:16.2485463Z Downloaded: 1626 file(s) [attempted 1626/3088 = 52%, 1032 KB/s]
+2026-12-01T14:40:16.3520397Z Downloaded: 1769 file(s) [attempted 1769/3088 = 57%, 230 KB/s]
+2026-12-01T14:40:16.4502428Z Downloaded: 1903 file(s) [attempted 1903/3088 = 61%, 1057 KB/s]
+2026-12-01T14:40:16.5510645Z Downloaded: 2042 file(s) [attempted 2042/3088 = 66%, 1995 KB/s]
+2026-12-01T14:40:16.6539652Z Downloaded: 2175 file(s) [attempted 2175/3088 = 70%, 496 KB/s]
+2026-12-01T14:40:16.7630009Z Downloaded: 2337 file(s) [attempted 2337/3088 = 75%, 709 KB/s]
+2026-12-01T14:40:16.8591926Z Downloaded: 2469 file(s) [attempted 2469/3088 = 79%, 927 KB/s]
+2026-12-01T14:40:16.9960238Z Downloaded: 2598 file(s) [attempted 2598/3088 = 84%, 1134 KB/s]
+2026-12-01T14:40:17.0980390Z Downloaded: 2683 file(s) [attempted 2683/3088 = 86%, 358 KB/s]
+2026-12-01T14:40:17.2060047Z Downloaded: 2773 file(s) [attempted 2773/3088 = 89%, 220 KB/s]
+2026-12-01T14:40:17.3070161Z Downloaded: 2846 file(s) [attempted 2846/3088 = 92%, 686 KB/s]
+2026-12-01T14:40:17.3750080Z Downloaded: 2994 file(s) [attempted 2994/3088 = 96%, 3273 KB/s]
+2026-12-01T14:40:17.3751114Z Downloaded: 3088 file(s) [attempted 3088/3088 = 100%, 3273 KB/s]
+2026-12-01T14:40:17.3779336Z Still decompressing downloaded files...
+2026-12-01T14:40:23.6387359Z Decompressed 3088 file(s)
+2026-12-01T14:40:23.6388025Z Already decompressed 3088 file(s)
+2026-12-01T14:40:23.6982595Z ##[group]Run lake build
+2026-12-01T14:40:23.6982982Z [36;1mlake build[0m
+2026-12-01T14:40:23.7015045Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:40:23.7015350Z ##[endgroup]
+2026-12-01T14:40:25.3230716Z ✔ [5839/5853] Built GenericRigidity.ScalarWeights (798ms)
+2026-12-01T14:40:27.1284555Z ✔ [5841/5859] Built GenericRigidity.Topology.Defs (1.9s)
+2026-12-01T14:40:27.2302122Z ℹ [5843/5859] Built GenericRigidity.Reuse (1.0s)
+2026-12-01T14:40:27.2330555Z info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+2026-12-01T14:40:27.2345368Z   [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+2026-12-01T14:40:27.2348523Z   (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+2026-12-01T14:40:27.2350045Z info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+2026-12-01T14:40:27.2351332Z   [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+2026-12-01T14:40:27.2352634Z   {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+2026-12-01T14:40:27.2353906Z   iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+2026-12-01T14:40:27.2355034Z info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+2026-12-01T14:40:27.2356175Z   {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+2026-12-01T14:40:27.2357196Z   [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+2026-12-01T14:40:27.2357950Z   (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+2026-12-01T14:40:27.2359043Z   iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+2026-12-01T14:40:27.2360374Z info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+2026-12-01T14:40:27.2361584Z   {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+2026-12-01T14:40:27.2362474Z   (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+2026-12-01T14:40:27.2363180Z   ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+2026-12-01T14:40:27.2364180Z info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+2026-12-01T14:40:27.2365420Z   {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+2026-12-01T14:40:27.2366328Z   {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+2026-12-01T14:40:27.2367733Z   [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+2026-12-01T14:40:27.2369031Z   {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+2026-12-01T14:40:27.2369972Z   {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+2026-12-01T14:40:27.2370777Z   ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+2026-12-01T14:40:27.2371901Z info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+2026-12-01T14:40:27.2373103Z   {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+2026-12-01T14:40:27.2374083Z   [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+2026-12-01T14:40:27.2374881Z   (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+2026-12-01T14:40:27.2376015Z info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+2026-12-01T14:40:27.2377172Z   [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+2026-12-01T14:40:27.2378034Z   {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+2026-12-01T14:40:27.2379008Z   ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+2026-12-01T14:40:27.2380174Z info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+2026-12-01T14:40:27.2381267Z   {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+2026-12-01T14:40:27.2382283Z info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+2026-12-01T14:40:27.2383450Z   [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+2026-12-01T14:40:27.2384325Z   (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+2026-12-01T14:40:27.2384969Z ✔ [5845/5859] Built GenericRigidity.Pullback (2.1s)
+2026-12-01T14:40:27.4340622Z ✔ [5851/5913] Built GenericRigidity.Congruence (2.2s)
+2026-12-01T14:40:28.3380459Z ✔ [5901/6171] Built GenericRigidity.Jets.Dimension (891ms)
+2026-12-01T14:40:28.5355431Z ✔ [6078/6171] Built GenericRigidity.Jets.Basic (1.3s)
+2026-12-01T14:40:28.8440764Z ✔ [6079/6171] Built GenericRigidity.Topology.Basic (1.7s)
+2026-12-01T14:40:29.0472230Z ✔ [6080/6171] Built GenericRigidity.Statement (1.7s)
+2026-12-01T14:40:30.6630953Z ✔ [6081/6171] Built GenericRigidity.Gluing.DenseDerivative (2.3s)
+2026-12-01T14:40:31.0770580Z ✔ [6082/6171] Built GenericRigidity.Gluing.DerivativeTransport (2.3s)
+2026-12-01T14:40:31.6780408Z ✔ [6088/6187] Built GenericRigidity.ScalarModel (3.1s)
+2026-12-01T14:40:32.1800917Z ✔ [6092/6187] Built GenericRigidity.Gluing.Frames (3.1s)
+2026-12-01T14:40:32.8840729Z ✔ [6093/6187] Built GenericRigidity.Exceptional.PolynomialSymbol (2.2s)
+2026-12-01T14:40:32.8860188Z ✔ [6094/6187] Built GenericRigidity.Exceptional.PolynomialDescent (1.8s)
+2026-12-01T14:40:33.8874553Z ✔ [6095/6187] Built GenericRigidity.Globalization.DenseConstancy (2.2s)
+2026-12-01T14:40:34.3926190Z ✔ [6096/6187] Built GenericRigidity.Globalization.MotionDerivatives (2.2s)
+2026-12-01T14:40:34.6927383Z ⚠ [6097/6187] Built GenericRigidity.Jets.Coordinates (1.8s)
+2026-12-01T14:40:34.6930119Z warning: GenericRigidity/Jets/Coordinates.lean:131:2: Unused tactic linter: `all_goals` can be removed.
+2026-12-01T14:40:34.6959037Z 
+2026-12-01T14:40:34.6979792Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:40:34.7950762Z ✔ [6105/6235] Built GenericRigidity.Padding (1.0s)
+2026-12-01T14:40:35.6003057Z ✔ [6108/6235] Built GenericRigidity.Jets.MetricLeibniz (1.7s)
+2026-12-01T14:40:35.7011242Z ✔ [6109/6235] Built GenericRigidity.ScalarKernel (1.3s)
+2026-12-01T14:40:37.0088211Z ✔ [6111/6235] Built GenericRigidity.Glue.Frames (2.3s)
+2026-12-01T14:40:37.5104553Z ✔ [6113/6235] Built GenericRigidity.Jets.Taylor (2.8s)
+2026-12-01T14:40:37.5130151Z ✔ [6114/6235] Built GenericRigidity.Exceptional.DenseNonvanishing (1.8s)
+2026-12-01T14:40:37.5159883Z ✔ [6115/6235] Built GenericRigidity.Exceptional.AvoidanceOpenness (1.9s)
+2026-12-01T14:40:38.5263749Z ✔ [6116/6235] Built GenericRigidity.Jets.RelationDimension (1.5s)
+2026-12-01T14:40:39.4340687Z ✔ [6120/6235] Built GenericRigidity.Jets.MetricPolynomial (1.9s)
+2026-12-01T14:40:39.6341798Z ✔ [6126/6235] Built GenericRigidity.Exceptional.RankDimension (2.2s)
+2026-12-01T14:40:39.7343791Z ✔ [6128/6235] Built GenericRigidity.Global.DenseGluing (2.2s)
+2026-12-01T14:40:41.6440756Z ✔ [6129/6235] Built GenericRigidity.Jets.Ordinary (3.1s)
+2026-12-01T14:40:41.8400624Z ✔ [6130/6235] Built GenericRigidity.Gluing.LocalToGlobal (2.1s)
+2026-12-01T14:40:41.9440376Z ✔ [6132/6235] Built GenericRigidity.Gluing.ManifoldFrames (2.2s)
+2026-12-01T14:40:42.1447341Z ✔ [6133/6235] Built GenericRigidity.Globalization.Frames (2.7s)
+2026-12-01T14:40:43.3460922Z ✔ [6134/6235] Built GenericRigidity.Exceptional.AugmentedSymbol (1.7s)
+2026-12-01T14:40:43.9461017Z ✔ [6135/6235] Built GenericRigidity.Topology.Neighborhoods (2.1s)
+2026-12-01T14:40:44.1454322Z ✔ [6136/6237] Built GenericRigidity.Topology.ChartCover (2.3s)
+2026-12-01T14:40:45.6497999Z ✔ [6147/6237] Built GenericRigidity.Topology.ParametricAvoidance (1.7s)
+2026-12-01T14:40:45.9490735Z ✔ [6149/6237] Built GenericRigidity.Pullback.Coordinates (2.6s)
+2026-12-01T14:40:46.9580953Z ✔ [6150/6237] Built GenericRigidity.Local.MetricVariation (2.8s)
+2026-12-01T14:40:47.3590958Z ✔ [6151/6237] Built GenericRigidity.Exceptional.Rank (1.6s)
+2026-12-01T14:40:49.8670952Z ✔ [6152/6239] Built GenericRigidity.Jets.Metric (2.5s)
+2026-12-01T14:40:49.8700254Z ✔ [6153/6239] Built GenericRigidity.Jets.PolynomialDetermination (2.9s)
+2026-12-01T14:40:49.8729752Z ✔ [6155/6239] Built GenericRigidity.Pullback.Products (7.7s)
+2026-12-01T14:40:49.9680958Z ✔ [6160/6239] Built GenericRigidity.Exceptional.TotalDerivative (4.1s)
+2026-12-01T14:40:51.7741116Z ✔ [6161/6239] Built GenericRigidity.Jets.MetricJet (1.0s)
+2026-12-01T14:40:52.2730696Z ✔ [6162/6239] Built GenericRigidity.Gluing.GlobalMotion (2.2s)
+2026-12-01T14:40:52.2771916Z ✔ [6163/6239] Built GenericRigidity.Algebra.ScalarModel (2.5s)
+2026-12-01T14:40:53.2760858Z ✔ [6169/6249] Built GenericRigidity.Global.FrameFields (3.5s)
+2026-12-01T14:40:53.7750695Z ✔ [6173/6249] Built GenericRigidity.Globalization.GlobalMotion (1.0s)
+2026-12-01T14:40:54.3800831Z ✔ [6175/6257] Built GenericRigidity.Topology.JetConditions (2.1s)
+2026-12-01T14:40:54.5777349Z ✔ [6180/6257] Built GenericRigidity.Topology.Postcompose (2.3s)
+2026-12-01T14:40:54.9790457Z ✔ [6181/6257] Built GenericRigidity.JetBridges (1.6s)
+2026-12-01T14:40:56.3831675Z ✔ [6182/6257] Built GenericRigidity.Jets.Truncation (1.4s)
+2026-12-01T14:40:56.3850863Z ✔ [6183/6257] Built GenericRigidity.ScalarJet (1.7s)
+2026-12-01T14:40:56.3880055Z ✔ [6184/6257] Built GenericRigidity.Topology.TaylorTranslation (1.0s)
+2026-12-01T14:40:57.8860447Z ✔ [6185/6257] Built GenericRigidity.Jets.PolynomialRelation (1.6s)
+2026-12-01T14:40:58.4848266Z ✔ [6186/6257] Built GenericRigidity.Jets.SmoothJet (2.1s)
+2026-12-01T14:40:58.4870130Z ✔ [6187/6257] Built GenericRigidity.Exceptional.PolynomialBadSet (2.1s)
+2026-12-01T14:40:58.5850210Z ✔ [6197/6269] Built GenericRigidity.Pullback.Projection (4.8s)
+2026-12-01T14:41:00.1911048Z ✔ [6199/6269] Built GenericRigidity.Jets.FiniteDeterminacy (2.3s)
+2026-12-01T14:41:00.2990701Z ✔ [6200/6269] Built GenericRigidity.Algebra.ScalarDimension (1.8s)
+2026-12-01T14:41:00.3950456Z ✔ [6201/6269] Built GenericRigidity.Globalization.ChartGluing (1.8s)
+2026-12-01T14:41:01.7980373Z ⚠ [6209/6269] Built GenericRigidity.Jets.ChartMetricEvaluation (3.3s)
+2026-12-01T14:41:01.8009966Z warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:62: Unused tactic linter: `<;>` can be removed.
+2026-12-01T14:41:01.8039007Z 
+2026-12-01T14:41:01.8069844Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:01.8079893Z warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:66: Unused tactic linter: `exact WithTop.coe_le_coe.mpr le_top` is never executed.
+2026-12-01T14:41:01.8080574Z 
+2026-12-01T14:41:01.8129578Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:01.8130276Z warning: GenericRigidity/Jets/ChartMetricEvaluation.lean:33:66: this tactic is never executed
+2026-12-01T14:41:01.8130961Z 
+2026-12-01T14:41:01.8159448Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-01T14:41:02.2044384Z ✔ [6210/6269] Built GenericRigidity.Topology.OrdinaryJets (1.9s)
+2026-12-01T14:41:02.7127128Z ✔ [6211/6269] Built GenericRigidity.Topology.LocallyFiniteApproximation (2.5s)
+2026-12-01T14:41:02.9173155Z ✔ [6212/6269] Built GenericRigidity.Topology.CompactPerturbation (2.5s)
+2026-12-01T14:41:04.0180411Z ✔ [6213/6269] Built GenericRigidity.Topology.Projection (2.2s)
+2026-12-01T14:41:04.5182470Z ✔ [6214/6269] Built GenericRigidity.Jets.RelationDerivative (1.8s)
+2026-12-01T14:41:05.2212146Z ✔ [6215/6269] Built GenericRigidity.Jets.SmoothMetric (2.3s)
+2026-12-01T14:41:05.8220711Z ✔ [6219/6281] Built GenericRigidity.GraphDerivatives (3.6s)
+2026-12-01T14:41:06.3234422Z ✔ [6226/6281] Built GenericRigidity.GlobalGluing (1.8s)
+2026-12-01T14:41:07.1219956Z ✔ [6227/6297] Built GenericRigidity.Jets.TotalDerivative (3.1s)
+2026-12-01T14:41:07.1259936Z ⚠ [6231/6297] Built GenericRigidity.Local.JetMatching (1.9s)
+2026-12-01T14:41:07.1289964Z warning: GenericRigidity/Local/JetMatching.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+2026-12-01T14:41:07.1318879Z 
+2026-12-01T14:41:07.1339464Z import Mathlib.Basic.Real.Basic
+2026-12-01T14:41:07.7225039Z ✔ [6235/6297] Built GenericRigidity.Globalization (1.4s)
+2026-12-01T14:41:08.6290306Z ✔ [6236/6297] Built GenericRigidity.Algebra.FiniteJetKernel (2.9s)
+2026-12-01T14:41:09.4301028Z ✔ [6237/6297] Built GenericRigidity.Jets.LocalMetric (2.3s)
+2026-12-01T14:41:09.8371450Z ✔ [6238/6297] Built GenericRigidity.Topology.TaylorPerturbation (2.7s)
+2026-12-01T14:41:10.4400797Z ✔ [6241/6297] Built GenericRigidity.TargetReduction (2.7s)
+2026-12-01T14:41:11.0400699Z ✔ [6246/6297] Built GenericRigidity.Jets.HighestRelation (2.4s)
+2026-12-01T14:41:11.2430583Z ✔ [6247/6297] Built GenericRigidity.Jets.TopOrderRelation (1.8s)
+2026-12-01T14:41:11.7434667Z ✔ [6248/6297] Built GenericRigidity.Jets.PolynomialDescent (1.9s)
+2026-12-01T14:41:11.9437471Z ✔ [6257/6297] Built GenericRigidity.Jets.TaylorLinearFamily (1.5s)
+2026-12-01T14:41:13.3625451Z ⚠ [6258/6297] Built GenericRigidity.Exceptional.RankCharts (2.3s)
+2026-12-01T14:41:13.3650259Z warning: GenericRigidity/Exceptional/RankCharts.lean:52:4: Try this: 
+2026-12-01T14:41:13.3710145Z   letI̵
+2026-12-01T14:41:13.3735730Z 
+2026-12-01T14:41:13.3784729Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:13.3809657Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:13.3889615Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:13.3959007Z 
+2026-12-01T14:41:13.3989799Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:13.4043618Z warning: GenericRigidity/Exceptional/RankCharts.lean:91:33: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:41:13.4059289Z 
+2026-12-01T14:41:13.4129466Z Hint: Replace the deprecated name:
+2026-12-01T14:41:13.4245473Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:13.4330186Z warning: GenericRigidity/Exceptional/RankCharts.lean:100:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+2026-12-01T14:41:13.4389051Z 
+2026-12-01T14:41:13.4419687Z Hint: Replace the deprecated name:
+2026-12-01T14:41:13.4505008Z   S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+2026-12-01T14:41:13.4550840Z warning: GenericRigidity/Exceptional/RankCharts.lean:124:26: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+2026-12-01T14:41:13.4629562Z 
+2026-12-01T14:41:13.4649590Z Hint: Replace the deprecated name:
+2026-12-01T14:41:13.4689733Z   d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:13.4719850Z ⚠ [6260/6307] Built GenericRigidity.Exceptional.CountableCover (2.3s)
+2026-12-01T14:41:13.4749613Z warning: GenericRigidity/Exceptional/CountableCover.lean:131:2: Try this: 
+2026-12-01T14:41:13.4779491Z   letI̵
+2026-12-01T14:41:13.4799092Z 
+2026-12-01T14:41:13.4839402Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:13.4879500Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:13.4906000Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:13.4942941Z 
+2026-12-01T14:41:13.4969672Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:14.9638113Z ⚠ [6261/6307] Built GenericRigidity.Local.HessianSymbol (3.0s)
+2026-12-01T14:41:14.9639837Z warning: GenericRigidity/Local/HessianSymbol.lean:88:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+2026-12-01T14:41:14.9669511Z 
+2026-12-01T14:41:14.9723999Z Hint: Replace the deprecated name:
+2026-12-01T14:41:14.9790318Z   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:14.9794504Z warning: GenericRigidity/Local/HessianSymbol.lean:89:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:14.9820901Z 
+2026-12-01T14:41:14.9849705Z Hint: Replace the deprecated name:
+2026-12-01T14:41:14.9869761Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:14.9899690Z warning: GenericRigidity/Local/HessianSymbol.lean:328:29: `if_true` has been deprecated: Use `ite_true` instead
+2026-12-01T14:41:14.9958953Z 
+2026-12-01T14:41:14.9959835Z Hint: Replace the deprecated name:
+2026-12-01T14:41:14.9990066Z   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+2026-12-01T14:41:15.2669307Z ✔ [6262/6307] Built GenericRigidity.Complementary (1.8s)
+2026-12-01T14:41:15.6640327Z ⚠ [6267/6307] Built GenericRigidity.Local.AffineMotion (3.0s)
+2026-12-01T14:41:15.6669803Z warning: GenericRigidity/Local/AffineMotion.lean:79:9: Unused tactic linter: `<;>` can be removed.
+2026-12-01T14:41:15.6709108Z 
+2026-12-01T14:41:15.6759554Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:15.6790110Z warning: GenericRigidity/Local/AffineMotion.lean:79:13: Unused tactic linter: `exact WithTop.coe_le_coe.mpr (show (2 : ℕ∞) ≤ ⊤ from le_top)` is never executed.
+2026-12-01T14:41:15.6819217Z 
+2026-12-01T14:41:15.6829963Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:15.6859772Z warning: GenericRigidity/Local/AffineMotion.lean:79:13: this tactic is never executed
+2026-12-01T14:41:15.6878934Z 
+2026-12-01T14:41:15.6879473Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-01T14:41:15.6880661Z warning: GenericRigidity/Local/AffineMotion.lean:207:28: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+2026-12-01T14:41:15.6919215Z 
+2026-12-01T14:41:15.6980032Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+2026-12-01T14:41:15.6981180Z 
+2026-12-01T14:41:15.7009903Z Hint: Replace the deprecated name:
+2026-12-01T14:41:15.7011309Z   C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+2026-12-01T14:41:15.7039809Z warning: GenericRigidity/Local/AffineMotion.lean:233:6: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+2026-12-01T14:41:15.7062430Z 
+2026-12-01T14:41:15.7090025Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+2026-12-01T14:41:15.7119125Z 
+2026-12-01T14:41:15.7148095Z Hint: Replace the deprecated name:
+2026-12-01T14:41:15.7163305Z   C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+2026-12-01T14:41:15.7202643Z warning: GenericRigidity/Local/AffineMotion.lean:246:14: `ContinuousLinearMap.zero_apply` has been deprecated: Use `zero_apply` instead
+2026-12-01T14:41:15.7219031Z 
+2026-12-01T14:41:15.7249677Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.zero_apply` to `zero_apply x`).
+2026-12-01T14:41:15.7277263Z 
+2026-12-01T14:41:15.7277709Z Hint: Replace the deprecated name:
+2026-12-01T14:41:15.7309656Z   C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵zero_apply
+2026-12-01T14:41:17.8740636Z ✔ [6268/6311] Built GenericRigidity.Jets.PolynomialAvoidance (2.2s)
+2026-12-01T14:41:17.8760380Z ✔ [6273/6311] Built GenericRigidity.Jets.ParametricJet (2.9s)
+2026-12-01T14:41:18.0721329Z ⚠ [6279/6311] Built GenericRigidity.Exceptional.ChartPerturbation (2.8s)
+2026-12-01T14:41:18.0723437Z warning: GenericRigidity/Exceptional/ChartPerturbation.lean:52:8: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.liftChartFamily_apply`:
+2026-12-01T14:41:18.0724744Z   [IsManifold 𝓘(ℝ, E) ∞ M]
+2026-12-01T14:41:18.0725351Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:18.0726010Z   omit [IsManifold 𝓘(ℝ, E) ∞ M] in theorem ...
+2026-12-01T14:41:18.0726290Z 
+2026-12-01T14:41:18.0726531Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:18.0727153Z warning: GenericRigidity/Exceptional/ChartPerturbation.lean:70:2: Try this: 
+2026-12-01T14:41:18.0727674Z   letI̵
+2026-12-01T14:41:18.0727800Z 
+2026-12-01T14:41:18.0728030Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:18.0728541Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:18.0729337Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:18.0729665Z 
+2026-12-01T14:41:18.0729908Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:19.7775131Z ⚠ [6281/6311] Built GenericRigidity.Local.MetricSymbol (6.4s)
+2026-12-01T14:41:19.7790162Z warning: GenericRigidity/Local/MetricSymbol.lean:202:30: This simp argument is unused:
+2026-12-01T14:41:19.7839873Z   MvPolynomial.coeff_sub
+2026-12-01T14:41:19.7889366Z 
+2026-12-01T14:41:19.7919750Z Hint: Omit it from the simp argument list.
+2026-12-01T14:41:19.7969963Z   [apply] simp [polynomialCoordinate, mul_sub]
+2026-12-01T14:41:19.8029051Z 
+2026-12-01T14:41:19.8059850Z Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-01T14:41:19.8089927Z warning: GenericRigidity/Local/MetricSymbol.lean:307:30: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+2026-12-01T14:41:19.8149076Z 
+2026-12-01T14:41:19.8179696Z Note: The updated constant has a different type:
+2026-12-01T14:41:19.8212493Z   ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+2026-12-01T14:41:19.8269741Z instead of
+2026-12-01T14:41:19.8329957Z   ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+2026-12-01T14:41:19.8359480Z     (p + q).coeff m = p.coeff m + q.coeff m
+2026-12-01T14:41:19.8389111Z 
+2026-12-01T14:41:19.8450006Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+2026-12-01T14:41:19.8479600Z warning: GenericRigidity/Local/MetricSymbol.lean:307:30: This simp argument is unused:
+2026-12-01T14:41:19.8539717Z   MvPolynomial.coeff_add
+2026-12-01T14:41:19.8569123Z 
+2026-12-01T14:41:19.8611938Z Hint: Omit it from the simp argument list.
+2026-12-01T14:41:19.8659534Z   [apply] simp [polynomialCoordinate, mul_add]
+2026-12-01T14:41:19.8689273Z 
+2026-12-01T14:41:19.8719600Z Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-01T14:41:20.4783579Z ⚠ [6286/6311] Built GenericRigidity.Exceptional.RankDimensionCharts (2.6s)
+2026-12-01T14:41:20.4810343Z warning: GenericRigidity/Exceptional/RankDimensionCharts.lean:60:15: This simp argument is unused:
+2026-12-01T14:41:20.4811587Z   Nat.succ_eq_add_one
+2026-12-01T14:41:20.4839998Z 
+2026-12-01T14:41:20.4869822Z Hint: Omit it from the simp argument list.
+2026-12-01T14:41:20.4899612Z   [apply] simp only [Nat.add_sub_cancel, Nat.mul_add, Nat.mul_one]
+2026-12-01T14:41:20.4900394Z 
+2026-12-01T14:41:20.4929840Z Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-01T14:41:21.3818980Z ✔ [6287/6311] Built GenericRigidity.JetAlgebra (1.6s)
+2026-12-01T14:41:22.0837408Z ✔ [6290/6313] Built GenericRigidity.Local.HessianGraphPolynomial (4.2s)
+2026-12-01T14:41:22.3841227Z ⚠ [6299/6315] Built GenericRigidity.Local.Coefficient (4.4s)
+2026-12-01T14:41:22.3860033Z warning: GenericRigidity/Local/Coefficient.lean:36:2: Try this: 
+2026-12-01T14:41:22.3870192Z   letI̵
+2026-12-01T14:41:22.3889114Z 
+2026-12-01T14:41:22.3920138Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:22.3939751Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:22.3940542Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:22.3940879Z 
+2026-12-01T14:41:22.3941136Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:22.3941904Z warning: GenericRigidity/Local/Coefficient.lean:105:67: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:41:22.3942468Z 
+2026-12-01T14:41:22.3942639Z Hint: Replace the deprecated name:
+2026-12-01T14:41:22.3943234Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:22.8853899Z ⚠ [6301/6469] Built GenericRigidity.Jets.OrderZero (2.4s)
+2026-12-01T14:41:22.8880178Z warning: GenericRigidity/Jets/OrderZero.lean:114:4: Unused tactic linter: `change (Metric.ball (a i) r).Infinite` does not change the goal.
+2026-12-01T14:41:22.8909128Z 
+2026-12-01T14:41:22.8939999Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:23.7861198Z ✔ [6366/6469] Built GenericRigidity.Exceptional.RegularLevel (1.8s)
+2026-12-01T14:41:24.2890485Z ✔ [6367/6469] Built GenericRigidity.Exceptional.TaylorChartPerturbation (2.9s)
+2026-12-01T14:41:25.0982567Z ⚠ [6368/6469] Built GenericRigidity.Local.HessianModelDimension (2.2s)
+2026-12-01T14:41:25.1010046Z warning: GenericRigidity/Local/HessianModelDimension.lean:81:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+2026-12-01T14:41:25.1010850Z 
+2026-12-01T14:41:25.1011392Z Hint: Replace the deprecated name:
+2026-12-01T14:41:25.1012203Z   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:25.3990818Z ⚠ [6369/6469] Built GenericRigidity.Local.JetMotion (3.0s)
+2026-12-01T14:41:25.4020294Z warning: GenericRigidity/Local/JetMotion.lean:192:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:25.4049108Z 
+2026-12-01T14:41:25.4079780Z Hint: Replace the deprecated name:
+2026-12-01T14:41:25.4109711Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:25.4129481Z warning: GenericRigidity/Local/JetMotion.lean:213:10: Unused tactic linter: `rfl` does not change the goal.
+2026-12-01T14:41:25.4139021Z 
+2026-12-01T14:41:25.4139506Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:26.1031207Z ✔ [6370/6469] Built GenericRigidity.Local.MetricJetSymbol (2.3s)
+2026-12-01T14:41:27.5120160Z ⚠ [6372/6469] Built GenericRigidity.Local.RankMinor (2.1s)
+2026-12-01T14:41:27.5129989Z warning: GenericRigidity/Local/RankMinor.lean:3:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+2026-12-01T14:41:27.5169088Z 
+2026-12-01T14:41:27.5220780Z import Mathlib.Basic.Real.Basic
+2026-12-01T14:41:27.9134272Z ✔ [6373/6469] Built GenericRigidity.Local.HessianPencil (3.6s)
+2026-12-01T14:41:27.9141524Z ⚠ [6374/6469] Built GenericRigidity.Local.EliminatedRows (2.8s)
+2026-12-01T14:41:27.9197795Z warning: GenericRigidity/Local/EliminatedRows.lean:180:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+2026-12-01T14:41:27.9203570Z 
+2026-12-01T14:41:27.9204228Z Hint: Replace the deprecated name:
+2026-12-01T14:41:27.9204956Z   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:27.9205883Z warning: GenericRigidity/Local/EliminatedRows.lean:180:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+2026-12-01T14:41:27.9206505Z 
+2026-12-01T14:41:27.9206725Z Hint: Replace the deprecated name:
+2026-12-01T14:41:27.9207277Z   i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:28.2174440Z ✔ [6388/6512] Built GenericRigidity.Local.HessianGraphScaling (2.1s)
+2026-12-01T14:41:30.1290784Z ✔ [6393/6512] Built GenericRigidity.Jets.TaylorParameters (1.9s)
+2026-12-01T14:41:30.4290640Z ⚠ [6394/6512] Built GenericRigidity.Exceptional.CriticalJetSymbol (2.6s)
+2026-12-01T14:41:30.4299989Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:41: `if_true` has been deprecated: Use `ite_true` instead
+2026-12-01T14:41:30.4329171Z 
+2026-12-01T14:41:30.4390142Z Hint: Replace the deprecated name:
+2026-12-01T14:41:30.4419992Z   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+2026-12-01T14:41:30.4450076Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:50: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:41:30.4450875Z 
+2026-12-01T14:41:30.4479649Z Hint: Replace the deprecated name:
+2026-12-01T14:41:30.4491165Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:30.4492103Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:64: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+2026-12-01T14:41:30.4492982Z 
+2026-12-01T14:41:30.4493406Z Hint: Replace the deprecated name:
+2026-12-01T14:41:30.4494069Z   d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+2026-12-01T14:41:30.4494916Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:79: Unused tactic linter: `<;>` can be replaced with `;`.
+2026-12-01T14:41:30.4495593Z 
+2026-12-01T14:41:30.4495974Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:30.4496938Z warning: GenericRigidity/Exceptional/CriticalJetSymbol.lean:191:79: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2026-12-01T14:41:30.4497619Z 
+2026-12-01T14:41:30.4498037Z Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+2026-12-01T14:41:30.8275805Z ⚠ [6395/6512] Built GenericRigidity.Exceptional.RankPerturbations (2.9s)
+2026-12-01T14:41:30.8290278Z warning: GenericRigidity/Exceptional/RankPerturbations.lean:110:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+2026-12-01T14:41:30.8291276Z 
+2026-12-01T14:41:30.8319668Z Hint: Replace the deprecated name:
+2026-12-01T14:41:30.8349920Z   m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+2026-12-01T14:41:30.8379761Z warning: GenericRigidity/Exceptional/RankPerturbations.lean:102:12: This simp argument is unused:
+2026-12-01T14:41:30.8380616Z   Module.finrank_pi_fintype
+2026-12-01T14:41:30.8409076Z 
+2026-12-01T14:41:30.8439534Z Hint: Omit it from the simp argument list.
+2026-12-01T14:41:30.8469524Z   [apply] simp
+2026-12-01T14:41:30.8469881Z 
+2026-12-01T14:41:30.8499596Z Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-01T14:41:31.1290686Z ⚠ [6396/6512] Built GenericRigidity.Exceptional.ChartTrdeg (3.6s)
+2026-12-01T14:41:31.1309453Z warning: GenericRigidity/Exceptional/ChartTrdeg.lean:331:24: `Matrix.linearIndependent_cols_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_col_iff_isUnit` instead
+2026-12-01T14:41:31.1310222Z 
+2026-12-01T14:41:31.1330010Z Hint: Replace the deprecated name:
+2026-12-01T14:41:31.1330926Z   Matrix.linearIndependent_cols̵_iff_isUnit
+2026-12-01T14:41:32.2310914Z ✔ [6397/6512] Built GenericRigidity.Jets.RelationGoodSet (2.0s)
+2026-12-01T14:41:32.5300737Z ✔ [6398/6512] Built GenericRigidity.Exceptional.TriangularStrata (2.1s)
+2026-12-01T14:41:33.2330482Z ✔ [6399/6512] Built GenericRigidity.Local.JetRowOperations (2.1s)
+2026-12-01T14:41:33.3409469Z ⚠ [6400/6512] Built GenericRigidity.Jets.ChartMetric (2.5s)
+2026-12-01T14:41:33.3470361Z warning: GenericRigidity/Jets/ChartMetric.lean:26:0: automatically included section variable(s) unused in theorem `GenericRigidity.Exceptional.inducedMetricCoeff_eqOn_of_pullbackMetric_eq`:
+2026-12-01T14:41:33.3499862Z   [IsManifold 𝓘(ℝ, Eₙ) ∞ M]
+2026-12-01T14:41:33.3529676Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:33.3559408Z   omit [IsManifold 𝓘(ℝ, Eₙ) ∞ M] in theorem ...
+2026-12-01T14:41:33.3618987Z 
+2026-12-01T14:41:33.3679407Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:34.0389482Z ✔ [6401/6512] Built GenericRigidity.Local.SmoothJetRecovery (1.8s)
+2026-12-01T14:41:34.3382889Z ✔ [6402/6512] Built GenericRigidity.Local.JetPivot (1.8s)
+2026-12-01T14:41:34.6383403Z ⚠ [6403/6512] Built GenericRigidity.Local.RankMinorWitness (1.5s)
+2026-12-01T14:41:34.6390651Z warning: GenericRigidity/Local/RankMinorWitness.lean:18:2: Try this: 
+2026-12-01T14:41:34.6439959Z   letI̵
+2026-12-01T14:41:34.6442529Z 
+2026-12-01T14:41:34.6469985Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:34.6499896Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:34.6529968Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:34.6559120Z 
+2026-12-01T14:41:34.6589583Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:34.6590293Z warning: GenericRigidity/Local/RankMinorWitness.lean:19:2: Try this: 
+2026-12-01T14:41:34.6619947Z   letI̵
+2026-12-01T14:41:34.6649158Z 
+2026-12-01T14:41:34.6679663Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:34.6709887Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:34.6739588Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:34.6739974Z 
+2026-12-01T14:41:34.6769897Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:34.8390687Z ✔ [6412/6512] Built GenericRigidity.Local.ClearedRowOperations (1.5s)
+2026-12-01T14:41:36.4480747Z ✔ [6420/6512] Built GenericRigidity.Local.MetricPencil (2.1s)
+2026-12-01T14:41:36.4510210Z ✔ [6422/6512] Built GenericRigidity.Local.PolynomialResidual (2.4s)
+2026-12-01T14:41:36.4520002Z ⚠ [6424/6512] Built GenericRigidity.Local.GraphOperatorEvaluation (1.7s)
+2026-12-01T14:41:36.4539658Z warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:25:35: `if_true` has been deprecated: Use `ite_true` instead
+2026-12-01T14:41:36.4588927Z 
+2026-12-01T14:41:36.4649487Z Hint: Replace the deprecated name:
+2026-12-01T14:41:36.4720097Z   i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+2026-12-01T14:41:36.4749566Z warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:33:55: Unused tactic linter: `<;>` can be replaced with `;`.
+2026-12-01T14:41:36.4776832Z 
+2026-12-01T14:41:36.4777372Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:36.4778140Z warning: GenericRigidity/Local/GraphOperatorEvaluation.lean:33:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+2026-12-01T14:41:36.4778824Z 
+2026-12-01T14:41:36.4779223Z Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+2026-12-01T14:41:37.7521021Z ⚠ [6425/6512] Built GenericRigidity.Exceptional.LocalizedJetCoordinates (2.9s)
+2026-12-01T14:41:37.7539413Z warning: GenericRigidity/Exceptional/LocalizedJetCoordinates.lean:8:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+2026-12-01T14:41:37.7549086Z 
+2026-12-01T14:41:37.7579797Z import Mathlib.Basic.Real.Basic
+2026-12-01T14:41:38.1550910Z ✔ [6426/6512] Built GenericRigidity.Exceptional.JetRankProjection (1.7s)
+2026-12-01T14:41:39.5560761Z ✔ [6427/6512] Built GenericRigidity.Exceptional.CriticalJetAffine (3.1s)
+2026-12-01T14:41:39.7612815Z ⚠ [6428/6512] Built GenericRigidity.Local.PrescribedSecondJet (2.0s)
+2026-12-01T14:41:39.7615417Z warning: GenericRigidity/Local/PrescribedSecondJet.lean:56:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:39.7616058Z 
+2026-12-01T14:41:39.7616274Z Hint: Replace the deprecated name:
+2026-12-01T14:41:39.7616872Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:39.7617481Z warning: GenericRigidity/Local/PrescribedSecondJet.lean:66:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:39.7617954Z 
+2026-12-01T14:41:39.7618169Z Hint: Replace the deprecated name:
+2026-12-01T14:41:39.7618850Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:39.7619470Z warning: GenericRigidity/Local/PrescribedSecondJet.lean:81:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:39.7619981Z 
+2026-12-01T14:41:39.7620210Z Hint: Replace the deprecated name:
+2026-12-01T14:41:39.7620591Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:39.7621340Z warning: GenericRigidity/Local/PrescribedSecondJet.lean:89:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+2026-12-01T14:41:39.7621864Z 
+2026-12-01T14:41:39.7622071Z Hint: Replace the deprecated name:
+2026-12-01T14:41:39.7622441Z   i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+2026-12-01T14:41:39.8605136Z ⚠ [6434/6512] Built GenericRigidity.Exceptional.PrimeTrdeg (1.7s)
+2026-12-01T14:41:39.8619961Z warning: GenericRigidity/Exceptional/PrimeTrdeg.lean:28:2: Try this: 
+2026-12-01T14:41:39.8621100Z   letI̵
+2026-12-01T14:41:39.8649274Z 
+2026-12-01T14:41:39.8690037Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:39.8690894Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:39.8691550Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:39.8691893Z 
+2026-12-01T14:41:39.8692214Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:40.1630570Z ✔ [6438/6512] Built GenericRigidity.Global.LocalMotionFields (3.7s)
+2026-12-01T14:41:41.1661297Z ⚠ [6439/6512] Built GenericRigidity.Local.PivotRows (1.4s)
+2026-12-01T14:41:41.1700157Z warning: GenericRigidity/Local/PivotRows.lean:23:2: Try this: 
+2026-12-01T14:41:41.1759818Z   letI̵
+2026-12-01T14:41:41.1809183Z 
+2026-12-01T14:41:41.1879614Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:41.1939978Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:41.2030003Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:41.2059270Z 
+2026-12-01T14:41:41.2089770Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:41.2090572Z warning: GenericRigidity/Local/PivotRows.lean:24:2: Try this: 
+2026-12-01T14:41:41.2119908Z   letI̵
+2026-12-01T14:41:41.2146295Z 
+2026-12-01T14:41:41.2164888Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:41.2180084Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:41.2209581Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:41.2218971Z 
+2026-12-01T14:41:41.2239583Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:41.5670843Z ✔ [6440/6512] Built GenericRigidity.Local.FormalRowJets (2.0s)
+2026-12-01T14:41:41.9690578Z ⚠ [6441/6512] Built GenericRigidity.Local.PolynomialResidualAnnihilation (2.2s)
+2026-12-01T14:41:41.9700073Z warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:92: Unused tactic linter: `<;>` can be removed.
+2026-12-01T14:41:41.9759205Z 
+2026-12-01T14:41:41.9780467Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:41.9831773Z warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:96: Unused tactic linter: `rfl` is never executed.
+2026-12-01T14:41:41.9879075Z 
+2026-12-01T14:41:41.9922987Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:41.9940207Z warning: GenericRigidity/Local/PolynomialResidualAnnihilation.lean:68:96: this tactic is never executed
+2026-12-01T14:41:41.9969135Z 
+2026-12-01T14:41:41.9979746Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-01T14:41:42.0000229Z ✔ [6442/6512] Built GenericRigidity.Local.ResidualRankChart (1.8s)
+2026-12-01T14:41:43.5683868Z ✔ [6449/6512] Built GenericRigidity.Local.JetPivotPolynomial (2.4s)
+2026-12-01T14:41:43.8687818Z ✔ [6452/6512] Built GenericRigidity.Local.MetricHessianRecovery (2.3s)
+2026-12-01T14:41:44.4730668Z ⚠ [6454/6512] Built GenericRigidity.Local.GraphPolynomialModel (2.5s)
+2026-12-01T14:41:44.4750092Z warning: GenericRigidity/Local/GraphPolynomialModel.lean:83:4: `simp` already closes the goal
+2026-12-01T14:41:44.4779219Z 
+2026-12-01T14:41:44.4780199Z Hint: Use `simp` instead of `simpa`:
+2026-12-01T14:41:44.4809583Z   [apply] simp [Q, map_prod] at he
+2026-12-01T14:41:44.4839020Z 
+2026-12-01T14:41:44.4840563Z Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+2026-12-01T14:41:44.9750560Z ⚠ [6455/6512] Built GenericRigidity.Exceptional.JetRankCodimension (2.0s)
+2026-12-01T14:41:44.9780131Z warning: GenericRigidity/Exceptional/JetRankCodimension.lean:125:6: `ContDiff.dimH_range_le` has been deprecated: Use `Differentiable.dimH_range_le` instead
+2026-12-01T14:41:44.9839211Z 
+2026-12-01T14:41:44.9869566Z Note: The updated constant has a different type:
+2026-12-01T14:41:44.9899946Z   ∀ {E : Type u_5} {F : Type u_6} [inst : NormedAddCommGroup E] [inst_1 : NormedAddCommGroup F] {f : E → F}
+2026-12-01T14:41:44.9929702Z     [inst_2 : NormedSpace ℝ E] [inst_3 : NormedSpace ℝ F] [FiniteDimensional ℝ E],
+2026-12-01T14:41:44.9959409Z     Differentiable ℝ f → dimH (range f) ≤ ↑(finrank ℝ E)
+2026-12-01T14:41:44.9989411Z instead of
+2026-12-01T14:41:45.0019594Z   ∀ {E : Type u_5} {F : Type u_6} [inst : NormedAddCommGroup E] [inst_1 : NormedAddCommGroup F] {f : E → F}
+2026-12-01T14:41:45.0049544Z     [inst_2 : NormedSpace ℝ E] [inst_3 : NormedSpace ℝ F] [FiniteDimensional ℝ E],
+2026-12-01T14:41:45.0079444Z     ContDiff ℝ 1 f → dimH (range f) ≤ ↑(finrank ℝ E)
+2026-12-01T14:41:45.0108903Z 
+2026-12-01T14:41:45.0139658Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.dimH_range_le` to `Differentiable.dimH_range_le x`).
+2026-12-01T14:41:45.4744192Z ✔ [6459/6512] Built GenericRigidity.Local.ProlongedModelRows (1.9s)
+2026-12-01T14:41:46.1761101Z ✔ [6462/6512] Built GenericRigidity.Local.TaylorKernelRank (1.7s)
+2026-12-01T14:41:46.6800380Z ✔ [6463/6512] Built GenericRigidity.Local.SmoothResidual (2.8s)
+2026-12-01T14:41:48.4766163Z ✔ [6464/6512] Built GenericRigidity.Exceptional.PrimeCoordinates (2.2s)
+2026-12-01T14:41:49.3820860Z ⚠ [6465/6512] Built GenericRigidity.Exceptional.VanishingIdeal (2.7s)
+2026-12-01T14:41:49.3830368Z warning: GenericRigidity/Exceptional/VanishingIdeal.lean:25:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+2026-12-01T14:41:49.3849746Z 
+2026-12-01T14:41:49.3929822Z Hint: Replace the deprecated name:
+2026-12-01T14:41:49.3949934Z   S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+2026-12-01T14:41:49.4009890Z ⚠ [6467/6512] Built GenericRigidity.Local.GraphPencil (4.3s)
+2026-12-01T14:41:49.4049504Z warning: GenericRigidity/Local/GraphPencil.lean:311:2: Try this: 
+2026-12-01T14:41:49.4069242Z   letI̵
+2026-12-01T14:41:49.4129064Z 
+2026-12-01T14:41:49.4159709Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:49.4209857Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:49.4219445Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:49.4309054Z 
+2026-12-01T14:41:49.4339489Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:49.4403153Z warning: GenericRigidity/Local/GraphPencil.lean:312:2: Try this: 
+2026-12-01T14:41:49.4429752Z   letI̵
+2026-12-01T14:41:49.4458939Z 
+2026-12-01T14:41:49.4490005Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:49.4490810Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:49.4491506Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:49.4491802Z 
+2026-12-01T14:41:49.4492114Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:49.4492647Z warning: GenericRigidity/Local/GraphPencil.lean:313:2: Try this: 
+2026-12-01T14:41:49.4493273Z   letI̵
+2026-12-01T14:41:49.4493463Z 
+2026-12-01T14:41:49.4493721Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:49.4494267Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:49.4494823Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:49.4495152Z 
+2026-12-01T14:41:49.4495489Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:49.4496112Z warning: GenericRigidity/Local/GraphPencil.lean:315:2: Try this: 
+2026-12-01T14:41:49.4496562Z   letI̵
+2026-12-01T14:41:49.4496748Z 
+2026-12-01T14:41:49.4497003Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:49.4497469Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:49.4497970Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:49.4498301Z 
+2026-12-01T14:41:49.4498559Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:49.4499403Z warning: GenericRigidity/Local/GraphPencil.lean:318:2: Try this: 
+2026-12-01T14:41:49.4499903Z   letI̵
+2026-12-01T14:41:49.4500056Z 
+2026-12-01T14:41:49.4500304Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:49.4500788Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:49.4501345Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:49.4501669Z 
+2026-12-01T14:41:49.4501935Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:50.3830667Z ⚠ [6471/6512] Built GenericRigidity.Exceptional.AlgebraicCoverInduction (1.0s)
+2026-12-01T14:41:50.3872643Z warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:16:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.AlgebraicCoverInduction.0.GenericRigidity.Exceptional.mem_zeroLocus_add_equation`:
+2026-12-01T14:41:50.3889609Z   [Fintype σ]
+2026-12-01T14:41:50.3899718Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:50.3929733Z   omit [Fintype σ] in theorem ...
+2026-12-01T14:41:50.3949118Z 
+2026-12-01T14:41:50.3979482Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:50.3988832Z warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:28:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.AlgebraicCoverInduction.0.GenericRigidity.Exceptional.lt_add_equation`:
+2026-12-01T14:41:50.4002580Z   [Fintype σ]
+2026-12-01T14:41:50.4003444Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:50.4004196Z   omit [Fintype σ] in theorem ...
+2026-12-01T14:41:50.4004457Z 
+2026-12-01T14:41:50.4004818Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:50.4005658Z warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:62:8: `simp` already closes the goal
+2026-12-01T14:41:50.4006203Z 
+2026-12-01T14:41:50.4006435Z Hint: Use `simp` instead of `simpa`:
+2026-12-01T14:41:50.4006929Z   [apply] simp at hv
+2026-12-01T14:41:50.4007175Z 
+2026-12-01T14:41:50.4007517Z Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+2026-12-01T14:41:50.4008864Z warning: GenericRigidity/Exceptional/AlgebraicCoverInduction.lean:75:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+2026-12-01T14:41:50.4009897Z If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+2026-12-01T14:41:50.4010533Z ```
+2026-12-01T14:41:50.4010861Z open Lean.Parser.Tactic in
+2026-12-01T14:41:50.4011357Z macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+2026-12-01T14:41:50.4011867Z   `(tactic| push $cfg:optConfig Not $[$loc]?)
+2026-12-01T14:41:50.4012309Z ```
+2026-12-01T14:41:50.7832661Z ⚠ [6472/6512] Built GenericRigidity.Exceptional.RankGenericity (5.2s)
+2026-12-01T14:41:50.7860292Z warning: GenericRigidity/Exceptional/RankGenericity.lean:204:0: automatically included section variable(s) unused in theorem `GenericRigidity.Whitney.rankOrdinaryJetReadout_eq_jetAt`:
+2026-12-01T14:41:50.7879640Z   [FiniteDimensional ℝ E]
+2026-12-01T14:41:50.7889948Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:50.7913546Z   omit [FiniteDimensional ℝ E] in theorem ...
+2026-12-01T14:41:50.7939097Z 
+2026-12-01T14:41:50.7969799Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:50.8000059Z warning: GenericRigidity/Exceptional/RankGenericity.lean:222:0: automatically included section variable(s) unused in theorem `GenericRigidity.Whitney.rankOrdinaryJetReadout_derivativesInChart_eq_jetAt`:
+2026-12-01T14:41:50.8001307Z   [T2Space M]
+2026-12-01T14:41:50.8029389Z   [SecondCountableTopology M]
+2026-12-01T14:41:50.8059872Z   [IsManifold 𝓘(ℝ, E) ∞ M]
+2026-12-01T14:41:50.8079706Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:50.8109741Z   omit [T2Space M] [SecondCountableTopology M] [IsManifold 𝓘(ℝ, E) ∞ M] in theorem ...
+2026-12-01T14:41:50.8122286Z 
+2026-12-01T14:41:50.8159428Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:50.8180149Z warning: GenericRigidity/Exceptional/RankGenericity.lean:230:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.RankGenericity.0.GenericRigidity.Whitney.rankOrdinaryJetReadout_taylorValue`:
+2026-12-01T14:41:50.8199499Z   [FiniteDimensional ℝ E]
+2026-12-01T14:41:50.8229777Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:50.8239545Z   omit [FiniteDimensional ℝ E] in theorem ...
+2026-12-01T14:41:50.8268909Z 
+2026-12-01T14:41:50.8289623Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:50.8319931Z warning: GenericRigidity/Exceptional/RankGenericity.lean:353:15: `ContinuousMultilinearMap.add_apply` has been deprecated: Use `add_apply` instead
+2026-12-01T14:41:50.8328962Z 
+2026-12-01T14:41:50.8349942Z Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+2026-12-01T14:41:50.8379184Z 
+2026-12-01T14:41:50.8409732Z Hint: Replace the deprecated name:
+2026-12-01T14:41:50.8429699Z   C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵u̵l̵t̵i̵l̵i̵n̵e̵a̵r̵M̵a̵p̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+2026-12-01T14:41:51.0861272Z ⚠ [6475/6512] Built GenericRigidity.Local.ScalarModelRank (1.8s)
+2026-12-01T14:41:51.0892113Z warning: GenericRigidity/Local/ScalarModelRank.lean:48:2: Try this: 
+2026-12-01T14:41:51.0959738Z   letI̵
+2026-12-01T14:41:51.1019045Z 
+2026-12-01T14:41:51.1023972Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:51.1049557Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:51.1079395Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:51.1108967Z 
+2026-12-01T14:41:51.1109572Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:51.3841188Z ✔ [6478/6512] Built GenericRigidity.Local.SmoothLocalMotion (2.0s)
+2026-12-01T14:41:52.4850626Z ✔ [6479/6512] Built GenericRigidity.Exceptional.PrimeTriangularCover (2.1s)
+2026-12-01T14:41:52.5860521Z ✔ [6482/6512] Built GenericRigidity.Local.OrdinaryRecoveryChart (1.9s)
+2026-12-01T14:41:52.6870306Z ✔ [6484/6512] Built GenericRigidity.Exceptional.ProjectionDimension (1.6s)
+2026-12-01T14:41:53.3867918Z ✔ [6486/6512] Built GenericRigidity.Local.ScalarModelResidual (1.9s)
+2026-12-01T14:41:53.8878321Z ⚠ [6488/6512] Built GenericRigidity.Exceptional.ClosedPolynomialCover (1.4s)
+2026-12-01T14:41:53.8910103Z warning: GenericRigidity/Exceptional/ClosedPolynomialCover.lean:23:2: Try this: 
+2026-12-01T14:41:53.8927370Z   letI̵
+2026-12-01T14:41:53.8969121Z 
+2026-12-01T14:41:53.8970025Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:53.8999567Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:53.9021349Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:53.9049102Z 
+2026-12-01T14:41:53.9069641Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:54.5913325Z ⚠ [6490/6512] Built GenericRigidity.Local.DenseLocalMotionChart (1.0s)
+2026-12-01T14:41:54.5914866Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:105:38: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+2026-12-01T14:41:54.5915638Z 
+2026-12-01T14:41:54.5915854Z Hint: Replace the deprecated name:
+2026-12-01T14:41:54.5916480Z   Matrix.linearIndependent_rows̵_iff_isUnit
+2026-12-01T14:41:54.5917077Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:44: this tactic is never executed
+2026-12-01T14:41:54.5917533Z 
+2026-12-01T14:41:54.5917905Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-01T14:41:54.5918979Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:40: Unused tactic linter: `<;>` can be removed.
+2026-12-01T14:41:54.5919550Z 
+2026-12-01T14:41:54.5919937Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:54.5920672Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:128:44: Unused tactic linter: `omega` is never executed.
+2026-12-01T14:41:54.5921146Z 
+2026-12-01T14:41:54.5921501Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:54.5922188Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:47: this tactic is never executed
+2026-12-01T14:41:54.5922625Z 
+2026-12-01T14:41:54.5922904Z Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+2026-12-01T14:41:54.5923679Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:43: Unused tactic linter: `<;>` can be removed.
+2026-12-01T14:41:54.5924159Z 
+2026-12-01T14:41:54.5924452Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:54.5925171Z warning: GenericRigidity/Local/DenseLocalMotionChart.lean:229:47: Unused tactic linter: `omega` is never executed.
+2026-12-01T14:41:54.5926117Z 
+2026-12-01T14:41:54.5926397Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:41:55.2924132Z ✔ [6492/6512] Built GenericRigidity.Local.GraphResidualWitness (1.9s)
+2026-12-01T14:41:55.9961914Z ⚠ [6494/6512] Built GenericRigidity.Exceptional.PolynomialJetAvoidance (2.1s)
+2026-12-01T14:41:55.9991601Z warning: GenericRigidity/Exceptional/PolynomialJetAvoidance.lean:27:2: Try this: 
+2026-12-01T14:41:56.0030072Z   letI̵
+2026-12-01T14:41:56.0030509Z 
+2026-12-01T14:41:56.0031146Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:56.0031995Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:56.0033420Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:56.0033923Z 
+2026-12-01T14:41:56.0034267Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:56.0963396Z ⚠ [6496/6512] Built GenericRigidity.Exceptional.CriticalJetClosure (2.2s)
+2026-12-01T14:41:56.0965523Z warning: GenericRigidity/Exceptional/CriticalJetClosure.lean:93:2: Try this: 
+2026-12-01T14:41:56.0966240Z   letI̵
+2026-12-01T14:41:56.0966471Z 
+2026-12-01T14:41:56.0966761Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:56.0967354Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:56.0967963Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:56.0968331Z 
+2026-12-01T14:41:56.0968839Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:56.3969604Z ✔ [6498/6512] Built GenericRigidity.Local.LocalMotionPolynomial (1.1s)
+2026-12-01T14:41:57.5973347Z ⚠ [6500/6512] Built GenericRigidity.Exceptional.PolynomialJetGenericity (1.6s)
+2026-12-01T14:41:57.5974508Z warning: GenericRigidity/Exceptional/PolynomialJetGenericity.lean:31:8: automatically included section variable(s) unused in theorem `_private.GenericRigidity.Exceptional.PolynomialJetGenericity.0.GenericRigidity.Exceptional.dense_chartPolynomialGood_of_avoids`:
+2026-12-01T14:41:57.5975641Z   [T2Space M]
+2026-12-01T14:41:57.5975886Z   [SecondCountableTopology M]
+2026-12-01T14:41:57.5976174Z   [Countable ι]
+2026-12-01T14:41:57.5976608Z consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+2026-12-01T14:41:57.5977182Z   omit [T2Space M] [SecondCountableTopology M] [Countable ι] in theorem ...
+2026-12-01T14:41:57.5977447Z 
+2026-12-01T14:41:57.5977666Z Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+2026-12-01T14:41:59.4994471Z ⚠ [6502/6512] Built GenericRigidity.Global.PolynomialMotion (1.9s)
+2026-12-01T14:41:59.4994996Z warning: GenericRigidity/Global/PolynomialMotion.lean:44:2: Try this: 
+2026-12-01T14:41:59.4995395Z   letI̵
+2026-12-01T14:41:59.4995534Z 
+2026-12-01T14:41:59.4995781Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:59.4996282Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:59.4996797Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:59.4997084Z 
+2026-12-01T14:41:59.4997349Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:59.4997906Z warning: GenericRigidity/Global/PolynomialMotion.lean:47:2: Try this: 
+2026-12-01T14:41:59.4998478Z   letI̵
+2026-12-01T14:41:59.4998772Z 
+2026-12-01T14:41:59.4998963Z The goal is a proposition, so `let` is preferred over `letI`.
+2026-12-01T14:41:59.4999473Z The difference between `let` and `letI` is that `letI` inlines the value.
+2026-12-01T14:41:59.4999949Z But this is not relevant for proofs because of proof irrelevance.
+2026-12-01T14:41:59.5000196Z 
+2026-12-01T14:41:59.5000437Z Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+2026-12-01T14:41:59.5001577Z warning: GenericRigidity/Global/PolynomialMotion.lean:78:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+2026-12-01T14:41:59.5002028Z 
+2026-12-01T14:41:59.5002143Z Hint: Replace the deprecated name:
+2026-12-01T14:41:59.5002567Z   m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+2026-12-01T14:42:00.9012541Z ✔ [6504/6512] Built GenericRigidity.GenericRigidityAssembly (1.4s)
+2026-12-01T14:42:01.8031536Z ✔ [6506/6512] Built GenericRigidity.GenericMetricRigidity (989ms)
+2026-12-01T14:42:02.8045352Z ✔ [6508/6512] Built GenericRigidity.BridgeLocalRigidity (910ms)
+2026-12-01T14:42:03.7055873Z ✔ [6510/6512] Built GenericRigidity (907ms)
+2026-12-01T14:42:03.7092878Z Build completed successfully (6512 jobs).
+2026-12-01T14:42:03.7359874Z ##[group]Run python3 scripts/audit_project.py
+2026-12-01T14:42:03.7360260Z [36;1mpython3 scripts/audit_project.py[0m
+2026-12-01T14:42:03.7391473Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:42:03.7391751Z ##[endgroup]
+2026-12-01T14:42:06.2019452Z PASS: 2461 declarations in 153 project modules use only propext, Classical.choice and Quot.sound (or no axioms)
+2026-12-01T14:42:06.2108276Z ##[group]Run sudo apt-get update -qq
+2026-12-01T14:42:06.2109581Z [36;1msudo apt-get update -qq[0m
+2026-12-01T14:42:06.2110464Z [36;1msudo apt-get install -y --no-install-recommends graphviz libgraphviz-dev pkg-config texlive-latex-base texlive-latex-recommended latexmk[0m
+2026-12-01T14:42:06.2111277Z [36;1mpython3 -m venv .venv[0m
+2026-12-01T14:42:06.2111787Z [36;1m.venv/bin/python -m pip install -r blueprint/requirements.txt[0m
+2026-12-01T14:42:06.2112392Z [36;1m.venv/bin/python -m pip freeze > blueprint/python-installed.txt[0m
+2026-12-01T14:42:06.2156614Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:42:06.2156981Z ##[endgroup]
+2026-12-01T14:42:19.4583246Z Reading package lists...
+2026-12-01T14:42:19.5805190Z Building dependency tree...
+2026-12-01T14:42:19.5811248Z Reading state information...
+2026-12-01T14:42:19.6108476Z pkg-config is already the newest version (2.5.1-4).
+2026-12-01T14:42:19.6520294Z Solving dependencies...
+2026-12-01T14:42:19.7359098Z The following additional packages will be installed:
+2026-12-01T14:42:19.7359635Z   fonts-lmodern libcdt-dev libcdt6 libcgraph-dev libcgraph8 libgvc-dev libgvc7
+2026-12-01T14:42:19.7360105Z   libgvplugin-gd8 libgvplugin-pango8 libgvpr2 libkpathsea6 libmpfi0
+2026-12-01T14:42:19.7360548Z   libpaper-utils libpaper2 libpathplan-dev libpathplan4 libpotrace0
+2026-12-01T14:42:19.7368304Z   libptexenc1 libsynctex2 libteckit0 libtexlua53-5 libxdot4 libzzip-0-13t64
+2026-12-01T14:42:19.7368968Z   t1utils texlive-base texlive-binaries
+2026-12-01T14:42:19.7376508Z Suggested packages:
+2026-12-01T14:42:19.7376914Z   gsfonts graphviz-doc ghostscript libmpfi-doc gv | postscript-viewer perl-tk
+2026-12-01T14:42:19.7377273Z   xpdf | pdf-viewer xzdec texlive-binaries-sse2 hintview
+2026-12-01T14:42:19.7377619Z   texlive-latex-base-doc wp2latex texlive-latex-recommended-doc texlive-luatex
+2026-12-01T14:42:19.7377926Z   texlive-pstricks
+2026-12-01T14:42:19.7378098Z Recommended packages:
+2026-12-01T14:42:19.7378316Z   xpdf | pdf-viewer gv | postscript-viewer lmodern dvisvgm
+2026-12-01T14:42:19.7990069Z The following NEW packages will be installed:
+2026-12-01T14:42:19.7991943Z   fonts-lmodern graphviz latexmk libcdt-dev libcdt6 libcgraph-dev libcgraph8
+2026-12-01T14:42:19.7992469Z   libgraphviz-dev libgvc-dev libgvc7 libgvplugin-gd8 libgvplugin-pango8
+2026-12-01T14:42:19.7992967Z   libgvpr2 libkpathsea6 libmpfi0 libpaper-utils libpaper2 libpathplan-dev
+2026-12-01T14:42:19.7997606Z   libpathplan4 libpotrace0 libptexenc1 libsynctex2 libteckit0 libtexlua53-5
+2026-12-01T14:42:19.8019651Z   libxdot4 libzzip-0-13t64 t1utils texlive-base texlive-binaries
+2026-12-01T14:42:19.8029736Z   texlive-latex-base texlive-latex-recommended
+2026-12-01T14:42:19.8186158Z 0 upgraded, 31 newly installed, 0 to remove and 44 not upgraded.
+2026-12-01T14:42:19.8186569Z Need to get 49.0 MB of archives.
+2026-12-01T14:42:19.8186941Z After this operation, 146 MB of additional disk space will be used.
+2026-12-01T14:42:19.8187689Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [152 B]
+2026-12-01T14:42:19.8469550Z Get:2 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-lmodern all 2.005-1build1 [4788 kB]
+2026-12-01T14:42:19.9840210Z Get:3 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt6 amd64 14.1.2-1ubuntu1 [20.2 kB]
+2026-12-01T14:42:19.9999717Z Get:4 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph8 amd64 14.1.2-1ubuntu1 [55.7 kB]
+2026-12-01T14:42:20.0170403Z Get:5 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan4 amd64 14.1.2-1ubuntu1 [26.6 kB]
+2026-12-01T14:42:20.0331096Z Get:6 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdot4 amd64 14.1.2-1ubuntu1 [23.6 kB]
+2026-12-01T14:42:20.0489904Z Get:7 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc7 amd64 14.1.2-1ubuntu1 [403 kB]
+2026-12-01T14:42:20.0922498Z Get:8 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvpr2 amd64 14.1.2-1ubuntu1 [128 kB]
+2026-12-01T14:42:20.1270738Z Get:9 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-gd8 amd64 14.1.2-1ubuntu1 [26.8 kB]
+2026-12-01T14:42:20.1614089Z Get:10 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-pango8 amd64 14.1.2-1ubuntu1 [24.6 kB]
+2026-12-01T14:42:20.1766189Z Get:11 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 graphviz amd64 14.1.2-1ubuntu1 [58.6 kB]
+2026-12-01T14:42:20.1942745Z Get:12 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpaper2 amd64 2.2.5-0.3maysync1 [17.3 kB]
+2026-12-01T14:42:20.2103453Z Get:13 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpaper-utils amd64 2.2.5-0.3maysync1 [15.6 kB]
+2026-12-01T14:42:20.2258351Z Get:14 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libkpathsea6 amd64 2025.20250727.75242+ds-5build1 [66.1 kB]
+2026-12-01T14:42:20.2438234Z Get:15 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libptexenc1 amd64 2025.20250727.75242+ds-5build1 [46.4 kB]
+2026-12-01T14:42:20.2607486Z Get:16 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsynctex2 amd64 2025.20250727.75242+ds-5build1 [62.0 kB]
+2026-12-01T14:42:20.2765736Z Get:17 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libtexlua53-5 amd64 2025.20250727.75242+ds-5build1 [125 kB]
+2026-12-01T14:42:20.2919324Z Get:18 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/main amd64v3 t1utils amd64 1.41-4build4 [63.8 kB]
+2026-12-01T14:42:20.3102028Z Get:19 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libmpfi0 amd64 1.5.4+ds-4build1 [36.0 kB]
+2026-12-01T14:42:20.3288577Z Get:20 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpotrace0 amd64 1.16-2build2 [18.1 kB]
+2026-12-01T14:42:30.3477171Z Ign:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libteckit0 amd64 2.5.13+ds-1
+2026-12-01T14:42:40.3660370Z Ign:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzzip-0-13t64 amd64 0.13.78+dfsg.1-0.2
+2026-12-01T14:42:40.3852453Z Get:23 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-binaries amd64 2025.20250727.75242+ds-5build1 [8736 kB]
+2026-12-01T14:42:40.5384554Z Get:24 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-base all 2025.20260124-1 [22.8 MB]
+2026-12-01T14:42:56.4031016Z Get:25 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-latex-base all 2025.20260124-1 [1321 kB]
+2026-12-01T14:43:26.4585655Z Ign:26 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 latexmk all 1:4.87~ds-1
+2026-12-01T14:43:57.4913458Z Ign:27 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:44:18.5260851Z Get:28 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph-dev amd64 14.1.2-1ubuntu1 [82.5 kB]
+2026-12-01T14:44:23.5598821Z Get:29 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc-dev amd64 14.1.2-1ubuntu1 [457 kB]
+2026-12-01T14:44:53.6345220Z Ign:30 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:45:03.6534700Z Ign:31 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgraphviz-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:45:03.6709587Z Get:21 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libteckit0 amd64 2.5.13+ds-1 [431 kB]
+2026-12-01T14:45:19.7054310Z Get:22 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzzip-0-13t64 amd64 0.13.78+dfsg.1-0.2 [30.1 kB]
+2026-12-01T14:45:19.7421823Z Get:32 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-latex-recommended all 2025.20260124-1 [8501 kB]
+2026-12-01T14:45:51.4831411Z Ign:26 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 latexmk all 1:4.87~ds-1
+2026-12-01T14:46:04.5131012Z Ign:27 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:46:04.5308187Z Get:30 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan-dev amd64 14.1.2-1ubuntu1 [35.1 kB]
+2026-12-01T14:46:04.5486111Z Get:31 http://us-east-1.ec2.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgraphviz-dev amd64 14.1.2-1ubuntu1 [128 kB]
+2026-12-01T14:46:06.5275256Z Ign:26 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 latexmk all 1:4.87~ds-1
+2026-12-01T14:46:21.5586794Z Ign:27 https://archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:46:21.6326627Z Err:26 https://security.ubuntu.com/ubuntu resolute/universe amd64v3 latexmk all 1:4.87~ds-1
+2026-12-01T14:46:21.6327327Z   Connection failed [IP: 54.234.187.186 80]
+2026-12-01T14:46:21.6328191Z   Connection failed [IP: 100.48.216.11 80]
+2026-12-01T14:46:21.6328863Z   Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.91.83 443]
+2026-12-01T14:46:21.6329452Z   Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.83 443]
+2026-12-01T14:46:36.7305444Z Err:27 https://security.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt-dev amd64 14.1.2-1ubuntu1
+2026-12-01T14:46:36.7305949Z   Connection failed [IP: 44.200.226.78 80]
+2026-12-01T14:46:36.7306226Z   503  Service Unavailable [IP: 54.164.130.101 80]
+2026-12-01T14:46:36.7306651Z   Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 91.189.91.83 443]
+2026-12-01T14:46:36.7307205Z   Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.83 443]
+2026-12-01T14:46:36.7350420Z E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/l/latexmk/latexmk_4.87%7eds-1_all.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.83 443]
+2026-12-01T14:46:36.7351816Z E: Failed to fetch https://security.ubuntu.com/ubuntu/pool/universe/g/graphviz/libcdt-dev_14.1.2-1ubuntu1_amd64v3.deb  Could not wait for server fd - select (11: Resource temporarily unavailable) [IP: 185.125.190.83 443]
+2026-12-01T14:46:36.7352759Z E: Unable to fetch some archives, maybe run apt update or try with --fix-missing?
+2026-12-01T14:46:36.7353155Z Fetched 48.5 MB in 4min 17s (189 kB/s)
+2026-12-01T14:46:36.7382848Z ##[error]Process completed with exit code 100.
+2026-12-01T14:46:36.7493252Z Post job cleanup.
+2026-12-01T14:46:36.8147459Z [command]/usr/bin/git version
+2026-12-01T14:46:36.8183685Z git version 2.56.1
+2026-12-01T14:46:36.8216108Z Temporarily overriding HOME='/home/runner/work/_temp/433669ba-ce4f-48ba-b38f-0d7daa90be36' before making global git config changes
+2026-12-01T14:46:36.8217023Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:46:36.8221333Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:46:36.8254995Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:46:36.8280740Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:46:36.8515910Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:46:36.8541732Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:46:36.8773051Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:46:36.8793921Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:46:36.9145809Z Cleaning up orphan processes

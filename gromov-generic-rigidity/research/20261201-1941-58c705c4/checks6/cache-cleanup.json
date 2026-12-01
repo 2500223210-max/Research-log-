@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T14:07:01.122999+00:00",
+  "reason": "Recover disk space by removing only this session's reproducible old isolated build caches. Source files, checked manifests, output logs and git histories retained.",
+  "removed": [
+    {
+      "path": "/workspace/scratch/f34d9d1be669/entry-check/gromov-generic-rigidity/lean/.lake/build",
+      "logical_bytes": 16478450
+    },
+    {
+      "path": "/workspace/scratch/f34d9d1be669/entry-check2/gromov-generic-rigidity/lean/.lake/build",
+      "logical_bytes": 32097250
+    },
+    {
+      "path": "/workspace/scratch/f34d9d1be669/entry-check3/gromov-generic-rigidity/lean/.lake/build",
+      "logical_bytes": 126012589
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+module
+public import GenericRigidity.Jets.PolynomialTruncation
+public import GenericRigidity.Jets.CriticalTruncation
+public import GenericRigidity.Local.PencilPolynomial
+public import GenericRigidity.Jets.SymbolPolynomial
+
+#print axioms GenericRigidity.Jets.includeJetVariable_comp
+#check GenericRigidity.Jets.includeJetVariable_comp
+#print axioms GenericRigidity.Jets.extendJetValues
+#check GenericRigidity.Jets.extendJetValues
+#print axioms GenericRigidity.Jets.extendJetValues_include
+#check GenericRigidity.Jets.extendJetValues_include
+#print axioms GenericRigidity.Jets.extendJetValues_above
+#check GenericRigidity.Jets.extendJetValues_above
+#print axioms GenericRigidity.Jets.exists_jetPolynomial_of_pderiv_order_le
+#check GenericRigidity.Jets.exists_jetPolynomial_of_pderiv_order_le
+#print axioms GenericRigidity.Jets.pderiv_includeJetVariable
+#check GenericRigidity.Jets.pderiv_includeJetVariable
+#print axioms GenericRigidity.Jets.eval_pderiv_includeJetVariable
+#check GenericRigidity.Jets.eval_pderiv_includeJetVariable
+#print axioms GenericRigidity.Jets.exists_maximal_order_representation
+#check GenericRigidity.Jets.exists_maximal_order_representation
+#print axioms GenericRigidity.Jets.exists_fresh_component_variation
+#check GenericRigidity.Jets.exists_fresh_component_variation
+#print axioms GenericRigidity.Jets.exists_variation_totalDerivative_of_maximal_order
+#check GenericRigidity.Jets.exists_variation_totalDerivative_of_maximal_order
+#print axioms GenericRigidity.Local.detColumnLinear
+#check GenericRigidity.Local.detColumnLinear
+#print axioms GenericRigidity.Local.detColumnLinear_map
+#check GenericRigidity.Local.detColumnLinear_map
+#print axioms GenericRigidity.Local.PencilIndex
+#check GenericRigidity.Local.PencilIndex
+#print axioms GenericRigidity.Local.pencilMatrix
+#check GenericRigidity.Local.pencilMatrix
+#print axioms GenericRigidity.Local.pencilLinear
+#check GenericRigidity.Local.pencilLinear
+#print axioms GenericRigidity.Local.eval_pencilLinear
+#check GenericRigidity.Local.eval_pencilLinear
+#print axioms GenericRigidity.Local.pencilLinear_basisColumn
+#check GenericRigidity.Local.pencilLinear_basisColumn
+#print axioms GenericRigidity.Local.pencilLinear_map
+#check GenericRigidity.Local.pencilLinear_map
+#print axioms GenericRigidity.Local.symmetricPencilColumn
+#check GenericRigidity.Local.symmetricPencilColumn
+#print axioms GenericRigidity.Local.eval_symmetricPencilColumn
+#check GenericRigidity.Local.eval_symmetricPencilColumn
+#print axioms GenericRigidity.Local.map_symmetricPencilColumn
+#check GenericRigidity.Local.map_symmetricPencilColumn
+#print axioms GenericRigidity.Local.formPencilLinear
+#check GenericRigidity.Local.formPencilLinear
+#print axioms GenericRigidity.Local.formPencilLinear_basisColumn
+#check GenericRigidity.Local.formPencilLinear_basisColumn
+#print axioms GenericRigidity.Local.formPencilLinear_map
+#check GenericRigidity.Local.formPencilLinear_map
+#print axioms GenericRigidity.Local.PencilParameter
+#check GenericRigidity.Local.PencilParameter
+#print axioms GenericRigidity.Local.universalPencilCoefficient
+#check GenericRigidity.Local.universalPencilCoefficient
+#print axioms GenericRigidity.Local.eval_universalPencilCoefficient
+#check GenericRigidity.Local.eval_universalPencilCoefficient
+#print axioms GenericRigidity.Local.universalPencilSupport
+#check GenericRigidity.Local.universalPencilSupport
+#print axioms GenericRigidity.Local.PencilCoefficientIndex
+#check GenericRigidity.Local.PencilCoefficientIndex
+#print axioms GenericRigidity.Local.pencilCoefficientMatrix
+#check GenericRigidity.Local.pencilCoefficientMatrix
+#print axioms GenericRigidity.Local.universalPencilCoefficient_eq_zero_of_notMem
+#check GenericRigidity.Local.universalPencilCoefficient_eq_zero_of_notMem
+#print axioms GenericRigidity.Local.coeff_formPencilLinear
+#check GenericRigidity.Local.coeff_formPencilLinear
+#print axioms GenericRigidity.Local.eval_pencilCoefficientMatrix_mulVec
+#check GenericRigidity.Local.eval_pencilCoefficientMatrix_mulVec
+#print axioms GenericRigidity.Local.formPencilLinear_eq_zero_iff
+#check GenericRigidity.Local.formPencilLinear_eq_zero_iff
+#print axioms GenericRigidity.Local.ker_formPencilLinear
+#check GenericRigidity.Local.ker_formPencilLinear
+#print axioms GenericRigidity.Local.span_le_ker_formPencilLinear
+#check GenericRigidity.Local.span_le_ker_formPencilLinear
+#print axioms GenericRigidity.Jets.metricSymbolComponent
+#check GenericRigidity.Jets.metricSymbolComponent
+#print axioms GenericRigidity.Jets.coeff_metricSymbolComponent
+#check GenericRigidity.Jets.coeff_metricSymbolComponent
+#print axioms GenericRigidity.Jets.metricSymbolComponent_homogeneous
+#check GenericRigidity.Jets.metricSymbolComponent_homogeneous
+#print axioms GenericRigidity.Jets.eval_metricSymbolComponent
+#check GenericRigidity.Jets.eval_metricSymbolComponent
+#print axioms GenericRigidity.Jets.metricSymbolPolynomial
+#check GenericRigidity.Jets.metricSymbolPolynomial
+#print axioms GenericRigidity.Jets.metricSymbolPolynomial_single
+#check GenericRigidity.Jets.metricSymbolPolynomial_single
+#print axioms GenericRigidity.Jets.eval_metricSymbolPolynomial
+#check GenericRigidity.Jets.eval_metricSymbolPolynomial
+#print axioms GenericRigidity.Jets.metricSymbolComponent_ne_zero
+#check GenericRigidity.Jets.metricSymbolComponent_ne_zero
+#print axioms GenericRigidity.Jets.metricSymbolCoefficient
+#check GenericRigidity.Jets.metricSymbolCoefficient
+#print axioms GenericRigidity.Jets.eval_metricSymbolCoefficient
+#check GenericRigidity.Jets.eval_metricSymbolCoefficient
+#print axioms GenericRigidity.Jets.dense_metricSymbol_nonzero
+#check GenericRigidity.Jets.dense_metricSymbol_nonzero
+#print axioms GenericRigidity.Jets.dense_metricSymbol_nonzero_of_mapJet
+#check GenericRigidity.Jets.dense_metricSymbol_nonzero_of_mapJet
+#print axioms GenericRigidity.Jets.exists_nonzero_metricSymbolCoefficient
+#check GenericRigidity.Jets.exists_nonzero_metricSymbolCoefficient

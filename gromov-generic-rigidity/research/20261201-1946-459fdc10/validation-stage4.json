@@ -1,0 +1,59 @@
+{
+  "checked_at_utc": "2026-12-01T13:21:34.919517+00:00",
+  "integration_base": "13559c596a55e7259b1f43b70fcd0558d02a783d",
+  "fixed_dependencies": {
+    "primary_jets": "3d1c9bc24f120f00d380fc9cc2269d733cef6851",
+    "alternative_jets": "9d26a4e704ec726d140f9ba49c6787352cdd5aaf",
+    "coordinator": "1010705ba72f34279b16ed3fb4cb489eb26f80db"
+  },
+  "entry_imports": [
+    "public import GenericRigidity.Globalization",
+    "public import GenericRigidity.LocalRigidity"
+  ],
+  "entry_import_in_isolated_copy_only": true,
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 12.99,
+      "isolated_project": "/workspace/scratch/c0caf1e2736d/integration-stage4",
+      "log": "build-stage4.log",
+      "jobs": 6052
+    },
+    {
+      "input": "audit-stage4.lean",
+      "log": "axioms-stage4.log",
+      "exit_code": 0,
+      "seconds": 11.41,
+      "module_system": true,
+      "lean_threads": 1
+    },
+    {
+      "input": "signatures-stage4.lean",
+      "log": "signatures-stage4.log",
+      "exit_code": 0,
+      "seconds": 11.5,
+      "module_system": true,
+      "lean_threads": 1
+    }
+  ],
+  "ci": "No new cloud CI claim; actual pinned local default-entry build and full own public axiom audit.",
+  "axiom_allowlist_passed": true,
+  "audited_public_declarations": 193,
+  "new_public_declarations": 135,
+  "axiom_free_declarations": 3,
+  "placeholder_scan_passed": true,
+  "source_hashes_matched": true,
+  "own_source_count": 30,
+  "lean": "4.36.0",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "new_external_refs_observed_but_not_assumed_in_this_build": {
+    "main_and_coordinator": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+    "primary": "6b48a4bf22553b5d2850da9a9f2e81b687981bb1",
+    "alternative": "854be95577608ffec3be1871f5e45bb92e232de8"
+  },
+  "whole_main_theorem_proved": false
+}

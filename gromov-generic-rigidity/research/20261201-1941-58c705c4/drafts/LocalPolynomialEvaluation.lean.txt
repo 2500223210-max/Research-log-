@@ -1,0 +1,46 @@
+module
+
+public import GenericRigidity.Jets.LocalSmoothJet
+public import GenericRigidity.Jets.TotalDerivative
+
+@[expose] public section
+noncomputable section
+namespace GenericRigidity.Jets
+
+open MvPolynomial Set Filter
+open scoped ContDiff Topology
+
+variable {n q s : ℕ} {U : Set (Fin n → ℝ)} {F : (Fin n → ℝ) → Fin q → ℝ}
+
+theorem jetAt_eventuallyEq_of_components {G : (Fin n → ℝ) → Fin q → ℝ} {x : Fin n → ℝ}
+    (h : ∀ a, (fun z => F z a) =ᶠ[𝓝 x] (fun z => G z a)) (k : ℕ) :
+    jetAt k F =ᶠ[𝓝 x] jetAt k G := by
+  have he (a : Fin q) (β : JetIndex n k) := coordinatePartials_eventuallyEq (h a) β.val.toMultiset.toList
+  filter_upwards [eventually_all.mpr (fun a => eventually_all.mpr (he a))] with z hz
+  exact funext fun a => funext fun β => hz a β
+
+theorem contDiffOn_eval_jetAt (P : MvPolynomial (JetVariable n q s) ℝ) (hU : IsOpen U)
+    (hF : ContDiffOn ℝ ∞ F U) :
+    ContDiffOn ℝ ∞ (fun y => eval (Function.uncurry (jetAt s F y)) P) U := by
+  intro x hx
+  choose g hg he using fun a : Fin q =>
+    exists_contDiff_eventuallyEq_of_contDiffOn hU hx ((contDiffOn_pi.mp hF) a)
+  let G (z : Fin n → ℝ) (a : Fin q) := g a z
+  have hG : ContDiff ℝ ∞ G := contDiff_pi.mpr hg
+  have hjet : jetAt s G =ᶠ[𝓝 x] jetAt s F := jetAt_eventuallyEq_of_components he s
+  apply ((contDiff_eval_jetAt P hG).contDiffAt.congr_of_eventuallyEq ?_).contDiffWithinAt
+  filter_upwards [hjet] with y hy
+  simp only [hy]
+
+theorem isOpen_inter_nonzero_eval_jetAt (P : MvPolynomial (JetVariable n q s) ℝ) (hU : IsOpen U)
+    (hF : ContDiffOn ℝ ∞ F U) : IsOpen (U ∩ {y | eval (Function.uncurry (jetAt s F y)) P ≠ 0}) :=
+  (contDiffOn_eval_jetAt P hU hF).continuousOn.isOpen_inter_preimage hU isClosed_singleton.isOpen_compl
+
+theorem exists_open_nonzero_eval_jetAt (P : MvPolynomial (JetVariable n q s) ℝ) (hU : IsOpen U)
+    (hF : ContDiffOn ℝ ∞ F U) {x : Fin n → ℝ} (hx : x ∈ U)
+    (hP : eval (Function.uncurry (jetAt s F x)) P ≠ 0) :
+    ∃ V : Set (Fin n → ℝ), IsOpen V ∧ x ∈ V ∧ V ⊆ U ∧
+      ∀ y ∈ V, eval (Function.uncurry (jetAt s F y)) P ≠ 0 :=
+  ⟨_, isOpen_inter_nonzero_eval_jetAt P hU hF, ⟨hx,hP⟩, inter_subset_left, fun _ hy => hy.2⟩
+
+end GenericRigidity.Jets

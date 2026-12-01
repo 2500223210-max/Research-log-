@@ -1,0 +1,20 @@
+{
+  "status": "WIP-not-complete",
+  "round": 3,
+  "parent": "58474d2d9496d45a81048e3c445aa6887b34a5d3",
+  "timestamp_utc": "2026-12-01T14:42:03.126889+00:00",
+  "fixed_source_blobs": {
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/PolynomialMotion.lean": "1ad2808ebd69d3c00c69f163ea2104407f1bd830"
+  },
+  "previous_run": 46669257570,
+  "previous_result": "failure exit1; only PolynomialMotion; audits skipped",
+  "repair": "Name the chart-target inclusion, then explicitly pass it and the actual jet-span function; theorem type unchanged.",
+  "previous_newly_compiled": [
+    "GraphDimensions",
+    "Local/CoordinateFrame",
+    "Local/FiniteJetConditions"
+  ],
+  "phase7_draft_sources": "excluded",
+  "latest_main": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "latest_coordinator": "33b5523dc4709e2c9c72c82eea97a9a23e98461c"
+}

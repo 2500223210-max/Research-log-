@@ -1,0 +1,5 @@
+# Row elimination interface
+
+Use finite types n,t for the pivot and complementary rows, allowing empty types. For a matrix with rows reorganized as Matrix.fromRows B C, B is square with index n and C has t rows. The normalized residual row matrix is rowResidual B C = Matrix.fromCols (-(C * B⁻¹)) 1. On the chart B.det ≠ 0 its kernel is precisely the range of (Matrix.fromRows B C).mulVecLin. The identity block makes its rows independent throughout the chart, including the empty complement. Its action on an arbitrary input y is y restricted to the right summand minus C *ᵥ (B⁻¹ *ᵥ the left restriction).
+
+For polynomial B,C the numerator is rowResidualNumerator B C = Matrix.fromCols (-(C * B.adjugate)) (B.det • 1). At parameter x with evaluated pivot determinant nonzero, eval_rowResidualNumerator gives the entire matrix identity with that determinant times the normalized numerical residual. Each normalized entry is smooth on the determinant chart. Base scope is the row elimination defining E_f in Section 2 of the frozen manuscript, not the derivatives of the composed jet system.

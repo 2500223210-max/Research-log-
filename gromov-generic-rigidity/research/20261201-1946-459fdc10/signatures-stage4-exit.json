@@ -1,0 +1,8 @@
+{
+  "input": "signatures-stage4.lean",
+  "log": "signatures-stage4.log",
+  "exit_code": 0,
+  "seconds": 11.5,
+  "module_system": true,
+  "lean_threads": 1
+}

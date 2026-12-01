@@ -1,0 +1,21 @@
+{
+  "status": "WIP-not-complete",
+  "round": 2,
+  "parent": "a5f86f9dd03158648322aca2170d1feb356fc7ef",
+  "timestamp_utc": "2026-12-01T14:35:05.955569+00:00",
+  "validation_branch": "lean-jet-check-20261201-1941-58c705c4",
+  "fixed_source_blobs": {
+    "gromov-generic-rigidity/lean/GenericRigidity/GraphDimensions.lean": "6075f98cf68f28cb2776a4182e0e9dd5a18c1377",
+    "gromov-generic-rigidity/lean/GenericRigidity/Local/CoordinateFrame.lean": "77b3a932e317d045a54e8e79296760c990d7f25e"
+  },
+  "previous_run": 46667283926,
+  "previous_result": "failure; exit1; axiom and blueprint gates skipped",
+  "repairs": {
+    "GraphDimensions": "Substitute n=k+2 and n-2=k explicitly; use proved triangular-number identity before omega.",
+    "CoordinateFrame": "Import all the actual OrdinaryToWord defining module; explicit multilinear evaluation; root namespace range_vecMulLinear; explicit comap coercions."
+  },
+  "new_phase7_sources": "excluded; no compilation claim",
+  "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "latest_coordinator_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
+  "remote_review": "Refreshed all refs; read new globalization handoff and categorized obstacle/verification records. New complete-proof candidate remains failed in CI; no relevant revocation of this input observed."
+}

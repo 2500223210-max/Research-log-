@@ -1,0 +1,11 @@
+{
+  "named_declarations": 347,
+  "standard_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "declarations_without_axioms": 9,
+  "unexpected_axioms": [],
+  "audit_exit_code": 0
+}

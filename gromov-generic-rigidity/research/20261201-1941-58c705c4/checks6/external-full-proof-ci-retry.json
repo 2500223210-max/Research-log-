@@ -1,0 +1,29 @@
+{
+  "recorded_at_utc": "2026-12-01T14:59:26.378052+00:00",
+  "head": "dc246270d876ee35706cf3fa43d4a02ad2c0ceb0",
+  "tree": "f4a7dc573540ddbd57d510a54ab2dae1738a2974",
+  "run_id": 46669884206,
+  "attempt": 2,
+  "job_id": 142728878432,
+  "status": "completed",
+  "conclusion": "success",
+  "lake_build_exit": 0,
+  "lake_build_jobs": 6512,
+  "axiom_audit_exit": 0,
+  "project_declarations": 2461,
+  "project_modules": 153,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "blueprint_linked_declarations_checked": 69,
+  "blueprint_web_and_print": "success",
+  "artifact_id": 15501208420,
+  "artifact_zip_sha256": "b5fedf3c6f4b024141e1e705da6aa5a712fdec3be420a1fb81791c3698f94181",
+  "retry_source_changed": false,
+  "original_failure": "attempt1 Ubuntu document-package download only; exact original log retained",
+  "proof": "GenericRigidity.genericMetricRigidity",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

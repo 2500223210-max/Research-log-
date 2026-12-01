@@ -1,0 +1,130 @@
+'GenericRigidity.Globalization.exists_basis_from_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.clm_ext_of_spanning_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_frame_interpolant_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_fderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_locally_constant_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.eventually_eq_of_mfderiv_eq_zero_denseOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.mfderiv_eq_zero_of_denseOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.isLocallyConstant_of_mfderiv_eq_zero_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_const_of_locally_constant_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.fderiv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.iteratedFDeriv_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.derivativeColumn_eq_of_eventuallyEq_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.contDiffAt_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.contDiffOn_derivativeColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.affine_eq_of_eventuallyEq_of_derivativeColumn_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_linearIsometryEquiv_of_dense' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_of_unique_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Globalization.exists_local_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_manifold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.existsUnique_local_motion_of_dense_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Globalization.exists_global_motion_of_dense_atlas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.MatchesThroughThreeOn.derivativeColumn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_eq_zero_of_matchesThroughThreeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_affine_of_matchesThroughThreeOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.bilinear_eq_zero_of_tangent_gram_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_linearIsometryEquiv_of_affine_metric' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.eventually_span_eq_top_of_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_open_derivativeColumn_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.evalMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_rank_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_kernel_span_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_simultaneous_nonvanishing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.evalFractionMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_common_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_fraction_kernel_span_locus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_matching_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_affine_of_pointwise_matches_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.coordinateGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.fderiv_coordinateGram_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.LocalRigidity.twice_inner_second_first_eq_metric_derivatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_second_first_eq_of_metric_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_normal_residual_eq_of_metric_eqOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_common_symmetric_tangent_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.inner_fderiv_comp_eq_of_pullbackMetric_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_local_motion_of_pointwise_matches_chart' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.LocalRigidity.exists_global_motion_of_dense_matches_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

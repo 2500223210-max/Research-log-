@@ -1,0 +1,13 @@
+{
+  "published_code": "41e121dbb693b65a8377162a401e41d55344b7ea",
+  "published_tree": "47e840055c27288f5fdf600ad90a464a56882560",
+  "validation_branch": "lean-jet-check-20261201-1941-58c705c4",
+  "dependency_merge_commit": "bf552ea5ca9c11b8f077e091813a0e8ed31fa6a5",
+  "parent_history_preserved": true,
+  "all_59_owned_source_blobs_match": true,
+  "incoming_231_dependency_blobs_unchanged": true,
+  "publication_was_nonforced": true,
+  "checked_at_utc": "2026-12-01T15:02:07.329135+00:00",
+  "evidence": "checks7/manifest.json",
+  "record_only_followup": "Final records will preserve every checked Lean blob; primary branch fast-forward uses expected old head806d420."
+}
