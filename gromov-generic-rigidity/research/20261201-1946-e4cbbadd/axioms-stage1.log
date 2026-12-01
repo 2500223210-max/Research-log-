@@ -1,0 +1,68 @@
+'GenericRigidity.Gluing.fderiv_eq_zero_on_of_denseWithin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.eventually_eq_of_denseWithin_fderiv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.isLocallyConstant_of_dense_mfderiv_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.mfderiv_zero_of_eventually_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.isLocallyConstant_of_dense_eventually_const' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.mfderiv_zero_of_dense_mfderiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.eq_of_dense_mfderiv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.fderiv_of_eventually_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.secondFDeriv_apply_of_eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.contDiffAt_firstColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contDiffAt_secondColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.frameMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.frameMap_eq_of_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.frameMap_eq_of_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contDiffAt_frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contMDiffAt_frameMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contMDiffAt_constrL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_frameMap_of_spanning_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_frameMap_of_spanning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.frameMap_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.comp_eq_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.norm_eq_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.orthogonalOfDense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.orthogonalOfDense_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.coordinateDerivativeColumns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contDiffAt_chartRepresentative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.contMDiffOn_coordinateDerivativeColumns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.coordinateDerivativeColumns_of_eventually_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.exists_reconstruction_in_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_local_reconstruction_of_coordinate_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.eqOn_open_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_contMDiff_of_dense_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_global_motion_of_local_reconstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.coordinate_span_of_sampled_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_charts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_smooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenericRigidity.Exceptional.symbolContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Exceptional.symbol_mul_linearForm_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Exceptional.symbolContraction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Exceptional.exists_order_succ_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Exceptional.orderSymbolContraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenericRigidity.Exceptional.orderSymbolContraction_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

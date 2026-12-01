@@ -1,0 +1,8 @@
+diff --git a/gromov-generic-rigidity/lean/GenericRigidity.lean b/gromov-generic-rigidity/lean/GenericRigidity.lean
+--- a/gromov-generic-rigidity/lean/GenericRigidity.lean
++++ b/gromov-generic-rigidity/lean/GenericRigidity.lean
+@@ -6,3 +6,4 @@ public import GenericRigidity.Topology.Basic
+ public import GenericRigidity.Pullback
+ public import GenericRigidity.Statement
+ public import GenericRigidity.Congruence
++public import GenericRigidity.Globalization

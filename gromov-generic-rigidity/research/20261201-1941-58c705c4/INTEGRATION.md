@@ -1,0 +1,40 @@
+# Integration request for the coordinator
+
+Branch: `lean-jet-algebra-20261201-1941-58c705c4`. Draft PR: https://github.com/2500223210-max/Research-log-/pull/1. Checked source commit: 051c0bf39cb3e888c8a4df2e1ee64739193cf2dc. It already incorporates the unchanged foundation source a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497.
+
+## Root import
+
+The shared import table remains coordinator-owned. The only necessary source integration is:
+
+```lean
+public import GenericRigidity.JetAlgebra
+```
+
+An exact patch against the current foundation entry is in checks2/entry-import.patch. It was applied in an isolated worktree, and plain `lake build` succeeded with all foundation and jet modules together. The published shared root was not overwritten.
+
+`lake build GenericRigidity.JetAlgebra` is the direct standalone target before root integration. The ten source blobs and all 108 export audits are in checks2/manifest.json. Axioms were checked using the commands in checks2/axiom-commands.lean.
+
+## Cache and CI
+
+`checks2/cache-modules.txt` lists the direct Mathlib imports of this contribution. They can be appended to the existing cache-get command without running lake update. Use the unchanged pinned Lean and mathlib versions. Once the root import is present, the existing lake build step will build the contribution. Until then, a green inherited workflow says nothing about these unimported modules; use our explicit target and entry-build logs.
+
+## Blueprint scope
+
+| Existing topic | Relevant checked declarations | Completion boundary |
+| --- | --- | --- |
+| Ordinary coordinate jets | Jets.MultiIndex, JetIndex, OrdinaryJet | Fixed ordinary coordinate model |
+| Jet realization and dimension | Jets.finrank_ordinaryJet, exists_contDiff_jetAt_eq, totalDegree_taylorPolynomial | Smooth Taylor realization at the coordinate origin and exact dimension; global chart/cutoff construction separate |
+| Universal metric relation | Jets.metricJetPoly_isHomogeneous, card_metricVariable, exists_metricJet_relation | Relation existence proved; minimal order and highest-order surviving partial not proved |
+| Relation derivative | Jets.exists_relation_pderiv_ne_zero | Some variable survives; do not label the principal-symbol requirement complete |
+| Explicit scalar model | ScalarModel.scalar_equations_iff_mem_graphSpace, graphSpace_eq_span, graphSpace_finrank_eq_metric_count | Polynomial model kernel, explicit graph span and exact dimension proved |
+| Finite scalar model | ScalarModel.prolonged_scalar_equations_iff, prolonged_scalar_solution_set | D=n+2 polynomial representative calculation at any center proved; generic E_f kernel not proved |
+
+The namespaces in the table have prefix `GenericRigidity.`. Add links only for the exact scoped statements, or split the existing compound tasks before marking completed sublemmas. This team has not modified the blueprint or marked the complete relation, kernel, local-motion or main theorem nodes green.
+
+## File ownership
+
+All new source files, session records, checks and reports in this PR belong to session 20261201-1941-58c705c4. Existing foundation source, coordination, CI and blueprint files appear in history only through the preserved upstream merge. They are unchanged from the coordinator's version. The final documentation commit does not change the checked code blobs.
+
+## Stage 3 continuation
+
+Stage3 source/evidence is fixed in checks3/manifest.json (18 owned modules, 172 declarations from this session, plus the 58 unchanged external GlobalGluing declarations audited together). The exact proposed entry-import.patch adds JetAlgebra and GlobalGluing and passed ordinary lake build, 6140 jobs. This branch preserves the external e643240 history/source and does not edit its files. Phase3 contains actual smooth metric jets, total-derivative compatibility and the conditional critical-family density bridge; main theorem and generic avoidance remain unproved. Please use these exact theorem scopes when splitting blueprint nodes. No blanket completion marker is justified. The branch remains active, with further files uncommitted until their own checks pass.

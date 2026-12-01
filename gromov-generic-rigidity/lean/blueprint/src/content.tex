@@ -5,7 +5,9 @@ are added only after compilation and review. Statements without links are tasks.
 The comparison map is always arbitrary, not assumed generic.
 The named Lean proposition \texttt{GenericMetricRigidity} specifies the complete
 statement. It is not a proof of that statement. The empty-source case and the
-infrastructure explicitly linked below have been implemented.
+infrastructure explicitly linked below have been implemented. The local motion
+criterion and the closed exceptional-fiber dimension bounds still have unproved
+dependencies. A conditional avoidance theorem does not establish those bounds.
 
 \section{The metric condition}
 
@@ -46,6 +48,7 @@ inner products by $Q$.
 
 \begin{definition}[Ordinary coordinate jets]
 \label{def:jets}
+\lean{GenericRigidity.Jets.OrdinaryJet,GenericRigidity.Jets.jetAt}
 For $s\geq 0$, the vector space $J^s(n,q)$ has coordinates $f^a_\alpha$,
 where $1\leq a\leq q$ and $|\alpha|\leq s$. A smooth map on a coordinate
 domain gives such a jet at each point by its ordinary partial derivatives.
@@ -53,14 +56,45 @@ domain gives such a jet at each point by its ordinary partial derivatives.
 
 \begin{lemma}[Jet realization and dimension]
 \label{lem:realization}
+\lean{GenericRigidity.Jets.exists_contDiff_jetAt_eq,GenericRigidity.Jets.finrank_ordinaryJet,GenericRigidity.Whitney.surjective_jetAt_taylorValue}
 \uses{def:jets}
 Every coordinate jet is realized at a marked point by a Taylor polynomial,
 and $\dim J^s(n,q)=q\binom{n+s}{n}$.
 \end{lemma}
 \begin{proof}
 Use factorial-normalized monomials; count the multi-indices of degree at most $s$.
-The implementation must also prove the total-derivative and product rules for
-these coordinates.
+Translation of the Taylor polynomial gives realization at any center. Actual
+smooth derivative compatibility is supplied by the next two lemmas.
+\end{proof}
+
+\begin{lemma}[Actual smooth metric jets]
+\label{lem:smooth-jets}
+\uses{def:jets,lem:realization}
+\lean{GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv,GenericRigidity.Jets.coordinatePartials_perm,GenericRigidity.Jets.jetAt_coordinate_shift,GenericRigidity.Jets.smoothCoordinate_smoothMetric,GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt}
+For a globally smooth Euclidean map, ordinary coordinate words agree with
+iterated Fr\'echet derivatives and are invariant under permutations. The
+quadratic formal metric-jet map computes the actual ordinary metric derivatives.
+Formal total differentiation computes the actual source derivative of an evaluated
+jet polynomial. These statements do not assume an immersion.
+\end{lemma}
+\begin{proof}
+Use symmetry of higher derivatives, finite Taylor matching and the product and
+chain rules. Local open-domain versions are kept separate from this statement.
+\end{proof}
+
+\begin{lemma}[A formal relation with a surviving top partial]
+\label{lem:formal-relation}
+\uses{def:jets,lem:realization}
+\lean{GenericRigidity.Jets.exists_metricJet_relation,GenericRigidity.Jets.exists_least_metricRelation_top_partial}
+For $n\geq2$ and $N=n(n+1)/2-1$, the formal metric substitution has a nonzero
+polynomial relation at some finite order. At the least such order $K$, a relation
+can be chosen with a partial derivative in the order-$K$ block that survives
+substitution. This statement permits $K=0$; excluding it is a separate task.
+\end{lemma}
+\begin{proof}
+Count the input and output jet coordinates. At least order, lower-order metric
+coordinates are algebraically independent; minimize the total polynomial degree
+of a relation and differentiate an occurring highest-order variable.
 \end{proof}
 
 \begin{lemma}[Universal metric relation]
@@ -73,7 +107,7 @@ One partial derivative in the variables of order $K$ has nonzero pullback
 to $J^{K+1}(n,N)$.
 \end{lemma}
 \begin{proof}
-\uses{lem:realization}
+\uses{lem:realization,lem:smooth-jets,lem:formal-relation}
 The jet map is quadratic; for large $K$ it has fewer input coordinates than
 output coordinates. Count formal monomials to obtain a relation. Minimize its
 order, then its degree in the highest-order block.
@@ -119,6 +153,23 @@ $d(d-1)-d+1$ are respectively $\{0,1\}$, $\{0,2\}$, and $\{1\}$.
 Factor them as $d(d-1)$, $d(d-2)$, and $(d-1)^2$.
 \end{proof}
 
+\begin{lemma}[The explicit polynomial model]
+\label{lem:model-kernel}
+\uses{def:jets,lem:weights}
+\lean{GenericRigidity.ScalarModel.prolonged_scalar_equations_iff,GenericRigidity.ScalarModel.prolonged_scalar_solution_set,GenericRigidity.Graph.verticalHessian_linearIndependent,GenericRigidity.Graph.graphColumns_linearIndependent}
+For the explicit graph with $n=k+2$ and $D=n+2$, the degree-$D$ polynomial
+representatives whose model scalar equations vanish through order $D-2$ at any
+center are precisely the span of the constant and graph coordinates. The vertical
+Hessians and the combined first/second derivative columns are linearly independent
+at the all-ones point. This does not yet identify the model scalar equations with
+the eliminated system $E_f$ for a general map.
+\end{lemma}
+\begin{proof}
+The diagonal equations force multiaffinity. The remaining scalar operator is
+diagonal on monomials, with the displayed integer weights. Polynomial uniqueness
+from a finite derivative list makes the finite truncation exact.
+\end{proof}
+
 \begin{lemma}[Finite scalar kernel]
 \label{lem:kernel}
 \uses{def:jets}
@@ -129,7 +180,7 @@ the kernel of $j^D u\mapsto j^{D-2}E_f(u)$ is precisely the span of
 $j^D1,j^Df^1,\ldots,j^Df^N$.
 \end{lemma}
 \begin{proof}
-\uses{lem:hessian,lem:weights,lem:realization}
+\uses{lem:hessian,lem:weights,lem:realization,lem:model-kernel}
 On the same graph, the equations are $u_{II}=0$ and
 $Lu=2\sum_{i<j}x_ix_j u_{ij}-\sum_i Ax_i u_{Ai}+ABu_{AB}=0$.
 For the finite Taylor polynomial, the diagonal equations eliminate all
@@ -196,6 +247,21 @@ Use a single compact singleton in the generating family. Order zero recovers
 ordinary evaluation.
 \end{proof}
 
+\begin{lemma}[Centered neighborhood bases and finite jet openness]
+\label{lem:jet-openness}
+\uses{def:topology}
+\lean{GenericRigidity.Whitney.nhds_basis_strong,GenericRigidity.Whitney.nhds_basis_weak,GenericRigidity.Whitney.isOpen_derivativesInChart_strong,GenericRigidity.Whitney.isOpen_avoid_closed_of_continuous}
+The centered compact-chart tests form neighborhood bases. On a locally finite
+family of compact chart blocks, an open condition on the base point and the
+finite derivative tuple is open in the strong topology. In particular this
+applies to avoidance of a closed set after any continuous finite jet readout.
+The derivative order is one common finite integer throughout the family.
+\end{lemma}
+\begin{proof}
+Continuous derivatives give positive margins on each compact block. Recenter
+and shrink its tolerance, then use the locally finite family of resulting tests.
+\end{proof}
+
 \begin{lemma}[Cutoff]
 \label{lem:cutoff}
 \lean{GenericRigidity.exists_smooth_cutoff}
@@ -221,14 +287,80 @@ the full Sard theorem.
 
 \begin{lemma}[Locally finite coordinate cover]
 \label{lem:cover}
+\lean{GenericRigidity.Whitney.exists_countable_compactChartCover,GenericRigidity.Whitney.CompactChartCover.exists_cutoff,GenericRigidity.Whitney.CompactChartCover.exists_extension}
 A second-countable boundaryless finite-dimensional smooth manifold has a
 countable locally finite family of compact coordinate sets whose interiors
 cover it, with slightly larger coordinate neighborhoods.
 \end{lemma}
 \begin{proof}
-Use local compactness, a basis of relatively compact coordinate neighborhoods
-and locally finite refinements. The nested cover and all chart domain
-conditions still need to be formalized.
+Use a smooth bump covering subordinate to chart domains. The unit-level compact
+blocks have interiors covering the source; the supports give locally finite outer
+neighborhoods with compact closures inside the charts. Multiplying by the cutoffs
+extends chart-local smooth functions while preserving their germs near the blocks.
+\end{proof}
+
+\begin{lemma}[Supported Taylor families]
+\label{lem:taylor-family}
+\uses{lem:cover,lem:realization,def:topology}
+\lean{GenericRigidity.Whitney.continuous_finitePerturbation_strong,GenericRigidity.Whitney.CompactChartCover.nonempty_euclideanTaylorPerturbation,GenericRigidity.Whitney.TaylorPerturbation.iteratedFDeriv_eq,GenericRigidity.Whitney.contDiff_translateJet}
+Each compact chart block admits a strongly continuous finite-dimensional Taylor
+perturbation family through any smooth map. It is unchanged outside the specified
+outer neighborhood. One common neighborhood of the block works for every
+parameter, and all chart derivatives there agree with the prescribed Taylor
+perturbation. Translation of the Taylor jet depends smoothly on the center and
+jet coefficients.
+\end{lemma}
+\begin{proof}
+Cut off each of the finitely many factorial-normalized monomial directions.
+Joint derivative continuity gives weak continuity; the fixed compact support
+upgrades it to strong continuity.
+\end{proof}
+
+\begin{lemma}[Finite parameter avoidance under an image cover]
+\label{lem:parametric-avoidance}
+\uses{lem:lowdim}
+\lean{GenericRigidity.dense_compl_iUnion_image_of_finrank_le,GenericRigidity.dense_parameters_avoiding_of_image_cover,GenericRigidity.exists_good_parameter_in_open}
+If all bad parameters are covered by countably many differentiable images of
+uniform dimension strictly less than the parameter-space dimension, good
+parameters are dense. A continuous parameter family then attains a good
+parameter in every open neighborhood of its initial value. Constructing the
+image cover is a hypothesis, not a consequence of this lemma.
+\end{lemma}
+\begin{proof}
+Bound the Hausdorff dimension of the countable union of images and use the
+low-dimensional image theorem. Pull back the prescribed open neighborhood.
+\end{proof}
+
+\begin{lemma}[Locally finite global approximation]
+\label{lem:local-approximation}
+\uses{lem:cover,lem:jet-openness}
+\lean{GenericRigidity.Whitney.exists_smooth_locally_stable_limit,GenericRigidity.Whitney.dense_iInter_of_locallyFinite_approximation,GenericRigidity.Whitney.CompactChartCover.isOpen_dense_derivativesInChart_of_local}
+Suppose each compact chart block admits arbitrarily small successful perturbations
+supported in its specified outer neighborhood. If the desired condition is an
+open finite-order jet condition, simultaneous satisfaction on the entire cover
+is open and dense in the strong smooth topology.
+\end{lemma}
+\begin{proof}
+Enumerate the blocks injectively and preserve all earlier conditions at each
+finite stage. Local finiteness of the supports makes the sequence eventually
+constant as a germ near each compact set. Its limit is smooth and retains the
+original centered strict derivative bounds as well as every achieved condition.
+\end{proof}
+
+\begin{lemma}[Finite closed critical criterion]
+\label{lem:critical-criterion}
+\uses{def:jets,lem:smooth-jets}
+\lean{GenericRigidity.Jets.exists_polynomial_descent,GenericRigidity.Jets.exists_closed_critical_criterion}
+For every nonzero jet polynomial, there is a finite chain of selected nonzero
+partial derivatives ending at a nonzero constant, and a corresponding finite
+family of closed critical jet sets. A globally smooth Euclidean map avoiding
+these sets has a dense nonzero locus in every open coordinate domain. No
+codimension bound on the closures is asserted here.
+\end{lemma}
+\begin{proof}
+Total polynomial degree strictly decreases along the chain. Actual total
+source derivatives identify each critical locus; descending along the chain
+propagates density from the final nonzero constant.
 \end{proof}
 
 \begin{lemma}[Closed exceptional jets]
@@ -240,7 +372,7 @@ $n+1$ whose avoidance on a ball implies that its good points are dense.
 The set where $f_i,f_{ij}$ fail to span $\R^N$ is closed of codimension $n+2$.
 \end{lemma}
 \begin{proof}
-\uses{prop:local}
+\uses{prop:local,lem:critical-criterion}
 Repeatedly differentiate $R$ with respect to an occurring maximal-order
 coordinate until a nonzero constant is reached. For consecutive $R_j,R_{j+1}$
 consider the closure of the locus $R_j=0$, $R_{j+1}\ne0$ and all $n$ total
@@ -258,17 +390,16 @@ are dense and the first and second derivative vectors span the target
 everywhere.
 \end{proposition}
 \begin{proof}
-\uses{lem:cover,lem:cutoff,lem:lowdim,lem:bad}
-The manuscript uses jet transversality and Baire category.
-A proposed alternative for Lean is finite-parameter Taylor perturbations
-with cutoffs, and avoidance via low-dimensional images, followed by
-locally finite patching. This is a task, not an established replacement:
-the closed exceptional sets, codimension and global approximation
-estimates must all be justified.
+\uses{lem:cover,lem:taylor-family,lem:parametric-avoidance,lem:local-approximation,lem:bad}
+The finite-parameter route now has strongly continuous supported Taylor families
+and a proved locally finite approximation theorem. It still requires the actual
+small-dimensional covers of the closed bad fibers and the resulting local
+successful-perturbation premise. Thus this proposition remains unproved.
 \end{proof}
 
 \begin{lemma}[Global motion]
 \label{lem:glue}
+\lean{GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas,GenericRigidity.Globalization.exists_global_motion_of_dense_atlas}
 \uses{prop:local}
 On a connected source, if the local motion conclusion holds on a dense
 open set and $f_i,f_{ij}$ span the target everywhere, one motion works on
@@ -298,6 +429,7 @@ For common padding, square the chord lengths and cancel the common summand.
 
 \begin{lemma}[Reduction of target dimension]
 \label{lem:padding}
+\lean{GenericRigidity.genericMetricRigidity_mono,GenericRigidity.genericMetricRigidity_of_maximal,GenericRigidity.Whitney.isOpenMap_postcomposeLinear_strong,GenericRigidity.pullbackMetric_common_padding}
 \uses{def:topology,lem:chord}
 If the rigidity conclusion with arbitrary comparison maps holds on an open
 dense subset for target dimension $N$, it holds for every $1\leq q<N$.

@@ -1,0 +1,14 @@
+{
+  "expected_count": 157,
+  "axiom_reports": 153,
+  "no_axiom_reports": 4,
+  "missing_names": [],
+  "unexpected_axioms": {},
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_exit_code": 0,
+  "boundary_examples": "compiled for all centers at k=0,1 and scalar dimension at k=2"
+}

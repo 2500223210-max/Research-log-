@@ -1,0 +1,38 @@
+# Fixed v1 signatures before implementation
+
+Base e31ed878fe9fcc406a344d02ff1ff1c6155f3de1. Namespace GenericRigidity.Algebra.GraphGeometry. Reuse Algebra.ScalarModel.{Var,Poly,A,B,x,L}. k=n−2 may be zero. All derivatives are actual MvPolynomial.pderiv evaluated at the all-ones point in the individual coordinate variables.
+
+```lean
+abbrev PairIndex (k : ℕ) := {p : Fin k × Fin k // p.1 < p.2}
+abbrev Vertical (k : ℕ) := PairIndex k ⊕ (Fin k ⊕ Fin k)
+abbrev Component (k : ℕ) := Var k ⊕ Vertical k
+verticalPolynomial : Vertical k → Poly k
+graphPolynomial : Component k → Poly k
+hessianAtOne (p : Poly k) (row : Var k × Var k) : ℝ
+derivativeColumn (p : Poly k) (row : Var k ⊕ (Var k × Var k)) : ℝ
+verticalHessians_linearIndependent (k : ℕ) :
+  LinearIndependent ℝ (fun c : Vertical k ↦ hessianAtOne (verticalPolynomial c))
+graphDerivativeColumns_linearIndependent (k : ℕ) :
+  LinearIndependent ℝ (fun c : Component k ↦ derivativeColumn (graphPolynomial c))
+finrank_graphDerivativeColumns (k : ℕ) :
+  Module.finrank ℝ (Submodule.span ℝ (Set.range
+    (fun c : Component k ↦ derivativeColumn (graphPolynomial c)))) = (k+2)*(k+3)/2-1
+```
+
+Component rows include both orders of mixed derivatives, and later may be trimmed to upper-triangular/subset rows. Vertical labels are A*x_i*x_j (strictly increasing i,j), B*x_i, A*B*x_i; horizontal labels are the source variables themselves. The rank proof must establish the input from explicit derivative formulas. No generic-jet transfer or proof of intersection over covectors is presumed. Coordinate-jet notation and scalar residual facts use the fixed paper at 98f2a08c, blob 00f80f4c4ae107f50d54ecf6491f1e09dcd4c7d1.
+
+## v2 before the constraint and restricted-Hessian proof
+
+```lean
+graphPolynomial_solves (c : Component k) :
+  (∀ v, pderiv v (pderiv v (graphPolynomial c)) = 0) ∧ L (graphPolynomial c) = 0
+abbrev HessianRow (k : ℕ) := Var k ⊕ (Vertical k ⊕ Unit)
+rowPair : HessianRow k → Var k × Var k
+packedHessian (p : Poly k) : HessianRow k → ℝ
+hessianConstraints (k : ℕ) : (HessianRow k → ℝ) →ₗ[ℝ] (Var k → ℝ) × ℝ
+span_verticalHessians_eq_ker (k : ℕ) :
+  Submodule.span ℝ (Set.range (fun c : Vertical k ↦ packedHessian (verticalPolynomial c))) =
+    LinearMap.ker (hessianConstraints k)
+```
+
+Packed entries record, once each, all diagonals, horizontal mixed pairs, Bi, Ai, and AB. The scalar constraint is exactly 2Σᵢ<ⱼhᵢⱼ−Σᵢh_Ai+h_AB. This is the vertical *ordinary* Hessian span; no claim yet of identification with the normal covariant Hessians of an arbitrary immersion.
