@@ -27,11 +27,25 @@ public import GenericRigidity.GraphElimination
 public import GenericRigidity.GraphPencil
 public import GenericRigidity.Local.JetElimination
 public import GenericRigidity.Local.KernelTransfer
+public import GenericRigidity.Jets.PolynomialTruncation
+public import GenericRigidity.Jets.CriticalTruncation
+public import GenericRigidity.Jets.HessianSymbol
+public import GenericRigidity.Jets.GramHessian
+public import GenericRigidity.Jets.NormalHessian
+public import GenericRigidity.Jets.SymbolPolynomial
+public import GenericRigidity.Local.PencilPolynomial
+public import GenericRigidity.Local.PencilSymbol
+public import GenericRigidity.Local.ProlongedElimination
+public import GenericRigidity.Local.EliminationKernel
+public import GenericRigidity.GraphNormal
+public import GenericRigidity.GraphMinorRows
+public import GenericRigidity.GraphKernel
 
 /-! Ordinary coordinate jets, Taylor realization, the metric polynomial map,
 polynomial relations, actual smooth metric jets, the explicit scalar model,
-graph derivative rank, local scalar prolongation and elimination, actual relation
-linearization and first principal symbol, and the critical-jet density implication.
+graph derivative rank, the actual prolonged scalar matrix and its complete model
+kernel, actual common-metric symbols and normal Hessians, finite determinant
+coefficient matrices, and the critical-jet density implication.
 
 This public bundle does not assert the main rigidity theorem, the complete
 local motion criterion, or the open dense avoidance statement.

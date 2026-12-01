@@ -86,3 +86,10 @@ Active same three Astra agents: metric — Jets/HessianSymbol and Jets/GramHessi
 Checked code **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**, parent3d1c9bc24f120f00d380fc9cc2269d733cef6851, tree f48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. The fetched remote tree is identical to the local committed tree covered by checks4. All57 changed paths were on this session's explicit whitelist. No force push, foreign source edit, shared root edit, old paper edit or old research edit occurred. Runtime remains active.
 
 Next root module PolynomialTruncation has passed a targeted5037-job build and PencilPolynomial its targeted3289-job build; they are intentionally outside the published fourth checkpoint pending their own aggregate/audit. Their first errors and interface refinements remain in ongoing reports. Other agents continue actual Hessian/Gram, prolonged elimination and normal-graph proofs.
+
+
+## Stage5 checked; continuous work active
+
+At 2026-12-01T13:43:59.887753+00:00 the fixed43-source stage5 snapshot passed both the actual combined build and isolated default-entry build (6336 jobs each), and all599 exact names passed the standard axiom/signature audit (541 own,58 fixed reused,197 new). Source hashes, raw logs, commands and actual exits are in research/20261201-1941-58c705c4/checks5/manifest.json; PHASE5.md separately reviews the mathematics, failed attempts and remaining gaps. Publication SHA will be appended only after fetching and checking the remote tree.
+
+New proved endpoints include actual Gram-normal Hessians and common-symbol determinant-kernel membership, and the complete numerical model prolonged kernel with an actual nonzero selected-row determinant. The main rigidity theorem remains unproved. Same three Astra-6.2 agents continue NormalPolynomial, GenericElimination and GraphPencilKernel/GraphNormalWeights; root continues denominator clearing and generic pencil assembly. Latest main/coordinator33b5523 and external globalizationd0e8782 records were read; their newer sources will be merged unchanged after publication, not retroactively counted as stage5 dependencies. No newly observed CI success is claimed.

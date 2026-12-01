@@ -1,0 +1,274 @@
+'GenericRigidity.Jets.includeJetVariable_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.includeJetVariable_comp {n q s t r : ℕ} (h : s ≤ t) (k : t ≤ r) :
+  GenericRigidity.Jets.includeJetVariable k ∘ GenericRigidity.Jets.includeJetVariable h =
+    GenericRigidity.Jets.includeJetVariable ⋯
+'GenericRigidity.Jets.extendJetValues' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.extendJetValues {n q s t : ℕ} (low : GenericRigidity.Jets.JetVariable n q t → ℝ)
+  (base : GenericRigidity.Jets.JetVariable n q s → ℝ) (v : GenericRigidity.Jets.JetVariable n q s) : ℝ
+'GenericRigidity.Jets.extendJetValues_include' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.extendJetValues_include {n q s t : ℕ} (h : t ≤ s)
+  (low : GenericRigidity.Jets.JetVariable n q t → ℝ) (base : GenericRigidity.Jets.JetVariable n q s → ℝ) :
+  GenericRigidity.Jets.extendJetValues low base ∘ GenericRigidity.Jets.includeJetVariable h = low
+'GenericRigidity.Jets.extendJetValues_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.extendJetValues_above {n q s t : ℕ} (low : GenericRigidity.Jets.JetVariable n q t → ℝ)
+  (base : GenericRigidity.Jets.JetVariable n q s → ℝ) (v : GenericRigidity.Jets.JetVariable n q s)
+  (h : ¬GenericRigidity.Jets.order ↑v.2 ≤ t) : GenericRigidity.Jets.extendJetValues low base v = base v
+'GenericRigidity.Jets.exists_jetPolynomial_of_pderiv_order_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Jets.exists_jetPolynomial_of_pderiv_order_le {n q s t : ℕ} (h : t ≤ s)
+  (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ)
+  (hP :
+    ∀ (v : GenericRigidity.Jets.JetVariable n q s),
+      (MvPolynomial.pderiv v) P ≠ 0 → GenericRigidity.Jets.order ↑v.2 ≤ t) :
+  ∃ Q, (MvPolynomial.rename (GenericRigidity.Jets.includeJetVariable h)) Q = P
+'GenericRigidity.Jets.pderiv_includeJetVariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.pderiv_includeJetVariable {n q s t : ℕ} (h : t ≤ s)
+  (Q : MvPolynomial (GenericRigidity.Jets.JetVariable n q t) ℝ) (v : GenericRigidity.Jets.JetVariable n q t) :
+  (MvPolynomial.pderiv (GenericRigidity.Jets.includeJetVariable h v))
+      ((MvPolynomial.rename (GenericRigidity.Jets.includeJetVariable h)) Q) =
+    (MvPolynomial.rename (GenericRigidity.Jets.includeJetVariable h)) ((MvPolynomial.pderiv v) Q)
+'GenericRigidity.Jets.eval_pderiv_includeJetVariable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.eval_pderiv_includeJetVariable {n q s t : ℕ} (h : t ≤ s)
+  (Q : MvPolynomial (GenericRigidity.Jets.JetVariable n q t) ℝ) (v : GenericRigidity.Jets.JetVariable n q t)
+  (u : GenericRigidity.Jets.JetVariable n q s → ℝ) :
+  (MvPolynomial.eval u)
+      ((MvPolynomial.pderiv (GenericRigidity.Jets.includeJetVariable h v))
+        ((MvPolynomial.rename (GenericRigidity.Jets.includeJetVariable h)) Q)) =
+    (MvPolynomial.eval (u ∘ GenericRigidity.Jets.includeJetVariable h)) ((MvPolynomial.pderiv v) Q)
+'GenericRigidity.Jets.exists_maximal_order_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.exists_maximal_order_representation {n q s : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ) (hP : P ≠ MvPolynomial.C (P.coeff 0)) :
+  ∃ t,
+    ∃ (h : t ≤ s),
+      ∃ Q a α,
+        GenericRigidity.Jets.order ↑α = t ∧
+          (MvPolynomial.rename (GenericRigidity.Jets.includeJetVariable h)) Q = P ∧ (MvPolynomial.pderiv (a, α)) Q ≠ 0
+'GenericRigidity.Jets.exists_fresh_component_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.exists_fresh_component_variation {n q s : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ) (u : GenericRigidity.Jets.JetVariable n q (s + 1) → ℝ)
+  (a : Fin q) (α : GenericRigidity.Jets.JetIndex n s) (hα : GenericRigidity.Jets.order ↑α = s)
+  (hP : (MvPolynomial.eval (u ∘ GenericRigidity.Jets.includeJetVariable ⋯)) ((MvPolynomial.pderiv (a, α)) P) ≠ 0)
+  (y : Fin n → ℝ) :
+  ∃ w,
+    (∀ (z : GenericRigidity.Jets.JetVariable n q (s + 1)),
+        z.1 ≠ a ∨ GenericRigidity.Jets.order ↑z.2 ≠ s + 1 → w z = u z) ∧
+      w ∘ GenericRigidity.Jets.includeJetVariable ⋯ = u ∘ GenericRigidity.Jets.includeJetVariable ⋯ ∧
+        ∀ (i : Fin n),
+          (MvPolynomial.eval w) (GenericRigidity.Jets.totalDerivative i P) =
+            (MvPolynomial.eval u) (GenericRigidity.Jets.totalDerivative i P) + y i
+'GenericRigidity.Jets.exists_variation_totalDerivative_of_maximal_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Jets.exists_variation_totalDerivative_of_maximal_order {n q s : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ) (u : GenericRigidity.Jets.JetVariable n q (s + 1) → ℝ)
+  (a : Fin q) (α : GenericRigidity.Jets.JetIndex n s)
+  (hmax :
+    ∀ (z : GenericRigidity.Jets.JetVariable n q s),
+      (MvPolynomial.pderiv z) P ≠ 0 → GenericRigidity.Jets.order ↑z.2 ≤ GenericRigidity.Jets.order ↑α)
+  (hP : (MvPolynomial.eval (u ∘ GenericRigidity.Jets.includeJetVariable ⋯)) ((MvPolynomial.pderiv (a, α)) P) ≠ 0)
+  (y : Fin n → ℝ) :
+  ∃ v,
+    (∀ (z : GenericRigidity.Jets.JetVariable n q (s + 1)),
+        z.1 ≠ a ∨ GenericRigidity.Jets.order ↑z.2 ≠ GenericRigidity.Jets.order ↑α + 1 → v z = u z) ∧
+      (MvPolynomial.eval (v ∘ GenericRigidity.Jets.includeJetVariable ⋯)) P =
+          (MvPolynomial.eval (u ∘ GenericRigidity.Jets.includeJetVariable ⋯)) P ∧
+        ∀ (i : Fin n),
+          (MvPolynomial.eval v) (GenericRigidity.Jets.totalDerivative i P) =
+            (MvPolynomial.eval u) (GenericRigidity.Jets.totalDerivative i P) + y i
+'GenericRigidity.Local.detColumnLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.detColumnLinear.{u_1, u_3, u_4} {R : Type u_1} {σ : Type u_3} {ι : Type u_4} [CommRing R]
+  [Fintype ι] [DecidableEq ι] (A : Matrix ι ι (MvPolynomial σ R)) (j : ι) : (ι → R) →ₗ[R] MvPolynomial σ R
+'GenericRigidity.Local.detColumnLinear_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.detColumnLinear_map.{u_1, u_2, u_3, u_4} {R : Type u_1} {S : Type u_2} {σ : Type u_3}
+  {ι : Type u_4} [CommRing R] [CommRing S] [Fintype ι] [DecidableEq ι] (f : R →+* S) (A : Matrix ι ι (MvPolynomial σ R))
+  (j : ι) (b : ι → R) :
+  (MvPolynomial.map f) ((GenericRigidity.Local.detColumnLinear A j) b) =
+    (GenericRigidity.Local.detColumnLinear (A.map ⇑(MvPolynomial.map f)) j) fun i => f (b i)
+'GenericRigidity.Local.PencilIndex' does not depend on any axioms
+GenericRigidity.Local.PencilIndex (r n : ℕ) : Type
+'GenericRigidity.Local.pencilMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.pencilMatrix.{u_1, u_3} {R : Type u_1} {σ : Type u_3} [CommRing R] {r n : ℕ}
+  (B : Fin r → GenericRigidity.Local.PencilIndex r n → R)
+  (L : Fin n → GenericRigidity.Local.PencilIndex r n → MvPolynomial σ R) :
+  Matrix (GenericRigidity.Local.PencilIndex r n) (GenericRigidity.Local.PencilIndex r n) (MvPolynomial σ R)
+'GenericRigidity.Local.pencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.pencilLinear.{u_1, u_3} {R : Type u_1} {σ : Type u_3} [CommRing R] {r n : ℕ}
+  (B : Fin r → GenericRigidity.Local.PencilIndex r n → R)
+  (L : Fin n → GenericRigidity.Local.PencilIndex r n → MvPolynomial σ R) :
+  (GenericRigidity.Local.PencilIndex r n → R) →ₗ[R] MvPolynomial σ R
+'GenericRigidity.Local.eval_pencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.eval_pencilLinear.{u_1, u_3} {R : Type u_1} {σ : Type u_3} [CommRing R] {r n : ℕ}
+  (B : Fin r → GenericRigidity.Local.PencilIndex r n → R)
+  (L : Fin n → GenericRigidity.Local.PencilIndex r n → MvPolynomial σ R) (b : GenericRigidity.Local.PencilIndex r n → R)
+  (ξ : σ → R) :
+  (MvPolynomial.eval ξ) ((GenericRigidity.Local.pencilLinear B L) b) =
+    Matrix.det fun i j =>
+      Sum.elim (fun a => B a i) (fun j => Sum.elim (fun a => (MvPolynomial.eval ξ) (L a i)) (fun x => b i) j) j
+'GenericRigidity.Local.pencilLinear_basisColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.pencilLinear_basisColumn.{u_1, u_3} {R : Type u_1} {σ : Type u_3} [CommRing R] {r n : ℕ}
+  (B : Fin r → GenericRigidity.Local.PencilIndex r n → R)
+  (L : Fin n → GenericRigidity.Local.PencilIndex r n → MvPolynomial σ R) (a : Fin r) :
+  (GenericRigidity.Local.pencilLinear B L) (B a) = 0
+'GenericRigidity.Local.pencilLinear_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.pencilLinear_map.{u_1, u_2, u_3} {R : Type u_1} {S : Type u_2} {σ : Type u_3} [CommRing R]
+  [CommRing S] {r n : ℕ} (f : R →+* S) (B : Fin r → GenericRigidity.Local.PencilIndex r n → R)
+  (L : Fin n → GenericRigidity.Local.PencilIndex r n → MvPolynomial σ R)
+  (b : GenericRigidity.Local.PencilIndex r n → R) :
+  (MvPolynomial.map f) ((GenericRigidity.Local.pencilLinear B L) b) =
+    (GenericRigidity.Local.pencilLinear (fun a i => f (B a i)) fun a i => (MvPolynomial.map f) (L a i)) fun i => f (b i)
+'GenericRigidity.Local.symmetricPencilColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.symmetricPencilColumn.{u_1} {R : Type u_1} [CommRing R] {n : ℕ} (i : Fin n) (b : Sym2 (Fin n)) :
+  MvPolynomial (Fin n) R
+'GenericRigidity.Local.eval_symmetricPencilColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.eval_symmetricPencilColumn.{u_1} {R : Type u_1} [CommRing R] {n : ℕ} (ξ : Fin n → R)
+  (i j k : Fin n) :
+  (MvPolynomial.eval ξ) (GenericRigidity.Local.symmetricPencilColumn i s(j, k)) =
+    (if k = i then ξ j else 0) + if j = i then ξ k else 0
+'GenericRigidity.Local.map_symmetricPencilColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.map_symmetricPencilColumn.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] [CommRing S]
+  {n : ℕ} (f : R →+* S) (i : Fin n) (b : Sym2 (Fin n)) :
+  (MvPolynomial.map f) (GenericRigidity.Local.symmetricPencilColumn i b) =
+    GenericRigidity.Local.symmetricPencilColumn i b
+'GenericRigidity.Local.formPencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.formPencilLinear.{u_1} {R : Type u_1} [CommRing R] {r n : ℕ}
+  (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (B : Fin r → Sym2 (Fin n) → R) :
+  (Sym2 (Fin n) → R) →ₗ[R] MvPolynomial (Fin n) R
+'GenericRigidity.Local.formPencilLinear_basisColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.formPencilLinear_basisColumn.{u_1} {R : Type u_1} [CommRing R] {r n : ℕ}
+  (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (B : Fin r → Sym2 (Fin n) → R) (a : Fin r) :
+  (GenericRigidity.Local.formPencilLinear e B) (B a) = 0
+'GenericRigidity.Local.formPencilLinear_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.formPencilLinear_map.{u_1, u_2} {R : Type u_1} {S : Type u_2} [CommRing R] [CommRing S] {r n : ℕ}
+  (f : R →+* S) (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (B : Fin r → Sym2 (Fin n) → R)
+  (b : Sym2 (Fin n) → R) :
+  (MvPolynomial.map f) ((GenericRigidity.Local.formPencilLinear e B) b) =
+    (GenericRigidity.Local.formPencilLinear e fun a i => f (B a i)) fun i => f (b i)
+'GenericRigidity.Local.PencilParameter' does not depend on any axioms
+GenericRigidity.Local.PencilParameter (r n : ℕ) : Type
+'GenericRigidity.Local.universalPencilCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.universalPencilCoefficient {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n))
+  (α : Fin n →₀ ℕ) (j : Sym2 (Fin n)) : MvPolynomial (GenericRigidity.Local.PencilParameter r n) ℝ
+'GenericRigidity.Local.eval_universalPencilCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.eval_universalPencilCoefficient {r n : ℕ}
+  (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (B : Fin r → Sym2 (Fin n) → ℝ) (α : Fin n →₀ ℕ)
+  (j : Sym2 (Fin n)) :
+  (MvPolynomial.eval (Function.uncurry B)) (GenericRigidity.Local.universalPencilCoefficient e α j) =
+    ((GenericRigidity.Local.formPencilLinear e B) (Pi.single j 1)).coeff α
+'GenericRigidity.Local.universalPencilSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.universalPencilSupport {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) :
+  Finset (Fin n →₀ ℕ)
+'GenericRigidity.Local.PencilCoefficientIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.PencilCoefficientIndex {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) : Type
+'GenericRigidity.Local.pencilCoefficientMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.pencilCoefficientMatrix {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) :
+  Matrix (GenericRigidity.Local.PencilCoefficientIndex e) (Sym2 (Fin n))
+    (MvPolynomial (GenericRigidity.Local.PencilParameter r n) ℝ)
+'GenericRigidity.Local.universalPencilCoefficient_eq_zero_of_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GenericRigidity.Local.universalPencilCoefficient_eq_zero_of_notMem {r n : ℕ}
+  (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (α : Fin n →₀ ℕ)
+  (hα : α ∉ GenericRigidity.Local.universalPencilSupport e) (j : Sym2 (Fin n)) :
+  GenericRigidity.Local.universalPencilCoefficient e α j = 0
+'GenericRigidity.Local.coeff_formPencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.coeff_formPencilLinear {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n))
+  (B : Fin r → Sym2 (Fin n) → ℝ) (b : Sym2 (Fin n) → ℝ) (α : Fin n →₀ ℕ) :
+  ((GenericRigidity.Local.formPencilLinear e B) b).coeff α =
+    ∑ j, (MvPolynomial.eval (Function.uncurry B)) (GenericRigidity.Local.universalPencilCoefficient e α j) * b j
+'GenericRigidity.Local.eval_pencilCoefficientMatrix_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.eval_pencilCoefficientMatrix_mulVec {r n : ℕ}
+  (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n)) (B : Fin r → Sym2 (Fin n) → ℝ) (b : Sym2 (Fin n) → ℝ)
+  (α : GenericRigidity.Local.PencilCoefficientIndex e) :
+  ((GenericRigidity.Local.pencilCoefficientMatrix e).map ⇑(MvPolynomial.eval (Function.uncurry B))).mulVec b α =
+    ((GenericRigidity.Local.formPencilLinear e B) b).coeff ↑α
+'GenericRigidity.Local.formPencilLinear_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.formPencilLinear_eq_zero_iff {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n))
+  (B : Fin r → Sym2 (Fin n) → ℝ) (b : Sym2 (Fin n) → ℝ) :
+  (GenericRigidity.Local.formPencilLinear e B) b = 0 ↔
+    ((GenericRigidity.Local.pencilCoefficientMatrix e).map ⇑(MvPolynomial.eval (Function.uncurry B))).mulVec b = 0
+'GenericRigidity.Local.ker_formPencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.ker_formPencilLinear {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n))
+  (B : Fin r → Sym2 (Fin n) → ℝ) :
+  (GenericRigidity.Local.formPencilLinear e B).ker =
+    ((GenericRigidity.Local.pencilCoefficientMatrix e).map ⇑(MvPolynomial.eval (Function.uncurry B))).mulVecLin.ker
+'GenericRigidity.Local.span_le_ker_formPencilLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Local.span_le_ker_formPencilLinear {r n : ℕ} (e : GenericRigidity.Local.PencilIndex r n ≃ Sym2 (Fin n))
+  (B : Fin r → Sym2 (Fin n) → ℝ) : Submodule.span ℝ (Set.range B) ≤ (GenericRigidity.Local.formPencilLinear e B).ker
+'GenericRigidity.Jets.metricSymbolComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolComponent {n K : ℕ} (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ)
+  (m : GenericRigidity.Jets.MetricVariable n K → ℝ) (c : Sym2 (Fin n)) : MvPolynomial (Fin n) ℝ
+'GenericRigidity.Jets.coeff_metricSymbolComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.coeff_metricSymbolComponent {n K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (m : GenericRigidity.Jets.MetricVariable n K → ℝ)
+  (c : Sym2 (Fin n)) (α : GenericRigidity.Jets.JetIndex n K) :
+  (GenericRigidity.Jets.metricSymbolComponent P m c).coeff ↑α =
+    if GenericRigidity.Jets.order ↑α = K then (MvPolynomial.eval m) ((MvPolynomial.pderiv (c, α)) P) else 0
+'GenericRigidity.Jets.metricSymbolComponent_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolComponent_homogeneous {n K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (m : GenericRigidity.Jets.MetricVariable n K → ℝ)
+  (c : Sym2 (Fin n)) : (GenericRigidity.Jets.metricSymbolComponent P m c).IsHomogeneous K
+'GenericRigidity.Jets.eval_metricSymbolComponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.eval_metricSymbolComponent {n K : ℕ} (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ)
+  (m : GenericRigidity.Jets.MetricVariable n K → ℝ) (c : Sym2 (Fin n)) (ξ : Fin n → ℝ) :
+  (MvPolynomial.eval ξ) (GenericRigidity.Jets.metricSymbolComponent P m c) =
+    ∑ α,
+      if GenericRigidity.Jets.order ↑α = K then
+        (MvPolynomial.eval m) ((MvPolynomial.pderiv (c, α)) P) * GenericRigidity.Jets.covectorPower ξ ↑α
+      else 0
+'GenericRigidity.Jets.metricSymbolPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolPolynomial {n K : ℕ} (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ)
+  (m : GenericRigidity.Jets.MetricVariable n K → ℝ) : (Sym2 (Fin n) → ℝ) →ₗ[ℝ] MvPolynomial (Fin n) ℝ
+'GenericRigidity.Jets.metricSymbolPolynomial_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolPolynomial_single {n K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (m : GenericRigidity.Jets.MetricVariable n K → ℝ)
+  (c : Sym2 (Fin n)) :
+  (GenericRigidity.Jets.metricSymbolPolynomial P m) (Pi.single c 1) = GenericRigidity.Jets.metricSymbolComponent P m c
+'GenericRigidity.Jets.eval_metricSymbolPolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.eval_metricSymbolPolynomial {n K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (m : GenericRigidity.Jets.MetricVariable n K → ℝ)
+  (b : Sym2 (Fin n) → ℝ) (ξ : Fin n → ℝ) :
+  (MvPolynomial.eval ξ) ((GenericRigidity.Jets.metricSymbolPolynomial P m) b) =
+    GenericRigidity.Jets.metricPrincipalSymbol P m ξ b
+'GenericRigidity.Jets.metricSymbolComponent_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolComponent_ne_zero {n K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (m : GenericRigidity.Jets.MetricVariable n K → ℝ)
+  (c : Sym2 (Fin n)) (α : GenericRigidity.Jets.JetIndex n K) (hα : GenericRigidity.Jets.order ↑α = K)
+  (hP : (MvPolynomial.eval m) ((MvPolynomial.pderiv (c, α)) P) ≠ 0) :
+  GenericRigidity.Jets.metricSymbolComponent P m c ≠ 0
+'GenericRigidity.Jets.metricSymbolCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.metricSymbolCoefficient {n K : ℕ} (q : ℕ)
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (v : GenericRigidity.Jets.MetricVariable n K) :
+  MvPolynomial (GenericRigidity.Jets.JetVariable n q (K + 1)) ℝ
+'GenericRigidity.Jets.eval_metricSymbolCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.eval_metricSymbolCoefficient {n q K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (v : GenericRigidity.Jets.MetricVariable n K)
+  (u : GenericRigidity.Jets.JetVariable n q (K + 1) → ℝ) :
+  (MvPolynomial.eval u) (GenericRigidity.Jets.metricSymbolCoefficient q P v) =
+    (MvPolynomial.eval fun w => (MvPolynomial.eval u) (GenericRigidity.Jets.metricJetFamily q K w))
+      ((MvPolynomial.pderiv v) P)
+'GenericRigidity.Jets.dense_metricSymbol_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.dense_metricSymbol_nonzero {n K : ℕ} (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ)
+  (m : GenericRigidity.Jets.MetricVariable n K → ℝ) (c : Sym2 (Fin n)) (α : GenericRigidity.Jets.JetIndex n K)
+  (hα : GenericRigidity.Jets.order ↑α = K) (hP : (MvPolynomial.eval m) ((MvPolynomial.pderiv (c, α)) P) ≠ 0) :
+  Dense {ξ | GenericRigidity.Jets.metricPrincipalSymbol P m ξ (Pi.single c 1) ≠ 0}
+'GenericRigidity.Jets.dense_metricSymbol_nonzero_of_mapJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.dense_metricSymbol_nonzero_of_mapJet {n q K : ℕ}
+  (P : MvPolynomial (GenericRigidity.Jets.MetricVariable n K) ℝ) (c : Sym2 (Fin n))
+  (α : GenericRigidity.Jets.JetIndex n K) (hα : GenericRigidity.Jets.order ↑α = K)
+  (u : GenericRigidity.Jets.JetVariable n q (K + 1) → ℝ)
+  (hu : (MvPolynomial.eval u) (GenericRigidity.Jets.metricSymbolCoefficient q P (c, α)) ≠ 0) :
+  Dense
+    {ξ |
+      GenericRigidity.Jets.metricPrincipalSymbol P
+          (fun w => (MvPolynomial.eval u) (GenericRigidity.Jets.metricJetFamily q K w)) ξ (Pi.single c 1) ≠
+        0}
+'GenericRigidity.Jets.exists_nonzero_metricSymbolCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+GenericRigidity.Jets.exists_nonzero_metricSymbolCoefficient (n : ℕ) (hn : 2 ≤ n) :
+  have N := n * (n + 1) / 2 - 1;
+  ∃ K P v,
+    0 < K ∧
+      GenericRigidity.Jets.order ↑v.2 = K ∧
+        P ≠ 0 ∧
+          (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily N K)) P = 0 ∧
+            GenericRigidity.Jets.metricSymbolCoefficient N P v ≠ 0
