@@ -18,9 +18,9 @@ variable {n : ℕ} {M : Type*} [TopologicalSpace M]
   [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M]
 
 local notation "qmax" => n * (n + 1) / 2 - 1
-local notation "E" => EuclideanSpace ℝ (Fin n)
+local notation "SourceModel" => EuclideanSpace ℝ (Fin n)
 local notation "F" => EuclideanSpace ℝ (Fin qmax)
-local notation "SmoothMap" => C^∞⟮𝓘(ℝ, E), M; 𝓘(ℝ, F), F⟯
+local notation "SmoothMap" => C^∞⟮𝓘(ℝ, SourceModel), M; 𝓘(ℝ, F), F⟯
 
 /-- Combine a polynomial local-motion criterion and low-dimensional covers
 of its critical fibers. The manifold hypotheses are those of the generic
@@ -41,11 +41,11 @@ theorem genericMetricRigidity_maximal_of_localPolynomial
         Local.euclideanMap g =ᶠ[𝓝 x] fun y => A (Local.euclideanMap f y) + b) :
     GenericMetricRigidity n qmax M := by
   classical
-  letI : TopologicalSpace SmoothMap := strongTopology E M F
+  letI : TopologicalSpace SmoothMap := strongTopology SourceModel M F
   intro _ _ _
-  obtain ⟨ι, hι, ⟨C⟩⟩ := exists_countable_compactChartCover (E := E) (M := M)
+  obtain ⟨ι, hι, ⟨C⟩⟩ := exists_countable_compactChartCover (E := SourceModel) (M := M)
   letI : Countable ι := hι
-  let X : E ≃L[ℝ] (Fin n → ℝ) := PiLp.continuousLinearEquiv 2 ℝ _
+  let X : SourceModel ≃L[ℝ] (Fin n → ℝ) := PiLp.continuousLinearEquiv 2 ℝ _
   let Y : (Fin qmax → ℝ) ≃L[ℝ] F := (PiLp.continuousLinearEquiv 2 ℝ _).symm
   have hs : (2 : ℕ) ≤ 2 := le_rfl
   let V : Set SmoothMap := {f | ∀ i x, x ∈ C.block i →
