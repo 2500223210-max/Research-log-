@@ -1,0 +1,11 @@
+[
+  {
+    "name": "GenericRigidity.genericMetricRigidity",
+    "module": "GenericRigidity.GenericMetricRigidity",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+]

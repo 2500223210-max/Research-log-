@@ -1,0 +1,19 @@
+theorem quotient_chart {L : Type*} [CommRing L] [Algebra ℝ L]
+    (I : Ideal L) (P : Ideal (L ⧸ I)) :
+    ∃ ψ : L →ₐ[ℝ] (L ⧸ I) ⧸ P, Function.Surjective ψ ∧ ∀ x ∈ I, ψ x = 0 := by
+  refine ⟨(Ideal.Quotient.mkₐ ℝ P).comp (Ideal.Quotient.mkₐ ℝ I),
+    (Ideal.Quotient.mkₐ_surjective ℝ P).comp (Ideal.Quotient.mkₐ_surjective ℝ I), ?_⟩
+  intro x hx
+  rw [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk ℝ I,
+    Ideal.Quotient.eq_zero_iff_mem.mpr hx, map_zero]
+
+theorem exists_localizedQuotient_coordinates
+    (J : Ideal (MvPolynomial V ℝ))
+    (P : Ideal (localizedIdealQuotient M J)) :
+    LocalizedCoordinateData M J (localizedIdealQuotient M J ⧸ P) := by
+  obtain ⟨ψ, hψ, hkill⟩ := quotient_chart (J.map (algebraMap _ (Localization.Away M))) P
+  exact localizedCoordinateData_of_surjective M J ψ hψ
+    (fun p hp => hkill _ (Ideal.mem_map_of_mem _ hp))
+
+end GenericRigidity.Exceptional
+#print axioms GenericRigidity.Exceptional.exists_localizedQuotient_coordinates

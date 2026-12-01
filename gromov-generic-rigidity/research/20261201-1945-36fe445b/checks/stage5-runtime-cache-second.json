@@ -1,0 +1,1327 @@
+{
+  "at_utc": "2026-12-01T14:43:54.383774+00:00",
+  "scope": "Only own pinned mathlib runtime generated private oleans; byte-preserving relocation to tmpfs, no source/pin changes",
+  "files": [
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Module.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Module.olean.private",
+      "bytes": 5599600,
+      "sha256": "e6540b4507c7ab2babb5479ab64c3cfa596f1767b4ebbc3dd3c77e260c687b5a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FieldSimp.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/FieldSimp.olean.private",
+      "bytes": 5085672,
+      "sha256": "55caffaaf74439f7981b3ec32b8de3b798b4575fee94c5561f29ff156c86d2a6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Translate/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Translate/Core.olean.private",
+      "bytes": 4603488,
+      "sha256": "d88b31f4a0b73f188abb45348555022e5968295b1c29df2b0de9f20f2b3020df"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Simps/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Simps/Basic.olean.private",
+      "bytes": 3994240,
+      "sha256": "6a4e7f3aa862e17d2e57f654a0409b1e9fad6adfcae8686cb8ef005fc99e57d3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Positivity/Basic.olean.private",
+      "bytes": 3902200,
+      "sha256": "07c8a4d4a2e4d009b753af20c2d33c755f748e0b1efddb7087cbebf32985816f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring/Common.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Ring/Common.olean.private",
+      "bytes": 3693704,
+      "sha256": "00b8977d5aa274ca977bd198285317d78fce075f81766657baf22dad49f24ec2"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Util/Notation3.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Util/Notation3.olean.private",
+      "bytes": 3677560,
+      "sha256": "fd0538b4f2fc94777f0b5d9f083d404eaf3fd7fe1dbeea4f9336f508fa9c934c"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/IsTensorProduct.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/IsTensorProduct.olean.private",
+      "bytes": 3581768,
+      "sha256": "d9c9d6892f5cbd5e653bf400327657c132cfa53224f77ec504e07405afabc83f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LocalizedModule/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Module/LocalizedModule/Basic.olean.private",
+      "bytes": 3313248,
+      "sha256": "09117b84f9d369d1b3f0e8ae8b4fd04689f971d6829b4c720192d28809333830"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/Notation.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/Notation.olean.private",
+      "bytes": 3291888,
+      "sha256": "9d5e72824a56474eddab519917a289b0abb6e3502744a4e895fddb093d08c00b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Exact/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Exact/Basic.olean.private",
+      "bytes": 3203568,
+      "sha256": "b0531b4fcb00a618e94e70f6261b410f10b66b102f92297d39967c0dbaf1780b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/FaaDiBruno.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/FaaDiBruno.olean.private",
+      "bytes": 3182552,
+      "sha256": "995967802c1e8532f5e16e83a31cb2beed61cbf1db01c0a8b8bed62643d07eb4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Sets/VietorisTopology.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Sets/VietorisTopology.olean.private",
+      "bytes": 3017504,
+      "sha256": "b0b953a197d6b3182363a0449521703aaec14529fd05a355cebc5424c3576673"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/GCongr/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/GCongr/Core.olean.private",
+      "bytes": 2895208,
+      "sha256": "c45941e97bcc397ca6a9ca498090934e5767a56d5d218e7f4d94101c0116caf1"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/TensorProduct/Maps.olean.private",
+      "bytes": 2881696,
+      "sha256": "6d530616b735cc74a7b6cb9a4edba0d58e677026998faeba58d2ec4482b69e82"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Positivity/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Positivity/Core.olean.private",
+      "bytes": 2813032,
+      "sha256": "d4ad2106e0a64874c7fb1c765c70701724f9b6f67fbbf76356ce9f2b43344642"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.olean.private",
+      "bytes": 2746504,
+      "sha256": "f65ca9118b6f62983718c677573542ee460737ae497ecac01fcde0f3eafe8095"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/NormNum/Basic.olean.private",
+      "bytes": 2685248,
+      "sha256": "2738a11a09125734b60780fc1123cec72868a89bc1ebf1ccfe1ae5bc9c988f30"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Cycle.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Cycle.olean.private",
+      "bytes": 2676008,
+      "sha256": "55d30154ecd534a992e15a8f2c95ad9cf23422ea780bf444abe56980b62a61a3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/InnerProductSpace/PiL2.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/InnerProductSpace/PiL2.olean.private",
+      "bytes": 2591008,
+      "sha256": "ce977522c9fe1e9fe9323f4bd9fd19fe2681c98fbe1a470ae10c86375e7f2775"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Card.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Finset/Card.olean.private",
+      "bytes": 2552776,
+      "sha256": "da8d8087c85b2e502e811a6d80e0446cc43ef5a5fef7b455543fd824d22c08a7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/LinearIndependent/Lemmas.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/LinearIndependent/Lemmas.olean.private",
+      "bytes": 2537784,
+      "sha256": "3f4e7c4cbe2629df282cd0242e0bd206249cb347626b2029cfad991e455ecb7a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dual/Lemmas.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Dual/Lemmas.olean.private",
+      "bytes": 2513944,
+      "sha256": "3ce6f9cbce76f95f9a82f63808d4fb40d1ecd43711465510a029f4b887d2062e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Multilinear/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Multilinear/Basic.olean.private",
+      "bytes": 2470496,
+      "sha256": "1ad863958c54a4a97327d18455646d3380dcd7c9a5c6952ed32dcda55c5d04cd"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Algebra/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Algebra/Basic.olean.private",
+      "bytes": 2464592,
+      "sha256": "2eaf0f1a275b07982ecab6241f849e2cef94121e843672a43c3d6703b9587162"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Basic.olean.private",
+      "bytes": 2459856,
+      "sha256": "1d4fa99baeeed22202992a8a0e76061cbb4ac1714445ab349e3e095d22582362"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/MFDeriv/SpecificFunctions.olean.private",
+      "bytes": 2449032,
+      "sha256": "95cc2ea6303da597751419201c5261a5cb621290c29faf067baf66cf5337c7fc"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Widget/LibraryRewrite.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Widget/LibraryRewrite.olean.private",
+      "bytes": 2379464,
+      "sha256": "465a287522aeab5bac2c323905da9d7db28963fee9d5ba3b7be199a4c84f26a6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.private",
+      "bytes": 2365568,
+      "sha256": "5f58020f3db9b8263daec26297dc1266e76d8b70a987f7728bc915c064baefc0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Analytic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Analytic.olean.private",
+      "bytes": 2365496,
+      "sha256": "a2f843a81e2379ec05abc13c88cac10e6de62acd8b2748a7ee8538cef41b113b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/FunProp/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/FunProp/Core.olean.private",
+      "bytes": 2348496,
+      "sha256": "3f507557e3bca3e22a7ee01fd9c35bbb4c9fbd48ccf871ddeb1a5606c32d9fd8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Basic.olean.private",
+      "bytes": 2328384,
+      "sha256": "047482ae40530e6087a34cd131da105eb46746cfbe7216a9ed6930b4de9361e7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+      "bytes": 2304664,
+      "sha256": "4ac06eb30b8ddef8cb4fa5e277c8bfad194e0292a14f949f04e1ac7614b06fc6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Basic.olean.private",
+      "bytes": 2269880,
+      "sha256": "2af705984c7a1de9f3c67426f75ac7772e1c639f97a85b71096a8388deb2c920"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/UniqueProds/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/UniqueProds/Basic.olean.private",
+      "bytes": 2243504,
+      "sha256": "398a131368abb99f57725520a7eb81ff4df8902b76be722caafd1bc37782967e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/QuadraticForm/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/QuadraticForm/Basic.olean.private",
+      "bytes": 2235816,
+      "sha256": "e8ab2e63585e571848833bb1ffcfd437c2ffd70fba0b6c8fe24e48d5aa9482a5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/InnerProductSpace/Adjoint.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/InnerProductSpace/Adjoint.olean.private",
+      "bytes": 2201080,
+      "sha256": "2ff922837457fa3f977943274a48c5638165c7d08ff88561fe7946b559e2a685"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/WithBot.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/WithBot.olean.private",
+      "bytes": 2197680,
+      "sha256": "e7c4d93ac0d801ebe680c42e4c615ecf043af0fdcf8ed458b267d91876376990"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Module/Multilinear/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Module/Multilinear/Basic.olean.private",
+      "bytes": 2191088,
+      "sha256": "48db70cfccdae1de776d341e3d9b760ff6b838f04c046a5e272d7a7940a7d99f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/DepRewrite.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/DepRewrite.olean.private",
+      "bytes": 2187528,
+      "sha256": "46e33fb166e81ddb59d8d15b2b8d490f0187e0681af936d140b18afa58debde1"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/MeanInequalities.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/MeanInequalities.olean.private",
+      "bytes": 2171928,
+      "sha256": "98f643a7bef243a18179ffce1219a8b4116929a3031118122e5094aabb24f4fc"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Contraction.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Contraction.olean.private",
+      "bytes": 2171048,
+      "sha256": "baa864050678d493e14450a5042329d9742954230ef8d5afa1ff959fbb206e82"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Convex/Between.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Convex/Between.olean.private",
+      "bytes": 2169808,
+      "sha256": "08ff29801758bfcca59a3172a9af0392870711a0822c97ed1dde15bd6a6cd816"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Away/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Localization/Away/Basic.olean.private",
+      "bytes": 2169472,
+      "sha256": "817722f2b39de8e3f107f35e583767f12c3590a69842bd29d1ca80199ff22504"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Notation.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/Notation.olean.private",
+      "bytes": 2149888,
+      "sha256": "7db0630a2418e097ebf78197691dbbe3d4069c203efe2ca3897a69429eaeb2e7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ParametricIntegral.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ParametricIntegral.olean.private",
+      "bytes": 2109944,
+      "sha256": "c06b3e0e2acaab2d679840a42b53fb81b47f53c9b38d9efd459f4a8ab12f6160"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/CongrExclamation.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/CongrExclamation.olean.private",
+      "bytes": 2099792,
+      "sha256": "43a0f173ee5d9cb8fb6d3aea54069af401b38a70e4a07537dd2550ca7a39f624"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/LinearPMap.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/LinearPMap.olean.private",
+      "bytes": 2088816,
+      "sha256": "fdabef1ea54562fba31936fee493212aad73e5e5b57742bbfeb1ee15f6a8db6d"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/FreeGroup/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/FreeGroup/Basic.olean.private",
+      "bytes": 2085768,
+      "sha256": "1aed50393ae34c0a33e5e1b8046c41e427640f998af44703c1eb370c155b0e00"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/Requests.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Cache/Requests.olean.private",
+      "bytes": 2070784,
+      "sha256": "3f8260d8363f883ffca0eb449125a85a256b61d5562939f119200cb4f815383a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Set/Prod.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Set/Prod.olean.private",
+      "bytes": 2070672,
+      "sha256": "770ed13ea751b06eaf48a21fa83b6a10880b7ecde6bbbaa28a26368113d62e80"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/TakeDrop.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/TakeDrop.olean.private",
+      "bytes": 2058624,
+      "sha256": "558448eb4a587660f7ea6c4fdbf8968da058124703fa430aeab0e60b794b37dc"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/NumberTheory/Divisors.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/NumberTheory/Divisors.olean.private",
+      "bytes": 2055872,
+      "sha256": "190058f73c11bcf117e1d0bbd693e9839e2acb97bb281a6646510ee16c722248"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Analytic/Composition.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Analytic/Composition.olean.private",
+      "bytes": 2055056,
+      "sha256": "4b09bf4a802f8bd3481b801e82cc57a9417c4065d1e381d27fb405633ab64ebb"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum/BigOperators.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/NormNum/BigOperators.olean.private",
+      "bytes": 2050960,
+      "sha256": "1efd214ee1b818d3fab7ed39decccf94554677afe66b20c3cbdce8dd4f41bf1a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Convolution.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Convolution.olean.private",
+      "bytes": 2013344,
+      "sha256": "8a0796c84e52a35e90c0095917bf3e09ed2d25828773cd88ba159005b0c75459"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.private",
+      "bytes": 2001872,
+      "sha256": "7e98e5e59f65d0cf1aab9ffe6faa480819a77c9d1066441b46c8d0c5ea601fa8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/TensorProduct/Basic.olean.private",
+      "bytes": 1995928,
+      "sha256": "425f3091be36743aa884bc61367fc5edd6b232186ded26001ec6474d9abbcee0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Convex/ConvexSpace/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Convex/ConvexSpace/Defs.olean.private",
+      "bytes": 1988584,
+      "sha256": "ac489f112537cf8e1c3d8f6dcbdb0a245dd6ebf75a97006573abd3022b9cf2cf"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Analytic/Inverse.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Analytic/Inverse.olean.private",
+      "bytes": 1981568,
+      "sha256": "55dc341612030f31618687e07943b26b4da87e815f82c182062502c79f2c4979"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Abel.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Abel.olean.private",
+      "bytes": 1974872,
+      "sha256": "80f6aa4e00398ea2de6867be248fe9dec76d684aabc5409bdcdf2cf94da2436b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Convex/Combination.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Convex/Combination.olean.private",
+      "bytes": 1959584,
+      "sha256": "640a01f315160284c85f6a3226578abc28ec81318b3f49a307b59e2ac1da6778"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Defs.olean.private",
+      "bytes": 1955528,
+      "sha256": "f7a994c909313fe18d5764952f711d93f5df4fc859b7b8976132ab93e5e20ab4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/AffineSpace/Independent.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/AffineSpace/Independent.olean.private",
+      "bytes": 1955296,
+      "sha256": "d32390694ae93bf9151c4abc3a4c604bc298f6932d3e86f3b46faa19964613da"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Polynomial/Basic.olean.private",
+      "bytes": 1930384,
+      "sha256": "1a63dc094dd1909c7b7a8b8d3439dad111042b56e6d79af806ae80f67947af1b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Derivative.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Polynomial/Derivative.olean.private",
+      "bytes": 1916112,
+      "sha256": "c9727910efdbc6a77dbdae268931537141865ad60f09088cf7aba78568259b75"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/NNReal.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/NNReal.olean.private",
+      "bytes": 1915160,
+      "sha256": "ed015d34744f6b6326ea8e7ca97ae84465679610f94a6c9d6d09e42823643d2e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+      "bytes": 1909928,
+      "sha256": "b066f1d68ff5e0076f3b5f3d97739b2d9564dfb08cb1436086f556c9ee55cec3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Order/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Order/Basic.olean.private",
+      "bytes": 1881800,
+      "sha256": "59ee6116df0541d042328d6ee07fea230f3360153c16080db1e0c82956eb153f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/GRewrite/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/GRewrite/Core.olean.private",
+      "bytes": 1875048,
+      "sha256": "ed86a2f030c620c0082ae9ff0a7f552c208392ad826a270b014790fc91a1077a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Set/Image.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Set/Image.olean.private",
+      "bytes": 1858024,
+      "sha256": "7f3fc7f2a0c0c2c116a726c2396c7e63e4482cd367920209d3899fb023ccfa74"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/TacticAnalysis/Declarations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/TacticAnalysis/Declarations.olean.private",
+      "bytes": 1852624,
+      "sha256": "cc302817a8de6befe6cfc7116508d36703359a768faa0d05ecd212484ffc9ea5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Forall2.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Forall2.olean.private",
+      "bytes": 1847736,
+      "sha256": "4ff19b458526877e7d4e1b70bd4f0c597d35b4771f130b70811400195ebbc136"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private",
+      "bytes": 1838976,
+      "sha256": "a3abfe2d534b4e3fb3a043940bfc2a5e288aea644550f503d364413cad23d2e4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/ClickSuggestions/Util.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/ClickSuggestions/Util.olean.private",
+      "bytes": 1837376,
+      "sha256": "6abd80534547fe5c4befab5a2d8bc6ad46574ebbd3e4350770db3de52fa81548"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/OrderOfElement.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/OrderOfElement.olean.private",
+      "bytes": 1813432,
+      "sha256": "3176e1e52214a1ea75657771d139b9ee59eb281030f7d62702658be96a51538f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/OreLocalization/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/OreLocalization/Basic.olean.private",
+      "bytes": 1813120,
+      "sha256": "bdb4eec3eee2c48fefe0683a7a2d33f4619554e4bd3f632bffb914d2ff2e9df6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Basic/Rel.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Basic/Rel.olean.private",
+      "bytes": 1804016,
+      "sha256": "2ca3464dea981f4edeada386986d8b6588f33e88f4a3ade1d680513428d02388"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Convolution.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Convolution.olean.private",
+      "bytes": 1791712,
+      "sha256": "40a74afcef25b5aa0f9fbed55ee1260d59e7b4fc2b84993889a65133d1a6d87b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/LocallyConvex/WithSeminorms.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/LocallyConvex/WithSeminorms.olean.private",
+      "bytes": 1790008,
+      "sha256": "e0dcd36b1112daab720a5567aaad5deac746ca5c08b67e4e7cf7747623a68df1"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/TFAE.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/TFAE.olean.private",
+      "bytes": 1786040,
+      "sha256": "132e09c883238e4cdf44befd4d2f4602541cbc203fb06eaf256a587a95621fff"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Rank.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/Rank.olean.private",
+      "bytes": 1782880,
+      "sha256": "454df3a11d2423708877bc04e12d3c2376dab160fdeca111be8e80fce22c66b2"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Analytic/Constructions.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Analytic/Constructions.olean.private",
+      "bytes": 1781056,
+      "sha256": "52d92633b98d127a17c7077b1a91c538fad98b6f29ed25f79a3a47050035e1f8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/FTaylorSeries.olean.private",
+      "bytes": 1772000,
+      "sha256": "86f5820043a0afcf05546eaa35a38f720d8006e47a2453817cc902ece77adb41"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linter/FlexibleLinter.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Linter/FlexibleLinter.olean.private",
+      "bytes": 1764120,
+      "sha256": "d1e029bec8b7d9cdb5bdeb3c0347c679e8e95d082de7697794037068e8c39b77"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Sort.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Sort.olean.private",
+      "bytes": 1761544,
+      "sha256": "3bd896f50d9b45696b8bbcdbd860705cf96c6be965dd5a4b5d0d01ac7143bbf4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/Integral.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Localization/Integral.olean.private",
+      "bytes": 1759704,
+      "sha256": "1af879913087ac33a4323f38070eb2d003a91c76c491199083e830ffc3767ac0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/MonoidLocalization/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/MonoidLocalization/Basic.olean.private",
+      "bytes": 1757296,
+      "sha256": "594639629d3d43d9156b7d2a2919b11f117dbbe15785eb013511460c4e6f8eed"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith/Frontend.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Linarith/Frontend.olean.private",
+      "bytes": 1757208,
+      "sha256": "8a768e28dced7710dac90bb6cf28d6144dc688d81a3c0539ac5c0dd670e4ef08"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Determinant.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Determinant.olean.private",
+      "bytes": 1755176,
+      "sha256": "c5a88e3c3e3261ad56436b13d985513739408acc016b6d31307df07f7e37f09f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SesquilinearForm.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/SesquilinearForm.olean.private",
+      "bytes": 1748160,
+      "sha256": "06010e960eeebbb0de057484a74670b11d21cc2f702bd7f61a9512782af7ab2c"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/MonomialOrder.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/MvPolynomial/MonomialOrder.olean.private",
+      "bytes": 1726808,
+      "sha256": "b4f96258a8d33eeb0039d04fd10971f98098f5d34d2f22bb3b7530316b39c9c8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Operator/Bilinear.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Operator/Bilinear.olean.private",
+      "bytes": 1720640,
+      "sha256": "f6f33d2735322e4c09bb8a0c9156ee553d657cc9cc1ab95fc784da8bb8219c9e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Function/LpSpace/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Function/LpSpace/Basic.olean.private",
+      "bytes": 1711728,
+      "sha256": "6ba70c6f7730e90767fd2e3e3a315e0213efb7244706c330b3701c4340bc7758"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/MFDeriv/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/MFDeriv/Basic.olean.private",
+      "bytes": 1683264,
+      "sha256": "53c2223c16987f7df50f306208a3eab512463b183c457a0ddac482058106e99e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Commutator/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/Commutator/Basic.olean.private",
+      "bytes": 1677664,
+      "sha256": "d708acb81127c6099d3abdd0d1e6e5ba639c1782ab630bdce28749581f9229b4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/RelSeries.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/RelSeries.olean.private",
+      "bytes": 1675344,
+      "sha256": "57fc3c20c638cf37086b4aab64d370b680288ec03f75b1e828b3f4a55a7d8b3b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Set/Card.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Set/Card.olean.private",
+      "bytes": 1675192,
+      "sha256": "643a24034917dac0c2d55d47efb8020efa682458402cc67a331fc0a7960cdf74"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Finprod.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/BigOperators/Finprod.olean.private",
+      "bytes": 1673896,
+      "sha256": "bdc434df93dedac35b54d7c262c50767a5e62dba0111fbf7f6f96b171a2789aa"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Asymptotics/TVS.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Asymptotics/TVS.olean.private",
+      "bytes": 1672624,
+      "sha256": "3193af450b2a327398cf19117cfc83ffb788b4abd77bd35dd13ddd3e550a1d5c"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/CancelDenoms/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/CancelDenoms/Core.olean.private",
+      "bytes": 1662656,
+      "sha256": "9763161ef7c6609e79825d8bf7e9f5c22ee35ce6940ba263422082efa4117ff9"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/UniformSpace/UniformConvergenceTopology.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/UniformSpace/UniformConvergenceTopology.olean.private",
+      "bytes": 1662232,
+      "sha256": "be33618e2f6a7e688507e1c45c0048209bd5c23e618a40c5d4532c8ca707d664"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Ring/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Ring/Basic.olean.private",
+      "bytes": 1660264,
+      "sha256": "b5e7d7a6589554d88cdd9d2d55f4b4920d6a094761294a7d8a4c0fc31455a5e7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Analytic/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Analytic/Basic.olean.private",
+      "bytes": 1651632,
+      "sha256": "9438c7f67a2abc2f1ec2732e6c77a1eab162c085f1b33e02ae3a1163e1f3ca09"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/Floor/Ring.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Order/Floor/Ring.olean.private",
+      "bytes": 1646544,
+      "sha256": "27e0adea3e3ec982b0c2e21c130f577a948b348a645d91aaf8d28e593a484883"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Span/Basic.olean.private",
+      "bytes": 1627824,
+      "sha256": "616fa8b8215be987faf8f6ede1228d9f7869eadd28cc3633fc851143a4f3c635"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Symmetric.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Symmetric.olean.private",
+      "bytes": 1622168,
+      "sha256": "6d6740c0612354b84a17be9916a99e096f7ab48d705910c71bcbd36d4e930cbe"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Chain.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Chain.olean.private",
+      "bytes": 1622160,
+      "sha256": "9988e2343ecf231080c98d47c334ce09db5fdf55b9367bfe0aa4c6daa875ace3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MonoidAlgebra/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/MonoidAlgebra/Defs.olean.private",
+      "bytes": 1613536,
+      "sha256": "5759bcf18566e3eec6a4d5e636eac595f6e5096248543897700ad78d189902d3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+      "bytes": 1612560,
+      "sha256": "40b8a7a4bb0813c8d5b97469668c4687b0cf94a68c990bebeb6d5de8723ef1b8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/SesquilinearForm/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/SesquilinearForm/Basic.olean.private",
+      "bytes": 1609200,
+      "sha256": "3ab8177552e3265da3d5a9178ae7f9a6a595e26c74603181c69db2e2fe0d7be5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/IsUniformGroup/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Algebra/IsUniformGroup/Basic.olean.private",
+      "bytes": 1608792,
+      "sha256": "60871892a6150306e4002ffa4af6ff4e07b63154fc5eba8a00144cf475b7ca43"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/Field/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Order/Field/Basic.olean.private",
+      "bytes": 1603616,
+      "sha256": "9ff611582387b083b65066cb80645cc5c958cb80d7447cf9da6ae537ebcdcc63"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/Exponential.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Complex/Exponential.olean.private",
+      "bytes": 1603464,
+      "sha256": "ac7e42fbe395bf7fcb917caa40f058dd258f114570d51abbb8370ccf0dd8e2ff"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/SpecificGroups/Cyclic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/SpecificGroups/Cyclic.olean.private",
+      "bytes": 1599088,
+      "sha256": "1c5d8783ecfad095518174f44cea8b814b99a9037361d192cd181a360740eac7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Convex/Segment.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Convex/Segment.olean.private",
+      "bytes": 1586112,
+      "sha256": "160d6779d2b274249b8bc0d74073d426845ca6c54de79ab4bf73a7bcfa9bde24"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean.private",
+      "bytes": 1585384,
+      "sha256": "a9e2ee39d7f0ccaf92b3d9bf7c7c7e932454c4b7150e0acea8c4fd42e1e7465f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Group/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Group/Basic.olean.private",
+      "bytes": 1584096,
+      "sha256": "8efd362ae70ffd153b906b7ca13a288aac187dba681796ce1845990b69ffd93a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/PosDef.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/PosDef.olean.private",
+      "bytes": 1574392,
+      "sha256": "959c79c06f8ae77c88e5c2433d6fbd09412bfcec8974f0b67c39713e68bfe935"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MonoidAlgebra/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/MonoidAlgebra/Basic.olean.private",
+      "bytes": 1569424,
+      "sha256": "de24c0da62d6532e96105fa0f84e2500cf05b58db4002e01e1fd0788ce18e837"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/SupIndep.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/SupIndep.olean.private",
+      "bytes": 1567464,
+      "sha256": "3225b8da27a2c7794a234889982e39aad57b57676e75c7d78bdf31ec972c3238"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/InnerProductSpace/Rayleigh.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/InnerProductSpace/Rayleigh.olean.private",
+      "bytes": 1564840,
+      "sha256": "e23aafffa546362e547e6633d99d5d41ad1dc49ffe471dce244047a74977c82e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Pi/Lemmas.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/Pi/Lemmas.olean.private",
+      "bytes": 1559248,
+      "sha256": "56b4f6dc0ee0c8319a3ff8bb0a9841e17fc3528fd05dc1cdc2914e9277c4af57"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linarith/Preprocessing.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Linarith/Preprocessing.olean.private",
+      "bytes": 1548880,
+      "sha256": "1067de5ffb140766d4b272075faf3b32df5c800616345472181f1aa3d8e16c2f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/ClickSuggestions/TryPremises.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/ClickSuggestions/TryPremises.olean.private",
+      "bytes": 1548392,
+      "sha256": "4423de82c5f77474855adcda9a95251c8471653e0fa0608d3357a45429acb11f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.olean.private",
+      "bytes": 1536768,
+      "sha256": "a2e0a5420dc2fa8118f85b17d8c66004087340e8912e8865949b7881d1cfa454"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Translate/Reorder.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Translate/Reorder.olean.private",
+      "bytes": 1533120,
+      "sha256": "fc6e4786057777fbc1712f808dcee0b7b766bb56d6c3774e0a7df5b6b9265c41"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Adjugate.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/Adjugate.olean.private",
+      "bytes": 1528192,
+      "sha256": "9a859be454ffaafe5f4176c8cf53ef9bb301d1a5c9467ebf30e831495af0497f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+      "bytes": 1525896,
+      "sha256": "3fce342a88341bc6710d67cd5851247777b50af1bf473e475c859aaea348f2b3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Equiv.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/MvPolynomial/Equiv.olean.private",
+      "bytes": 1524272,
+      "sha256": "d6c47044127938eba279617fab7e65f7147ec11ee794ec860ff133faabbd307f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Push.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Push.olean.private",
+      "bytes": 1519464,
+      "sha256": "89ce3bbf3c5e7d69ebf38d3ed87dad16c41b199c2ea66e264580debec357d6f4"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/LinearIndependent/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/LinearIndependent/Defs.olean.private",
+      "bytes": 1500752,
+      "sha256": "2a5f19d1a2dce43d7c01036949a9049a3c0a717f89aa837b5996dc615a1a0abe"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/InnerProductSpace/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/InnerProductSpace/Basic.olean.private",
+      "bytes": 1496016,
+      "sha256": "04188771837e92c553e891586f8bb2a88f08e171eb684ce62138cc964d17b4fe"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.olean.private",
+      "bytes": 1489272,
+      "sha256": "d5a1e8a6a0b0168075a507965a81ce9d51d6a395d1381f1baf9418a3fdc3607d"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Sym/Sym2.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Sym/Sym2.olean.private",
+      "bytes": 1487824,
+      "sha256": "8e297971219f5852fb6010a27b093747ce4a05ec20ca3b5d5934f1dc1ac0f4d6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Complex/Trigonometric.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Complex/Trigonometric.olean.private",
+      "bytes": 1477984,
+      "sha256": "b49a42176418e71044d77fef67b776bb0c6466ed435dde9c45de44d1e55e6344"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/TermCongr.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/TermCongr.olean.private",
+      "bytes": 1475480,
+      "sha256": "c6cdc890782351bb554012d2ec6b60cb8cdbbdc825f4b572eec4701087091434"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.olean.private",
+      "bytes": 1473944,
+      "sha256": "406c4cc10b83f89f33208a4f3a82c3efb43952cf3911110f1c8ac6e093b40885"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linter/OverlappingInstances.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Linter/OverlappingInstances.olean.private",
+      "bytes": 1472368,
+      "sha256": "078b22122b74638348f09b8309985b986c945abcfd0417978985e4bf96d1df85"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/EReal/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/EReal/Operations.olean.private",
+      "bytes": 1471296,
+      "sha256": "aba88efa07e30af20f9941c7b6be65aa7af0e17aedd570dc71c5ec9625d178a0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Set.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Integral/Bochner/Set.olean.private",
+      "bytes": 1470168,
+      "sha256": "09567048af952db92641b9267fe32cc2e215d56f37e04335c4d1884147554c41"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Haar/Unique.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Measure/Haar/Unique.olean.private",
+      "bytes": 1469864,
+      "sha256": "d90dbe077d986de41a12e39ba909e0f4fbd19e0b754a7c168dd2edf72deb6ce7"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.olean.private",
+      "bytes": 1469176,
+      "sha256": "45a4a8dc58759ef40b8657f9840d9f217106d07d79d75502d8f730e0eb65fb72"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/FinitePresentation.olean.private",
+      "bytes": 1468384,
+      "sha256": "69f3fa6cf956f481c58c03f0ca493f6342eaa92bdd5016e8089570e09398d740"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/DefEqAbuse.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/DefEqAbuse.olean.private",
+      "bytes": 1466416,
+      "sha256": "5c6a8eaec9fc6ee5aeb925198e7adc2cb20cd477cfc797035f6c3ea42b6db30b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/DFinsupp/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/DFinsupp/Defs.olean.private",
+      "bytes": 1465592,
+      "sha256": "cb0d76d5e0375b41dd0d50e765b7c855a4cd679c422181b8a37c1ed1d6415239"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/RightExactness.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/TensorProduct/RightExactness.olean.private",
+      "bytes": 1461176,
+      "sha256": "017ca76771c2bf08eda168cfd25a82f6e6a5e29cb57f5236a188ce1e071068ab"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finsupp/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Finsupp/Basic.olean.private",
+      "bytes": 1456904,
+      "sha256": "07d8a4e23a49bb363b8d20900622a0aab71b16eb293cb2e6c03d4000b23ff365"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Finiteness.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/Finiteness.olean.private",
+      "bytes": 1454944,
+      "sha256": "26c20d8aa8f8cb811f8b115217ce19a7680ca95f38e66be9c2c344a6b016a2e8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/NormNum/Core.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/NormNum/Core.olean.private",
+      "bytes": 1454600,
+      "sha256": "e1fe737b7aafb48f3b282a8514d4e7c48a4d633aaedbecd5a6e9bf3e5e7e9401"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Subgroup/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/Subgroup/Basic.olean.private",
+      "bytes": 1451992,
+      "sha256": "2e90e8017c0a629061723d8b8fdc3e6e106c06167bf55e385e958882211ffc66"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/Perm/Cycle/Basic.olean.private",
+      "bytes": 1445344,
+      "sha256": "92f1b0a7dcc00a60529ccb8313019ccb503457a1336c1f03114f5682eddeb4f6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecificLimits/Normed.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecificLimits/Normed.olean.private",
+      "bytes": 1443832,
+      "sha256": "733776b2abfc0525a0fe1b54e8dabb458b89c1379a0c000a3df22a2e1f0485b5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Basic.olean.private",
+      "bytes": 1442160,
+      "sha256": "660e926887d98d943da4a1ebefb16a78edd266651b39973d36db5ca7ef7fb878"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/LiminfLimsup.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/LiminfLimsup.olean.private",
+      "bytes": 1439536,
+      "sha256": "7788ef1b871371e7dfc732a3e921ce8a6955fce889991422e7b06933303ba0a6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.olean.private",
+      "bytes": 1430320,
+      "sha256": "a499e51f82c5254de654c4a20235a2af7673789da2066dc1d18081ab270a72d0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Interval/Set/LinearOrder.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/Interval/Set/LinearOrder.olean.private",
+      "bytes": 1424888,
+      "sha256": "377968047c756705ee1c8b10011df42d2957a8cbeafc41cae3cd1713b4bcacdd"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Trace.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Trace.olean.private",
+      "bytes": 1421128,
+      "sha256": "323138a8668b94752a846422c306ba4920ae86c0defc02a9a55bddf098d3e762"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/BigOperators/Fin.olean.private",
+      "bytes": 1416168,
+      "sha256": "5bc59eab61d9ebe6825dfa517df50c2c451d3283cb9e122b0fd66dd2de8fad1b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Lp/PiLp.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Lp/PiLp.olean.private",
+      "bytes": 1414024,
+      "sha256": "8cf3de93c73a82730842843900c254088d6957128969c8c8c136b6784e7d3322"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Submonoid/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/Submonoid/Operations.olean.private",
+      "bytes": 1412648,
+      "sha256": "3a6a1b8bac0aef3c07417915f8b5b0d23fd1edafe699efe352d078a7fce46603"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Linter/UnusedTactic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Linter/UnusedTactic.olean.private",
+      "bytes": 1405480,
+      "sha256": "db4e61e24fd0b46da55664f281728850202ba3671464445b8536b4baabce0f51"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Eigenspace/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/Eigenspace/Basic.olean.private",
+      "bytes": 1403120,
+      "sha256": "bfadb1521b088e2a1e6614deab14259ea077a5dacf2d0fb410e94ef734634631"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Hausdorff.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Measure/Hausdorff.olean.private",
+      "bytes": 1399496,
+      "sha256": "9033a0a3c8aed33a622342618e421e7291e4609492fd5817bfc72d33ba46fa4a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Algebra/Operations.olean.private",
+      "bytes": 1394368,
+      "sha256": "4729a22fef71eeb887ce56249d3f8525185ba0ff771c970eeb9e8bb07bbcb8f2"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Mul.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/FDeriv/Mul.olean.private",
+      "bytes": 1392752,
+      "sha256": "838a924505c4dd585300da922b3feb3765bd6877717a07d805f86c46eb528686"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.olean.private",
+      "bytes": 1391520,
+      "sha256": "e65ba49c3825c4067ad7d7cddf93f89937e61e55361622fa94c2a1b8dac0ae4e"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/KrullDimension.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/KrullDimension.olean.private",
+      "bytes": 1390216,
+      "sha256": "6ef94572eb2d8e497b9600c016750866aa79e8cbbcb112790fe4fe9bf8f1ead6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.olean.private",
+      "bytes": 1384560,
+      "sha256": "c38cbaac1de4b86a670b648a5017591493e26f3e0dc40817a3ee1a54ed3f6cbb"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/GroupAction/Hom.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/GroupAction/Hom.olean.private",
+      "bytes": 1383256,
+      "sha256": "758ee0732b6153d09e221b68c817411a5fa86ebe812f6c66314d9a9b4344b816"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Algebra/Spectrum.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Algebra/Spectrum.olean.private",
+      "bytes": 1383184,
+      "sha256": "3edc822e09b6c5df017bbc30171d279e8a6d91f9707d9572fa086ddb4ff36ec8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Algebra/Module/Multilinear/Topology.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Algebra/Module/Multilinear/Topology.olean.private",
+      "bytes": 1381080,
+      "sha256": "644897f5f557373e73ffd0fde135941fb0adc1b876d0d764cd431b5f28485d57"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/UniformLimitsDeriv.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/UniformLimitsDeriv.olean.private",
+      "bytes": 1378696,
+      "sha256": "652d3ec8aa975d920048b85f5d9328b3a4984e50c178426f981ead30f218e2bf"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Perm/Fin.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/Perm/Fin.olean.private",
+      "bytes": 1373136,
+      "sha256": "4661ccd537e73a91c7878e78d39fae50f0182d61ad30adc429446a5b013d09f3"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Fin/Tuple/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/Fin/Tuple/Basic.olean.private",
+      "bytes": 1366936,
+      "sha256": "4e6a79a1f06aed16034110626acc9c0a42fe21801287f215b4385cc4e9dc9797"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/RCLike/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/RCLike/Basic.olean.private",
+      "bytes": 1361040,
+      "sha256": "971c2ede1362da7b627f8bdb7436f54c59d7100a3197e14c280b21cd5fb9438f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Interval/Finset/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/Interval/Finset/Defs.olean.private",
+      "bytes": 1352824,
+      "sha256": "7741a8512ec8f0bbf9399bf8fe3a15149d20bf756c4daf05cd2a721b29882ac8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/BorelSpace/Order.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Constructions/BorelSpace/Order.olean.private",
+      "bytes": 1349608,
+      "sha256": "a7072ee0ebf96adf43ce694ce24ad59e7e1dbb93102e2d4ae19438aedfa8efdd"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/Extension.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/FieldTheory/Extension.olean.private",
+      "bytes": 1348552,
+      "sha256": "ca67071ae6ba5d379a579ddfe4f2dcd6892850b1c2bff20e63935cda2e7a3b9c"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Convex/Jensen.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Convex/Jensen.olean.private",
+      "bytes": 1347760,
+      "sha256": "ec23a89061fb6293a17fc3066b16a8704574d73452304d98d2999df1ac845e4a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/ContMDiffMFDeriv.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/ContMDiffMFDeriv.olean.private",
+      "bytes": 1347656,
+      "sha256": "f5bd98083e1526bace4c91ff5fc1456b744cf3825abeafdb002e34fd4a6494a8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/SpecialFunctions/Complex/Arg.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/SpecialFunctions/Complex/Arg.olean.private",
+      "bytes": 1338872,
+      "sha256": "01b1b260d23d2903e4c6f89df98d5713190154d643b27c83c10e5c6b3dbaf417"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Normed/Module/Seminorm/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Normed/Module/Seminorm/Basic.olean.private",
+      "bytes": 1336744,
+      "sha256": "9ceae771badfae85bd0b013ad608f9bfdb3bd7a2cd30e6a478a43db84571a266"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Star/StarAlgHom.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Star/StarAlgHom.olean.private",
+      "bytes": 1336496,
+      "sha256": "84b386c9117ca1cb44daca3c8686d904b9fbe95f7bcb41a532da55e5a954b301"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/Index.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/GroupTheory/Index.olean.private",
+      "bytes": 1334744,
+      "sha256": "adf2b2dfd2a94815109e9fa75008b957912846d2180f78d6697beb60041b1c8f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Bases.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Bases.olean.private",
+      "bytes": 1334680,
+      "sha256": "b7ddea788489b32906b3a2c75442de09cec89f82499e8a63bc2f240d9c8b0bfc"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Translate/Expr.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Translate/Expr.olean.private",
+      "bytes": 1325936,
+      "sha256": "2d49ba884a32ee16d27bd00bc09adbda4659424c5f574e36e4703d54d5ff9e42"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Compactness/Compact.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Compactness/Compact.olean.private",
+      "bytes": 1320832,
+      "sha256": "b2766def467916d89704a5867c9b37f94f76e19058c0c8cd5e8aa1049885fbd9"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/MkIffOfInductiveProp.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/MkIffOfInductiveProp.olean.private",
+      "bytes": 1320464,
+      "sha256": "cd8e531c36dab55e9f0eb2c8982ae52c3fb76aed59ba84ca6d5010a0a23235a5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Measure/Prod.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Measure/Prod.olean.private",
+      "bytes": 1318104,
+      "sha256": "73518c799ab344cd924ffbc6b765e7594faa464a866db0d5b994e246bd8c0e41"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Operations.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Calculus/ContDiff/Operations.olean.private",
+      "bytes": 1314728,
+      "sha256": "7e669916e6b64755f155d9135c2714f5ef773af62bb9b131a0d9a8732c9c058d"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Tauto.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Tauto.olean.private",
+      "bytes": 1311648,
+      "sha256": "cd3380c00b4ee58a51913d8af7642488a415ae9acb47ba97ed27d5513b313dca"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Order/Atoms.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Order/Atoms.olean.private",
+      "bytes": 1311624,
+      "sha256": "ef3641c3de500a2f54969bfecde5372c8a253a7ea423b6bfe35b7be20f0b7925"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/BigOperators/Group/Finset/Defs.olean.private",
+      "bytes": 1306848,
+      "sha256": "22b2726d2d519014d59d0198d7e72c37d91e2986f5a035333b52e4b0699681e6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/VectorBundle/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/VectorBundle/Basic.olean.private",
+      "bytes": 1306024,
+      "sha256": "a67124e849492f93de1b3bb3a8f65ca8136ae8829749c034b8c8e1015f156a8d"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/Div.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Polynomial/Div.olean.private",
+      "bytes": 1305048,
+      "sha256": "0302855a737a94638f61a680b9415b3680d6b96248f3269909848d3e978e196f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/List/Nodup.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/List/Nodup.olean.private",
+      "bytes": 1304808,
+      "sha256": "eadcb0094663736a012d3d0f780cda19660308aedf1b67b9596df3480f526c7f"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Analysis/Asymptotics/Lemmas.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Analysis/Asymptotics/Lemmas.olean.private",
+      "bytes": 1301584,
+      "sha256": "2bf878863841064a38f6820e620b5900e6e049bfb58293f9e6eff4e21c31a7f2"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/MetricSpace/Pseudo/Defs.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/MetricSpace/Pseudo/Defs.olean.private",
+      "bytes": 1300448,
+      "sha256": "d68a9e05ffb34f32225dcbddadd99565490b0a2a1eb401928e4c0603c1b23908"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Simproc/ExistsAndEq.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Simproc/ExistsAndEq.olean.private",
+      "bytes": 1298616,
+      "sha256": "1f6f78e5266549f882fa7a22dc60dd3159192998803e8aaec6c0a5ea8de15c76"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Pointwise/Set/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/Pointwise/Set/Basic.olean.private",
+      "bytes": 1294080,
+      "sha256": "d678472012e817bcbcd826a74a510298b37a6e539b07e28c71e9953880d4c349"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/IntervalCases.olean.private",
+      "bytes": 1292840,
+      "sha256": "fe4e284a853a668f1ea12452f2a1adbe4d39595923301d349b2ab58079ece30b"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/CrossRefAttribute.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/CrossRefAttribute.olean.private",
+      "bytes": 1292808,
+      "sha256": "8278faedf56e158c5dbf19d3e00465c662c3660d7438cd6da41f998501ecf043"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/Convert.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Tactic/Convert.olean.private",
+      "bytes": 1291672,
+      "sha256": "9363ce227fa50f1bc715d26c4ad4fffa40700ccee9ad1527d601348d4986b9e5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Polynomial/FieldDivision.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Polynomial/FieldDivision.olean.private",
+      "bytes": 1287920,
+      "sha256": "4fce81b176ef00eee50660cd6ca7e2e10a3691f9276a63f9877fdd1268ef3ab6"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/AffineSpace/Combination.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/LinearAlgebra/AffineSpace/Combination.olean.private",
+      "bytes": 1281520,
+      "sha256": "4395e0335648b017e30c4136015cc6a0355b780c7cbead363df801acebfd7a3d"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Function/SimpleFunc.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Function/SimpleFunc.olean.private",
+      "bytes": 1277560,
+      "sha256": "7c182ff3c2abc63edf5ac8ffa40602a3ae9b60f6fd682f0484eb607d355d4f4a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Geometry/Manifold/IsManifold/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Geometry/Manifold/IsManifold/Basic.olean.private",
+      "bytes": 1276880,
+      "sha256": "bbcf88c584c12d054d9aa1b80fc0fd47dc48e0c9803dbd72b1d7446570dfc4e5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Order/CauSeq/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Order/CauSeq/Basic.olean.private",
+      "bytes": 1268152,
+      "sha256": "ff86a5930cc52a604619990898a6c091b6a78a3f52d549fc5d5534dccab6721a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/FiniteType.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/FiniteType.olean.private",
+      "bytes": 1262832,
+      "sha256": "3954c070911fd72f589361a71e684a861012a580df64b891ed7ada7923619da1"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/FieldTheory/IntermediateField/Adjoin/Basic.olean.private",
+      "bytes": 1259920,
+      "sha256": "ae6c532fdae96f2f01529c0354c4f86d14f56bf76a71075e67f71ca564fb891a"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Localization/BaseChange.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/RingTheory/Localization/BaseChange.olean.private",
+      "bytes": 1258312,
+      "sha256": "ead08baef0ef2f4909a0731c770739302a3d0b4b500e0aab63e762c070796aa0"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Relation.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Logic/Relation.olean.private",
+      "bytes": 1255568,
+      "sha256": "165fb57e678257f6335a41bb498254c5f668e542c10468fce700657bbe5df834"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/MeasureTheory/Constructions/Polish/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/MeasureTheory/Constructions/Polish/Basic.olean.private",
+      "bytes": 1255488,
+      "sha256": "23fea074855dacff661c39b253aed52ebb3b53c1d1b5d8f78ee25bd0fa98e9ce"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/VectorBundle/Hom.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/VectorBundle/Hom.olean.private",
+      "bytes": 1254280,
+      "sha256": "8731a2d329aaa5901240efda297ad5285caabbf4d7037f93d03735da154afb50"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Cache/IO.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Cache/IO.olean.private",
+      "bytes": 1252816,
+      "sha256": "b14689c7ec8f1da4d55924aa89a3b54102577bbcace2725793fc8b98bd0600f5"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/UniformSpace/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/UniformSpace/Basic.olean.private",
+      "bytes": 1244520,
+      "sha256": "47c168ce649af7350cdbb0fdd7318f9575116d7c8d5be3d8f572134c249e9b40"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/ZMod/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Data/ZMod/Basic.olean.private",
+      "bytes": 1244360,
+      "sha256": "edff9726594f7d7f82ec81ca669cfe735956d5152e897714ee289d0e63a9caa8"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Topology/Connected/Clopen.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Topology/Connected/Clopen.olean.private",
+      "bytes": 1239696,
+      "sha256": "fc4f8a51302095af61e7f92e56096ae82fc3558dfa08fe2d7a5227f5f0064660"
+    },
+    {
+      "path": "/workspace/scratch/e495c5fe7698/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Basic.olean.private",
+      "target": "/tmp/rigidity-36fe445b-generated-cache-2/lib/lean/Mathlib/Algebra/Group/Basic.olean.private",
+      "bytes": 1237480,
+      "sha256": "d2ff215731f71b87036a0a3de7193784f8ba82fa87f70186f0bd5f357d1103f3"
+    }
+  ],
+  "bytes": 401103704
+}
