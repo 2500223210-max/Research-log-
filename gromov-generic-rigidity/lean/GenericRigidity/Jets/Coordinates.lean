@@ -1,13 +1,9 @@
-module
-
-public import Mathlib.Algebra.MvPolynomial.Degrees
-public import Mathlib.Data.Finsupp.Multiset
-public import Mathlib.Data.Nat.Factorial.Basic
-public import Mathlib.Data.Real.Basic
-public import Mathlib.Data.Sym.Card
-public import Mathlib.LinearAlgebra.Dimension.Constructions
-
-public section
+import Mathlib.Algebra.MvPolynomial.Degrees
+import Mathlib.Data.Finsupp.Multiset
+import Mathlib.Data.Nat.Factorial.Basic
+import Mathlib.Basic.Real.Basic
+import Mathlib.Data.Sym.Card
+import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-!
 # Coordinate jets and their Taylor polynomials
@@ -126,7 +122,9 @@ theorem truncate_surjective (h : s ≤ t) :
   refine ⟨fun a α => if hα : (∑ i, α.1 i) ≤ s then J a ⟨α.1, hα⟩ else 0, ?_⟩
   funext a α
   unfold truncate MultiIndex.liftOrder
-  rw [dif_pos α.2] <;> rfl
+  simp only [dite_eq_left α.2]
+  apply congrArg (J a)
+  exact Subtype.ext rfl
 
 noncomputable section
 

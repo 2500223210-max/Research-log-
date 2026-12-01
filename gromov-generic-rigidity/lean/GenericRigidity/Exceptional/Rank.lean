@@ -36,7 +36,7 @@ theorem isClosed_rankDeficientByMinors :
     isClosed_iInter fun i => isClosed_eq (hminor i) continuous_const
   convert hclosed using 1
   ext A
-  simp only [rankDeficientByMinors, Set.mem_iInter, Set.mem_setOf_eq]
+  simp only [rankDeficientByMinors, Set.mem_iInter, Set.mem_ofPred_eq]
 
 variable [Fintype rows]
 
