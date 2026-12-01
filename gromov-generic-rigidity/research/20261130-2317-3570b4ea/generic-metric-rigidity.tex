@@ -35,6 +35,8 @@
 The pullback of the Euclidean metric records the inner products of the first derivatives of a smooth map. We prove that on an open dense set it determines the entire map up to a Euclidean motion whenever the target dimension is smaller than the number of independent metric coefficients. A differential identity for the metric constrains the Hessians of every map inducing it. An explicit polynomial graph shows that every component of a map with the same metric must locally be an affine combination of the original components. First and second derivatives then determine a single motion on the connected source.
 \end{abstract}
 
+Gromov conjectured that, for~$q<n(n+1)/2$, the map induced by~$f\mapsto f^*\delta$ on the space of smooth maps modulo Euclidean motions is injective on an open dense subset~\cite[p.~132]{Gromov}. The theorem below gives uniqueness against every smooth comparison map whenever the reference map belongs to an open dense set.
+
 \begin{maintheorem}
 Let~$V$ be a connected, second-countable smooth manifold without boundary, of dimension~$n\ge2$, and let~$1\le q<n(n+1)/2$. There is an open dense subset~$\mathcal O\subset C^\infty(V,\RR^q)$ such that, for every~$f\in\mathcal O$ and every smooth map~$g\colon V\to\RR^q$ satisfying~$g^*\delta=f^*\delta$, there exist~$Q\in O(q)$ and~$b\in\RR^q$ with
 \begin{equation*}
@@ -210,6 +212,7 @@ Let~$q<N$ and write a map into~$\RR^N$ as~$(f,h)$ with~$f$ valued in~$\RR^q$. Th
 Fix~$f\in\mathcal O_q$ and choose~$h$ once so that~$(f,h)\in\mathcal O_N$. For every~$g$ with~$g^*\delta=f^*\delta$, the maps~$(f,h)$ and~$(g,h)$ have the same metric and thus differ by a motion of~$\RR^N$. Their squared chord lengths agree for every pair~$x,y\in V$. Cancelling~$|h(x)-h(y)|^2$ gives~$|f(x)-f(y)|=|g(x)-g(y)|$. Fix~$x_0\in V$. Polarization gives identical pairwise inner products for the two families~$f(x)-f(x_0)$ and~$g(x)-g(x_0)$. Sending each vector of the first family to its partner therefore defines a linear isometry of their spans, since the norm of every finite linear combination is determined by those inner products. Extend orthonormal bases of the two spans to obtain~$Q\in O(q)$ and put~$b=g(x_0)-Qf(x_0)$. Then~$g(x)=Qf(x)+b$ on~$V$.\hfill\qedsymbol
 
 \begin{thebibliography}{9}
+\bibitem{Gromov} Mikhail Gromov, \emph{Isometric immersions of riemannian manifolds}, Ast\'erisque, no.~S131, 1985, pp.~129--133. \href{https://www.numdam.org/item/AST_1985__S131__129_0/}{Numdam}.
 \bibitem{Coste} Michel Coste, \emph{An Introduction to Semialgebraic Geometry}, Institut de recherche math\'ematique de Rennes, October 2002. \href{https://perso.univ-rennes1.fr/michel.coste/polyens/SAG.pdf}{Author's text}.
 \bibitem{Hirsch} Morris W. Hirsch, \emph{Differential Topology}, Graduate Texts in Mathematics, vol.~33, Springer-Verlag, New York, 1976. \href{https://doi.org/10.1007/978-1-4684-9449-5}{doi:10.1007/978-1-4684-9449-5}.
 \end{thebibliography}
