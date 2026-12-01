@@ -29,3 +29,4 @@ public import GenericRigidity.Topology.ParametricAvoidance
 public import GenericRigidity.Topology.LocallyFiniteApproximation
 public import GenericRigidity.Topology.TaylorPerturbation
 public import GenericRigidity.Topology.TaylorTranslation
+public import GenericRigidity.BridgeLocalRigidity
