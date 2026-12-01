@@ -21,12 +21,13 @@
   "failure_exit": 100,
   "failure_reason": "Ubuntu latexmk/libcdt-dev download resource/connection errors after successful proof and axiom steps",
   "rerun_requested": true,
-  "rerun_status": "pending; no success claim",
+  "rerun_status": "attempt2 completed success; see external-full-proof-ci-retry.json",
   "semantic_reviews": [
     "stage7-full-candidate-local-review-ordinary.md",
     "stage7-full-candidate-closed-review-scalar.md",
     "stage7-external-target-review-metric.md",
     "stage7-strong-assembly-review-root.md"
   ],
-  "scope": "Full original formal statement proved and transitively audited at this external fixed revision; whole workflow not green on attempt1."
+  "scope": "Full original formal statement proved and transitively audited at this external fixed revision; whole workflow not green on attempt1.",
+  "latest_status_observed_at_utc": "2026-12-01T15:02:07.329135+00:00"
 }

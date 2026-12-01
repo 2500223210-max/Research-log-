@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-01T15:02:07.329135+00:00",
+  "head": "41e121dbb693b65a8377162a401e41d55344b7ea",
+  "tree": "47e840055c27288f5fdf600ad90a464a56882560",
+  "run_id": 46672717427,
+  "attempt": 1,
+  "job_id": 142732053379,
+  "status": "completed",
+  "conclusion": "success",
+  "lake_build_exit": 0,
+  "lake_build_jobs": 6566,
+  "axiom_audit_exit": 0,
+  "project_declarations": 2695,
+  "project_modules": 158,
+  "axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "blueprint_linked_declarations_checked": 69,
+  "blueprint_web_and_print": "success",
+  "artifact_id": 15502121398,
+  "artifact_zip_sha256": "953c8fac1142d2065b9be7a9ed7b1aeddcbb6be893b6696b55b169df412ea44d",
+  "lean_version": "4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+}

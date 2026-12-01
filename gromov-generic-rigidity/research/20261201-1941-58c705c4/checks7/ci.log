@@ -1,0 +1,1611 @@
+﻿2026-12-01T14:54:10.4820337Z Current runner version: '2.338.2'
+2026-12-01T14:54:10.4842479Z ##[group]Runner Image Provisioner
+2026-12-01T14:54:10.4843355Z Hosted Compute Agent
+2026-12-01T14:54:10.4843859Z Version: 20261111.635
+2026-12-01T14:54:10.4844420Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T14:54:10.4845007Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T14:54:10.4845532Z Worker ID: {f622d588-55a7-4c57-9d00-029527e4b7fd}
+2026-12-01T14:54:10.4846172Z Region: westus2
+2026-12-01T14:54:10.4846620Z Cloud: Azure
+2026-12-01T14:54:10.4847080Z ##[endgroup]
+2026-12-01T14:54:10.4848241Z ##[group]Operating System
+2026-12-01T14:54:10.4848760Z Ubuntu
+2026-12-01T14:54:10.4849289Z 26.04.1
+2026-12-01T14:54:10.4849742Z LTS
+2026-12-01T14:54:10.4850379Z ##[endgroup]
+2026-12-01T14:54:10.4850840Z ##[group]Runner Image
+2026-12-01T14:54:10.4851322Z Image: ubuntu-26.04
+2026-12-01T14:54:10.4851841Z Version: 20261122.9.1
+2026-12-01T14:54:10.4852865Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T14:54:10.4854114Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T14:54:10.4854872Z ##[endgroup]
+2026-12-01T14:54:10.4855862Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T14:54:10.4857412Z Contents: read
+2026-12-01T14:54:10.4857961Z Metadata: read
+2026-12-01T14:54:10.4858417Z ##[endgroup]
+2026-12-01T14:54:10.4860425Z Secret source: Actions
+2026-12-01T14:54:10.4861297Z Cache mode: write
+2026-12-01T14:54:10.4861854Z Prepare workflow directory
+2026-12-01T14:54:10.5134974Z Prepare all required actions
+2026-12-01T14:54:10.5215163Z Getting action download info
+2026-12-01T14:54:10.9719008Z Download action repository 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-01T14:54:11.1239394Z Download action repository 'leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-01T14:54:11.3054474Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T14:54:11.5631530Z Getting action download info
+2026-12-01T14:54:11.7944880Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-01T14:54:12.0574285Z Complete job name: verify
+2026-12-01T14:54:12.1605372Z ##[group]Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+2026-12-01T14:54:12.1606909Z with:
+2026-12-01T14:54:12.1607687Z   persist-credentials: false
+2026-12-01T14:54:12.1608648Z   repository: 2500223210-max/Research-log-
+2026-12-01T14:54:12.1617000Z   token: ***
+2026-12-01T14:54:12.1617778Z   ssh-strict: true
+2026-12-01T14:54:12.1618580Z   ssh-user: git
+2026-12-01T14:54:12.1619339Z   clean: true
+2026-12-01T14:54:12.1620244Z   sparse-checkout-cone-mode: true
+2026-12-01T14:54:12.1621326Z   fetch-depth: 1
+2026-12-01T14:54:12.1622094Z   fetch-tags: false
+2026-12-01T14:54:12.1622925Z   show-progress: true
+2026-12-01T14:54:12.1623736Z   lfs: false
+2026-12-01T14:54:12.1624486Z   submodules: false
+2026-12-01T14:54:12.1625322Z   set-safe-directory: true
+2026-12-01T14:54:12.1626216Z   allow-unsafe-pr-checkout: false
+2026-12-01T14:54:12.1627433Z ##[endgroup]
+2026-12-01T14:54:12.5731863Z Syncing repository: 2500223210-max/Research-log-
+2026-12-01T14:54:12.5735569Z ##[group]Getting Git version info
+2026-12-01T14:54:12.5737297Z Working directory is '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:54:12.5740179Z [command]/usr/bin/git version
+2026-12-01T14:54:12.5808050Z git version 2.56.1
+2026-12-01T14:54:12.5826711Z ##[endgroup]
+2026-12-01T14:54:12.5840659Z Temporarily overriding HOME='/home/runner/work/_temp/af375b03-4def-494e-a63f-18bac798d692' before making global git config changes
+2026-12-01T14:54:12.5845422Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:54:12.5849141Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:54:12.6933021Z Deleting the contents of '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:54:12.6936791Z ##[group]Initializing the repository
+2026-12-01T14:54:12.6941354Z [command]/usr/bin/git init /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:54:12.7085162Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T14:54:12.7088096Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T14:54:12.7090746Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T14:54:12.7092767Z hint: call:
+2026-12-01T14:54:12.7094078Z hint:
+2026-12-01T14:54:12.7095295Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T14:54:12.7096410Z hint:
+2026-12-01T14:54:12.7097473Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T14:54:12.7099091Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T14:54:12.7103921Z hint:
+2026-12-01T14:54:12.7104999Z hint: 	git branch -m <name>
+2026-12-01T14:54:12.7106171Z hint:
+2026-12-01T14:54:12.7107739Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T14:54:12.7110537Z Initialized empty Git repository in /home/runner/work/Research-log-/Research-log-/.git/
+2026-12-01T14:54:12.7114436Z [command]/usr/bin/git remote add origin https://github.com/2500223210-max/Research-log-
+2026-12-01T14:54:12.7197613Z ##[endgroup]
+2026-12-01T14:54:12.7199682Z ##[group]Disabling automatic garbage collection
+2026-12-01T14:54:12.7201541Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T14:54:12.7243080Z ##[endgroup]
+2026-12-01T14:54:12.7245145Z ##[group]Setting up auth
+2026-12-01T14:54:12.7248636Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:54:12.7287000Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:54:12.8523766Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:54:12.8554879Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:54:12.8806350Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:54:12.8840901Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:54:12.9086074Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T14:54:12.9124666Z ##[endgroup]
+2026-12-01T14:54:12.9126592Z ##[group]Fetching the repository
+2026-12-01T14:54:12.9133345Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +41e121dbb693b65a8377162a401e41d55344b7ea:refs/remotes/origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:54:14.2899857Z From https://github.com/2500223210-max/Research-log-
+2026-12-01T14:54:14.2901615Z  * [new ref]         41e121dbb693b65a8377162a401e41d55344b7ea -> origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:54:14.2905686Z ##[endgroup]
+2026-12-01T14:54:14.2906111Z ##[group]Determining the checkout info
+2026-12-01T14:54:14.2906615Z ##[endgroup]
+2026-12-01T14:54:14.2911063Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T14:54:14.2970321Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T14:54:14.3000802Z ##[group]Checking out the ref
+2026-12-01T14:54:14.3004012Z [command]/usr/bin/git checkout --progress --force -B lean-jet-check-20261201-1941-58c705c4 refs/remotes/origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:54:14.6482264Z Switched to a new branch 'lean-jet-check-20261201-1941-58c705c4'
+2026-12-01T14:54:14.6485105Z branch 'lean-jet-check-20261201-1941-58c705c4' set up to track 'origin/lean-jet-check-20261201-1941-58c705c4'.
+2026-12-01T14:54:14.6499818Z ##[endgroup]
+2026-12-01T14:54:14.6546248Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T14:54:14.6569650Z 41e121dbb693b65a8377162a401e41d55344b7ea
+2026-12-01T14:54:14.6578582Z ##[group]Removing auth
+2026-12-01T14:54:14.6582445Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:54:14.6612157Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:54:14.6864798Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:54:14.6887316Z http.https://github.com/.extraheader
+2026-12-01T14:54:14.6894302Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T14:54:14.6924627Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:54:14.7169482Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:54:14.7198332Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:54:14.7439652Z ##[endgroup]
+2026-12-01T14:54:14.7872451Z ##[group]Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+2026-12-01T14:54:14.7872850Z with:
+2026-12-01T14:54:14.7873131Z   lake-package-directory: gromov-generic-rigidity/lean
+2026-12-01T14:54:14.7873445Z   auto-config: false
+2026-12-01T14:54:14.7873667Z   build: false
+2026-12-01T14:54:14.7873931Z   test: false
+2026-12-01T14:54:14.7874168Z   lint: false
+2026-12-01T14:54:14.7874402Z   use-mathlib-cache: false
+2026-12-01T14:54:14.7874663Z   use-github-cache: false
+2026-12-01T14:54:14.7874894Z   mk_all-check: false
+2026-12-01T14:54:14.7875131Z   check-reservoir-eligibility: false
+2026-12-01T14:54:14.7875387Z   leanchecker: false
+2026-12-01T14:54:14.7875603Z   lean4checker: false
+2026-12-01T14:54:14.7875815Z   nanoda: false
+2026-12-01T14:54:14.7876028Z   nanoda-allow-sorry: true
+2026-12-01T14:54:14.7876261Z   axiom-audit: false
+2026-12-01T14:54:14.7876540Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-01T14:54:14.7876891Z   reinstall-transient-toolchain: false
+2026-12-01T14:54:14.7877164Z ##[endgroup]
+2026-12-01T14:54:14.7933733Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-01T14:54:14.7976020Z ##[group]Run : Install Elan
+2026-12-01T14:54:14.7976388Z [36;1m: Install Elan[0m
+2026-12-01T14:54:14.7976679Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-01T14:54:14.8013411Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:54:14.8013794Z ##[endgroup]
+2026-12-01T14:54:14.8128464Z ##[group]Elan Installation Output
+2026-12-01T14:54:14.8709765Z info: downloading installer
+2026-12-01T14:54:15.2435302Z info: downloading https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+2026-12-01T14:54:21.4580576Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0
+2026-12-01T14:54:29.8191362Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:54:29.8581049Z Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+2026-12-01T14:54:29.8618572Z ##[endgroup]
+2026-12-01T14:54:29.8618791Z 
+2026-12-01T14:54:29.8638345Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=15070]
+2026-12-01T14:54:29.8641743Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-01T14:54:29.8661690Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.8668136Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-01T14:54:29.8752082Z ##[group]Run : Configure Lean Action
+2026-12-01T14:54:29.8752495Z [36;1m: Configure Lean Action[0m
+2026-12-01T14:54:29.8752870Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-01T14:54:29.8786799Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:54:29.8787100Z env:
+2026-12-01T14:54:29.8787280Z   AUTO_CONFIG: false
+2026-12-01T14:54:29.8787500Z   BUILD: false
+2026-12-01T14:54:29.8787674Z   TEST: false
+2026-12-01T14:54:29.8787833Z   LINT: false
+2026-12-01T14:54:29.8787995Z ##[endgroup]
+2026-12-01T14:54:29.8902298Z ##[group]Configure lean-action
+2026-12-01T14:54:29.8982914Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=31]
+2026-12-01T14:54:29.8985207Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-01T14:54:29.9015087Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9017956Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-01T14:54:29.9021185Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9022697Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-01T14:54:29.9025840Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9027338Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-01T14:54:29.9048534Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9069818Z ##[start-action display=build 2500223210-max/Research-log-;id=__leanprover_lean-action.build]
+2026-12-01T14:54:29.9073908Z ##[end-action id=__leanprover_lean-action.build;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9076588Z ##[start-action display=test 2500223210-max/Research-log-;id=__leanprover_lean-action.test]
+2026-12-01T14:54:29.9080235Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9082428Z ##[start-action display=lint 2500223210-max/Research-log-;id=__leanprover_lean-action.lint]
+2026-12-01T14:54:29.9085889Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9087585Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-01T14:54:29.9095897Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9097537Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-01T14:54:29.9100678Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9102730Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-01T14:54:29.9106594Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9108282Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-01T14:54:29.9111166Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9113105Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-01T14:54:29.9115739Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:54:29.9252116Z ##[group]Run lean --version
+2026-12-01T14:54:29.9252508Z [36;1mlean --version[0m
+2026-12-01T14:54:29.9253038Z [36;1mpython3 scripts/get_mathlib_cache.py[0m
+2026-12-01T14:54:29.9285267Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:54:29.9285503Z ##[endgroup]
+2026-12-01T14:54:29.9699543Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:54:30.0040718Z Fetching the pinned cache for 106 direct Mathlib imports
+2026-12-01T14:54:30.0398792Z info: mathlib: materializing new dependency
+2026-12-01T14:54:30.0757610Z info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4
+2026-12-01T14:54:32.4048754Z info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+2026-12-01T14:54:43.9212833Z info: plausible: materializing new dependency
+2026-12-01T14:54:44.0816499Z info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+2026-12-01T14:54:44.5821417Z info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+2026-12-01T14:54:45.5557677Z info: LeanSearchClient: materializing new dependency
+2026-12-01T14:54:45.7231595Z info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+2026-12-01T14:54:46.1322956Z info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+2026-12-01T14:54:46.9947712Z info: importGraph: materializing new dependency
+2026-12-01T14:54:47.0511612Z info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+2026-12-01T14:54:47.5913599Z info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+2026-12-01T14:54:48.8545042Z info: proofwidgets: materializing new dependency
+2026-12-01T14:54:49.0728153Z info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+2026-12-01T14:54:49.7098267Z info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+2026-12-01T14:54:51.0972709Z info: aesop: materializing new dependency
+2026-12-01T14:54:51.1195943Z info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+2026-12-01T14:54:51.8536328Z info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+2026-12-01T14:54:53.2646401Z info: Qq: materializing new dependency
+2026-12-01T14:54:53.2845447Z info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+2026-12-01T14:54:53.5968200Z info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+2026-12-01T14:54:54.1656014Z info: batteries: materializing new dependency
+2026-12-01T14:54:54.1833568Z info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+2026-12-01T14:54:54.8830811Z info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+2026-12-01T14:54:55.8597278Z info: Cli: materializing new dependency
+2026-12-01T14:54:55.8809144Z info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+2026-12-01T14:54:56.2306868Z info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+2026-12-01T14:54:57.4391368Z ✔ [3/62] Built Cache.Cli (234ms)
+2026-12-01T14:54:57.4451142Z ✔ [5/62] Built Cache.Lean (290ms)
+2026-12-01T14:54:57.6376983Z ✔ [9/62] Built Cache.Cli:c.o (198ms)
+2026-12-01T14:54:57.6377604Z ✔ [10/62] Built Cache.Lean:c.o (214ms)
+2026-12-01T14:54:57.7391465Z ✔ [11/62] Built Cache.Env (327ms)
+2026-12-01T14:54:57.9383023Z ✔ [13/62] Built Cache.Env:c.o (179ms)
+2026-12-01T14:54:58.0411741Z ✔ [14/62] Built Cache.Infra (293ms)
+2026-12-01T14:54:58.2387811Z ✔ [16/62] Built Batteries.Tactic.OpenPrivate (794ms)
+2026-12-01T14:54:58.2411015Z ✔ [18/62] Built Cache.Infra:c.o (186ms)
+2026-12-01T14:54:58.4405008Z ✔ [19/62] Built Cache.Location (418ms)
+2026-12-01T14:54:58.7411650Z ✔ [21/62] Built Cache.Location:c.o (280ms)
+2026-12-01T14:54:59.2416689Z ✔ [22/62] Built Batteries.Tactic.OpenPrivate:c.o (1.1s)
+2026-12-01T14:54:59.3418574Z ✔ [23/62] Built Cache.IO (1.1s)
+2026-12-01T14:54:59.7481422Z ✔ [25/62] Built Cache.Hashing (430ms)
+2026-12-01T14:55:00.4462218Z ✔ [27/62] Built Cache.Hashing:c.o (659ms)
+2026-12-01T14:55:00.8457246Z ✔ [28/62] Built Cache.IO:c.o (1.5s)
+2026-12-01T14:55:01.2462768Z ✔ [29/62] Built Cache.Requests (1.4s)
+2026-12-01T14:55:01.4461384Z ✔ [31/62] Built Cache.Marker (257ms)
+2026-12-01T14:55:01.6471320Z ✔ [33/62] Built Cache.Marker:c.o (184ms)
+2026-12-01T14:55:02.0485357Z ✔ [34/62] Built Cache.Upload.Curl (571ms)
+2026-12-01T14:55:02.1492285Z ✔ [36/62] Built Cache.Upload.Rclone (680ms)
+2026-12-01T14:55:02.1520915Z ✔ [38/62] Built Cache.Query (529ms)
+2026-12-01T14:55:02.2511755Z ✔ [40/62] Built Cache.Upload.Curl:c.o (265ms)
+2026-12-01T14:55:02.4491335Z ✔ [41/62] Built Cache.Upload.Rclone:c.o (275ms)
+2026-12-01T14:55:02.6501197Z ✔ [42/62] Built Cache.Upload.Azure (476ms)
+2026-12-01T14:55:02.7501413Z ✔ [44/62] Built Cache.Query:c.o (297ms)
+2026-12-01T14:55:02.8511410Z ✔ [45/62] Built Cache.Upload.S3 (554ms)
+2026-12-01T14:55:02.8540827Z ✔ [47/62] Built Cache.Upload.Azure:c.o (151ms)
+2026-12-01T14:55:03.1500292Z ✔ [48/62] Built Cache.Upload.S3:c.o (337ms)
+2026-12-01T14:55:03.2501968Z ✔ [49/62] Built Cache.Warning (613ms)
+2026-12-01T14:55:03.3511449Z ✔ [51/62] Built Cache.Upload.Defs (411ms)
+2026-12-01T14:55:03.5496518Z ✔ [53/62] Built Cache.Upload.Defs:c.o (200ms)
+2026-12-01T14:55:03.6500948Z ✔ [54/62] Built Cache.Upload (335ms)
+2026-12-01T14:55:03.6510732Z ✔ [56/62] Built Cache.Warning:c.o (379ms)
+2026-12-01T14:55:03.7502853Z ✔ [57/62] Built Cache.Upload:c.o (126ms)
+2026-12-01T14:55:04.1507028Z ✔ [58/62] Built Cache.Requests:c.o (2.0s)
+2026-12-01T14:55:04.3510514Z ✔ [59/62] Built Cache.Main (678ms)
+2026-12-01T14:55:05.0519265Z ✔ [61/62] Built Cache.Main:c.o (727ms)
+2026-12-01T14:55:05.6556263Z ✔ [62/62] Built cache:exe (563ms)
+2026-12-01T14:55:08.0809320Z Note: curl 8.18 runs parallel downloads without retries.
+2026-12-01T14:55:08.0809770Z Current branch: HEAD
+2026-12-01T14:55:08.0810277Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-12-01T14:55:08.0812522Z Attempting to download 3121 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+2026-12-01T14:55:08.1809012Z 
+2026-12-01T14:55:08.2813076Z Downloaded: 1 file(s) [attempted 1/3121 = 0%, 1342 KB/s]
+2026-12-01T14:55:08.3835284Z Downloaded: 169 file(s) [attempted 169/3121 = 5%, 1247 KB/s]
+2026-12-01T14:55:08.4931112Z Downloaded: 355 file(s) [attempted 355/3121 = 11%, 2048 KB/s]
+2026-12-01T14:55:08.6060958Z Downloaded: 531 file(s) [attempted 531/3121 = 17%, 3518 KB/s]
+2026-12-01T14:55:08.7143914Z Downloaded: 558 file(s) [attempted 558/3121 = 17%, 1707 KB/s]
+2026-12-01T14:55:08.8142794Z Downloaded: 729 file(s) [attempted 729/3121 = 23%, 7220 KB/s]
+2026-12-01T14:55:08.9163972Z Downloaded: 901 file(s) [attempted 901/3121 = 28%, 3271 KB/s]
+2026-12-01T14:55:09.0206738Z Downloaded: 1070 file(s) [attempted 1070/3121 = 34%, 4849 KB/s]
+2026-12-01T14:55:09.1221042Z Downloaded: 1250 file(s) [attempted 1250/3121 = 40%, 1643 KB/s]
+2026-12-01T14:55:09.2265683Z Downloaded: 1422 file(s) [attempted 1422/3121 = 45%, 2681 KB/s]
+2026-12-01T14:55:09.3294222Z Downloaded: 1614 file(s) [attempted 1614/3121 = 51%, 218 KB/s]
+2026-12-01T14:55:09.4407176Z Downloaded: 1748 file(s) [attempted 1748/3121 = 56%, 1344 KB/s]
+2026-12-01T14:55:09.5388073Z Downloaded: 1907 file(s) [attempted 1907/3121 = 61%, 6888 KB/s]
+2026-12-01T14:55:09.6493805Z Downloaded: 2074 file(s) [attempted 2074/3121 = 66%, 975 KB/s]
+2026-12-01T14:55:09.7639325Z Downloaded: 2190 file(s) [attempted 2190/3121 = 70%, 796 KB/s]
+2026-12-01T14:55:09.8664940Z Downloaded: 2292 file(s) [attempted 2292/3121 = 73%, 197 KB/s]
+2026-12-01T14:55:09.9691393Z Downloaded: 2390 file(s) [attempted 2390/3121 = 76%, 221 KB/s]
+2026-12-01T14:55:10.0712041Z Downloaded: 2519 file(s) [attempted 2519/3121 = 80%, 644 KB/s]
+2026-12-01T14:55:10.1739796Z Downloaded: 2640 file(s) [attempted 2640/3121 = 84%, 790 KB/s]
+2026-12-01T14:55:10.2790445Z Downloaded: 2735 file(s) [attempted 2735/3121 = 87%, 410 KB/s]
+2026-12-01T14:55:10.3806840Z Downloaded: 2833 file(s) [attempted 2833/3121 = 90%, 1281 KB/s]
+2026-12-01T14:55:10.4941025Z Downloaded: 2922 file(s) [attempted 2922/3121 = 93%, 391 KB/s]
+2026-12-01T14:55:10.5909394Z Downloaded: 2988 file(s) [attempted 2988/3121 = 95%, 1356 KB/s]
+2026-12-01T14:55:10.5915193Z Downloaded: 3121 file(s) [attempted 3121/3121 = 100%, 1356 KB/s]
+2026-12-01T14:55:10.5917602Z Still decompressing downloaded files...
+2026-12-01T14:55:16.9911113Z Decompressed 3121 file(s)
+2026-12-01T14:55:16.9911527Z Already decompressed 3121 file(s)
+2026-12-01T14:55:17.0585557Z ##[group]Run lake build
+2026-12-01T14:55:17.0585808Z [36;1mlake build[0m
+2026-12-01T14:55:17.0616354Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:55:17.0616586Z ##[endgroup]
+2026-12-01T14:55:19.2631542Z ✔ [5843/5863] Built GenericRigidity.ScalarWeights (994ms)
+2026-12-01T14:55:20.7687006Z ✔ [5846/5863] Built GenericRigidity.Jets.Basic (1.8s)
+2026-12-01T14:55:21.0701887Z ✔ [5847/5881] Built GenericRigidity.Topology.Defs (2.1s)
+2026-12-01T14:55:21.2699650Z ✔ [5854/5885] Built GenericRigidity.Congruence (2.3s)
+2026-12-01T14:55:21.3694802Z ℹ [5875/5913] Built GenericRigidity.Reuse (2.1s)
+2026-12-01T14:55:21.3721356Z info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+2026-12-01T14:55:21.3722551Z   [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+2026-12-01T14:55:21.3723465Z   (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+2026-12-01T14:55:21.3724563Z info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+2026-12-01T14:55:21.3725774Z   [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+2026-12-01T14:55:21.3727016Z   {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+2026-12-01T14:55:21.3727636Z   iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+2026-12-01T14:55:21.3728680Z info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+2026-12-01T14:55:21.3729843Z   {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+2026-12-01T14:55:21.3730953Z   [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+2026-12-01T14:55:21.3731662Z   (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+2026-12-01T14:55:21.3732331Z   iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+2026-12-01T14:55:21.3733535Z info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+2026-12-01T14:55:21.3734696Z   {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+2026-12-01T14:55:21.3735424Z   (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+2026-12-01T14:55:21.3736011Z   ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+2026-12-01T14:55:21.3736973Z info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+2026-12-01T14:55:21.3738099Z   {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+2026-12-01T14:55:21.3739015Z   {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+2026-12-01T14:55:21.3740734Z   [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+2026-12-01T14:55:21.3742209Z   {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+2026-12-01T14:55:21.3743004Z   {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+2026-12-01T14:55:21.3743679Z   ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+2026-12-01T14:55:21.3744827Z info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+2026-12-01T14:55:21.3770886Z   {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+2026-12-01T14:55:21.3801256Z   [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+2026-12-01T14:55:21.3830589Z   (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+2026-12-01T14:55:21.3860917Z info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+2026-12-01T14:55:21.3862282Z   [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+2026-12-01T14:55:21.3863146Z   {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+2026-12-01T14:55:21.3863863Z   ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+2026-12-01T14:55:21.3864995Z info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+2026-12-01T14:55:21.3866071Z   {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+2026-12-01T14:55:21.3867113Z info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+2026-12-01T14:55:21.3868355Z   [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+2026-12-01T14:55:21.3869157Z   (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+2026-12-01T14:55:22.4732026Z ✔ [5901/6033] Built GenericRigidity.Jets.Dimension (1.1s)
+2026-12-01T14:55:23.3881487Z ✔ [6078/6125] Built GenericRigidity.Pullback (2.6s)
+2026-12-01T14:55:23.6813035Z ✔ [6079/6125] Built GenericRigidity.Topology.Basic (2.6s)
+2026-12-01T14:55:24.3821314Z ✔ [6084/6131] Built GenericRigidity.Jets.Taylor (3.1s)
+2026-12-01T14:55:24.8851535Z ✔ [6087/6131] Built GenericRigidity.Gluing.DenseDerivative (2.4s)
+2026-12-01T14:55:26.5870174Z ✔ [6088/6133] Built GenericRigidity.Statement (2.0s)
+2026-12-01T14:55:26.6901441Z ✔ [6093/6143] Built GenericRigidity.ScalarModel (3.4s)
+2026-12-01T14:55:27.6931503Z ✔ [6234/6339] Built GenericRigidity.Jets.PolynomialDetermination (3.3s)
+2026-12-01T14:55:28.0921340Z ✔ [6235/6389] Built GenericRigidity.Jets.Metric (3.2s)
+2026-12-01T14:55:28.6071624Z ✔ [6240/6393] Built GenericRigidity.Exceptional.DenseNonvanishing (1.0s)
+2026-12-01T14:55:29.3034849Z ✔ [6245/6393] Built GenericRigidity.Exceptional.PolynomialSymbol (2.5s)
+2026-12-01T14:55:29.8061244Z ✔ [6246/6393] Built GenericRigidity.Local.JetElimination (2.1s)
+2026-12-01T14:55:30.7081544Z ✔ [6247/6393] Built GenericRigidity.Globalization.MotionDerivatives (2.6s)
+2026-12-01T14:55:31.0151711Z ✔ [6248/6393] Built GenericRigidity.Globalization.DenseConstancy (2.4s)
+2026-12-01T14:55:31.6151294Z ✔ [6249/6393] Built GenericRigidity.ScalarJet (2.2s)
+2026-12-01T14:55:32.9241463Z ✔ [6250/6393] Built GenericRigidity.Exceptional.PolynomialDescent (1.9s)
+2026-12-01T14:55:33.6271412Z ✔ [6251/6393] Built GenericRigidity.Jets.Truncation (2.0s)
+2026-12-01T14:55:34.4301309Z ✔ [6260/6393] Built GenericRigidity.Pullback.Coordinates (3.8s)
+2026-12-01T14:55:35.1331235Z ✔ [6264/6405] Built GenericRigidity.Exceptional.TotalDerivative (5.3s)
+2026-12-01T14:55:35.3341835Z ✔ [6266/6405] Built GenericRigidity.Jets.PolynomialRelation (2.4s)
+2026-12-01T14:55:36.1364157Z ✔ [6268/6405] Built GenericRigidity.Jets.SmoothJet (2.5s)
+2026-12-01T14:55:37.5462579Z ✔ [6269/6405] Built GenericRigidity.Local.PencilPolynomial (3.1s)
+2026-12-01T14:55:38.2521396Z ✔ [6270/6405] Built GenericRigidity.Exceptional.AugmentedSymbol (2.2s)
+2026-12-01T14:55:38.3511292Z ✔ [6271/6405] Built GenericRigidity.Local.PolynomialRank (3.2s)
+2026-12-01T14:55:38.4533455Z ✔ [6272/6405] Built GenericRigidity.Globalization.Frames (3.1s)
+2026-12-01T14:55:39.5556533Z ✔ [6273/6405] Built GenericRigidity.Local.KernelTransfer (2.0s)
+2026-12-01T14:55:40.9605023Z ✔ [6279/6405] Built GenericRigidity.Local.ScalarToVector (2.5s)
+2026-12-01T14:55:41.2647750Z ✔ [6284/6405] Built GenericRigidity.Local.CoefficientConstancy (2.9s)
+2026-12-01T14:55:41.3649813Z ✔ [6285/6405] Built GenericRigidity.Local.Orthogonality (3.1s)
+2026-12-01T14:55:43.3751462Z ✔ [6287/6405] Built GenericRigidity.Jets.RelationDerivative (2.0s)
+2026-12-01T14:55:43.4742084Z ✔ [6290/6405] Built GenericRigidity.Exceptional.PolynomialBadSet (2.4s)
+2026-12-01T14:55:43.7851592Z ✔ [6291/6405] Built GenericRigidity.GraphDerivatives (4.2s)
+2026-12-01T14:55:45.1862076Z ✔ [6292/6405] Built GenericRigidity.Exceptional.AlgebraicClosureDimension (3.0s)
+2026-12-01T14:55:46.5911518Z ✔ [6293/6405] Built GenericRigidity.Jets.SmoothMetric (3.2s)
+2026-12-01T14:55:47.3911628Z ✔ [6294/6405] Built GenericRigidity.Local.PencilClearing (2.2s)
+2026-12-01T14:55:47.6949414Z ✔ [6295/6405] Built GenericRigidity.Jets.TotalDerivative (4.3s)
+2026-12-01T14:55:48.5942322Z ✔ [6296/6405] Built GenericRigidity.Exceptional.HighestOrderBlock (4.9s)
+2026-12-01T14:55:48.6944608Z ✔ [6301/6505] Built GenericRigidity.Jets.JointPolynomial (2.2s)
+2026-12-01T14:55:49.6991529Z ✔ [6310/6505] Built GenericRigidity.Local.SpanningNeighborhood (1.0s)
+2026-12-01T14:55:49.9971460Z ✔ [6311/6505] Built GenericRigidity.Globalization.GlobalMotion (2.6s)
+2026-12-01T14:55:51.1021535Z ✔ [6312/6505] Built GenericRigidity.Exceptional.AvoidanceOpenness (2.3s)
+2026-12-01T14:55:51.3111639Z ✔ [6313/6505] Built GenericRigidity.Local.OrdinaryToWord (2.6s)
+2026-12-01T14:55:52.0151786Z ✔ [6314/6505] Built GenericRigidity.Exceptional.Rank (1.0s)
+2026-12-01T14:55:52.5211518Z ✔ [6315/6505] Built GenericRigidity.Exceptional.MatrixRankDimension (2.8s)
+2026-12-01T14:55:53.6244190Z ✔ [6316/6505] Built GenericRigidity.Exceptional.JetAmbientDimension (1.6s)
+2026-12-01T14:55:53.7271660Z ✔ [6317/6505] Built GenericRigidity.Gluing.DerivativeTransport (2.7s)
+2026-12-01T14:55:54.6294788Z ✔ [6318/6505] Built GenericRigidity.Padding (2.1s)
+2026-12-01T14:55:54.7297394Z ✔ [6319/6505] Built GenericRigidity.Gluing.Frames (3.4s)
+2026-12-01T14:55:55.8362269Z ✔ [6320/6505] Built GenericRigidity.Jets.TopOrderRelation (2.1s)
+2026-12-01T14:55:55.9453295Z ✔ [6321/6505] Built GenericRigidity.Jets.PolynomialDescent (2.2s)
+2026-12-01T14:55:56.5461320Z ⚠ [6322/6505] Built GenericRigidity.Jets.Coordinates (1.9s)
+2026-12-01T14:55:56.5504470Z warning: GenericRigidity/Jets/Coordinates.lean:131:2: Unused tactic linter: `all_goals` can be removed.
+2026-12-01T14:55:56.5510636Z 
+2026-12-01T14:55:56.5511405Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:55:56.6455704Z ✔ [6323/6505] Built GenericRigidity.Jets.MetricLeibniz (1.0s)
+2026-12-01T14:55:57.3471377Z ✔ [6324/6505] Built GenericRigidity.ScalarKernel (1.6s)
+2026-12-01T14:55:58.1471376Z ✔ [6325/6505] Built GenericRigidity.Glue.Frames (2.2s)
+2026-12-01T14:55:58.1480926Z ✔ [6326/6505] Built GenericRigidity.Jets.RelationDimension (1.6s)
+2026-12-01T14:55:59.3500588Z ✔ [6327/6505] Built GenericRigidity.Exceptional.RankDimension (2.7s)
+2026-12-01T14:55:59.4501921Z ✔ [6328/6505] Built GenericRigidity.Jets.MetricPolynomial (2.1s)
+2026-12-01T14:56:01.0631501Z ✔ [6329/6505] Built GenericRigidity.Global.DenseGluing (2.9s)
+2026-12-01T14:56:01.4601591Z ✔ [6330/6505] Built GenericRigidity.Jets.Ordinary (3.3s)
+2026-12-01T14:56:01.8691844Z ✔ [6331/6505] Built GenericRigidity.GraphDimensions (2.3s)
+2026-12-01T14:56:02.2701306Z ✔ [6332/6505] Built GenericRigidity.Algebra.ScalarModel (2.9s)
+2026-12-01T14:56:04.2771536Z ✔ [6333/6505] Built GenericRigidity.Jets.LocalSmoothJet (2.5s)
+2026-12-01T14:56:04.3773539Z ✔ [6351/6566] Built GenericRigidity.Exceptional.CoordinateRelationProducts (2.9s)
+2026-12-01T14:56:05.5940772Z ✔ [6366/6566] Built GenericRigidity.Jets.CriticalSymbol (3.4s)
+2026-12-01T14:56:05.5960909Z ✔ [6367/6566] Built GenericRigidity.GraphConstraints (4.6s)
+2026-12-01T14:56:06.7995701Z ✔ [6368/6566] Built GenericRigidity.Algebra.RowElimination (2.4s)
+2026-12-01T14:56:08.3083262Z ✔ [6369/6566] Built GenericRigidity.Topology.ChartCover (2.7s)
+2026-12-01T14:56:08.4085651Z ✔ [6370/6566] Built GenericRigidity.Exceptional.FiniteMinorCover (4.1s)
+2026-12-01T14:56:08.4110902Z ✔ [6371/6566] Built GenericRigidity.Topology.Neighborhoods (2.8s)
+2026-12-01T14:56:10.5154830Z ✔ [6372/6566] Built GenericRigidity.Topology.ParametricAvoidance (2.1s)
+2026-12-01T14:56:10.9241622Z ✔ [6373/6566] Built GenericRigidity.Topology.TaylorTranslation (2.5s)
+2026-12-01T14:56:11.7231593Z ✔ [6374/6566] Built GenericRigidity.Local.MetricVariation (3.4s)
+2026-12-01T14:56:13.0251658Z ✔ [6375/6566] Built GenericRigidity.Local.FromJets (2.6s)
+2026-12-01T14:56:13.1281566Z ✔ [6376/6566] Built GenericRigidity.Globalization.ChartGluing (2.3s)
+2026-12-01T14:56:14.8353731Z ✔ [6377/6566] Built GenericRigidity.Pullback.Products (8.1s)
+2026-12-01T14:56:15.4371564Z ✔ [6378/6566] Built GenericRigidity.Exceptional.JetTower (3.7s)
+2026-12-01T14:56:15.7364798Z ✔ [6379/6566] Built GenericRigidity.Gluing.ManifoldFrames (2.6s)
+2026-12-01T14:56:16.8391334Z ✔ [6380/6566] Built GenericRigidity.Exceptional.RankJet (3.8s)
+2026-12-01T14:56:17.5431388Z ✔ [6381/6566] Built GenericRigidity.Gluing.LocalToGlobal (2.7s)
+2026-12-01T14:56:18.0469030Z ✔ [6382/6566] Built GenericRigidity.Jets.MetricZeroOrder (2.5s)
+2026-12-01T14:56:18.0480822Z ✔ [6383/6566] Built GenericRigidity.Jets.PolynomialTruncation (2.3s)
+2026-12-01T14:56:19.1531633Z ✔ [6384/6566] Built GenericRigidity.Jets.PolynomialAvoidance (2.3s)
+2026-12-01T14:56:19.3551394Z ✔ [6385/6566] Built GenericRigidity.JetBridges (1.8s)
+2026-12-01T14:56:20.1553074Z ✔ [6386/6566] Built GenericRigidity.Jets.MetricJet (2.1s)
+2026-12-01T14:56:21.9671344Z ✔ [6387/6566] Built GenericRigidity.Jets.FiniteDeterminacy (2.9s)
+2026-12-01T14:56:22.0671431Z ✔ [6388/6566] Built GenericRigidity.Global.FrameFields (4.0s)
+2026-12-01T14:56:22.2706226Z ✔ [6404/6566] Built GenericRigidity.Algebra.ScalarDimension (2.9s)
+2026-12-01T14:56:24.6731655Z ✔ [6416/6566] Built GenericRigidity.Jets.MetricVariation (4.6s)
+2026-12-01T14:56:24.7711607Z ✔ [6420/6566] Built GenericRigidity.Jets.Prolongation (2.7s)
+2026-12-01T14:56:24.9741638Z ✔ [6421/6566] Built GenericRigidity.Exceptional.RelationParameterAvoidance (2.0s)
+2026-12-01T14:56:25.8743598Z ✔ [6422/6566] Built GenericRigidity.Exceptional.AlgebraicProjectionRelations (3.6s)
+2026-12-01T14:56:27.0801312Z ✔ [6423/6566] Built GenericRigidity.Topology.JetConditions (2.3s)
+2026-12-01T14:56:27.9871425Z ✔ [6424/6566] Built GenericRigidity.Topology.Postcompose (2.0s)
+2026-12-01T14:56:28.5841890Z ✔ [6425/6566] Built GenericRigidity.Local.Charts (2.7s)
+2026-12-01T14:56:28.9861271Z ✔ [6426/6566] Built GenericRigidity.GraphPencil (4.2s)
+2026-12-01T14:56:29.2871228Z ✔ [6427/6566] Built GenericRigidity.Globalization (2.2s)
+2026-12-01T14:56:31.1902864Z ✔ [6428/6566] Built GenericRigidity.Exceptional.RankFrameBridge (2.2s)
+2026-12-01T14:56:31.3921318Z ✔ [6429/6566] Built GenericRigidity.Exceptional.ChartBadSet (2.8s)
+2026-12-01T14:56:31.6936596Z ✔ [6430/6566] Built GenericRigidity.Gluing.GlobalMotion (2.4s)
+2026-12-01T14:56:33.1971678Z ✔ [6433/6566] Built GenericRigidity.Jets.CriticalTruncation (2.0s)
+2026-12-01T14:56:34.2981505Z ✔ [6447/6566] Built GenericRigidity.Pullback.Projection (6.3s)
+2026-12-01T14:56:35.9081414Z ✔ [6449/6566] Built GenericRigidity.Algebra.FiniteJetKernel (4.2s)
+2026-12-01T14:56:37.6111583Z ✔ [6450/6566] Built GenericRigidity.Jets.SmoothCoordinates (3.3s)
+2026-12-01T14:56:39.2201575Z ✔ [6451/6566] Built GenericRigidity.Jets.MetricSymbol (6.0s)
+2026-12-01T14:56:42.3258239Z ✔ [6452/6566] Built GenericRigidity.Exceptional.AlgebraicChartDimension (3.1s)
+2026-12-01T14:56:42.5373063Z ✔ [6453/6566] Built GenericRigidity.ScalarSmoothJet (4.9s)
+2026-12-01T14:56:42.5374003Z ✔ [6454/6566] Built GenericRigidity.Local.ProlongedElimination (6.7s)
+2026-12-01T14:56:42.5375002Z ✔ [6455/6566] Built GenericRigidity.Algebra.GraphGeometry (11s)
+2026-12-01T14:56:44.8451497Z ✔ [6456/6566] Built GenericRigidity.Topology.OrdinaryJets (2.4s)
+2026-12-01T14:56:45.2451614Z ✔ [6457/6566] Built GenericRigidity.Topology.LocallyFiniteApproximation (2.8s)
+2026-12-01T14:56:45.5451570Z ✔ [6458/6566] Built GenericRigidity.Topology.CompactPerturbation (3.0s)
+2026-12-01T14:56:45.7461530Z ✔ [6459/6566] Built GenericRigidity.Exceptional.PolynomialImageRelations (3.5s)
+2026-12-01T14:56:47.0501951Z ✔ [6469/6566] Built GenericRigidity.Topology.Projection (2.2s)
+2026-12-01T14:56:47.3511321Z ✔ [6474/6566] Built GenericRigidity.Local.OrdinaryRigidity (2.1s)
+2026-12-01T14:56:47.6499004Z ✔ [6475/6566] Built GenericRigidity.Gluing.FromOrdinaryJets (1.9s)
+2026-12-01T14:56:47.7521505Z ✔ [6476/6566] Built GenericRigidity.Exceptional.ChartAvoidanceSet (2.2s)
+2026-12-01T14:56:49.2561252Z ✔ [6477/6566] Built GenericRigidity.Jets.PrimaryAdapter (1.9s)
+2026-12-01T14:56:50.2631399Z ✔ [6478/6566] Built GenericRigidity.Jets.JetCongruence (2.5s)
+2026-12-01T14:56:50.4651557Z ✔ [6479/6566] Built GenericRigidity.Jets.SymbolPolynomial (2.7s)
+2026-12-01T14:56:50.5614583Z ✔ [6480/6566] Built GenericRigidity.Exceptional.RegularFiberDimension (3.5s)
+2026-12-01T14:56:52.2751389Z ✔ [6481/6566] Built GenericRigidity.Jets.HessianSymbol (3.1s)
+2026-12-01T14:56:53.2711488Z ✔ [6482/6566] Built GenericRigidity.Local.EliminationKernel (2.7s)
+2026-12-01T14:56:54.0711313Z ✔ [6483/6566] Built GenericRigidity.GraphElimination (3.7s)
+2026-12-01T14:56:56.3799561Z ✔ [6494/6566] Built GenericRigidity.Topology.TaylorPerturbation (4.0s)
+2026-12-01T14:56:57.6826923Z ✔ [6495/6566] Built GenericRigidity.TargetReduction (4.4s)
+2026-12-01T14:56:58.1871216Z ✔ [6496/6566] Built GenericRigidity.Local.CoordinateFrame (4.1s)
+2026-12-01T14:56:58.2851435Z ✔ [6497/6566] Built GenericRigidity.GraphNormal (8.0s)
+2026-12-01T14:57:00.1898239Z ✔ [6498/6566] Built GenericRigidity.Algebra.SmoothResidual (3.8s)
+2026-12-01T14:57:00.4941676Z ✔ [6502/6566] Built GenericRigidity.Jets.Ordinary.SmoothMetric (2.8s)
+2026-12-01T14:57:00.6931326Z ✔ [6506/6566] Built GenericRigidity.Exceptional.RawCriticalDimension (2.6s)
+2026-12-01T14:57:00.7914179Z ✔ [6507/6566] Built GenericRigidity.Jets.GramHessian (2.5s)
+2026-12-01T14:57:02.8151482Z ✔ [6510/6566] Built GenericRigidity.Jets.LocalGerms (2.3s)
+2026-12-01T14:57:04.1201399Z ✔ [6512/6566] Built GenericRigidity.Jets.PullbackCoordinates (3.4s)
+2026-12-01T14:57:06.1206036Z ✔ [6514/6566] Built GenericRigidity.Exceptional.JetEliminationChart (5.4s)
+2026-12-01T14:57:06.4221282Z ✔ [6516/6566] Built GenericRigidity.Jets.NormalHessian (3.7s)
+2026-12-01T14:57:08.0261515Z ✔ [6518/6566] Built GenericRigidity.GraphMinorRows (7.8s)
+2026-12-01T14:57:08.1239363Z ✔ [6520/6566] Built GenericRigidity.Jets.MatrixVanishing (4.1s)
+2026-12-01T14:57:08.7271356Z ✔ [6522/6566] Built GenericRigidity.Exceptional.ClosedCriticalDimension (2.6s)
+2026-12-01T14:57:09.3281222Z ✔ [6523/6566] Built GenericRigidity.Local.PencilSymbol (2.9s)
+2026-12-01T14:57:11.2320362Z ✔ [6525/6566] Built GenericRigidity.GraphKernel (2.5s)
+2026-12-01T14:57:11.8337459Z ✔ [6528/6566] Built GenericRigidity.Jets.NormalPolynomial (3.9s)
+2026-12-01T14:57:12.4381565Z ✔ [6529/6566] Built GenericRigidity.GraphPencilKernel (4.2s)
+2026-12-01T14:57:13.9404345Z ✔ [6532/6566] Built GenericRigidity.Exceptional.FiniteBadFamily (2.7s)
+2026-12-01T14:57:14.3451289Z ✔ [6533/6566] Built GenericRigidity.Local.GenericElimination (2.5s)
+2026-12-01T14:57:14.3481303Z ✔ [6536/6566] Built GenericRigidity.Algebra.ModelElimination (5.1s)
+2026-12-01T14:57:14.8451240Z ✔ [6538/6566] Built GenericRigidity.Local.ResidualElimination (2.5s)
+2026-12-01T14:57:16.1501479Z ✔ [6539/6566] Built GenericRigidity.Jets.GramImmersion (2.2s)
+2026-12-01T14:57:16.8521444Z ✔ [6542/6566] Built GenericRigidity.Exceptional.CombinedBadSet (2.5s)
+2026-12-01T14:57:16.9511288Z ✔ [6544/6566] Built GenericRigidity.Complementary (2.1s)
+2026-12-01T14:57:17.6581136Z ✔ [6545/6566] Built GenericRigidity.GraphNormalWeights (3.3s)
+2026-12-01T14:57:18.3573282Z ✔ [6548/6566] Built GenericRigidity.Local.ScalarJetRecovery (2.2s)
+2026-12-01T14:57:18.6578971Z ✔ [6550/6566] Built GenericRigidity.GlobalGluing (1.8s)
+2026-12-01T14:57:18.9582701Z ✔ [6552/6566] Built GenericRigidity.Local.MaximalBadFiber (1.9s)
+2026-12-01T14:57:19.3586801Z ✔ [6554/6566] Built GenericRigidity.Local.GenericPencil (1.7s)
+2026-12-01T14:57:20.6602434Z ✔ [6556/6566] Built GenericRigidity.Local.FiniteJetConditions (1.3s)
+2026-12-01T14:57:22.3621510Z ✔ [6558/6566] Built GenericRigidity.Local.PolynomialMotion (1.7s)
+2026-12-01T14:57:23.7625366Z ✔ [6560/6566] Built GenericRigidity.Local.PolynomialAtlas (1.4s)
+2026-12-01T14:57:24.8626692Z ✔ [6562/6566] Built GenericRigidity.JetAlgebra (1.1s)
+2026-12-01T14:57:25.9638535Z ✔ [6564/6566] Built GenericRigidity (1.1s)
+2026-12-01T14:57:26.0701970Z Build completed successfully (6566 jobs).
+2026-12-01T14:57:26.1104528Z ##[group]Run python3 scripts/audit_project.py
+2026-12-01T14:57:26.1104851Z [36;1mpython3 scripts/audit_project.py[0m
+2026-12-01T14:57:26.1135517Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:57:26.1135740Z ##[endgroup]
+2026-12-01T14:57:29.3702562Z PASS: 2695 declarations in 158 project modules use only propext, Classical.choice and Quot.sound (or no axioms)
+2026-12-01T14:57:29.3786080Z ##[group]Run sudo apt-get update -qq
+2026-12-01T14:57:29.3786559Z [36;1msudo apt-get update -qq[0m
+2026-12-01T14:57:29.3787414Z [36;1msudo apt-get install -y --no-install-recommends graphviz libgraphviz-dev pkg-config texlive-latex-base texlive-latex-recommended latexmk[0m
+2026-12-01T14:57:29.3788299Z [36;1mpython3 -m venv .venv[0m
+2026-12-01T14:57:29.3788782Z [36;1m.venv/bin/python -m pip install -r blueprint/requirements.txt[0m
+2026-12-01T14:57:29.3789395Z [36;1m.venv/bin/python -m pip freeze > blueprint/python-installed.txt[0m
+2026-12-01T14:57:29.3820806Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:57:29.3821040Z ##[endgroup]
+2026-12-01T14:57:35.7089569Z Reading package lists...
+2026-12-01T14:57:35.8622895Z Building dependency tree...
+2026-12-01T14:57:35.8629192Z Reading state information...
+2026-12-01T14:57:35.8931766Z pkg-config is already the newest version (2.5.1-4).
+2026-12-01T14:57:35.9557014Z Solving dependencies...
+2026-12-01T14:57:36.0337557Z The following additional packages will be installed:
+2026-12-01T14:57:36.0338266Z   fonts-lmodern libcdt-dev libcdt6 libcgraph-dev libcgraph8 libgvc-dev libgvc7
+2026-12-01T14:57:36.0339192Z   libgvplugin-gd8 libgvplugin-pango8 libgvpr2 libkpathsea6 libmpfi0
+2026-12-01T14:57:36.0339851Z   libpaper-utils libpaper2 libpathplan-dev libpathplan4 libpotrace0
+2026-12-01T14:57:36.0349383Z   libptexenc1 libsynctex2 libteckit0 libtexlua53-5 libxdot4 libzzip-0-13t64
+2026-12-01T14:57:36.0349857Z   t1utils texlive-base texlive-binaries
+2026-12-01T14:57:36.0357401Z Suggested packages:
+2026-12-01T14:57:36.0357906Z   gsfonts graphviz-doc ghostscript libmpfi-doc gv | postscript-viewer perl-tk
+2026-12-01T14:57:36.0358525Z   xpdf | pdf-viewer xzdec texlive-binaries-sse2 hintview
+2026-12-01T14:57:36.0359157Z   texlive-latex-base-doc wp2latex texlive-latex-recommended-doc texlive-luatex
+2026-12-01T14:57:36.0359820Z   texlive-pstricks
+2026-12-01T14:57:36.0360203Z Recommended packages:
+2026-12-01T14:57:36.0360559Z   xpdf | pdf-viewer gv | postscript-viewer lmodern dvisvgm
+2026-12-01T14:57:36.0744440Z The following NEW packages will be installed:
+2026-12-01T14:57:36.0746009Z   fonts-lmodern graphviz latexmk libcdt-dev libcdt6 libcgraph-dev libcgraph8
+2026-12-01T14:57:36.0746679Z   libgraphviz-dev libgvc-dev libgvc7 libgvplugin-gd8 libgvplugin-pango8
+2026-12-01T14:57:36.0747335Z   libgvpr2 libkpathsea6 libmpfi0 libpaper-utils libpaper2 libpathplan-dev
+2026-12-01T14:57:36.0751469Z   libpathplan4 libpotrace0 libptexenc1 libsynctex2 libteckit0 libtexlua53-5
+2026-12-01T14:57:36.0756064Z   libxdot4 libzzip-0-13t64 t1utils texlive-base texlive-binaries
+2026-12-01T14:57:36.0756643Z   texlive-latex-base texlive-latex-recommended
+2026-12-01T14:57:36.0954359Z 0 upgraded, 31 newly installed, 0 to remove and 49 not upgraded.
+2026-12-01T14:57:36.0954872Z Need to get 49.0 MB of archives.
+2026-12-01T14:57:36.0955327Z After this operation, 146 MB of additional disk space will be used.
+2026-12-01T14:57:36.0955871Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-01T14:57:36.1174410Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-lmodern all 2.005-1build1 [4788 kB]
+2026-12-01T14:57:37.1556640Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt6 amd64 14.1.2-1ubuntu1 [20.2 kB]
+2026-12-01T14:57:37.1618959Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph8 amd64 14.1.2-1ubuntu1 [55.7 kB]
+2026-12-01T14:57:37.1739583Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan4 amd64 14.1.2-1ubuntu1 [26.6 kB]
+2026-12-01T14:57:37.1805088Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libxdot4 amd64 14.1.2-1ubuntu1 [23.6 kB]
+2026-12-01T14:57:37.1882080Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc7 amd64 14.1.2-1ubuntu1 [403 kB]
+2026-12-01T14:57:37.2608955Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvpr2 amd64 14.1.2-1ubuntu1 [128 kB]
+2026-12-01T14:57:37.2872028Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-gd8 amd64 14.1.2-1ubuntu1 [26.8 kB]
+2026-12-01T14:57:37.2939801Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvplugin-pango8 amd64 14.1.2-1ubuntu1 [24.6 kB]
+2026-12-01T14:57:37.3006534Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 graphviz amd64 14.1.2-1ubuntu1 [58.6 kB]
+2026-12-01T14:57:37.3129653Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpaper2 amd64 2.2.5-0.3maysync1 [17.3 kB]
+2026-12-01T14:57:37.3190506Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 libpaper-utils amd64 2.2.5-0.3maysync1 [15.6 kB]
+2026-12-01T14:57:37.3242568Z Get:14 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libkpathsea6 amd64 2025.20250727.75242+ds-5build1 [66.1 kB]
+2026-12-01T14:57:37.3396412Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libptexenc1 amd64 2025.20250727.75242+ds-5build1 [46.4 kB]
+2026-12-01T14:57:37.3549785Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libsynctex2 amd64 2025.20250727.75242+ds-5build1 [62.0 kB]
+2026-12-01T14:57:37.3692430Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libtexlua53-5 amd64 2025.20250727.75242+ds-5build1 [125 kB]
+2026-12-01T14:57:37.3943159Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 t1utils amd64 1.41-4build4 [63.8 kB]
+2026-12-01T14:57:37.4110468Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libmpfi0 amd64 1.5.4+ds-4build1 [36.0 kB]
+2026-12-01T14:57:37.4642412Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpotrace0 amd64 1.16-2build2 [18.1 kB]
+2026-12-01T14:57:37.4709483Z Get:21 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libteckit0 amd64 2.5.13+ds-1 [431 kB]
+2026-12-01T14:57:37.5613663Z Get:22 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libzzip-0-13t64 amd64 0.13.78+dfsg.1-0.2 [30.1 kB]
+2026-12-01T14:57:37.5703546Z Get:23 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-binaries amd64 2025.20250727.75242+ds-5build1 [8736 kB]
+2026-12-01T14:57:39.5893744Z Get:24 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-base all 2025.20260124-1 [22.8 MB]
+2026-12-01T14:57:43.8019590Z Get:25 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-latex-base all 2025.20260124-1 [1321 kB]
+2026-12-01T14:57:44.0542852Z Get:26 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 latexmk all 1:4.87~ds-1 [497 kB]
+2026-12-01T14:57:44.1602017Z Get:27 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcdt-dev amd64 14.1.2-1ubuntu1 [19.9 kB]
+2026-12-01T14:57:44.1655591Z Get:28 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libcgraph-dev amd64 14.1.2-1ubuntu1 [82.5 kB]
+2026-12-01T14:57:44.1842144Z Get:29 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgvc-dev amd64 14.1.2-1ubuntu1 [457 kB]
+2026-12-01T14:57:44.2758765Z Get:30 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libpathplan-dev amd64 14.1.2-1ubuntu1 [35.1 kB]
+2026-12-01T14:57:44.2833898Z Get:31 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 libgraphviz-dev amd64 14.1.2-1ubuntu1 [128 kB]
+2026-12-01T14:57:44.3059316Z Get:32 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 texlive-latex-recommended all 2025.20260124-1 [8501 kB]
+2026-12-01T14:57:46.4813664Z Preconfiguring packages ...
+2026-12-01T14:57:46.5530684Z Fetched 49.0 MB in 10s (5043 kB/s)
+2026-12-01T14:57:46.5802599Z Selecting previously unselected package fonts-lmodern.
+2026-12-01T14:57:46.6098511Z (Reading database ... 
+2026-12-01T14:57:46.6098880Z (Reading database ... 5%
+2026-12-01T14:57:46.6099186Z (Reading database ... 10%
+2026-12-01T14:57:46.6099476Z (Reading database ... 15%
+2026-12-01T14:57:46.6099737Z (Reading database ... 20%
+2026-12-01T14:57:46.6100119Z (Reading database ... 25%
+2026-12-01T14:57:46.6100608Z (Reading database ... 30%
+2026-12-01T14:57:46.6100797Z (Reading database ... 35%
+2026-12-01T14:57:46.6100982Z (Reading database ... 40%
+2026-12-01T14:57:46.6101175Z (Reading database ... 45%
+2026-12-01T14:57:46.6101379Z (Reading database ... 50%
+2026-12-01T14:57:46.7322049Z (Reading database ... 55%
+2026-12-01T14:57:46.8264255Z (Reading database ... 60%
+2026-12-01T14:57:46.8986256Z (Reading database ... 65%
+2026-12-01T14:57:46.9733984Z (Reading database ... 70%
+2026-12-01T14:57:47.1828684Z (Reading database ... 75%
+2026-12-01T14:57:47.6537276Z (Reading database ... 80%
+2026-12-01T14:57:48.1929098Z (Reading database ... 85%
+2026-12-01T14:57:48.9002248Z (Reading database ... 90%
+2026-12-01T14:57:49.3920679Z (Reading database ... 95%
+2026-12-01T14:57:49.3921077Z (Reading database ... 100%
+2026-12-01T14:57:49.3921520Z (Reading database ... 214389 files and directories currently installed.)
+2026-12-01T14:57:49.3964775Z Preparing to unpack .../00-fonts-lmodern_2.005-1build1_all.deb ...
+2026-12-01T14:57:49.3979837Z Unpacking fonts-lmodern (2.005-1build1) ...
+2026-12-01T14:57:49.4824053Z Selecting previously unselected package libcdt6:amd64.
+2026-12-01T14:57:49.4945966Z Preparing to unpack .../01-libcdt6_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.4994515Z Unpacking libcdt6:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.5245833Z Selecting previously unselected package libcgraph8:amd64.
+2026-12-01T14:57:49.5365911Z Preparing to unpack .../02-libcgraph8_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.5372051Z Unpacking libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.5568713Z Selecting previously unselected package libpathplan4:amd64.
+2026-12-01T14:57:49.5690529Z Preparing to unpack .../03-libpathplan4_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.5695511Z Unpacking libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.5885487Z Selecting previously unselected package libxdot4:amd64.
+2026-12-01T14:57:49.6006778Z Preparing to unpack .../04-libxdot4_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.6032195Z Unpacking libxdot4:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.6232138Z Selecting previously unselected package libgvc7:amd64.
+2026-12-01T14:57:49.6348699Z Preparing to unpack .../05-libgvc7_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.6356506Z Unpacking libgvc7:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.6585651Z Selecting previously unselected package libgvpr2:amd64.
+2026-12-01T14:57:49.6707025Z Preparing to unpack .../06-libgvpr2_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.6713146Z Unpacking libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.6921783Z Selecting previously unselected package libgvplugin-gd8:amd64.
+2026-12-01T14:57:49.7043055Z Preparing to unpack .../07-libgvplugin-gd8_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.7049021Z Unpacking libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.7236320Z Selecting previously unselected package libgvplugin-pango8:amd64.
+2026-12-01T14:57:49.7356999Z Preparing to unpack .../08-libgvplugin-pango8_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.7362808Z Unpacking libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.7552217Z Selecting previously unselected package graphviz.
+2026-12-01T14:57:49.7672423Z Preparing to unpack .../09-graphviz_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:49.7683823Z Unpacking graphviz (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:49.7998990Z Selecting previously unselected package libpaper2:amd64.
+2026-12-01T14:57:49.8121452Z Preparing to unpack .../10-libpaper2_2.2.5-0.3maysync1_amd64v3.deb ...
+2026-12-01T14:57:49.8129790Z Unpacking libpaper2:amd64 (2.2.5-0.3maysync1) ...
+2026-12-01T14:57:49.8374489Z Selecting previously unselected package libpaper-utils.
+2026-12-01T14:57:49.8495178Z Preparing to unpack .../11-libpaper-utils_2.2.5-0.3maysync1_amd64v3.deb ...
+2026-12-01T14:57:49.8501223Z Unpacking libpaper-utils (2.2.5-0.3maysync1) ...
+2026-12-01T14:57:49.8856404Z Selecting previously unselected package libkpathsea6:amd64.
+2026-12-01T14:57:49.8979671Z Preparing to unpack .../12-libkpathsea6_2025.20250727.75242+ds-5build1_amd64v3.deb ...
+2026-12-01T14:57:49.8985203Z Unpacking libkpathsea6:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:49.9296202Z Selecting previously unselected package libptexenc1:amd64.
+2026-12-01T14:57:49.9422858Z Preparing to unpack .../13-libptexenc1_2025.20250727.75242+ds-5build1_amd64v3.deb ...
+2026-12-01T14:57:49.9429023Z Unpacking libptexenc1:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:49.9655401Z Selecting previously unselected package libsynctex2:amd64.
+2026-12-01T14:57:49.9780043Z Preparing to unpack .../14-libsynctex2_2025.20250727.75242+ds-5build1_amd64v3.deb ...
+2026-12-01T14:57:49.9785484Z Unpacking libsynctex2:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:49.9988405Z Selecting previously unselected package libtexlua53-5:amd64.
+2026-12-01T14:57:50.0110897Z Preparing to unpack .../15-libtexlua53-5_2025.20250727.75242+ds-5build1_amd64v3.deb ...
+2026-12-01T14:57:50.0117410Z Unpacking libtexlua53-5:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:50.0319017Z Selecting previously unselected package t1utils.
+2026-12-01T14:57:50.0443071Z Preparing to unpack .../16-t1utils_1.41-4build4_amd64v3.deb ...
+2026-12-01T14:57:50.0449752Z Unpacking t1utils (1.41-4build4) ...
+2026-12-01T14:57:50.0707690Z Selecting previously unselected package libmpfi0:amd64.
+2026-12-01T14:57:50.0835400Z Preparing to unpack .../17-libmpfi0_1.5.4+ds-4build1_amd64v3.deb ...
+2026-12-01T14:57:50.0842936Z Unpacking libmpfi0:amd64 (1.5.4+ds-4build1) ...
+2026-12-01T14:57:50.1051516Z Selecting previously unselected package libpotrace0:amd64.
+2026-12-01T14:57:50.1174150Z Preparing to unpack .../18-libpotrace0_1.16-2build2_amd64v3.deb ...
+2026-12-01T14:57:50.1180598Z Unpacking libpotrace0:amd64 (1.16-2build2) ...
+2026-12-01T14:57:50.1376937Z Selecting previously unselected package libteckit0:amd64.
+2026-12-01T14:57:50.1501734Z Preparing to unpack .../19-libteckit0_2.5.13+ds-1_amd64v3.deb ...
+2026-12-01T14:57:50.1508731Z Unpacking libteckit0:amd64 (2.5.13+ds-1) ...
+2026-12-01T14:57:50.1906371Z Selecting previously unselected package libzzip-0-13t64:amd64.
+2026-12-01T14:57:50.2031829Z Preparing to unpack .../20-libzzip-0-13t64_0.13.78+dfsg.1-0.2_amd64v3.deb ...
+2026-12-01T14:57:50.2043335Z Unpacking libzzip-0-13t64:amd64 (0.13.78+dfsg.1-0.2) ...
+2026-12-01T14:57:50.2340120Z Selecting previously unselected package texlive-binaries.
+2026-12-01T14:57:50.2469364Z Preparing to unpack .../21-texlive-binaries_2025.20250727.75242+ds-5build1_amd64v3.deb ...
+2026-12-01T14:57:50.2584817Z Unpacking texlive-binaries (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:50.5489211Z Selecting previously unselected package texlive-base.
+2026-12-01T14:57:50.5612219Z Preparing to unpack .../22-texlive-base_2025.20260124-1_all.deb ...
+2026-12-01T14:57:50.5617977Z Unpacking texlive-base (2025.20260124-1) ...
+2026-12-01T14:57:51.2574706Z Selecting previously unselected package texlive-latex-base.
+2026-12-01T14:57:51.2713232Z Preparing to unpack .../23-texlive-latex-base_2025.20260124-1_all.deb ...
+2026-12-01T14:57:51.2724432Z Unpacking texlive-latex-base (2025.20260124-1) ...
+2026-12-01T14:57:51.5614742Z Selecting previously unselected package latexmk.
+2026-12-01T14:57:51.5751956Z Preparing to unpack .../24-latexmk_1%3a4.87~ds-1_all.deb ...
+2026-12-01T14:57:51.5757525Z Unpacking latexmk (1:4.87~ds-1) ...
+2026-12-01T14:57:51.6005964Z Selecting previously unselected package libcdt-dev:amd64.
+2026-12-01T14:57:51.6135177Z Preparing to unpack .../25-libcdt-dev_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:51.6147342Z Unpacking libcdt-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:51.6370899Z Selecting previously unselected package libcgraph-dev:amd64.
+2026-12-01T14:57:51.6499459Z Preparing to unpack .../26-libcgraph-dev_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:51.6505990Z Unpacking libcgraph-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:51.6717739Z Selecting previously unselected package libgvc-dev:amd64.
+2026-12-01T14:57:51.6848121Z Preparing to unpack .../27-libgvc-dev_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:51.6855243Z Unpacking libgvc-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:51.7183717Z Selecting previously unselected package libpathplan-dev:amd64.
+2026-12-01T14:57:51.7314852Z Preparing to unpack .../28-libpathplan-dev_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:51.7411706Z Unpacking libpathplan-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:51.7618491Z Selecting previously unselected package libgraphviz-dev:amd64.
+2026-12-01T14:57:51.7745775Z Preparing to unpack .../29-libgraphviz-dev_14.1.2-1ubuntu1_amd64v3.deb ...
+2026-12-01T14:57:51.7751118Z Unpacking libgraphviz-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:51.8015358Z Selecting previously unselected package texlive-latex-recommended.
+2026-12-01T14:57:51.8145241Z Preparing to unpack .../30-texlive-latex-recommended_2025.20260124-1_all.deb ...
+2026-12-01T14:57:51.8152025Z Unpacking texlive-latex-recommended (2025.20260124-1) ...
+2026-12-01T14:57:52.3276605Z Setting up libxdot4:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3293638Z Setting up libcdt6:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3307172Z Setting up libzzip-0-13t64:amd64 (0.13.78+dfsg.1-0.2) ...
+2026-12-01T14:57:52.3322433Z Setting up libteckit0:amd64 (2.5.13+ds-1) ...
+2026-12-01T14:57:52.3336506Z Setting up libpathplan4:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3350230Z Setting up t1utils (1.41-4build4) ...
+2026-12-01T14:57:52.3364180Z Setting up libtexlua53-5:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:52.3377455Z Setting up libmpfi0:amd64 (1.5.4+ds-4build1) ...
+2026-12-01T14:57:52.3391318Z Setting up libkpathsea6:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:52.3404873Z Setting up libcgraph8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3418160Z Setting up libgvpr2:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3431908Z Setting up libcdt-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.3444828Z Setting up fonts-lmodern (2.005-1build1) ...
+2026-12-01T14:57:52.3462925Z Setting up libpaper2:amd64 (2.2.5-0.3maysync1) ...
+2026-12-01T14:57:52.4282498Z Setting up libsynctex2:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:52.4295403Z Setting up libpotrace0:amd64 (1.16-2build2) ...
+2026-12-01T14:57:52.4308082Z Setting up libcgraph-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.4320739Z Setting up libpathplan-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.4334350Z Setting up libpaper-utils (2.2.5-0.3maysync1) ...
+2026-12-01T14:57:52.5345136Z Setting up libptexenc1:amd64 (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:52.5358242Z Setting up libgvc7:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:52.5613607Z Setting up texlive-binaries (2025.20250727.75242+ds-5build1) ...
+2026-12-01T14:57:52.5661693Z update-alternatives: using /usr/bin/xdvi-xaw to provide /usr/bin/xdvi.bin (xdvi.bin) in auto mode
+2026-12-01T14:57:52.5696546Z update-alternatives: using /usr/bin/bibtex.original to provide /usr/bin/bibtex (bibtex) in auto mode
+2026-12-01T14:57:52.5829880Z Setting up texlive-base (2025.20260124-1) ...
+2026-12-01T14:57:53.3107392Z tl-paper: setting paper size for dvips to a4: /var/lib/texmf/dvips/config/config-paper.ps
+2026-12-01T14:57:53.4435149Z tl-paper: setting paper size for dvipdfmx to a4: /var/lib/texmf/dvipdfmx/dvipdfmx-paper.cfg
+2026-12-01T14:57:53.5748670Z tl-paper: setting paper size for xdvi to a4: /var/lib/texmf/xdvi/XDvi-paper
+2026-12-01T14:57:53.7071943Z tl-paper: setting paper size for pdftex to a4: /var/lib/texmf/tex/generic/tex-ini-files/pdftexconfig.tex
+2026-12-01T14:57:54.0677560Z Setting up libgvc-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:54.0690190Z Setting up libgvplugin-pango8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:54.0703015Z Setting up libgvplugin-gd8:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:54.0715621Z Setting up libgraphviz-dev:amd64 (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:54.0730251Z Setting up texlive-latex-base (2025.20260124-1) ...
+2026-12-01T14:57:54.0783597Z Setting up texlive-latex-recommended (2025.20260124-1) ...
+2026-12-01T14:57:54.0810856Z Setting up graphviz (14.1.2-1ubuntu1) ...
+2026-12-01T14:57:54.1187956Z Setting up latexmk (1:4.87~ds-1) ...
+2026-12-01T14:57:54.1218156Z Processing triggers for tex-common (6.20) ...
+2026-12-01T14:57:54.2936739Z Running mktexlsr. This may take some time... done.
+2026-12-01T14:57:54.5087549Z Running updmap-sys. This may take some time... done.
+2026-12-01T14:57:54.5426625Z Running mktexlsr /var/lib/texmf ... done.
+2026-12-01T14:57:54.6124649Z Building format(s) --all.
+2026-12-01T14:58:08.6261067Z 	This may take some time... done.
+2026-12-01T14:58:08.6336926Z Processing triggers for install-info (7.2-5ubuntu2) ...
+2026-12-01T14:58:08.9284256Z Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
+2026-12-01T14:58:09.0007997Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+2026-12-01T14:58:10.4322465Z Processing triggers for man-db (2.13.1-1build1) ...
+2026-12-01T14:58:10.4384913Z Not building database; man-db/auto-update is not 'true'.
+2026-12-01T14:58:11.5662213Z 
+2026-12-01T14:58:11.5662737Z Running kernel seems to be up-to-date.
+2026-12-01T14:58:11.5662970Z 
+2026-12-01T14:58:11.5663055Z Restarting services...
+2026-12-01T14:58:11.5747130Z 
+2026-12-01T14:58:11.5747412Z Service restarts being deferred:
+2026-12-01T14:58:11.5751475Z  systemctl restart hosted-compute-agent.service
+2026-12-01T14:58:11.5751775Z 
+2026-12-01T14:58:11.5752458Z No containers need to be restarted.
+2026-12-01T14:58:11.5752689Z 
+2026-12-01T14:58:11.5752851Z No user sessions are running outdated binaries.
+2026-12-01T14:58:11.5753128Z 
+2026-12-01T14:58:11.5753381Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-01T14:58:14.6913235Z Collecting leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef (from -r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:14.6915019Z   Cloning https://github.com/PatrickMassot/leanblueprint.git (to revision 56e066d30fb7b608a63f4241fee80982d7eae3ef) to /tmp/pip-install-bxo5coz1/leanblueprint_8d242e313e5d468fa615286b1855f775
+2026-12-01T14:58:14.6932904Z   Running command git clone --filter=blob:none --quiet https://github.com/PatrickMassot/leanblueprint.git /tmp/pip-install-bxo5coz1/leanblueprint_8d242e313e5d468fa615286b1855f775
+2026-12-01T14:58:15.2209610Z   Running command git rev-parse -q --verify 'sha^56e066d30fb7b608a63f4241fee80982d7eae3ef'
+2026-12-01T14:58:15.2225239Z   Running command git fetch -q https://github.com/PatrickMassot/leanblueprint.git 56e066d30fb7b608a63f4241fee80982d7eae3ef
+2026-12-01T14:58:15.3891404Z   Resolved https://github.com/PatrickMassot/leanblueprint.git to commit 56e066d30fb7b608a63f4241fee80982d7eae3ef
+2026-12-01T14:58:15.3916974Z   Installing build dependencies: started
+2026-12-01T14:58:16.0012296Z   Installing build dependencies: finished with status 'done'
+2026-12-01T14:58:16.0026845Z   Getting requirements to build wheel: started
+2026-12-01T14:58:16.2665806Z   Getting requirements to build wheel: finished with status 'done'
+2026-12-01T14:58:16.2672950Z   Preparing metadata (pyproject.toml): started
+2026-12-01T14:58:16.4090099Z   Preparing metadata (pyproject.toml): finished with status 'done'
+2026-12-01T14:58:16.4461410Z Collecting plasTeX>=3.1 (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.4729461Z   Downloading plasTeX-3.1-py3-none-any.whl.metadata (705 bytes)
+2026-12-01T14:58:16.5336139Z Collecting plastexshowmore>=0.0.2 (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.5429508Z   Downloading plastexshowmore-0.0.2-py3-none-any.whl.metadata (641 bytes)
+2026-12-01T14:58:16.5585166Z Collecting plastexdepgraph>=0.0.4 (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.5665278Z   Downloading plastexdepgraph-0.0.5-py3-none-any.whl.metadata (3.5 kB)
+2026-12-01T14:58:16.5836238Z Collecting click (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.5900433Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+2026-12-01T14:58:16.6255266Z Collecting rich (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.6325132Z   Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+2026-12-01T14:58:16.6528286Z Collecting rich-click (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.6597010Z   Downloading rich_click-1.9.9-py3-none-any.whl.metadata (7.4 kB)
+2026-12-01T14:58:16.6762738Z Collecting tomlkit (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.6836280Z   Downloading tomlkit-0.15.3-py3-none-any.whl.metadata (3.4 kB)
+2026-12-01T14:58:16.7267432Z Collecting Jinja2>=3.1.0 (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.7334097Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+2026-12-01T14:58:16.7658515Z Collecting GitPython>=3.1.28 (from leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.7728595Z   Downloading gitpython-3.2.1-py3-none-any.whl.metadata (13 kB)
+2026-12-01T14:58:16.7907480Z Collecting gitdb<5,>=4.0.1 (from GitPython>=3.1.28->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.7977555Z   Downloading gitdb-4.0.12-py3-none-any.whl.metadata (1.2 kB)
+2026-12-01T14:58:16.8111353Z Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->GitPython>=3.1.28->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.8181746Z   Downloading smmap-5.0.3-py3-none-any.whl.metadata (4.6 kB)
+2026-12-01T14:58:16.8606057Z Collecting MarkupSafe>=2.0 (from Jinja2>=3.1.0->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.8677923Z   Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+2026-12-01T14:58:16.8864834Z Collecting Unidecode>=0.4.21 (from plasTeX>=3.1->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:16.8935725Z   Downloading Unidecode-1.4.0-py3-none-any.whl.metadata (13 kB)
+2026-12-01T14:58:17.0076997Z Collecting Pillow>=7 (from plasTeX>=3.1->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.0154039Z   Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+2026-12-01T14:58:17.0367740Z Collecting typing-extensions>=3.7 (from plasTeX>=3.1->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.0439168Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-01T14:58:17.0668714Z Collecting pygraphviz (from plastexdepgraph>=0.0.4->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.0741540Z   Downloading pygraphviz-2.0.4-cp310-abi3-manylinux_2_28_x86_64.whl.metadata (3.5 kB)
+2026-12-01T14:58:17.0926743Z Collecting markdown-it-py>=2.2.0 (from rich->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.0993382Z   Downloading markdown_it_py-4.3.0-py3-none-any.whl.metadata (7.9 kB)
+2026-12-01T14:58:17.1189676Z Collecting pygments<3.0.0,>=2.13.0 (from rich->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.1258243Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+2026-12-01T14:58:17.1378611Z Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->leanblueprint@ git+https://github.com/PatrickMassot/leanblueprint.git@56e066d30fb7b608a63f4241fee80982d7eae3ef->-r blueprint/requirements.txt (line 1))
+2026-12-01T14:58:17.1443267Z   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+2026-12-01T14:58:17.1629658Z Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+2026-12-01T14:58:17.2996533Z Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+2026-12-01T14:58:17.3077059Z Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+2026-12-01T14:58:17.3157821Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+2026-12-01T14:58:17.3248152Z Downloading markupsafe-3.0.4-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+2026-12-01T14:58:17.3332128Z Downloading plasTeX-3.1-py3-none-any.whl (721 kB)
+2026-12-01T14:58:17.3442811Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 722.0/722.0 kB 88.7 MB/s eta 0:00:00
+2026-12-01T14:58:17.3514150Z Downloading pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+2026-12-01T14:58:17.3992558Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 150.1 MB/s eta 0:00:00
+2026-12-01T14:58:17.4084951Z Downloading plastexdepgraph-0.0.5-py3-none-any.whl (656 kB)
+2026-12-01T14:58:17.4122718Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 656.7/656.7 kB 189.1 MB/s eta 0:00:00
+2026-12-01T14:58:17.4204431Z Downloading plastexshowmore-0.0.2-py3-none-any.whl (8.3 kB)
+2026-12-01T14:58:17.5309371Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-01T14:58:17.7490587Z Downloading Unidecode-1.4.0-py3-none-any.whl (235 kB)
+2026-12-01T14:58:17.7574338Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+2026-12-01T14:58:17.7668848Z Downloading pygraphviz-2.0.4-cp310-abi3-manylinux_2_28_x86_64.whl (5.5 MB)
+2026-12-01T14:58:18.0005909Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 22.5 MB/s eta 0:00:00
+2026-12-01T14:58:18.0078501Z Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+2026-12-01T14:58:18.0167747Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+2026-12-01T14:58:18.0215111Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 341.0 MB/s eta 0:00:00
+2026-12-01T14:58:18.0283148Z Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+2026-12-01T14:58:18.0362307Z Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+2026-12-01T14:58:18.0440164Z Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
+2026-12-01T14:58:18.0522261Z Downloading tomlkit-0.15.3-py3-none-any.whl (55 kB)
+2026-12-01T14:58:18.0771169Z Building wheels for collected packages: leanblueprint
+2026-12-01T14:58:18.0813108Z   Building wheel for leanblueprint (pyproject.toml): started
+2026-12-01T14:58:18.2493442Z   Building wheel for leanblueprint (pyproject.toml): finished with status 'done'
+2026-12-01T14:58:18.2497997Z   Created wheel for leanblueprint: filename=leanblueprint-0.0.20-py3-none-any.whl size=34444 sha256=1afce5820dd96991311f86e836df5a92af6b4c1bad236199c2c7592b52395ac3
+2026-12-01T14:58:18.2500916Z   Stored in directory: /home/runner/.cache/pip/wheels/2c/9e/1d/fa82577684cd220eba356e432ccb0ca3322c8f50f524ebfee5
+2026-12-01T14:58:18.2516714Z Successfully built leanblueprint
+2026-12-01T14:58:18.2713846Z Installing collected packages: Unidecode, typing-extensions, tomlkit, smmap, pygraphviz, pygments, Pillow, mdurl, MarkupSafe, click, markdown-it-py, Jinja2, gitdb, rich, plasTeX, GitPython, rich-click, plastexshowmore, plastexdepgraph, leanblueprint
+2026-12-01T14:58:20.4176659Z 
+2026-12-01T14:58:20.4195479Z Successfully installed GitPython-3.2.1 Jinja2-3.1.6 MarkupSafe-3.0.4 Pillow-13.0.0 Unidecode-1.4.0 click-8.5.1 gitdb-4.0.12 leanblueprint-0.0.20 markdown-it-py-4.3.0 mdurl-0.1.2 plasTeX-3.1 plastexdepgraph-0.0.5 plastexshowmore-0.0.2 pygments-2.21.0 pygraphviz-2.0.4 rich-15.0.0 rich-click-1.9.9 smmap-5.0.3 tomlkit-0.15.3 typing-extensions-4.16.0
+2026-12-01T14:58:20.7656274Z ##[group]Run ../../.venv/bin/plastex -c plastex.cfg web.tex
+2026-12-01T14:58:20.7656644Z [36;1m../../.venv/bin/plastex -c plastex.cfg web.tex[0m
+2026-12-01T14:58:20.7688093Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:58:20.7688313Z ##[endgroup]
+2026-12-01T14:58:20.9817937Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:20.9818517Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:20.9881811Z    packages/plasTeX/Packages/article.py
+2026-12-01T14:58:20.9887336Z  )
+2026-12-01T14:58:20.9887715Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:20.9888230Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:20.9888636Z    packages/plasTeX/Packages/amssymb.py
+2026-12-01T14:58:20.9894581Z  )
+2026-12-01T14:58:20.9894947Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:20.9895701Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:20.9896377Z    packages/plasTeX/Packages/amsthm.py
+2026-12-01T14:58:20.9903438Z  )
+2026-12-01T14:58:20.9903811Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:20.9904325Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:20.9904853Z    packages/plasTeX/Packages/amsmath.py
+2026-12-01T14:58:20.9912915Z  )
+2026-12-01T14:58:20.9913278Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:20.9913775Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:20.9914318Z    packages/plasTeX/Packages/hyperref.py
+2026-12-01T14:58:21.0087385Z  )
+2026-12-01T14:58:21.0087776Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:21.0088291Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:21.0089096Z    packages/leanblueprint/Packages/blueprint.py
+2026-12-01T14:58:21.0089704Z  (loading package /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:21.0090339Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:21.0155351Z    packages/plastexdepgraph/Packages/depgraph.py
+2026-12-01T14:58:21.0523026Z  ) ) ( ./macros/common.tex ) ( ./content.tex ).............................
+2026-12-01T14:58:21.0943250Z ........................................
+2026-12-01T14:58:21.0944125Z INFO: Directing output files to directory: ../web/.
+2026-12-01T14:58:21.0944849Z INFO: Importing templates from /home/runner/work/Research-log-/Research-
+2026-12-01T14:58:21.0945265Z    log-/gromov-generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:21.0945586Z    packages/plasTeX/Renderers/PageTemplate
+2026-12-01T14:58:21.0945909Z INFO: Importing templates from /home/runner/work/Research-log-/Research-
+2026-12-01T14:58:21.0946265Z    log-/gromov-generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:21.0946587Z    packages/plasTeX/Renderers/HTML5
+2026-12-01T14:58:21.0977302Z INFO: Using theme /home/runner/work/Research-log-/Research-log-/gromov-
+2026-12-01T14:58:21.0977818Z    generic-rigidity/lean/.venv/lib/python3.14/site-
+2026-12-01T14:58:21.0978177Z    packages/plasTeX/Renderers/HTML5/Themes/default
+2026-12-01T14:58:21.1039539Z /bin/sh: 1: gs: not found
+2026-12-01T14:58:21.1050609Z INFO: Using the imager "pdftoppm".
+2026-12-01T14:58:21.1113719Z /bin/sh: 1: dvisvgm: not found
+2026-12-01T14:58:21.1115431Z WARNING: Could not find a valid vector imager in the list: pdf2svg,
+2026-12-01T14:58:21.1115776Z    dvisvgm.  The default vector imager will be used.
+2026-12-01T14:58:21.5059256Z plasTeX version 3.1
+2026-12-01T14:58:21.5059437Z 
+2026-12-01T14:58:21.5712210Z  [ index.html [ sect0001.html ] [ sect0002.html ] [ sect0003.html ] ]
+2026-12-01T14:58:21.5744597Z ##[group]Run python3 scripts/check_blueprint.py
+2026-12-01T14:58:21.5744920Z [36;1mpython3 scripts/check_blueprint.py[0m
+2026-12-01T14:58:21.5776213Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:58:21.5776428Z ##[endgroup]
+2026-12-01T14:58:24.1693511Z GenericRigidity.pullbackMetric.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1694757Z   [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M] [ChartedSpace E M]
+2026-12-01T14:58:24.1695615Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M) :
+2026-12-01T14:58:24.1696421Z   TangentSpace (modelWithCornersSelf ℝ E) x →L[ℝ] TangentSpace (modelWithCornersSelf ℝ E) x →L[ℝ] ℝ
+2026-12-01T14:58:24.1697168Z 'GenericRigidity.pullbackMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1698054Z GenericRigidity.pullbackMetric_apply.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1698947Z   [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M] [ChartedSpace E M]
+2026-12-01T14:58:24.1700447Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M)
+2026-12-01T14:58:24.1701081Z   (v w : TangentSpace (modelWithCornersSelf ℝ E) x) :
+2026-12-01T14:58:24.1701674Z   ((GenericRigidity.pullbackMetric f x) v) w = inner ℝ ((d% ⇑f x) v) ((d% ⇑f x) w)
+2026-12-01T14:58:24.1702408Z 'GenericRigidity.pullbackMetric_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1703250Z GenericRigidity.pullbackMetric_symm.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1704205Z   [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M] [ChartedSpace E M]
+2026-12-01T14:58:24.1705037Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M)
+2026-12-01T14:58:24.1705681Z   (v w : TangentSpace (modelWithCornersSelf ℝ E) x) :
+2026-12-01T14:58:24.1706244Z   ((GenericRigidity.pullbackMetric f x) v) w = ((GenericRigidity.pullbackMetric f x) w) v
+2026-12-01T14:58:24.1707026Z 'GenericRigidity.pullbackMetric_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1708016Z GenericRigidity.pullbackMetric_self_nonneg.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+2026-12-01T14:58:24.1709084Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M]
+2026-12-01T14:58:24.1710354Z   [ChartedSpace E M] (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M)
+2026-12-01T14:58:24.1711280Z   (v : TangentSpace (modelWithCornersSelf ℝ E) x) : 0 ≤ ((GenericRigidity.pullbackMetric f x) v) v
+2026-12-01T14:58:24.1712115Z 'GenericRigidity.pullbackMetric_self_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1713033Z GenericRigidity.pullbackMetric_self_eq_zero_iff.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+2026-12-01T14:58:24.1714068Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M]
+2026-12-01T14:58:24.1715190Z   [ChartedSpace E M] (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (x : M)
+2026-12-01T14:58:24.1716321Z   (v : TangentSpace (modelWithCornersSelf ℝ E) x) : ((GenericRigidity.pullbackMetric f x) v) v = 0 ↔ (d% ⇑f x) v = 0
+2026-12-01T14:58:24.1717341Z 'GenericRigidity.pullbackMetric_self_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1718291Z GenericRigidity.pullbackMetric_eq_iff.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+2026-12-01T14:58:24.1719254Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M]
+2026-12-01T14:58:24.1720786Z   [ChartedSpace E M] {G : Type u_4} [NormedAddCommGroup G] [InnerProductSpace ℝ G]
+2026-12-01T14:58:24.1721561Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1722337Z   (g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ G) M G ↑⊤) :
+2026-12-01T14:58:24.1723055Z   GenericRigidity.pullbackMetric f = GenericRigidity.pullbackMetric g ↔
+2026-12-01T14:58:24.1723683Z     ∀ (x : M) (v w : TangentSpace (modelWithCornersSelf ℝ E) x),
+2026-12-01T14:58:24.1724279Z       inner ℝ ((d% ⇑f x) v) ((d% ⇑f x) w) = inner ℝ ((d% ⇑g x) v) ((d% ⇑g x) w)
+2026-12-01T14:58:24.1724982Z 'GenericRigidity.pullbackMetric_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1725860Z GenericRigidity.pullbackMetric_eq_of_isometricEmbedding.{u_1, u_2, u_3, u_4} {E : Type u_1} {F : Type u_2}
+2026-12-01T14:58:24.1726824Z   {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F]
+2026-12-01T14:58:24.1727754Z   [TopologicalSpace M] [ChartedSpace E M] {G : Type u_4} [NormedAddCommGroup G] [InnerProductSpace ℝ G]
+2026-12-01T14:58:24.1728627Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1729710Z   (g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ G) M G ↑⊤) (Q : F →ₗᵢ[ℝ] G) (b : G)
+2026-12-01T14:58:24.1730733Z   (hg : ∀ (x : M), g x = Q (f x) + b) : GenericRigidity.pullbackMetric g = GenericRigidity.pullbackMetric f
+2026-12-01T14:58:24.1731737Z 'GenericRigidity.pullbackMetric_eq_of_isometricEmbedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1732803Z GenericRigidity.pullbackMetric_eq_of_rigidMotion.{u_1, u_2, u_3} {E : Type u_1} {F : Type u_2} {M : Type u_3}
+2026-12-01T14:58:24.1733862Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [InnerProductSpace ℝ F] [TopologicalSpace M]
+2026-12-01T14:58:24.1734923Z   [ChartedSpace E M] (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) (Q : F ≃ₗᵢ[ℝ] F)
+2026-12-01T14:58:24.1735920Z   (b : F) (hg : ∀ (x : M), g x = Q (f x) + b) : GenericRigidity.pullbackMetric g = GenericRigidity.pullbackMetric f
+2026-12-01T14:58:24.1736807Z 'GenericRigidity.pullbackMetric_eq_of_rigidMotion' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1737685Z GenericRigidity.Jets.OrdinaryJet (n q s : ℕ) : Type
+2026-12-01T14:58:24.1738353Z 'GenericRigidity.Jets.OrdinaryJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1739289Z GenericRigidity.Jets.jetAt {n q : ℕ} (s : ℕ) (f : (Fin n → ℝ) → Fin q → ℝ) (x : Fin n → ℝ) :
+2026-12-01T14:58:24.1739828Z   GenericRigidity.Jets.OrdinaryJet n q s
+2026-12-01T14:58:24.1740513Z 'GenericRigidity.Jets.jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1741456Z GenericRigidity.Jets.exists_contDiff_jetAt_eq {n q s : ℕ} (u : GenericRigidity.Jets.OrdinaryJet n q s) :
+2026-12-01T14:58:24.1742249Z   ∃ f, ContDiff ℝ (↑⊤) f ∧ GenericRigidity.Jets.jetAt s f 0 = u
+2026-12-01T14:58:24.1743087Z 'GenericRigidity.Jets.exists_contDiff_jetAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1743914Z GenericRigidity.Jets.finrank_ordinaryJet (n q s : ℕ) :
+2026-12-01T14:58:24.1744564Z   Module.finrank ℝ (GenericRigidity.Jets.OrdinaryJet n q s) = q * (n + s).choose n
+2026-12-01T14:58:24.1745390Z 'GenericRigidity.Jets.finrank_ordinaryJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1746305Z GenericRigidity.Whitney.surjective_jetAt_taylorValue (n q s : ℕ) (z : Fin n → ℝ) :
+2026-12-01T14:58:24.1747119Z   Function.Surjective fun u => GenericRigidity.Jets.jetAt s (GenericRigidity.Whitney.taylorValue u) z
+2026-12-01T14:58:24.1748080Z 'GenericRigidity.Whitney.surjective_jetAt_taylorValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1749082Z GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv {n : ℕ} {f : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ (↑⊤) f)
+2026-12-01T14:58:24.1750074Z   (l : List (Fin n)) (x : Fin n → ℝ) :
+2026-12-01T14:58:24.1750489Z   GenericRigidity.Jets.coordinatePartials f l x =
+2026-12-01T14:58:24.1751178Z     (iteratedFDeriv ℝ l.length f x) (GenericRigidity.Jets.wordDirections l)
+2026-12-01T14:58:24.1752075Z 'GenericRigidity.Jets.coordinatePartials_eq_iteratedFDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1753159Z GenericRigidity.Jets.coordinatePartials_perm {n : ℕ} {f : (Fin n → ℝ) → ℝ} (hf : ContDiff ℝ (↑⊤) f) {l m : List (Fin n)}
+2026-12-01T14:58:24.1754174Z   (h : l.Perm m) : GenericRigidity.Jets.coordinatePartials f l = GenericRigidity.Jets.coordinatePartials f m
+2026-12-01T14:58:24.1755133Z 'GenericRigidity.Jets.coordinatePartials_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1755956Z GenericRigidity.Jets.jetAt_coordinate_shift {n q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ} (hF : ContDiff ℝ (↑⊤) F)
+2026-12-01T14:58:24.1756476Z   (x : Fin n → ℝ) (a : Fin q) (α : GenericRigidity.Jets.JetIndex n s) (i : Fin n)
+2026-12-01T14:58:24.1756895Z   (hb : GenericRigidity.Jets.order (↑α + Finsupp.single i 1) ≤ s + 1) :
+2026-12-01T14:58:24.1757338Z   (fderiv ℝ (fun y => GenericRigidity.Jets.jetAt s F y a α) x) (Pi.single i 1) =
+2026-12-01T14:58:24.1757935Z     GenericRigidity.Jets.jetAt (s + 1) F x a ⟨↑α + Finsupp.single i 1, hb⟩
+2026-12-01T14:58:24.1758504Z 'GenericRigidity.Jets.jetAt_coordinate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1759582Z GenericRigidity.Jets.smoothCoordinate_smoothMetric {n q s : ℕ} {F : (Fin n → ℝ) → Fin q → ℝ} (hF : ContDiff ℝ (↑⊤) F)
+2026-12-01T14:58:24.1760477Z   (x : Fin n → ℝ) (i j : Fin n) (α : GenericRigidity.Jets.JetIndex n s) :
+2026-12-01T14:58:24.1761179Z   GenericRigidity.Jets.smoothCoordinate (GenericRigidity.Jets.smoothMetric F i j) x ↑α =
+2026-12-01T14:58:24.1761955Z     GenericRigidity.Jets.metricJet (GenericRigidity.Jets.jetAt (s + 1) F x) i j α
+2026-12-01T14:58:24.1762834Z 'GenericRigidity.Jets.smoothCoordinate_smoothMetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1763794Z GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt {n q s : ℕ} (i : Fin n)
+2026-12-01T14:58:24.1764754Z   (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ) {f : (Fin n → ℝ) → Fin q → ℝ} (hf : ContDiff ℝ (↑⊤) f)
+2026-12-01T14:58:24.1765435Z   (x : Fin n → ℝ) :
+2026-12-01T14:58:24.1765901Z   (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x)))
+2026-12-01T14:58:24.1766504Z       (GenericRigidity.Jets.totalDerivative i P) =
+2026-12-01T14:58:24.1767355Z     (fderiv ℝ (fun y => (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f y))) P) x) (Pi.single i 1)
+2026-12-01T14:58:24.1768337Z 'GenericRigidity.Jets.totalDerivative_eq_fderiv_jetAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1769191Z GenericRigidity.Jets.exists_metricJet_relation (n : ℕ) (hn : 2 ≤ n) :
+2026-12-01T14:58:24.1769681Z   have N := n * (n + 1) / 2 - 1;
+2026-12-01T14:58:24.1770531Z   ∃ s P, P ≠ 0 ∧ (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily N s)) P = 0
+2026-12-01T14:58:24.1771380Z 'GenericRigidity.Jets.exists_metricJet_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1772278Z GenericRigidity.Jets.exists_least_metricRelation_top_partial {n q : ℕ}
+2026-12-01T14:58:24.1772943Z   (h : ∃ s, GenericRigidity.Jets.HasMetricRelation n q s) :
+2026-12-01T14:58:24.1773387Z   ∃ K,
+2026-12-01T14:58:24.1773803Z     (∀ k < K, ¬GenericRigidity.Jets.HasMetricRelation n q k) ∧
+2026-12-01T14:58:24.1774242Z       ∃ P v,
+2026-12-01T14:58:24.1774597Z         GenericRigidity.Jets.order ↑v.2 = K ∧
+2026-12-01T14:58:24.1775006Z           P ≠ 0 ∧
+2026-12-01T14:58:24.1775483Z             (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily q K)) P = 0 ∧
+2026-12-01T14:58:24.1776378Z               (MvPolynomial.aeval (GenericRigidity.Jets.metricJetFamily q K)) ((MvPolynomial.pderiv v) P) ≠ 0
+2026-12-01T14:58:24.1777499Z 'GenericRigidity.Jets.exists_least_metricRelation_top_partial' depends on axioms: [propext,
+2026-12-01T14:58:24.1777976Z  Classical.choice,
+2026-12-01T14:58:24.1778163Z  Quot.sound]
+2026-12-01T14:58:24.1778516Z GenericRigidity.weight_zero (d : ℤ) : d * (d - 1) = 0 ↔ d = 0 ∨ d = 1
+2026-12-01T14:58:24.1778950Z 'GenericRigidity.weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1779432Z GenericRigidity.weight_one_zero (d : ℤ) : d * (d - 1) - d = 0 ↔ d = 0 ∨ d = 2
+2026-12-01T14:58:24.1779865Z 'GenericRigidity.weight_one_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1780561Z GenericRigidity.weight_one_one (d : ℤ) : d * (d - 1) - d + 1 = 0 ↔ d = 1
+2026-12-01T14:58:24.1780985Z 'GenericRigidity.weight_one_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1781588Z GenericRigidity.ScalarModel.prolonged_scalar_equations_iff {k : ℕ} (U : GenericRigidity.ScalarModel.Poly k)
+2026-12-01T14:58:24.1782187Z   (x : GenericRigidity.ScalarModel.Var k → ℝ) (hU : MvPolynomial.totalDegree U ≤ k + 4) :
+2026-12-01T14:58:24.1782586Z   (∀ (i : GenericRigidity.ScalarModel.Var k),
+2026-12-01T14:58:24.1783069Z         GenericRigidity.ScalarModel.VanishesThrough ((MvPolynomial.pderiv i) ((MvPolynomial.pderiv i) U)) x (k + 2)) ∧
+2026-12-01T14:58:24.1783923Z       GenericRigidity.ScalarModel.VanishesThrough (GenericRigidity.ScalarModel.operator U) x (k + 2) ↔
+2026-12-01T14:58:24.1784397Z     U ∈ GenericRigidity.ScalarModel.graphSpace k
+2026-12-01T14:58:24.1784860Z 'GenericRigidity.ScalarModel.prolonged_scalar_equations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1785534Z GenericRigidity.ScalarModel.prolonged_scalar_solution_set (k : ℕ) (x : GenericRigidity.ScalarModel.Var k → ℝ) :
+2026-12-01T14:58:24.1785933Z   {U |
+2026-12-01T14:58:24.1786153Z       MvPolynomial.totalDegree U ≤ k + 4 ∧
+2026-12-01T14:58:24.1786438Z         (∀ (i : GenericRigidity.ScalarModel.Var k),
+2026-12-01T14:58:24.1786869Z             GenericRigidity.ScalarModel.VanishesThrough ((MvPolynomial.pderiv i) ((MvPolynomial.pderiv i) U)) x
+2026-12-01T14:58:24.1787289Z               (k + 2)) ∧
+2026-12-01T14:58:24.1787678Z           GenericRigidity.ScalarModel.VanishesThrough (GenericRigidity.ScalarModel.operator U) x (k + 2)} =
+2026-12-01T14:58:24.1788158Z     ↑(GenericRigidity.ScalarModel.graphSpace k)
+2026-12-01T14:58:24.1788623Z 'GenericRigidity.ScalarModel.prolonged_scalar_solution_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1789185Z GenericRigidity.Graph.verticalHessian_linearIndependent (k : ℕ) :
+2026-12-01T14:58:24.1789730Z   LinearIndependent ℝ fun v => GenericRigidity.Graph.hessian (GenericRigidity.Graph.verticalPolynomial v)
+2026-12-01T14:58:24.1790546Z 'GenericRigidity.Graph.verticalHessian_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1791105Z GenericRigidity.Graph.graphColumns_linearIndependent (k : ℕ) :
+2026-12-01T14:58:24.1791686Z   LinearIndependent ℝ fun v => GenericRigidity.Graph.derivativeColumn (GenericRigidity.Graph.coordinatePolynomial v)
+2026-12-01T14:58:24.1792329Z 'GenericRigidity.Graph.graphColumns_linearIndependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1792939Z GenericRigidity.Whitney.weakTopology.{u_1, u_2, u_3} (E : Type u_1) (M : Type u_2) (F : Type u_3) [NormedAddCommGroup E]
+2026-12-01T14:58:24.1793542Z   [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F] [NormedSpace ℝ F] :
+2026-12-01T14:58:24.1794113Z   TopologicalSpace (ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1794631Z 'GenericRigidity.Whitney.weakTopology' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1795166Z GenericRigidity.Whitney.strongTopologyAtOrder.{u_1, u_2, u_3} (E : Type u_1) (M : Type u_2) (F : Type u_3)
+2026-12-01T14:58:24.1795891Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1796321Z   [NormedSpace ℝ F] (r : ℕ) :
+2026-12-01T14:58:24.1796721Z   TopologicalSpace (ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1797275Z 'GenericRigidity.Whitney.strongTopologyAtOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1797836Z GenericRigidity.Whitney.strongTopology.{u_1, u_2, u_3} (E : Type u_1) (M : Type u_2) (F : Type u_3)
+2026-12-01T14:58:24.1798409Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1799025Z   [NormedSpace ℝ F] : TopologicalSpace (ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1799574Z 'GenericRigidity.Whitney.strongTopology' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1800299Z GenericRigidity.Whitney.strongTopology_le_weakTopology.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1800938Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1801566Z   [NormedSpace ℝ F] : GenericRigidity.Whitney.strongTopology E M F ≤ GenericRigidity.Whitney.weakTopology E M F
+2026-12-01T14:58:24.1802293Z 'GenericRigidity.Whitney.strongTopology_le_weakTopology' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1802882Z GenericRigidity.Whitney.strongTopology_eq_weakTopology.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1803498Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1803920Z   [NormedSpace ℝ F] [CompactSpace M] :
+2026-12-01T14:58:24.1804294Z   GenericRigidity.Whitney.strongTopology E M F = GenericRigidity.Whitney.weakTopology E M F
+2026-12-01T14:58:24.1804849Z 'GenericRigidity.Whitney.strongTopology_eq_weakTopology' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1805454Z GenericRigidity.Whitney.strongTopologyAtOrder_antitone.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1806076Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1806615Z   [NormedSpace ℝ F] : Antitone (GenericRigidity.Whitney.strongTopologyAtOrder E M F)
+2026-12-01T14:58:24.1807171Z 'GenericRigidity.Whitney.strongTopologyAtOrder_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1807793Z GenericRigidity.Whitney.strongTopology_eq_iInf_atOrder.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1808431Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1808840Z   [NormedSpace ℝ F] :
+2026-12-01T14:58:24.1809286Z   GenericRigidity.Whitney.strongTopology E M F = ⨅ r, GenericRigidity.Whitney.strongTopologyAtOrder E M F r
+2026-12-01T14:58:24.1810062Z 'GenericRigidity.Whitney.strongTopology_eq_iInf_atOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1810690Z GenericRigidity.Whitney.continuous_chartDerivative_weak.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1811326Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1811965Z   [NormedSpace ℝ F] (e : OpenPartialHomeomorph M E) (he : e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+2026-12-01T14:58:24.1812560Z   {x : M} (hx : x ∈ e.source) (k : ℕ) : Continuous fun f => iteratedFDeriv ℝ k (fun y => f (↑e.symm y)) (↑e x)
+2026-12-01T14:58:24.1813107Z 'GenericRigidity.Whitney.continuous_chartDerivative_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1813681Z GenericRigidity.Whitney.continuous_eval_weak.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1814395Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1814982Z   [NormedSpace ℝ F] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M] (x : M) : Continuous fun f => f x
+2026-12-01T14:58:24.1815521Z 'GenericRigidity.Whitney.continuous_eval_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1816063Z GenericRigidity.Whitney.continuous_eval_strong.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1816663Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1817216Z   [NormedSpace ℝ F] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M] (x : M) : Continuous fun f => f x
+2026-12-01T14:58:24.1817738Z 'GenericRigidity.Whitney.continuous_eval_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1818271Z GenericRigidity.Whitney.nhds_basis_strong.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1818837Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1819532Z   [NormedSpace ℝ F] (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) :
+2026-12-01T14:58:24.1820170Z   (nhds f).HasBasis (fun p => LocallyFinite fun t => (↑t).carrier) fun p =>
+2026-12-01T14:58:24.1820547Z     GenericRigidity.Whitney.chartNeighborhood E M F f p.1 p.2
+2026-12-01T14:58:24.1820994Z 'GenericRigidity.Whitney.nhds_basis_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1821498Z GenericRigidity.Whitney.nhds_basis_weak.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1822066Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1822641Z   [NormedSpace ℝ F] (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤) :
+2026-12-01T14:58:24.1823237Z   (nhds f).HasBasis (fun p => Finite ↑p.2) fun p => GenericRigidity.Whitney.chartNeighborhood E M F f p.1 p.2
+2026-12-01T14:58:24.1823762Z 'GenericRigidity.Whitney.nhds_basis_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1824323Z GenericRigidity.Whitney.isOpen_derivativesInChart_strong.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1824962Z   {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1825485Z   [NormedSpace ℝ F] {ι : Type u_4} (r : ℕ) (e : ι → OpenPartialHomeomorph M E)
+2026-12-01T14:58:24.1825961Z   (he : ∀ (i : ι), e i ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M) (K : ι → Set M)
+2026-12-01T14:58:24.1826449Z   (hK : ∀ (i : ι), IsCompact (K i)) (hdom : ∀ (i : ι), K i ⊆ (e i).source) (hlf : LocallyFinite K)
+2026-12-01T14:58:24.1826952Z   (U : ι → Set (E × GenericRigidity.Whitney.DerivativeTuple E F r)) (hU : ∀ (i : ι), IsOpen (U i)) :
+2026-12-01T14:58:24.1827592Z   TopologicalSpace.IsOpen {f | ∀ (i : ι), Set.MapsTo (GenericRigidity.Whitney.derivativesInChart (e i) r f) (K i) (U i)}
+2026-12-01T14:58:24.1828218Z 'GenericRigidity.Whitney.isOpen_derivativesInChart_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1828829Z GenericRigidity.Whitney.isOpen_avoid_closed_of_continuous.{u_1, u_2, u_3, u_4, u_5} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1829468Z   {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1830166Z   [NormedSpace ℝ F] {ι : Type u_4} {Y : ι → Type u_5} [(i : ι) → TopologicalSpace (Y i)] (r : ℕ)
+2026-12-01T14:58:24.1830733Z   (e : ι → OpenPartialHomeomorph M E) (he : ∀ (i : ι), e i ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M)
+2026-12-01T14:58:24.1831328Z   (K : ι → Set M) (hK : ∀ (i : ι), IsCompact (K i)) (hdom : ∀ (i : ι), K i ⊆ (e i).source) (hlf : LocallyFinite K)
+2026-12-01T14:58:24.1831999Z   (A : (i : ι) → E × GenericRigidity.Whitney.DerivativeTuple E F r → Y i) (hA : ∀ (i : ι), Continuous (A i))
+2026-12-01T14:58:24.1832450Z   (Z : (i : ι) → Set (Y i)) (hZ : ∀ (i : ι), IsClosed (Z i)) :
+2026-12-01T14:58:24.1832964Z   TopologicalSpace.IsOpen {f | ∀ (i : ι), ∀ x ∈ K i, A i (GenericRigidity.Whitney.derivativesInChart (e i) r f x) ∉ Z i}
+2026-12-01T14:58:24.1833564Z 'GenericRigidity.Whitney.isOpen_avoid_closed_of_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1834192Z GenericRigidity.exists_smooth_cutoff.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E]
+2026-12-01T14:58:24.1834694Z   [FiniteDimensional ℝ E] {s t : Set E} (hs : IsClosed s) (hst : s ⊆ interior t) :
+2026-12-01T14:58:24.1835195Z   ∃ f, ContDiff ℝ (↑⊤) f ∧ (∀ᶠ (x : E) in nhdsSet s, f x = 1) ∧ (∀ x ∉ t, f x = 0) ∧ ∀ (x : E), f x ∈ Set.Icc 0 1
+2026-12-01T14:58:24.1835670Z 'GenericRigidity.exists_smooth_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1836197Z GenericRigidity.dense_compl_low_dim_range.{u_1, u_2} {E : Type u_1} {F : Type u_2} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1836826Z   [NormedSpace ℝ E] [FiniteDimensional ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F] [FiniteDimensional ℝ F] {f : E → F}
+2026-12-01T14:58:24.1837531Z   (hf : Differentiable ℝ f) (hdim : Module.finrank ℝ E < Module.finrank ℝ F) : Dense (Set.range f)ᶜ
+2026-12-01T14:58:24.1838039Z 'GenericRigidity.dense_compl_low_dim_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1838605Z GenericRigidity.Whitney.exists_countable_compactChartCover.{u, u_2} {E : Type u_2} {M : Type u} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1839234Z   [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [FiniteDimensional ℝ E] [T2Space M]
+2026-12-01T14:58:24.1839731Z   [SecondCountableTopology M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M] :
+2026-12-01T14:58:24.1840341Z   ∃ ι, Countable ι ∧ Nonempty (GenericRigidity.Whitney.CompactChartCover ι E M)
+2026-12-01T14:58:24.1840873Z 'GenericRigidity.Whitney.exists_countable_compactChartCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1841567Z GenericRigidity.Whitney.CompactChartCover.exists_cutoff.{u, u_1, u_2} {ι : Type u_1} {E : Type u_2} {M : Type u}
+2026-12-01T14:58:24.1842231Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [FiniteDimensional ℝ E] [T2Space M]
+2026-12-01T14:58:24.1842777Z   [SecondCountableTopology M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+2026-12-01T14:58:24.1843196Z   (C : GenericRigidity.Whitney.CompactChartCover ι E M) (i : ι) :
+2026-12-01T14:58:24.1843500Z   ∃ χ,
+2026-12-01T14:58:24.1843727Z     (∀ᶠ (x : M) in nhdsSet (C.block i), χ x = 1) ∧
+2026-12-01T14:58:24.1844007Z       Function.support ⇑χ ⊆ C.outer i ∧
+2026-12-01T14:58:24.1844404Z         HasCompactSupport ⇑χ ∧ tsupport ⇑χ ⊆ (C.chart i).source ∧ ∀ (x : M), χ x ∈ Set.Icc 0 1
+2026-12-01T14:58:24.1844960Z 'GenericRigidity.Whitney.CompactChartCover.exists_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1845663Z GenericRigidity.Whitney.CompactChartCover.exists_extension.{u, u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} {M : Type u}
+2026-12-01T14:58:24.1846343Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] {F : Type u_3} [NormedAddCommGroup F]
+2026-12-01T14:58:24.1846896Z   [NormedSpace ℝ F] [FiniteDimensional ℝ E] [T2Space M] [SecondCountableTopology M]
+2026-12-01T14:58:24.1847450Z   [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M] (C : GenericRigidity.Whitney.CompactChartCover ι E M) (i : ι)
+2026-12-01T14:58:24.1847914Z   (h : E → F) (hh : ContDiffOn ℝ (↑⊤) h (C.chart i).target) :
+2026-12-01T14:58:24.1848184Z   ∃ g,
+2026-12-01T14:58:24.1848414Z     ⇑g =ᶠ[nhdsSet (C.block i)] h ∘ ↑(C.chart i) ∧
+2026-12-01T14:58:24.1849172Z       Function.support ⇑g ⊆ C.outer i ∧ HasCompactSupport ⇑g ∧ tsupport ⇑g ⊆ (C.chart i).source
+2026-12-01T14:58:24.1850469Z 'GenericRigidity.Whitney.CompactChartCover.exists_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1851565Z GenericRigidity.Whitney.continuous_finitePerturbation_strong.{u_1, u_2, u_3, u_5} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1852760Z   {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1853375Z   [NormedSpace ℝ F] {ι : Type u_5} [Fintype ι]
+2026-12-01T14:58:24.1853770Z   (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1854244Z   (h : ι → ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1854794Z   (hsupp : ∀ (i : ι), HasCompactSupport ⇑(h i)) : Continuous (GenericRigidity.Whitney.finitePerturbation f h)
+2026-12-01T14:58:24.1855326Z 'GenericRigidity.Whitney.continuous_finitePerturbation_strong' depends on axioms: [propext,
+2026-12-01T14:58:24.1855694Z  Classical.choice,
+2026-12-01T14:58:24.1855892Z  Quot.sound]
+2026-12-01T14:58:24.1856349Z GenericRigidity.Whitney.CompactChartCover.nonempty_euclideanTaylorPerturbation.{u_4, u_6} {ι : Type u_4} {n q : ℕ}
+2026-12-01T14:58:24.1857178Z   {V : Type u_6} [TopologicalSpace V] [ChartedSpace (EuclideanSpace ℝ (Fin n)) V] [T2Space V]
+2026-12-01T14:58:24.1857734Z   [SecondCountableTopology V] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) V]
+2026-12-01T14:58:24.1858316Z   (C : GenericRigidity.Whitney.CompactChartCover ι (EuclideanSpace ℝ (Fin n)) V) (i : ι) (r : ℕ)
+2026-12-01T14:58:24.1858675Z   (f :
+2026-12-01T14:58:24.1859108Z     ContMDiffMap (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin q)))
+2026-12-01T14:58:24.1859576Z       V (EuclideanSpace ℝ (Fin q)) ↑⊤) :
+2026-12-01T14:58:24.1859803Z   Nonempty
+2026-12-01T14:58:24.1860533Z     (GenericRigidity.Whitney.TaylorPerturbation C i (↑(PiLp.continuousLinearEquiv 2 ℝ fun x => ℝ))
+2026-12-01T14:58:24.1861060Z       (↑(PiLp.continuousLinearEquiv 2 ℝ fun x => ℝ).symm) r f)
+2026-12-01T14:58:24.1861545Z 'GenericRigidity.Whitney.CompactChartCover.nonempty_euclideanTaylorPerturbation' depends on axioms: [propext,
+2026-12-01T14:58:24.1861986Z  Classical.choice,
+2026-12-01T14:58:24.1862166Z  Quot.sound]
+2026-12-01T14:58:24.1862547Z GenericRigidity.Whitney.TaylorPerturbation.iteratedFDeriv_eq.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1863225Z   {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1863823Z   [NormedSpace ℝ F] {ι : Type u_4} {n q s : ℕ} {C : GenericRigidity.Whitney.CompactChartCover ι E M} {i : ι}
+2026-12-01T14:58:24.1864240Z   {X : E →L[ℝ] Fin n → ℝ} {Y : (Fin q → ℝ) →L[ℝ] F}
+2026-12-01T14:58:24.1864625Z   {f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤}
+2026-12-01T14:58:24.1865132Z   (P : GenericRigidity.Whitney.TaylorPerturbation C i X Y s f) (u : GenericRigidity.Jets.OrdinaryJet n q s) {x : M}
+2026-12-01T14:58:24.1865577Z   (hx : x ∈ C.block i) (k : ℕ) :
+2026-12-01T14:58:24.1865908Z   iteratedFDeriv ℝ k (⇑(P.family u) ∘ ↑(C.chart i).symm) (↑(C.chart i) x) =
+2026-12-01T14:58:24.1866408Z     iteratedFDeriv ℝ k (fun y => f (↑(C.chart i).symm y) + Y (GenericRigidity.Whitney.taylorValue u (X y)))
+2026-12-01T14:58:24.1866794Z       (↑(C.chart i) x)
+2026-12-01T14:58:24.1867147Z 'GenericRigidity.Whitney.TaylorPerturbation.iteratedFDeriv_eq' depends on axioms: [propext,
+2026-12-01T14:58:24.1867527Z  Classical.choice,
+2026-12-01T14:58:24.1867702Z  Quot.sound]
+2026-12-01T14:58:24.1867975Z GenericRigidity.Whitney.contDiff_translateJet (n q s : ℕ) :
+2026-12-01T14:58:24.1868375Z   ContDiff ℝ ↑⊤ fun p => GenericRigidity.Whitney.translateJet p.1 p.2
+2026-12-01T14:58:24.1868846Z 'GenericRigidity.Whitney.contDiff_translateJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1869469Z GenericRigidity.dense_compl_iUnion_image_of_finrank_le.{u_1, u_2, u_3} {ι : Type u_1} [Countable ι] {A : Type u_2}
+2026-12-01T14:58:24.1870330Z   [NormedAddCommGroup A] [NormedSpace ℝ A] {E : ι → Type u_3} [(i : ι) → NormedAddCommGroup (E i)]
+2026-12-01T14:58:24.1870857Z   [(i : ι) → NormedSpace ℝ (E i)] [∀ (i : ι), FiniteDimensional ℝ (E i)] (s : (i : ι) → Set (E i))
+2026-12-01T14:58:24.1871308Z   (φ : (i : ι) → E i → A) (d : ℕ) (hφ : ∀ (i : ι), DifferentiableOn ℝ (φ i) (s i))
+2026-12-01T14:58:24.1871769Z   (hE : ∀ (i : ι), Module.finrank ℝ (E i) ≤ d) (hd : d < Module.finrank ℝ A) : Dense (⋃ i, φ i '' s i)ᶜ
+2026-12-01T14:58:24.1872313Z 'GenericRigidity.dense_compl_iUnion_image_of_finrank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1872960Z GenericRigidity.dense_parameters_avoiding_of_image_cover.{u_1, u_2, u_3, u_4, u_5} {ι : Type u_1} [Countable ι]
+2026-12-01T14:58:24.1873580Z   {A : Type u_2} [NormedAddCommGroup A] [NormedSpace ℝ A] {E : ι → Type u_3} [(i : ι) → NormedAddCommGroup (E i)]
+2026-12-01T14:58:24.1874112Z   [(i : ι) → NormedSpace ℝ (E i)] (s : (i : ι) → Set (E i)) (φ : (i : ι) → E i → A) (d : ℕ)
+2026-12-01T14:58:24.1874610Z   (hφ : ∀ (i : ι), DifferentiableOn ℝ (φ i) (s i)) (hs : ∀ (i : ι), dimH (s i) ≤ ↑d) (hd : d < Module.finrank ℝ A)
+2026-12-01T14:58:24.1875193Z   {X : Type u_4} {J : Type u_5} (K : Set X) (j : A → X → J) (bad : Set J)
+2026-12-01T14:58:24.1875608Z   (hcover : {a | ∃ x ∈ K, j a x ∈ bad} ⊆ ⋃ i, φ i '' s i) : Dense {a | ∀ x ∈ K, j a x ∉ bad}
+2026-12-01T14:58:24.1876109Z 'GenericRigidity.dense_parameters_avoiding_of_image_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1876683Z GenericRigidity.exists_good_parameter_in_open.{u_1, u_2} {A : Type u_1} {T : Type u_2} [TopologicalSpace A]
+2026-12-01T14:58:24.1877284Z   [TopologicalSpace T] {good : Set A} (hgood : Dense good) (Ψ : A → T) (hΨ : Continuous Ψ) {U : Set T} (hU : IsOpen U)
+2026-12-01T14:58:24.1877720Z   {a₀ : A} (ha₀ : Ψ a₀ ∈ U) : ∃ a ∈ good, Ψ a ∈ U
+2026-12-01T14:58:24.1878134Z 'GenericRigidity.exists_good_parameter_in_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1878708Z GenericRigidity.Whitney.exists_smooth_locally_stable_limit.{u_1, u_2, u_3} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1879343Z   [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1880099Z   [NormedSpace ℝ F] (f : ℕ → ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1880579Z   (hf : LocallyFinite fun n => {x | (f (n + 1)) x ≠ (f n) x}) :
+2026-12-01T14:58:24.1880978Z   ∃ g, ∀ (K : Set M), IsCompact K → ∀ᶠ (n : ℕ) in Filter.atTop, ⇑(f n) =ᶠ[nhdsSet K] ⇑g
+2026-12-01T14:58:24.1881485Z 'GenericRigidity.Whitney.exists_smooth_locally_stable_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1882099Z GenericRigidity.Whitney.dense_iInter_of_locallyFinite_approximation.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1882885Z   {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1883482Z   [NormedSpace ℝ F] {ι : Type u_4} [Countable ι] (K U : ι → Set M) (hK : ∀ (i : ι), IsCompact (K i))
+2026-12-01T14:58:24.1884076Z   (hU : LocallyFinite U) (W : ι → Set (ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤))
+2026-12-01T14:58:24.1884524Z   (ho : ∀ (i : ι), TopologicalSpace.IsOpen (W i))
+2026-12-01T14:58:24.1884769Z   (hgerm :
+2026-12-01T14:58:24.1884947Z     ∀ (i : ι),
+2026-12-01T14:58:24.1885149Z       ∀ f ∈ W i,
+2026-12-01T14:58:24.1885488Z         ∀ (g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤),
+2026-12-01T14:58:24.1885860Z           ⇑f =ᶠ[nhdsSet (K i)] ⇑g → g ∈ W i)
+2026-12-01T14:58:24.1886080Z   (hlocal :
+2026-12-01T14:58:24.1886415Z     ∀ (i : ι) (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤),
+2026-12-01T14:58:24.1886828Z       f ∈ closure {g | g ∈ W i ∧ Set.EqOn (⇑g) (⇑f) (U i)ᶜ}) :
+2026-12-01T14:58:24.1887113Z   Dense (⋂ i, W i)
+2026-12-01T14:58:24.1887447Z 'GenericRigidity.Whitney.dense_iInter_of_locallyFinite_approximation' depends on axioms: [propext,
+2026-12-01T14:58:24.1887946Z  Classical.choice,
+2026-12-01T14:58:24.1888116Z  Quot.sound]
+2026-12-01T14:58:24.1888514Z GenericRigidity.Whitney.CompactChartCover.isOpen_dense_derivativesInChart_of_local.{u_1, u_2, u_3, u_4} {E : Type u_1}
+2026-12-01T14:58:24.1889171Z   {M : Type u_2} {F : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M]
+2026-12-01T14:58:24.1889672Z   [NormedAddCommGroup F] [NormedSpace ℝ F] {ι : Type u_4} [Countable ι]
+2026-12-01T14:58:24.1890225Z   (C : GenericRigidity.Whitney.CompactChartCover ι E M) (r : ℕ)
+2026-12-01T14:58:24.1890697Z   (A : ι → Set (E × GenericRigidity.Whitney.DerivativeTuple E F r)) (hA : ∀ (i : ι), IsOpen (A i))
+2026-12-01T14:58:24.1891041Z   (hlocal :
+2026-12-01T14:58:24.1891376Z     ∀ (i : ι) (f : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤),
+2026-12-01T14:58:24.1891731Z       f ∈
+2026-12-01T14:58:24.1891900Z         closure
+2026-12-01T14:58:24.1892064Z           {g |
+2026-12-01T14:58:24.1892413Z             Set.MapsTo (GenericRigidity.Whitney.derivativesInChart (C.chart i) r g) (C.block i) (A i) ∧
+2026-12-01T14:58:24.1907150Z               Set.EqOn (⇑g) (⇑f) (C.outer i)ᶜ}) :
+2026-12-01T14:58:24.1907926Z   have O := {f | ∀ (i : ι), Set.MapsTo (GenericRigidity.Whitney.derivativesInChart (C.chart i) r f) (C.block i) (A i)};
+2026-12-01T14:58:24.1908650Z   TopologicalSpace.IsOpen O ∧ Dense O
+2026-12-01T14:58:24.1909351Z 'GenericRigidity.Whitney.CompactChartCover.isOpen_dense_derivativesInChart_of_local' depends on axioms: [propext,
+2026-12-01T14:58:24.1910238Z  Classical.choice,
+2026-12-01T14:58:24.1910508Z  Quot.sound]
+2026-12-01T14:58:24.1911147Z GenericRigidity.Jets.exists_polynomial_descent {ι : Type} (level : ι → ℕ) (P : MvPolynomial ι ℝ) (hP : P ≠ 0) :
+2026-12-01T14:58:24.1911785Z   ∃ m R c,
+2026-12-01T14:58:24.1912073Z     m ≤ P.totalDegree ∧
+2026-12-01T14:58:24.1912388Z       R 0 = P ∧
+2026-12-01T14:58:24.1912667Z         c ≠ 0 ∧
+2026-12-01T14:58:24.1912957Z           R m = MvPolynomial.C c ∧
+2026-12-01T14:58:24.1913335Z             ∀ j < m,
+2026-12-01T14:58:24.1913634Z               ∃ i,
+2026-12-01T14:58:24.1913988Z                 R (j + 1) = (MvPolynomial.pderiv i) (R j) ∧
+2026-12-01T14:58:24.1914753Z                   (MvPolynomial.pderiv i) (R j) ≠ 0 ∧ ∀ (k : ι), (MvPolynomial.pderiv k) (R j) ≠ 0 → level k ≤ level i
+2026-12-01T14:58:24.1915652Z 'GenericRigidity.Jets.exists_polynomial_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1916539Z GenericRigidity.Jets.exists_closed_critical_criterion {n q s : ℕ}
+2026-12-01T14:58:24.1917250Z   (P : MvPolynomial (GenericRigidity.Jets.JetVariable n q s) ℝ) (hP : P ≠ 0) :
+2026-12-01T14:58:24.1917761Z   ∃ m Z,
+2026-12-01T14:58:24.1917951Z     m ≤ P.totalDegree ∧
+2026-12-01T14:58:24.1918178Z       (∀ (j : Fin m), IsClosed (Z j)) ∧
+2026-12-01T14:58:24.1918636Z         ∀ (f : (Fin n → ℝ) → Fin q → ℝ),
+2026-12-01T14:58:24.1918889Z           ContDiff ℝ (↑⊤) f →
+2026-12-01T14:58:24.1919131Z             ∀ (U : Set (Fin n → ℝ)),
+2026-12-01T14:58:24.1919387Z               IsOpen U →
+2026-12-01T14:58:24.1919781Z                 (∀ (j : Fin m), ∀ x ∈ U, Function.uncurry (GenericRigidity.Jets.jetAt (s + 1) f x) ∉ Z j) →
+2026-12-01T14:58:24.1920358Z                   U ⊆
+2026-12-01T14:58:24.1920789Z                     closure (U ∩ {x | (MvPolynomial.eval (Function.uncurry (GenericRigidity.Jets.jetAt s f x))) P ≠ 0})
+2026-12-01T14:58:24.1921373Z 'GenericRigidity.Jets.exists_closed_critical_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1921965Z GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas.{u_1, u_2, u_3} {E : Type u_1}
+2026-12-01T14:58:24.1922586Z   {F : Type u_2} {M : Type u_3} [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F] [NormedSpace ℝ F]
+2026-12-01T14:58:24.1923217Z   [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] [IsManifold (modelWithCornersSelf ℝ E) (↑⊤) M]
+2026-12-01T14:58:24.1923832Z   [PreconnectedSpace M] {f g : M → F} (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) f)
+2026-12-01T14:58:24.1924510Z   (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) (↑⊤) g)
+2026-12-01T14:58:24.1924817Z   (hspan :
+2026-12-01T14:58:24.1925011Z     ∀ (x : M),
+2026-12-01T14:58:24.1925296Z       ∃ e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) (↑⊤) M,
+2026-12-01T14:58:24.1925621Z         x ∈ e.source ∧
+2026-12-01T14:58:24.1926039Z           Submodule.span ℝ (Set.range fun a => GenericRigidity.Gluing.derivativeColumnsInChart e f a x) = ⊤)
+2026-12-01T14:58:24.1926565Z   {s : Set M} (hs : Dense s) (hlocal : ∀ x ∈ s, ∃ Q b, g =ᶠ[nhds x] fun y => Q (f y) + b) :
+2026-12-01T14:58:24.1926920Z   ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+2026-12-01T14:58:24.1927341Z 'GenericRigidity.Gluing.exists_global_motion_of_dense_local_motion_in_smooth_atlas' depends on axioms: [propext,
+2026-12-01T14:58:24.1927749Z  Classical.choice,
+2026-12-01T14:58:24.1927929Z  Quot.sound]
+2026-12-01T14:58:24.1928360Z GenericRigidity.Globalization.exists_global_motion_of_dense_atlas.{u_1, u_2, u_3, u_4} {ι : Type u_1} {E : Type u_2}
+2026-12-01T14:58:24.1928978Z   {F : Type u_3} {M : Type u_4} [Finite ι] [NormedAddCommGroup E] [NormedSpace ℝ E] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1929551Z   [NormedSpace ℝ F] [FiniteDimensional ℝ F] [TopologicalSpace M] [ChartedSpace E M] {f g : M → F} {D : Set M}
+2026-12-01T14:58:24.1930390Z   [PreconnectedSpace M] (directions : ι → E) (hf : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 f)
+2026-12-01T14:58:24.1930978Z   (hg : ContMDiff (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) 3 g) (hd : Dense D)
+2026-12-01T14:58:24.1931313Z   (hcover :
+2026-12-01T14:58:24.1931490Z     ∀ (x : M),
+2026-12-01T14:58:24.1931678Z       ∃ e,
+2026-12-01T14:58:24.1931865Z         x ∈ e.source ∧
+2026-12-01T14:58:24.1932174Z           e ∈ IsManifold.maximalAtlas (modelWithCornersSelf ℝ E) 3 M ∧
+2026-12-01T14:58:24.1932481Z             Submodule.span ℝ
+2026-12-01T14:58:24.1932918Z                 (Set.range (GenericRigidity.Globalization.derivativeColumn directions (f ∘ ↑e.symm) (↑e x))) =
+2026-12-01T14:58:24.1933329Z               ⊤)
+2026-12-01T14:58:24.1933658Z   (hm : ∀ y ∈ D, ∃ Q b, g =ᶠ[nhds y] fun z => Q (f z) + b) : ∃ Q b, ∀ (x : M), g x = Q (f x) + b
+2026-12-01T14:58:24.1934105Z 'GenericRigidity.Globalization.exists_global_motion_of_dense_atlas' depends on axioms: [propext,
+2026-12-01T14:58:24.1934470Z  Classical.choice,
+2026-12-01T14:58:24.1934646Z  Quot.sound]
+2026-12-01T14:58:24.1934980Z GenericRigidity.exists_orthogonal_of_inner_eq.{u_1, u_2} {X : Type u_1} {E : Type u_2} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1935449Z   [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] (u v : X → E)
+2026-12-01T14:58:24.1935865Z   (h : ∀ (x y : X), inner ℝ (u x) (u y) = inner ℝ (v x) (v y)) : ∃ Q, ∀ (x : X), Q (u x) = v x
+2026-12-01T14:58:24.1936455Z 'GenericRigidity.exists_orthogonal_of_inner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1937009Z GenericRigidity.exists_motion_of_dist_eq.{u_1, u_2} {X : Type u_1} {E : Type u_2} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1937618Z   [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] (f g : X → E) (h : ∀ (x y : X), dist (f x) (f y) = dist (g x) (g y)) :
+2026-12-01T14:58:24.1938033Z   ∃ Q b, ∀ (x : X), g x = Q (f x) + b
+2026-12-01T14:58:24.1938399Z 'GenericRigidity.exists_motion_of_dist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1938943Z GenericRigidity.exists_motion_of_common_padding.{u_1, u_2, u_3} {X : Type u_1} {E : Type u_2} [NormedAddCommGroup E]
+2026-12-01T14:58:24.1939613Z   [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] {H : Type u_3} [NormedAddCommGroup H] [NormedSpace ℝ H] (f g : X → E)
+2026-12-01T14:58:24.1940318Z   (h : X → H) (Q : WithLp 2 (E × H) ≃ₗᵢ[ℝ] WithLp 2 (E × H)) (b : WithLp 2 (E × H))
+2026-12-01T14:58:24.1940834Z   (hp : ∀ (x : X), WithLp.toLp 2 (g x, h x) = Q (WithLp.toLp 2 (f x, h x)) + b) : ∃ R a, ∀ (x : X), g x = R (f x) + a
+2026-12-01T14:58:24.1941378Z 'GenericRigidity.exists_motion_of_common_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1942148Z GenericRigidity.genericMetricRigidity_mono.{u_1} {n q N : ℕ} {M : Type u_1} [TopologicalSpace M]
+2026-12-01T14:58:24.1942772Z   [ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) M]
+2026-12-01T14:58:24.1943390Z   [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M] (hqN : q ≤ N) (hN : N < n * (n + 1) / 2)
+2026-12-01T14:58:24.1943913Z   (h : GenericRigidity.GenericMetricRigidity n N M) : GenericRigidity.GenericMetricRigidity n q M
+2026-12-01T14:58:24.1944452Z 'GenericRigidity.genericMetricRigidity_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1945068Z GenericRigidity.genericMetricRigidity_of_maximal.{u_1} {n : ℕ} {M : Type u_1} [TopologicalSpace M]
+2026-12-01T14:58:24.1945677Z   [ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) M]
+2026-12-01T14:58:24.1946144Z   [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M]
+2026-12-01T14:58:24.1946585Z   (h : GenericRigidity.GenericMetricRigidity n (n * (n + 1) / 2 - 1) M) (q : ℕ) :
+2026-12-01T14:58:24.1946944Z   GenericRigidity.GenericMetricRigidity n q M
+2026-12-01T14:58:24.1947376Z 'GenericRigidity.genericMetricRigidity_of_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1947961Z GenericRigidity.Whitney.isOpenMap_postcomposeLinear_strong.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2}
+2026-12-01T14:58:24.1948571Z   {F : Type u_3} {G : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M]
+2026-12-01T14:58:24.1949201Z   [NormedAddCommGroup F] [NormedSpace ℝ F] [NormedAddCommGroup G] [NormedSpace ℝ G] {L : F →L[ℝ] G} (S : G →L[ℝ] F)
+2026-12-01T14:58:24.1950077Z   (hS : Function.RightInverse ⇑S ⇑L) : IsOpenMap (GenericRigidity.Whitney.postcomposeLinear L)
+2026-12-01T14:58:24.1951027Z 'GenericRigidity.Whitney.isOpenMap_postcomposeLinear_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1952039Z GenericRigidity.pullbackMetric_common_padding.{u_1, u_2, u_3, u_4} {E : Type u_1} {M : Type u_2} {F : Type u_3}
+2026-12-01T14:58:24.1953194Z   {H : Type u_4} [NormedAddCommGroup E] [NormedSpace ℝ E] [TopologicalSpace M] [ChartedSpace E M] [NormedAddCommGroup F]
+2026-12-01T14:58:24.1953981Z   [InnerProductSpace ℝ F] [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+2026-12-01T14:58:24.1954460Z   (f g : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ F) M F ↑⊤)
+2026-12-01T14:58:24.1954937Z   (h : ContMDiffMap (modelWithCornersSelf ℝ E) (modelWithCornersSelf ℝ H) M H ↑⊤)
+2026-12-01T14:58:24.1955364Z   (hfg : GenericRigidity.pullbackMetric f = GenericRigidity.pullbackMetric g) :
+2026-12-01T14:58:24.1955981Z   GenericRigidity.pullbackMetric (GenericRigidity.smoothPair f h) =
+2026-12-01T14:58:24.1956377Z     GenericRigidity.pullbackMetric (GenericRigidity.smoothPair g h)
+2026-12-01T14:58:24.1956877Z 'GenericRigidity.pullbackMetric_common_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1957487Z GenericRigidity.GenericMetricRigidity.{u_1} (n q : ℕ) (M : Type u_1) [TopologicalSpace M]
+2026-12-01T14:58:24.1958105Z   [ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) M]
+2026-12-01T14:58:24.1958594Z   [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M] : Prop
+2026-12-01T14:58:24.1959050Z 'GenericRigidity.GenericMetricRigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1959677Z GenericRigidity.genericMetricRigidity_of_isEmpty.{u_1} (n q : ℕ) (M : Type u_1) [TopologicalSpace M]
+2026-12-01T14:58:24.1960549Z   [ChartedSpace (EuclideanSpace ℝ (Fin n)) M] [IsManifold (modelWithCornersSelf ℝ (EuclideanSpace ℝ (Fin n))) (↑⊤) M]
+2026-12-01T14:58:24.1961076Z   [T2Space M] [SecondCountableTopology M] [PreconnectedSpace M] [IsEmpty M] :
+2026-12-01T14:58:24.1961555Z   GenericRigidity.GenericMetricRigidity n q M
+2026-12-01T14:58:24.1962000Z 'GenericRigidity.genericMetricRigidity_of_isEmpty' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-01T14:58:24.1962480Z PASS: 69 linked declarations exist and pass the axiom allowlist
+2026-12-01T14:58:24.2001135Z ##[group]Run python3 scripts/link_blueprint_sources.py
+2026-12-01T14:58:24.2001689Z [36;1mpython3 scripts/link_blueprint_sources.py[0m
+2026-12-01T14:58:24.2042038Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:58:24.2042278Z ##[endgroup]
+2026-12-01T14:58:26.7723813Z Linked 69 declarations to source commit 41e121dbb693b65a8377162a401e41d55344b7ea
+2026-12-01T14:58:26.7816459Z ##[group]Run test -s blueprint/web/index.html
+2026-12-01T14:58:26.7816785Z [36;1mtest -s blueprint/web/index.html[0m
+2026-12-01T14:58:26.7817060Z [36;1mfind blueprint/web -type f | sort | head -80[0m
+2026-12-01T14:58:26.7817440Z [36;1mfind blueprint/web -type f \( -iname '*dep*graph*' -o -iname '*dep*svg' \) | grep .[0m
+2026-12-01T14:58:26.7848788Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:58:26.7849011Z ##[endgroup]
+2026-12-01T14:58:26.7936765Z blueprint/web/dep_graph_document.html
+2026-12-01T14:58:26.7937409Z blueprint/web/find/index.html
+2026-12-01T14:58:26.7937797Z blueprint/web/index.html
+2026-12-01T14:58:26.7938152Z blueprint/web/js/d3-graphviz.js
+2026-12-01T14:58:26.7938501Z blueprint/web/js/d3.min.js
+2026-12-01T14:58:26.7938831Z blueprint/web/js/expatlib.wasm
+2026-12-01T14:58:26.7939171Z blueprint/web/js/graphvizlib.wasm
+2026-12-01T14:58:26.7939574Z blueprint/web/js/hpcc.min.js
+2026-12-01T14:58:26.7940135Z blueprint/web/js/jquery.min.js
+2026-12-01T14:58:26.7940519Z blueprint/web/js/plastex.js
+2026-12-01T14:58:26.7940861Z blueprint/web/js/svgxuse.js
+2026-12-01T14:58:26.7941178Z blueprint/web/sect0001.html
+2026-12-01T14:58:26.7941486Z blueprint/web/sect0002.html
+2026-12-01T14:58:26.7941800Z blueprint/web/sect0003.html
+2026-12-01T14:58:26.7942123Z blueprint/web/styles/amsthm.css
+2026-12-01T14:58:26.7942481Z blueprint/web/styles/blueprint.css
+2026-12-01T14:58:26.7942838Z blueprint/web/styles/dep_graph.css
+2026-12-01T14:58:26.7943196Z blueprint/web/styles/theme-blue.css
+2026-12-01T14:58:26.7943559Z blueprint/web/styles/theme-green.css
+2026-12-01T14:58:26.7943948Z blueprint/web/styles/theme-white.css
+2026-12-01T14:58:26.7944300Z blueprint/web/symbol-defs.svg
+2026-12-01T14:58:26.7954679Z blueprint/web/styles/dep_graph.css
+2026-12-01T14:58:26.7955081Z blueprint/web/dep_graph_document.html
+2026-12-01T14:58:26.7992515Z ##[group]Run latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build print.tex
+2026-12-01T14:58:26.7993413Z [36;1mlatexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=../build print.tex[0m
+2026-12-01T14:58:26.8035957Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:58:26.8036302Z ##[endgroup]
+2026-12-01T14:58:27.0807974Z Rc files read:
+2026-12-01T14:58:27.0808292Z   /etc/LatexMk
+2026-12-01T14:58:27.0808679Z Latexmk: This is Latexmk, John Collins, 15 June 2025. Version 4.87.
+2026-12-01T14:58:27.0810316Z Latexmk: making output directory '../build'
+2026-12-01T14:58:27.0818888Z No existing .aux file, so I'll make a simple one, and require run of *latex.
+2026-12-01T14:58:27.0824143Z Latexmk: applying rule 'pdflatex'...
+2026-12-01T14:58:27.0824531Z Rule 'pdflatex':  Reasons for rerun
+2026-12-01T14:58:27.0824864Z Category 'other':
+2026-12-01T14:58:27.0825206Z   Rerun of 'pdflatex' forced or previously required:
+2026-12-01T14:58:27.0825740Z     Reason or flag: 'Initial setup'
+2026-12-01T14:58:27.0825948Z 
+2026-12-01T14:58:27.0826053Z ------------
+2026-12-01T14:58:27.0826302Z Run number 1 of rule 'pdflatex'
+2026-12-01T14:58:27.0826577Z ------------
+2026-12-01T14:58:27.0830627Z ------------
+2026-12-01T14:58:27.0831640Z Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder -output-directory="/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build"  "print.tex"'
+2026-12-01T14:58:27.0832689Z ------------
+2026-12-01T14:58:27.0880317Z This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+2026-12-01T14:58:27.0881238Z  restricted \write18 enabled.
+2026-12-01T14:58:27.1171993Z entering extended mode
+2026-12-01T14:58:27.1185143Z (./print.tex
+2026-12-01T14:58:27.1185334Z LaTeX2e <2025-11-01>
+2026-12-01T14:58:27.1185542Z L3 programming layer <2026-01-19>
+2026-12-01T14:58:27.1192793Z (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+2026-12-01T14:58:27.1193190Z Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+2026-12-01T14:58:27.1221427Z (/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+2026-12-01T14:58:27.1235757Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+2026-12-01T14:58:27.1236089Z For additional information on amsmath, use the `?' option.
+2026-12-01T14:58:27.1245191Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+2026-12-01T14:58:27.1261148Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+2026-12-01T14:58:27.1274775Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+2026-12-01T14:58:27.1325895Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+2026-12-01T14:58:27.1336775Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+2026-12-01T14:58:27.1373566Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+2026-12-01T14:58:27.1390169Z (/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+2026-12-01T14:58:27.1399621Z (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+2026-12-01T14:58:27.1413879Z (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+2026-12-01T14:58:27.1423535Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+2026-12-01T14:58:27.1466147Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+2026-12-01T14:58:27.1480931Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+2026-12-01T14:58:27.1497784Z (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+2026-12-01T14:58:27.1512606Z (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+2026-12-01T14:58:27.1523942Z (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+2026-12-01T14:58:27.1541926Z (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+2026-12-01T14:58:27.1554109Z (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+2026-12-01T14:58:27.1578833Z (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+2026-12-01T14:58:27.1612990Z (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+2026-12-01T14:58:27.1623131Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+2026-12-01T14:58:27.1645374Z (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+2026-12-01T14:58:27.1656566Z (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+2026-12-01T14:58:27.1729570Z (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+2026-12-01T14:58:27.1761999Z (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+2026-12-01T14:58:27.1785863Z (/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+2026-12-01T14:58:27.1815371Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+2026-12-01T14:58:27.1840036Z (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+2026-12-01T14:58:27.1972920Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+2026-12-01T14:58:27.1993306Z (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+2026-12-01T14:58:27.2010186Z (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+2026-12-01T14:58:27.2094638Z (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+2026-12-01T14:58:27.2117062Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+2026-12-01T14:58:27.2150200Z (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+2026-12-01T14:58:27.2175232Z (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+2026-12-01T14:58:27.2254802Z (./macros/common.tex)
+2026-12-01T14:58:27.2265080Z (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+2026-12-01T14:58:27.2266102Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.2339039Z eprint/build/print.aux)
+2026-12-01T14:58:27.2339396Z *geometry* driver: auto-detecting
+2026-12-01T14:58:27.2339759Z *geometry* detected driver: pdftex
+2026-12-01T14:58:27.2345875Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+2026-12-01T14:58:27.2437460Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) (./content.tex
+2026-12-01T14:58:27.2717262Z [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3] [4]) [5]
+2026-12-01T14:58:27.2717934Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.2724201Z eprint/build/print.aux)
+2026-12-01T14:58:27.2724384Z 
+2026-12-01T14:58:27.2724659Z LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+2026-12-01T14:58:27.2725048Z 
+2026-12-01T14:58:27.2725058Z 
+2026-12-01T14:58:27.2725222Z Package rerunfilecheck Warning: File `print.out' has changed.
+2026-12-01T14:58:27.2725557Z (rerunfilecheck)                Rerun to get outlines right
+2026-12-01T14:58:27.2725873Z (rerunfilecheck)                or use package `bookmark'.
+2026-12-01T14:58:27.2726052Z 
+2026-12-01T14:58:27.2733284Z  )</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
+2026-12-01T14:58:27.2739849Z r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/shar
+2026-12-01T14:58:27.2746258Z e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texl
+2026-12-01T14:58:27.2755839Z ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/te
+2026-12-01T14:58:27.2763019Z xmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dis
+2026-12-01T14:58:27.2773934Z t/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts
+2026-12-01T14:58:27.2780507Z /type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+2026-12-01T14:58:27.2786478Z public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
+2026-12-01T14:58:27.2793105Z msfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
+2026-12-01T14:58:27.2799147Z s/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+2026-12-01T14:58:27.2808817Z ti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.p
+2026-12-01T14:58:27.2816022Z fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pf
+2026-12-01T14:58:27.2842958Z b>
+2026-12-01T14:58:27.2843361Z Output written on /home/runner/work/Research-log-/Research-log-/gromov-generic-
+2026-12-01T14:58:27.2843913Z rigidity/lean/blueprint/build/print.pdf (5 pages, 185125 bytes).
+2026-12-01T14:58:27.2844302Z Transcript written on /home/runner/work/Research-log-/Research-log-/gromov-gene
+2026-12-01T14:58:27.2844640Z ric-rigidity/lean/blueprint/build/print.log.
+2026-12-01T14:58:27.2867440Z Latexmk: Getting log file '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.log'
+2026-12-01T14:58:27.2875030Z Latexmk: Examining '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.fls'
+2026-12-01T14:58:27.2894289Z Latexmk: Examining '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.log'
+2026-12-01T14:58:27.3029237Z Latexmk: References changed.
+2026-12-01T14:58:27.3031120Z Latexmk: References changed.
+2026-12-01T14:58:27.3102886Z Latexmk: Log file says output to '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.pdf'
+2026-12-01T14:58:27.3112286Z Latexmk: Using bibtex to make bibliography file(s).
+2026-12-01T14:58:27.3214881Z Latexmk: applying rule 'pdflatex'...
+2026-12-01T14:58:27.3215301Z Rule 'pdflatex':  Reasons for rerun
+2026-12-01T14:58:27.3215673Z Changed files or newly in use/created:
+2026-12-01T14:58:27.3216335Z   /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.aux
+2026-12-01T14:58:27.3217631Z   /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.out
+2026-12-01T14:58:27.3218152Z 
+2026-12-01T14:58:27.3218263Z ------------
+2026-12-01T14:58:27.3218551Z Run number 2 of rule 'pdflatex'
+2026-12-01T14:58:27.3218864Z ------------
+2026-12-01T14:58:27.3221736Z ------------
+2026-12-01T14:58:27.3222641Z Running 'pdflatex  -interaction=nonstopmode -halt-on-error -recorder -output-directory="/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build"  "print.tex"'
+2026-12-01T14:58:27.3223547Z ------------
+2026-12-01T14:58:27.3278495Z This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex)
+2026-12-01T14:58:27.3279247Z  restricted \write18 enabled.
+2026-12-01T14:58:27.3583495Z entering extended mode
+2026-12-01T14:58:27.3597779Z (./print.tex
+2026-12-01T14:58:27.3598025Z LaTeX2e <2025-11-01>
+2026-12-01T14:58:27.3598279Z L3 programming layer <2026-01-19>
+2026-12-01T14:58:27.3605734Z (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+2026-12-01T14:58:27.3606093Z Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+2026-12-01T14:58:27.3634916Z (/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+2026-12-01T14:58:27.3649109Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+2026-12-01T14:58:27.3649456Z For additional information on amsmath, use the `?' option.
+2026-12-01T14:58:27.3658275Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+2026-12-01T14:58:27.3674506Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+2026-12-01T14:58:27.3688104Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+2026-12-01T14:58:27.3741435Z (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+2026-12-01T14:58:27.3751702Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+2026-12-01T14:58:27.3789347Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+2026-12-01T14:58:27.3806696Z (/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+2026-12-01T14:58:27.3816117Z (/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+2026-12-01T14:58:27.3830431Z (/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+2026-12-01T14:58:27.3840098Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+2026-12-01T14:58:27.3883495Z (/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+2026-12-01T14:58:27.3898700Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+2026-12-01T14:58:27.3915331Z (/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+2026-12-01T14:58:27.3930697Z (/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+2026-12-01T14:58:27.3942414Z (/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+2026-12-01T14:58:27.3960926Z (/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+2026-12-01T14:58:27.3973221Z (/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+2026-12-01T14:58:27.3997932Z (/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+2026-12-01T14:58:27.4032169Z (/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+2026-12-01T14:58:27.4042488Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+2026-12-01T14:58:27.4063442Z (/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+2026-12-01T14:58:27.4074157Z (/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+2026-12-01T14:58:27.4148359Z (/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+2026-12-01T14:58:27.4180907Z (/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+2026-12-01T14:58:27.4204796Z (/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+2026-12-01T14:58:27.4234175Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+2026-12-01T14:58:27.4258853Z (/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+2026-12-01T14:58:27.4389639Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+2026-12-01T14:58:27.4409353Z (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+2026-12-01T14:58:27.4425647Z (/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+2026-12-01T14:58:27.4509491Z (/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+2026-12-01T14:58:27.4530954Z (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+2026-12-01T14:58:27.4562854Z (/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+2026-12-01T14:58:27.4587728Z (/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+2026-12-01T14:58:27.4667016Z (./macros/common.tex)
+2026-12-01T14:58:27.4676949Z (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+2026-12-01T14:58:27.4677596Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.4701852Z eprint/build/print.aux)
+2026-12-01T14:58:27.4702169Z *geometry* driver: auto-detecting
+2026-12-01T14:58:27.4702521Z *geometry* detected driver: pdftex
+2026-12-01T14:58:27.4702721Z 
+2026-12-01T14:58:27.4702907Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.4703861Z eprint/build/print.out)
+2026-12-01T14:58:27.4704312Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.4745430Z eprint/build/print.out)
+2026-12-01T14:58:27.4751033Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+2026-12-01T14:58:27.4841918Z (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd) (./content.tex
+2026-12-01T14:58:27.5117258Z [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2] [3] [4]) [5]
+2026-12-01T14:58:27.5117899Z (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blu
+2026-12-01T14:58:27.5124512Z eprint/build/print.aux) )</usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+2026-12-01T14:58:27.5133145Z onts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+2026-12-01T14:58:27.5139691Z m/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex
+2026-12-01T14:58:27.5145922Z 10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
+2026-12-01T14:58:27.5162295Z ></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/
+2026-12-01T14:58:27.5173103Z share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/t
+2026-12-01T14:58:27.5179832Z exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/
+2026-12-01T14:58:27.5185576Z texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-di
+2026-12-01T14:58:27.5192191Z st/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fon
+2026-12-01T14:58:27.5198216Z ts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/type
+2026-12-01T14:58:27.5207815Z 1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+2026-12-01T14:58:27.5214520Z ic/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+2026-12-01T14:58:27.5241493Z fonts/symbols/msbm10.pfb>
+2026-12-01T14:58:27.5241967Z Output written on /home/runner/work/Research-log-/Research-log-/gromov-generic-
+2026-12-01T14:58:27.5242494Z rigidity/lean/blueprint/build/print.pdf (5 pages, 185353 bytes).
+2026-12-01T14:58:27.5242896Z Transcript written on /home/runner/work/Research-log-/Research-log-/gromov-gene
+2026-12-01T14:58:27.5243265Z ric-rigidity/lean/blueprint/build/print.log.
+2026-12-01T14:58:27.5262277Z Latexmk: Getting log file '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.log'
+2026-12-01T14:58:27.5269831Z Latexmk: Examining '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.fls'
+2026-12-01T14:58:27.5288864Z Latexmk: Examining '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.log'
+2026-12-01T14:58:27.5492826Z Latexmk: Log file says output to '/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.pdf'
+2026-12-01T14:58:27.5501520Z Latexmk: Using bibtex to make bibliography file(s).
+2026-12-01T14:58:27.5541109Z Latexmk: All targets (/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/blueprint/build/print.pdf) are up-to-date
+2026-12-01T14:58:27.5541824Z 
+2026-12-01T14:58:27.5615749Z ##[group]Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+2026-12-01T14:58:27.5616100Z with:
+2026-12-01T14:58:27.5616290Z   name: generic-rigidity-blueprint
+2026-12-01T14:58:27.5617125Z   path: gromov-generic-rigidity/lean/blueprint/web/
+gromov-generic-rigidity/lean/blueprint/lean_decls
+gromov-generic-rigidity/lean/blueprint/build/print.pdf
+gromov-generic-rigidity/lean/blueprint/python-installed.txt
+gromov-generic-rigidity/lean/.lake/audit/
+
+2026-12-01T14:58:27.5617983Z   if-no-files-found: error
+2026-12-01T14:58:27.5618417Z   retention-days: 30
+2026-12-01T14:58:27.5618695Z   compression-level: 6
+2026-12-01T14:58:27.5618970Z   overwrite: false
+2026-12-01T14:58:27.5619300Z   include-hidden-files: false
+2026-12-01T14:58:27.5619629Z ##[endgroup]
+2026-12-01T14:58:27.8026937Z (node:6418) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T14:58:27.8027922Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T14:58:27.8128948Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-01T14:58:27.8131778Z The least common ancestor is /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean. This will be the root directory of the artifact
+2026-12-01T14:58:27.8132760Z With the provided path, there will be 26 files uploaded
+2026-12-01T14:58:27.8140482Z Artifact name is valid!
+2026-12-01T14:58:27.8141051Z Root directory input is valid!
+2026-12-01T14:58:28.3708216Z Beginning upload of artifact content to blob storage
+2026-12-01T14:58:28.4755324Z (node:6418) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T14:58:29.1160939Z Uploaded bytes 936023
+2026-12-01T14:58:29.1911029Z Finished uploading artifact content to blob storage!
+2026-12-01T14:58:29.1911892Z SHA256 digest of uploaded artifact zip is 953c8fac1142d2065b9be7a9ed7b1aeddcbb6be893b6696b55b169df412ea44d
+2026-12-01T14:58:29.1912576Z Finalizing artifact upload
+2026-12-01T14:58:29.6040497Z Artifact generic-rigidity-blueprint.zip successfully finalized. Artifact ID 15502121398
+2026-12-01T14:58:29.6041510Z Artifact generic-rigidity-blueprint has been successfully uploaded! Final size is 936023 bytes. Artifact ID is 15502121398
+2026-12-01T14:58:29.6046895Z Artifact download URL: https://github.com/2500223210-max/Research-log-/actions/runs/46672717427/artifacts/15502121398
+2026-12-01T14:58:29.6236143Z Post job cleanup.
+2026-12-01T14:58:29.6958307Z [command]/usr/bin/git version
+2026-12-01T14:58:29.6999390Z git version 2.56.1
+2026-12-01T14:58:29.7034083Z Temporarily overriding HOME='/home/runner/work/_temp/31749de3-2a3e-40dc-8062-5323d029ed85' before making global git config changes
+2026-12-01T14:58:29.7034819Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:58:29.7038833Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:58:29.7080692Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:58:29.7116203Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:58:29.7461637Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:58:29.7506767Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:58:29.7793756Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:58:29.7824470Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:58:29.8201879Z Cleaning up orphan processes
+2026-12-01T14:58:29.8529843Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
