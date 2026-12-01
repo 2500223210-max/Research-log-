@@ -1,8 +1,12 @@
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.RingTheory.Derivation.Basic
-import Lean.Elab.Tactic.Omega
+module
+
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.RingTheory.Derivation.Basic
+public import Lean.Elab.Tactic.Omega
+
+public section
 
 /-!
 # The ordinary-derivative metric jet formula

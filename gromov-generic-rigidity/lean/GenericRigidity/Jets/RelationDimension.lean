@@ -1,6 +1,10 @@
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.RingTheory.AlgebraicIndependent.TranscendenceBasis
+public import Mathlib.Tactic.Ring
+
+public section
 
 /-!
 # Polynomial relations from the jet dimension count

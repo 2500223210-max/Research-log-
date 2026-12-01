@@ -1,6 +1,10 @@
-import Mathlib.LinearAlgebra.Matrix.Rank
-import Mathlib.Topology.Instances.Matrix
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Topology.Instances.Matrix
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+public section
 
 /-!
 # The closed rank-deficient locus

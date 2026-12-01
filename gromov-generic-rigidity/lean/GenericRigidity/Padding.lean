@@ -65,7 +65,7 @@ theorem dist_eq_of_dist_withLp_pair_eq
   have hg : 0 ≤ dist (g x) (g y) ^ 2 + dist (h x) (h y) ^ 2 :=
     add_nonneg (sq_nonneg _) (sq_nonneg _)
   have hsq := congrArg (fun z : ℝ => z ^ 2) hp
-  dsimp only at hsq
+  change _ ^ (2 : ℕ) = _ ^ (2 : ℕ) at hsq
   rw [Real.sq_sqrt hf, Real.sq_sqrt hg] at hsq
   nlinarith [dist_nonneg (x := f x) (y := f y), dist_nonneg (x := g x) (y := g y)]
 
