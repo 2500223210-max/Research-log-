@@ -1,0 +1,40 @@
+[
+  {
+    "command": [
+      "lake",
+      "build",
+      "GenericRigidity",
+      "GenericRigidity.JetAlgebra",
+      "GenericRigidity.GlobalGluing"
+    ],
+    "cwd": "/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean",
+    "exit_code": 0,
+    "log": "bundle-build.log",
+    "observed_at_utc": "2026-12-01T13:40:22.558647+00:00"
+  },
+  {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "-j1",
+      "/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/research/20261201-1941-58c705c4/checks5/axiom-commands.lean"
+    ],
+    "cwd": "/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean",
+    "started_at_utc": "2026-12-01T13:40:22.559813+00:00",
+    "finished_at_utc": "2026-12-01T13:40:57.343591+00:00",
+    "exit_code": 0,
+    "log": "axioms.log"
+  },
+  {
+    "command": [
+      "lake",
+      "build"
+    ],
+    "cwd": "/workspace/scratch/f34d9d1be669/entry-check3/gromov-generic-rigidity/lean",
+    "started_at_utc": "2026-12-01T13:40:57.345753+00:00",
+    "finished_at_utc": "2026-12-01T13:42:03.935686+00:00",
+    "exit_code": 0,
+    "log": "entry-build.log"
+  }
+]

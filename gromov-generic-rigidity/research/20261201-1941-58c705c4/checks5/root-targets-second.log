@@ -1,0 +1,43 @@
+✔ [5111/5119] Built GenericRigidity.Local.PencilPolynomial (3.6s)
+✔ [5117/5151] Built GenericRigidity.Jets.CriticalTruncation (2.0s)
+✖ [6238/6239] Building GenericRigidity.Jets.SymbolPolynomial (5.5s)
+trace: .> LEAN_PATH=/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean /workspace/scratch/671119e70aa9/lean-4.36.0-linux/bin/lean /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/GenericRigidity/Jets/SymbolPolynomial.lean -o /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Jets/SymbolPolynomial.olean -i /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Jets/SymbolPolynomial.ilean -c /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Jets/SymbolPolynomial.c --setup /workspace/scratch/f34d9d1be669/research-log/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Jets/SymbolPolynomial.setup.json --json
+error: GenericRigidity/Jets/SymbolPolynomial.lean:74:22: Unknown identifier `eval_smul`
+error: GenericRigidity/Jets/SymbolPolynomial.lean:79:2: Tactic `apply` failed: could not unify the conclusion of `Finset.sum_congr rfl`
+  Finset.sum ?m.66 ?m.63 = Finset.sum ?m.66 ?m.64
+with the goal
+  (eval ξ) (b c • metricSymbolComponent P m c) =
+    ∑ y, if order ↑(c, y).2 = K then (eval m) ((pderiv (c, y)) P) * (covectorPower ξ ↑(c, y).2 * b (c, y).1) else 0
+
+Note: The full type of `Finset.sum_congr rfl` is
+  (∀ x ∈ ?m.66, ?m.63 x = ?m.64 x) → Finset.sum ?m.66 ?m.63 = Finset.sum ?m.66 ?m.64
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  Finsupp.onFinsetSupport ↦ 35
+
+n K : ℕ
+P : MvPolynomial (MetricVariable n K) ℝ
+m : MetricVariable n K → ℝ
+b : Sym2 (Fin n) → ℝ
+ξ : Fin n → ℝ
+c : Sym2 (Fin n)
+a✝ : c ∈ Finset.univ
+⊢ (eval ξ) (b c • metricSymbolComponent P m c) =
+    ∑ y, if order ↑(c, y).2 = K then (eval m) ((pderiv (c, y)) P) * (covectorPower ξ ↑(c, y).2 * b (c, y).1) else 0
+warning: GenericRigidity/Jets/SymbolPolynomial.lean:74:33: This simp argument is unused:
+  eval_metricSymbolComponent
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sum, eval_smul, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: GenericRigidity/Jets/SymbolPolynomial.lean:74:61: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_sum, eval_smul, eval_metricSymbolComponent]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Some required targets logged failures:
+- GenericRigidity.Jets.SymbolPolynomial
+error: build failed
