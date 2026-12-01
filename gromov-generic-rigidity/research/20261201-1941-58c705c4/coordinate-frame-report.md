@@ -9,3 +9,5 @@ The implementation currently awaits its serialized verification slot.
 The frozen first validation draft also includes exists_local_motion_of_selectedDet_and_ordinary_jet_span_chart, applying the external chart-level criterion directly to standard pullback-metric equality. No local build was started. Validation is delegated to the pinned remote CI because of shared host resource contention.
 
 The pre-CI static signature review made the source directions explicit in the chart consumer, avoiding an unconstrained finite index type. Updated source e685291d0effc816e38e9c595f41bc419a558afd.
+
+Remote CI run 46667283926 rejected the first version at three elaboration points. The ordinary-to-word computation was not reduced through the upstream module boundary, the range of vector-multiplication theorem is in the root namespace in pinned mathlib, and membership in the inverse coordinate map's comap needed an explicit ambient submodule. The revised source 77b3a932e317d045a54e8e79296760c990d7f25e imports the upstream definition body for its computation and explicitly uses the comap membership equivalence. Second-run verification pending.

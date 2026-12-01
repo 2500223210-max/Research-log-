@@ -1,0 +1,23 @@
+{
+  "head": "a5f86f9dd03158648322aca2170d1feb356fc7ef",
+  "tree": "8ad61ccfa0312b4c40319dc5d0fd461f8677099f",
+  "run_id": 46667283926,
+  "job_id": 142712589163,
+  "status": "failure",
+  "build_exit": 1,
+  "audit": "skipped because build failed",
+  "failed_modules": {
+    "GenericRigidity.GraphDimensions": "omega did not normalize the retained dependent subtraction/graph cardinal formula",
+    "GenericRigidity.Local.CoordinateFrame": "ordinaryToWord computation not unfolded; unavailable Matrix.range_vecMulLinear name; comap/row change not definitionally matching"
+  },
+  "new_root_targets_built": [
+    "GenericRigidity.Local.PencilClearing",
+    "GenericRigidity.Local.ResidualElimination",
+    "GenericRigidity.Local.GenericPencil"
+  ],
+  "blocked_downstream": [
+    "GenericRigidity.Local.FiniteJetConditions",
+    "GenericRigidity.Local.PolynomialMotion"
+  ],
+  "next": "Repair owning modules and rerun exact pinned full-root CI; no completed-stage claim."
+}

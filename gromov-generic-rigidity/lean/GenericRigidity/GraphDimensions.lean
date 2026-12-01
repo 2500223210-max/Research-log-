@@ -14,15 +14,25 @@ theorem graph_index_cards (n : ℕ) (hn : 2 ≤ n) :
     let N := n*(n+1)/2-1
     Fintype.card (Var k) = n ∧ Fintype.card (Vertical k) = N-n ∧
       Fintype.card (Var k ⊕ Vertical k) = N := by
-  obtain ⟨k,rfl⟩ := Nat.exists_eq_add_of_le hn
-  have hp := (graphSpace_finrank k).symm.trans (graphSpace_finrank_eq_metric_count k)
-  have hk : 2+k-2 = k := by omega
-  have hnk : 2+k = k+2 := Nat.add_comm _ _
+  obtain ⟨k, hnk⟩ := Nat.exists_eq_add_of_le hn
+  have hn' : n = k+2 := hnk.trans (Nat.add_comm _ _)
+  have hk : n-2 = k := by omega
+  have hp : (k+2)*(k+3)/2 = k.choose 2 + 3*k + 3 :=
+    (graphSpace_finrank_eq_metric_count k).symm.trans (graphSpace_finrank k)
   dsimp only
-  rw [hk,hnk]
-  simp only [Var, Vertical, Selection, Fintype.card_sum, Fintype.card_fin,
-    Fintype.card_bool, Fintype.card_finset_len]
-  omega
+  rw [hk, hn']
+  refine ⟨?_, ?_, ?_⟩
+  · simp only [Var, Fintype.card_sum, Fintype.card_fin, Fintype.card_bool]
+  · simp only [Vertical, Selection, Fintype.card_sum, Fintype.card_fin,
+      Fintype.card_finset_len]
+    change k.choose 2 + (k+k) = (k+2)*(k+3)/2-1-(k+2)
+    rw [hp]
+    omega
+  · simp only [Var, Vertical, Selection, Fintype.card_sum, Fintype.card_fin,
+      Fintype.card_bool, Fintype.card_finset_len]
+    change (k+2) + (k.choose 2 + (k+k)) = (k+2)*(k+3)/2-1
+    rw [hp]
+    omega
 
 def modelSourceEquiv (n : ℕ) (hn : 2 ≤ n) : Var (n-2) ≃ Fin n :=
   Fintype.equivFinOfCardEq (graph_index_cards n hn).1

@@ -2,6 +2,8 @@ module
 
 public import GenericRigidity.Local.ProlongedElimination
 public import GenericRigidity.Local.OrdinaryRigidity
+import all GenericRigidity.Local.OrdinaryToWord
+import Mathlib.LinearAlgebra.Matrix.ToLin
 
 @[expose] public section
 noncomputable section
@@ -22,7 +24,10 @@ private theorem jetWord (t : F ≃L[ℝ] (Fin q → ℝ)) {f : (Fin n → ℝ) �
   let L := (ContinuousLinearMap.proj a : (Fin q → ℝ) →L[ℝ] ℝ).comp t.toContinuousLinearMap
   change _ = iteratedFDeriv ℝ k.val (L ∘ f) x (fun i => Pi.basisFun ℝ (Fin n) (w i)) at h
   rw [L.iteratedFDeriv_comp_left (hf.contDiffAt (ho.mem_nhds hx)) (by simp)] at h
-  simpa only [Pi.basisFun_apply] using h
+  simp only [Pi.basisFun_apply] at h
+  change jetAt 2 (t ∘ f) x a (indexOfBasisWord k w) =
+    L ((iteratedFDeriv ℝ k.val f x) (fun i => Pi.single (w i) 1)) at h
+  exact h
 
 private theorem derivativeMatrix_row_actual (t : F ≃L[ℝ] (Fin q → ℝ)) {f : (Fin n → ℝ) → F}
     {U : Set (Fin n → ℝ)} (ho : IsOpen U) (hf : ContDiffOn ℝ ∞ f U)
@@ -57,7 +62,7 @@ theorem derivativeColumn_span_of_selectedDet (I : Fin q ↪ DerivativeRow n)
       (fun i : Fin n => Pi.single i (1:ℝ)) f x)) = ⊤ := by
   let A := (derivativeMatrix (by decide) (jetAt 2 (t ∘ f) x)).submatrix I id
   have hspan : Submodule.span ℝ (range A.row) = ⊤ := by
-    rw [← Matrix.range_vecMulLinear, LinearMap.range_eq_top]
+    rw [← range_vecMulLinear, LinearMap.range_eq_top]
     exact Matrix.vecMul_surjective_iff_isUnit.mpr <|
       (Matrix.isUnit_iff_isUnit_det A).mpr (isUnit_iff_ne_zero.mpr hdet)
   let C := Globalization.derivativeColumn (fun i : Fin n => Pi.single i (1:ℝ)) f x
@@ -66,13 +71,17 @@ theorem derivativeColumn_span_of_selectedDet (I : Fin q ↪ DerivativeRow n)
     apply Submodule.span_le.mpr
     rintro _ ⟨i,rfl⟩
     obtain ⟨j,hj⟩ := derivativeMatrix_row_actual t ho hf hx (I i)
-    change t.symm ((derivativeMatrix (by decide) (jetAt 2 (t ∘ f) x)).row (I i)) ∈ _
+    apply Submodule.mem_comap.mpr
+    change t.symm ((derivativeMatrix (by decide) (jetAt 2 (t ∘ f) x)).row (I i)) ∈
+      Submodule.span ℝ (range C)
     rw [hj, t.symm_apply_apply]
     exact Submodule.subset_span ⟨j,rfl⟩
   apply top_unique
   intro v _
   have hv : t v ∈ Submodule.span ℝ (range A.row) := hspan ▸ Submodule.mem_top
-  simpa using hsub hv
+  have hv' := Submodule.mem_comap.mp (hsub hv)
+  change t.symm (t v) ∈ Submodule.span ℝ (range C) at hv'
+  simpa only [t.symm_apply_apply] using hv'
 
 /-- Transport the selected-row frame back to arbitrary real linear source coordinates. -/
 theorem derivativeColumn_span_of_selectedDet_in_coordinates {E : Type*} [NormedAddCommGroup E]

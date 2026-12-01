@@ -17,20 +17,20 @@
   "last_code_commit": "37fbd3ce7daf313caaaa9b0e2ea2764056ac598a",
   "last_checkpoint": "research/20261201-1941-58c705c4/PHASE5.md",
   "pull_request": 1,
-  "updated_at_utc": "2026-12-01T14:22:23.681053+00:00",
+  "updated_at_utc": "2026-12-01T14:35:05.955569+00:00",
   "latest_main_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "coordination_source_merged": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
   "completion_scope": "Five scoped compiled checkpoints; latest checks5 has43 owned modules and599 declarations. Full theorem unproved; runtime active.",
   "resumed_at_utc": "2026-12-01T12:13:46.335152+00:00",
   "continuation_instruction": "Continue actual formalization across checkpoints until the full target is proved or user explicitly stops.",
   "latest_coordination_observed": "33b5523dc4709e2c9c72c82eea97a9a23e98461c",
-  "active_phase": "Stage6 proof candidates under remote pinned CI; phase5 and dependency-root CI verified",
+  "active_phase": "Stage6 actual finite-jet local polynomial: validation round2 after two compiler failures",
   "external_reuse_commit": "e643240e522e821929661ec245832ed259c046ac",
   "latest_external_observed": "15ed2eb5d778726e734607acadde9fc5968a54e3",
   "latest_globalization_input": "d0e87820c7107d3a74c3ec3a73ec9d4941524bf9",
   "dependency_joint_build": "first run interrupted exit130 after prolonged aggregate-import silence; not passed; serial module checks continue",
   "dependency_merge_commit": "806d42023de9cb5c217f64bd001cd0e51cc83744",
-  "latest_globalization_observed": "f4f8aeeda605291de79a59c6664b1d59e189883a",
+  "latest_globalization_observed": "008fba04520b622fb0605f61131f629e1751a63c",
   "validation_branch": "lean-jet-check-20261201-1941-58c705c4",
   "dependency_root_ci": {
     "run_id": 46664969145,
@@ -40,5 +40,12 @@
     "status": "success",
     "jobs": 6430,
     "project_declarations": 1841
+  },
+  "validation_candidate_commit": "a5f86f9dd03158648322aca2170d1feb356fc7ef",
+  "validation_ci_first": {
+    "run_id": 46667283926,
+    "job_id": 142712589163,
+    "status": "failure",
+    "build_exit": 1
   }
 }

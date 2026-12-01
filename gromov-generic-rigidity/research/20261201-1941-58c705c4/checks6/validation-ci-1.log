@@ -1,0 +1,525 @@
+﻿2026-12-01T14:25:56.5357558Z Current runner version: '2.338.2'
+2026-12-01T14:25:56.5378808Z ##[group]Runner Image Provisioner
+2026-12-01T14:25:56.5379402Z Hosted Compute Agent
+2026-12-01T14:25:56.5379837Z Version: 20261111.635
+2026-12-01T14:25:56.5380228Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T14:25:56.5380736Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T14:25:56.5381164Z Worker ID: {5974330e-440a-4911-8c3e-0af2f6ba0058}
+2026-12-01T14:25:56.5381585Z Region: centralus
+2026-12-01T14:25:56.5382219Z Cloud: Azure
+2026-12-01T14:25:56.5382554Z ##[endgroup]
+2026-12-01T14:25:56.5383403Z ##[group]Operating System
+2026-12-01T14:25:56.5383905Z Ubuntu
+2026-12-01T14:25:56.5384262Z 26.04.1
+2026-12-01T14:25:56.5384609Z LTS
+2026-12-01T14:25:56.5384929Z ##[endgroup]
+2026-12-01T14:25:56.5385292Z ##[group]Runner Image
+2026-12-01T14:25:56.5385711Z Image: ubuntu-26.04
+2026-12-01T14:25:56.5386062Z Version: 20261122.9.1
+2026-12-01T14:25:56.5387201Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T14:25:56.5388121Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T14:25:56.5388746Z ##[endgroup]
+2026-12-01T14:25:56.5389450Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T14:25:56.5391029Z Contents: read
+2026-12-01T14:25:56.5391425Z Metadata: read
+2026-12-01T14:25:56.5391832Z ##[endgroup]
+2026-12-01T14:25:56.5393373Z Secret source: Actions
+2026-12-01T14:25:56.5393998Z Cache mode: write
+2026-12-01T14:25:56.5394464Z Prepare workflow directory
+2026-12-01T14:25:56.5636088Z Prepare all required actions
+2026-12-01T14:25:56.5687801Z Getting action download info
+2026-12-01T14:25:56.9533661Z Download action repository 'actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09' (SHA:fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09)
+2026-12-01T14:25:57.0284581Z Download action repository 'leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee' (SHA:ba3fdfe5c4476c925da13bf11a005ddb47e47aee)
+2026-12-01T14:25:57.2685650Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-01T14:25:57.4794200Z Getting action download info
+2026-12-01T14:25:57.6648022Z Download action repository 'actions/cache@caa296126883cff596d87d8935842f9db880ef25' (SHA:caa296126883cff596d87d8935842f9db880ef25)
+2026-12-01T14:25:57.8398699Z Complete job name: verify
+2026-12-01T14:25:57.9084163Z ##[group]Run actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+2026-12-01T14:25:57.9085247Z with:
+2026-12-01T14:25:57.9085744Z   persist-credentials: false
+2026-12-01T14:25:57.9086467Z   repository: 2500223210-max/Research-log-
+2026-12-01T14:25:57.9091688Z   token: ***
+2026-12-01T14:25:57.9092197Z   ssh-strict: true
+2026-12-01T14:25:57.9092720Z   ssh-user: git
+2026-12-01T14:25:57.9093212Z   clean: true
+2026-12-01T14:25:57.9164032Z   sparse-checkout-cone-mode: true
+2026-12-01T14:25:57.9164751Z   fetch-depth: 1
+2026-12-01T14:25:57.9165329Z   fetch-tags: false
+2026-12-01T14:25:57.9165945Z   show-progress: true
+2026-12-01T14:25:57.9166735Z   lfs: false
+2026-12-01T14:25:57.9167252Z   submodules: false
+2026-12-01T14:25:57.9167790Z   set-safe-directory: true
+2026-12-01T14:25:57.9168402Z   allow-unsafe-pr-checkout: false
+2026-12-01T14:25:57.9170117Z ##[endgroup]
+2026-12-01T14:25:58.1597467Z Syncing repository: 2500223210-max/Research-log-
+2026-12-01T14:25:58.1599422Z ##[group]Getting Git version info
+2026-12-01T14:25:58.1600896Z Working directory is '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:25:58.1602109Z [command]/usr/bin/git version
+2026-12-01T14:25:58.1626383Z git version 2.56.1
+2026-12-01T14:25:58.1639911Z ##[endgroup]
+2026-12-01T14:25:58.1651696Z Temporarily overriding HOME='/home/runner/work/_temp/c773ce36-0cae-4a01-af58-8fe6ac82ae72' before making global git config changes
+2026-12-01T14:25:58.1654758Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:25:58.1657338Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:25:58.1726562Z Deleting the contents of '/home/runner/work/Research-log-/Research-log-'
+2026-12-01T14:25:58.1731219Z ##[group]Initializing the repository
+2026-12-01T14:25:58.1737000Z [command]/usr/bin/git init /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:25:58.1839295Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T14:25:58.1841890Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T14:25:58.1844409Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T14:25:58.1846308Z hint: call:
+2026-12-01T14:25:58.1847215Z hint:
+2026-12-01T14:25:58.1848327Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T14:25:58.1849620Z hint:
+2026-12-01T14:25:58.1851150Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T14:25:58.1852869Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T14:25:58.1854240Z hint:
+2026-12-01T14:25:58.1854953Z hint: 	git branch -m <name>
+2026-12-01T14:25:58.1855773Z hint:
+2026-12-01T14:25:58.1857055Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T14:25:58.1859101Z Initialized empty Git repository in /home/runner/work/Research-log-/Research-log-/.git/
+2026-12-01T14:25:58.1870111Z [command]/usr/bin/git remote add origin https://github.com/2500223210-max/Research-log-
+2026-12-01T14:25:58.1939878Z ##[endgroup]
+2026-12-01T14:25:58.1941357Z ##[group]Disabling automatic garbage collection
+2026-12-01T14:25:58.1945324Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T14:25:58.1985606Z ##[endgroup]
+2026-12-01T14:25:58.1987154Z ##[group]Setting up auth
+2026-12-01T14:25:58.1992705Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:25:58.2040863Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:25:58.2486002Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:25:58.2516757Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:25:58.2755016Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:25:58.2785695Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:25:58.3017941Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T14:25:58.3059744Z ##[endgroup]
+2026-12-01T14:25:58.3061212Z ##[group]Fetching the repository
+2026-12-01T14:25:58.3068732Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a5f86f9dd03158648322aca2170d1feb356fc7ef:refs/remotes/origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:25:59.5918538Z From https://github.com/2500223210-max/Research-log-
+2026-12-01T14:25:59.5921244Z  * [new ref]         a5f86f9dd03158648322aca2170d1feb356fc7ef -> origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:25:59.5925083Z ##[endgroup]
+2026-12-01T14:25:59.5926683Z ##[group]Determining the checkout info
+2026-12-01T14:25:59.5928256Z ##[endgroup]
+2026-12-01T14:25:59.5931903Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T14:25:59.5988144Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T14:25:59.6017749Z ##[group]Checking out the ref
+2026-12-01T14:25:59.6021670Z [command]/usr/bin/git checkout --progress --force -B lean-jet-check-20261201-1941-58c705c4 refs/remotes/origin/lean-jet-check-20261201-1941-58c705c4
+2026-12-01T14:25:59.8973498Z Switched to a new branch 'lean-jet-check-20261201-1941-58c705c4'
+2026-12-01T14:25:59.8979854Z branch 'lean-jet-check-20261201-1941-58c705c4' set up to track 'origin/lean-jet-check-20261201-1941-58c705c4'.
+2026-12-01T14:25:59.8996307Z ##[endgroup]
+2026-12-01T14:25:59.9041786Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T14:25:59.9066310Z a5f86f9dd03158648322aca2170d1feb356fc7ef
+2026-12-01T14:25:59.9075631Z ##[group]Removing auth
+2026-12-01T14:25:59.9078884Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:25:59.9108247Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:25:59.9349379Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:25:59.9371446Z http.https://github.com/.extraheader
+2026-12-01T14:25:59.9377512Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T14:25:59.9406096Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:25:59.9675222Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:25:59.9705988Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:25:59.9944916Z ##[endgroup]
+2026-12-01T14:26:00.0533329Z ##[group]Run leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+2026-12-01T14:26:00.0534275Z with:
+2026-12-01T14:26:00.0534887Z   lake-package-directory: gromov-generic-rigidity/lean
+2026-12-01T14:26:00.0535631Z   auto-config: false
+2026-12-01T14:26:00.0536290Z   build: false
+2026-12-01T14:26:00.0536774Z   test: false
+2026-12-01T14:26:00.0537255Z   lint: false
+2026-12-01T14:26:00.0537783Z   use-mathlib-cache: false
+2026-12-01T14:26:00.0538360Z   use-github-cache: false
+2026-12-01T14:26:00.0538937Z   mk_all-check: false
+2026-12-01T14:26:00.0539520Z   check-reservoir-eligibility: false
+2026-12-01T14:26:00.0540160Z   leanchecker: false
+2026-12-01T14:26:00.0540694Z   lean4checker: false
+2026-12-01T14:26:00.0541223Z   nanoda: false
+2026-12-01T14:26:00.0541731Z   nanoda-allow-sorry: true
+2026-12-01T14:26:00.0542291Z   axiom-audit: false
+2026-12-01T14:26:00.0542964Z   axiom-audit-allow: propext,Classical.choice,Quot.sound
+2026-12-01T14:26:00.0543836Z   reinstall-transient-toolchain: false
+2026-12-01T14:26:00.0544490Z ##[endgroup]
+2026-12-01T14:26:00.0606718Z ##[start-action display=install elan;id=__leanprover_lean-action.__run]
+2026-12-01T14:26:00.0663155Z ##[group]Run : Install Elan
+2026-12-01T14:26:00.0663853Z [36;1m: Install Elan[0m
+2026-12-01T14:26:00.0664524Z [36;1m${GITHUB_ACTION_PATH}/scripts/install_elan.sh[0m
+2026-12-01T14:26:00.0699652Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:26:00.0700448Z ##[endgroup]
+2026-12-01T14:26:00.0814127Z ##[group]Elan Installation Output
+2026-12-01T14:26:00.1496501Z info: downloading installer
+2026-12-01T14:26:00.9666304Z info: downloading https://releases.lean-lang.org/lean4/v4.36.0/lean-4.36.0-linux.tar.zst
+2026-12-01T14:26:07.8672513Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0
+2026-12-01T14:26:15.6698018Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:26:15.7058662Z Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+2026-12-01T14:26:15.7099658Z ##[endgroup]
+2026-12-01T14:26:15.7099932Z 
+2026-12-01T14:26:15.7118345Z ##[end-action id=__leanprover_lean-action.__run;outcome=success;conclusion=success;duration_ms=15651]
+2026-12-01T14:26:15.7121015Z ##[start-action display=Run actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.cache-restore]
+2026-12-01T14:26:15.7138602Z ##[end-action id=__leanprover_lean-action.cache-restore;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7144453Z ##[start-action display=configure `lean-action`;id=__leanprover_lean-action.config]
+2026-12-01T14:26:15.7232725Z ##[group]Run : Configure Lean Action
+2026-12-01T14:26:15.7232947Z [36;1m: Configure Lean Action[0m
+2026-12-01T14:26:15.7233132Z [36;1m${GITHUB_ACTION_PATH}/scripts/config.sh[0m
+2026-12-01T14:26:15.7263080Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-01T14:26:15.7263311Z env:
+2026-12-01T14:26:15.7263456Z   AUTO_CONFIG: false
+2026-12-01T14:26:15.7263603Z   BUILD: false
+2026-12-01T14:26:15.7263724Z   TEST: false
+2026-12-01T14:26:15.7263843Z   LINT: false
+2026-12-01T14:26:15.7263963Z ##[endgroup]
+2026-12-01T14:26:15.7392808Z ##[group]Configure lean-action
+2026-12-01T14:26:15.7470661Z ##[end-action id=__leanprover_lean-action.config;outcome=success;conclusion=success;duration_ms=32]
+2026-12-01T14:26:15.7472678Z ##[start-action display=reinstall transient toolchain;id=__leanprover_lean-action.__run_2]
+2026-12-01T14:26:15.7476501Z ##[end-action id=__leanprover_lean-action.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7478295Z ##[start-action display=ensure all files are imported;id=__leanprover_lean-action.mk_all]
+2026-12-01T14:26:15.7480316Z ##[end-action id=__leanprover_lean-action.mk_all;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7481443Z ##[start-action display=detect mathlib;id=__leanprover_lean-action.detect-mathlib]
+2026-12-01T14:26:15.7483684Z ##[end-action id=__leanprover_lean-action.detect-mathlib;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7484732Z ##[start-action display=get mathlib cache;id=__leanprover_lean-action.__run_3]
+2026-12-01T14:26:15.7526100Z ##[end-action id=__leanprover_lean-action.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7546432Z ##[start-action display=build 2500223210-max/Research-log-;id=__leanprover_lean-action.build]
+2026-12-01T14:26:15.7549576Z ##[end-action id=__leanprover_lean-action.build;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7551597Z ##[start-action display=test 2500223210-max/Research-log-;id=__leanprover_lean-action.test]
+2026-12-01T14:26:15.7553977Z ##[end-action id=__leanprover_lean-action.test;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7555415Z ##[start-action display=lint 2500223210-max/Research-log-;id=__leanprover_lean-action.lint]
+2026-12-01T14:26:15.7558120Z ##[end-action id=__leanprover_lean-action.lint;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7559347Z ##[start-action display=Run actions/cache/save@caa296126883cff596d87d8935842f9db880ef25;id=__leanprover_lean-action.__actions_cache]
+2026-12-01T14:26:15.7565626Z ##[end-action id=__leanprover_lean-action.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7567115Z ##[start-action display=check reservoir eligibility;id=__leanprover_lean-action.__run_4]
+2026-12-01T14:26:15.7569338Z ##[end-action id=__leanprover_lean-action.__run_4;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7570872Z ##[start-action display=check environment with leanchecker;id=__leanprover_lean-action.__run_5]
+2026-12-01T14:26:15.7573775Z ##[end-action id=__leanprover_lean-action.__run_5;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7574963Z ##[start-action display=check environment with nanoda;id=__leanprover_lean-action.nanoda]
+2026-12-01T14:26:15.7577080Z ##[end-action id=__leanprover_lean-action.nanoda;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7578406Z ##[start-action display=audit axioms with axiom-audit;id=__leanprover_lean-action.axiom-audit]
+2026-12-01T14:26:15.7580268Z ##[end-action id=__leanprover_lean-action.axiom-audit;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-01T14:26:15.7629337Z ##[group]Run lean --version
+2026-12-01T14:26:15.7629546Z [36;1mlean --version[0m
+2026-12-01T14:26:15.7629827Z [36;1mpython3 scripts/get_mathlib_cache.py[0m
+2026-12-01T14:26:15.7657841Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:26:15.7657997Z ##[endgroup]
+2026-12-01T14:26:15.8077201Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2026-12-01T14:26:15.8343479Z Fetching the pinned cache for 95 direct Mathlib imports
+2026-12-01T14:26:15.8686769Z info: mathlib: materializing new dependency
+2026-12-01T14:26:15.9540571Z info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4
+2026-12-01T14:26:17.5800257Z info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+2026-12-01T14:26:30.4129627Z info: plausible: materializing new dependency
+2026-12-01T14:26:30.4925276Z info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+2026-12-01T14:26:31.0722204Z info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+2026-12-01T14:26:31.9261118Z info: LeanSearchClient: materializing new dependency
+2026-12-01T14:26:32.1780068Z info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+2026-12-01T14:26:32.5832563Z info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+2026-12-01T14:26:33.5959581Z info: importGraph: materializing new dependency
+2026-12-01T14:26:33.7247966Z info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+2026-12-01T14:26:34.3003646Z info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+2026-12-01T14:26:35.0965989Z info: proofwidgets: materializing new dependency
+2026-12-01T14:26:35.1188136Z info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+2026-12-01T14:26:35.5227998Z info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+2026-12-01T14:26:36.8157295Z info: aesop: materializing new dependency
+2026-12-01T14:26:36.8365367Z info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+2026-12-01T14:26:37.3000070Z info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+2026-12-01T14:26:38.0825566Z info: Qq: materializing new dependency
+2026-12-01T14:26:38.1042194Z info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+2026-12-01T14:26:38.4864071Z info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+2026-12-01T14:26:39.0999186Z info: batteries: materializing new dependency
+2026-12-01T14:26:39.1266022Z info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+2026-12-01T14:26:39.7549496Z info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+2026-12-01T14:26:40.7694527Z info: Cli: materializing new dependency
+2026-12-01T14:26:40.7895256Z info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+2026-12-01T14:26:41.1355073Z info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+2026-12-01T14:26:42.3267431Z ✔ [3/62] Built Cache.Cli (240ms)
+2026-12-01T14:26:42.4247651Z ✔ [7/62] Built Cache.Lean (320ms)
+2026-12-01T14:26:42.5237884Z ✔ [9/62] Built Cache.Cli:c.o (149ms)
+2026-12-01T14:26:42.6245936Z ✔ [10/62] Built Cache.Env (320ms)
+2026-12-01T14:26:42.6287653Z ✔ [12/62] Built Cache.Lean:c.o (153ms)
+2026-12-01T14:26:42.8232400Z ✔ [13/62] Built Cache.Env:c.o (165ms)
+2026-12-01T14:26:42.9237737Z ✔ [14/62] Built Cache.Infra (253ms)
+2026-12-01T14:26:43.0278780Z ✔ [16/62] Built Batteries.Tactic.OpenPrivate (744ms)
+2026-12-01T14:26:43.0297108Z ✔ [18/62] Built Cache.Infra:c.o (146ms)
+2026-12-01T14:26:43.2240115Z ✔ [19/62] Built Cache.Location (361ms)
+2026-12-01T14:26:43.4260577Z ✔ [21/62] Built Cache.Location:c.o (157ms)
+2026-12-01T14:26:43.8264703Z ✔ [22/62] Built Batteries.Tactic.OpenPrivate:c.o (826ms)
+2026-12-01T14:26:44.0277612Z ✔ [23/62] Built Cache.IO (998ms)
+2026-12-01T14:26:44.4279618Z ✔ [25/62] Built Cache.Hashing (380ms)
+2026-12-01T14:26:44.8309678Z ✔ [27/62] Built Cache.Hashing:c.o (415ms)
+2026-12-01T14:26:45.3317900Z ✔ [28/62] Built Cache.IO:c.o (1.3s)
+2026-12-01T14:26:45.7322299Z ✔ [29/62] Built Cache.Requests (1.3s)
+2026-12-01T14:26:45.9357790Z ✔ [31/62] Built Cache.Marker (253ms)
+2026-12-01T14:26:46.0348595Z ✔ [33/62] Built Cache.Marker:c.o (127ms)
+2026-12-01T14:26:46.4347853Z ✔ [34/62] Built Cache.Upload.Curl (517ms)
+2026-12-01T14:26:46.4377439Z ✔ [36/62] Built Cache.Upload.Rclone (492ms)
+2026-12-01T14:26:46.6487855Z ✔ [38/62] Built Cache.Query (605ms)
+2026-12-01T14:26:46.6517146Z ✔ [39/62] Built Cache.Upload.Curl:c.o (194ms)
+2026-12-01T14:26:46.7464036Z ✔ [41/62] Built Cache.Upload.Rclone:c.o (282ms)
+2026-12-01T14:26:46.9497736Z ✔ [42/62] Built Cache.Query:c.o (259ms)
+2026-12-01T14:26:47.1607753Z ✔ [43/62] Built Cache.Upload.Azure (485ms)
+2026-12-01T14:26:47.1657730Z ✔ [45/62] Built Cache.Upload.S3 (540ms)
+2026-12-01T14:26:47.2610221Z ✔ [47/62] Built Cache.Upload.Azure:c.o (134ms)
+2026-12-01T14:26:47.4597987Z ✔ [48/62] Built Cache.Warning (490ms)
+2026-12-01T14:26:47.4617473Z ✔ [50/62] Built Cache.Upload.S3:c.o (298ms)
+2026-12-01T14:26:47.6593211Z ✔ [51/62] Built Cache.Warning:c.o (221ms)
+2026-12-01T14:26:47.7628096Z ✔ [52/62] Built Cache.Upload.Defs (423ms)
+2026-12-01T14:26:47.8609214Z ✔ [54/62] Built Cache.Upload.Defs:c.o (125ms)
+2026-12-01T14:26:47.9617074Z ✔ [55/62] Built Cache.Upload (279ms)
+2026-12-01T14:26:48.0616416Z ✔ [57/62] Built Cache.Upload:c.o (87ms)
+2026-12-01T14:26:48.2618960Z ✔ [58/62] Built Cache.Requests:c.o (2.5s)
+2026-12-01T14:26:48.5622414Z ✔ [59/62] Built Cache.Main (548ms)
+2026-12-01T14:26:49.1630418Z ✔ [61/62] Built Cache.Main:c.o (576ms)
+2026-12-01T14:26:49.6636090Z ✔ [62/62] Built cache:exe (530ms)
+2026-12-01T14:26:51.6161662Z Note: curl 8.18 runs parallel downloads without retries.
+2026-12-01T14:26:51.6161980Z Current branch: HEAD
+2026-12-01T14:26:51.6162175Z Using cache from origin: (some leanprover-community/mathlib4)
+2026-12-01T14:26:51.6162570Z Attempting to download 3111 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+2026-12-01T14:26:51.7866112Z 
+2026-12-01T14:26:51.8958253Z Downloaded: 1 file(s) [attempted 1/3111 = 0%, 42 KB/s]
+2026-12-01T14:26:51.9919322Z Downloaded: 73 file(s) [attempted 73/3111 = 2%, 2305 KB/s]
+2026-12-01T14:26:52.1023257Z Downloaded: 142 file(s) [attempted 142/3111 = 4%, 286 KB/s]
+2026-12-01T14:26:52.2142077Z Downloaded: 201 file(s) [attempted 201/3111 = 6%, 2288 KB/s]
+2026-12-01T14:26:52.3373771Z Downloaded: 260 file(s) [attempted 260/3111 = 8%, 57 KB/s]
+2026-12-01T14:26:52.4410106Z Downloaded: 322 file(s) [attempted 322/3111 = 10%, 388 KB/s]
+2026-12-01T14:26:52.5482037Z Downloaded: 386 file(s) [attempted 386/3111 = 12%, 938 KB/s]
+2026-12-01T14:26:52.6497280Z Downloaded: 459 file(s) [attempted 459/3111 = 14%, 536 KB/s]
+2026-12-01T14:26:52.7507832Z Downloaded: 545 file(s) [attempted 545/3111 = 17%, 2528 KB/s]
+2026-12-01T14:26:52.8601601Z Downloaded: 625 file(s) [attempted 625/3111 = 20%, 208 KB/s]
+2026-12-01T14:26:52.9582258Z Downloaded: 725 file(s) [attempted 725/3111 = 23%, 260 KB/s]
+2026-12-01T14:26:53.0593825Z Downloaded: 826 file(s) [attempted 826/3111 = 26%, 722 KB/s]
+2026-12-01T14:26:53.1619643Z Downloaded: 912 file(s) [attempted 912/3111 = 29%, 814 KB/s]
+2026-12-01T14:26:53.2598560Z Downloaded: 992 file(s) [attempted 992/3111 = 31%, 2926 KB/s]
+2026-12-01T14:26:53.3620187Z Downloaded: 1088 file(s) [attempted 1088/3111 = 34%, 1519 KB/s]
+2026-12-01T14:26:53.4645072Z Downloaded: 1188 file(s) [attempted 1188/3111 = 38%, 1429 KB/s]
+2026-12-01T14:26:53.5771351Z Downloaded: 1261 file(s) [attempted 1261/3111 = 40%, 242 KB/s]
+2026-12-01T14:26:53.6831091Z Downloaded: 1325 file(s) [attempted 1325/3111 = 42%, 360 KB/s]
+2026-12-01T14:26:53.7845214Z Downloaded: 1393 file(s) [attempted 1393/3111 = 44%, 1108 KB/s]
+2026-12-01T14:26:53.8878472Z Downloaded: 1443 file(s) [attempted 1443/3111 = 46%, 150 KB/s]
+2026-12-01T14:26:53.9937492Z Downloaded: 1482 file(s) [attempted 1482/3111 = 47%, 732 KB/s]
+2026-12-01T14:26:54.0947648Z Downloaded: 1539 file(s) [attempted 1539/3111 = 49%, 565 KB/s]
+2026-12-01T14:26:54.2019772Z Downloaded: 1623 file(s) [attempted 1623/3111 = 52%, 446 KB/s]
+2026-12-01T14:26:54.3129565Z Downloaded: 1703 file(s) [attempted 1703/3111 = 54%, 3022 KB/s]
+2026-12-01T14:26:54.4145543Z Downloaded: 1801 file(s) [attempted 1801/3111 = 57%, 620 KB/s]
+2026-12-01T14:26:54.5187652Z Downloaded: 1899 file(s) [attempted 1899/3111 = 61%, 1374 KB/s]
+2026-12-01T14:26:54.6172664Z Downloaded: 1990 file(s) [attempted 1990/3111 = 63%, 871 KB/s]
+2026-12-01T14:26:54.7659798Z Downloaded: 2081 file(s) [attempted 2081/3111 = 66%, 278 KB/s]
+2026-12-01T14:26:54.8707402Z Downloaded: 2140 file(s) [attempted 2140/3111 = 68%, 302 KB/s]
+2026-12-01T14:26:54.9708055Z Downloaded: 2245 file(s) [attempted 2245/3111 = 72%, 234 KB/s]
+2026-12-01T14:26:55.0803159Z Downloaded: 2331 file(s) [attempted 2331/3111 = 74%, 806 KB/s]
+2026-12-01T14:26:55.1785554Z Downloaded: 2413 file(s) [attempted 2413/3111 = 77%, 299 KB/s]
+2026-12-01T14:26:55.2777524Z Downloaded: 2500 file(s) [attempted 2500/3111 = 80%, 1025 KB/s]
+2026-12-01T14:26:55.3787727Z Downloaded: 2580 file(s) [attempted 2580/3111 = 82%, 59 KB/s]
+2026-12-01T14:26:55.4801166Z Downloaded: 2657 file(s) [attempted 2657/3111 = 85%, 1324 KB/s]
+2026-12-01T14:26:55.5799681Z Downloaded: 2728 file(s) [attempted 2728/3111 = 87%, 587 KB/s]
+2026-12-01T14:26:55.7076817Z Downloaded: 2800 file(s) [attempted 2800/3111 = 90%, 831 KB/s]
+2026-12-01T14:26:55.8078060Z Downloaded: 2876 file(s) [attempted 2876/3111 = 92%, 223 KB/s]
+2026-12-01T14:26:55.9148678Z Downloaded: 2921 file(s) [attempted 2921/3111 = 93%, 730 KB/s]
+2026-12-01T14:26:56.0187031Z Downloaded: 2969 file(s) [attempted 2969/3111 = 95%, 720 KB/s]
+2026-12-01T14:26:56.0829120Z Downloaded: 3051 file(s) [attempted 3051/3111 = 98%, 182 KB/s]
+2026-12-01T14:26:56.0836821Z Downloaded: 3111 file(s) [attempted 3111/3111 = 100%, 182 KB/s]
+2026-12-01T14:26:56.0843740Z Still decompressing downloaded files...
+2026-12-01T14:26:59.4750260Z Decompressed 3111 file(s)
+2026-12-01T14:26:59.4750586Z Already decompressed 3111 file(s)
+2026-12-01T14:26:59.5891407Z ##[group]Run lake build
+2026-12-01T14:26:59.5891632Z [36;1mlake build[0m
+2026-12-01T14:26:59.5919116Z shell: /usr/bin/bash -e {0}
+2026-12-01T14:26:59.5919275Z ##[endgroup]
+2026-12-01T14:27:01.3989067Z ✔ [5843/5859] Built GenericRigidity.ScalarWeights (853ms)
+2026-12-01T14:27:03.0018308Z ✔ [5845/5859] Built GenericRigidity.Topology.Defs (1.7s)
+2026-12-01T14:27:03.3024265Z ℹ [5847/5863] Built GenericRigidity.Reuse (1.8s)
+2026-12-01T14:27:03.3047499Z info: GenericRigidity/Reuse.lean:37:0: iteratedFDeriv_two_apply.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E]
+2026-12-01T14:27:03.3077228Z   [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (z : E) (m : Fin 2 → E) :
+2026-12-01T14:27:03.3107115Z   (iteratedFDeriv 𝕜 2 f z) m = ((fderiv 𝕜 (fderiv 𝕜 f) z) (m 0)) (m 1)
+2026-12-01T14:27:03.3136481Z info: GenericRigidity/Reuse.lean:38:0: Filter.EventuallyEq.iteratedFDerivWithin_eq.{u, uE, uF} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {E : Type uE}
+2026-12-01T14:27:03.3149795Z   [NormedAddCommGroup E] [NormedSpace 𝕜 E] {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] {s : Set E}
+2026-12-01T14:27:03.3151331Z   {f f₁ : E → F} {x : E} (h : f₁ =ᶠ[𝓝[s] x] f) (hx : f₁ x = f x) (n : ℕ) :
+2026-12-01T14:27:03.3152323Z   iteratedFDerivWithin 𝕜 n f₁ s x = iteratedFDerivWithin 𝕜 n f s x
+2026-12-01T14:27:03.3153590Z info: GenericRigidity/Reuse.lean:39:0: ContinuousLinearMap.iteratedFDeriv_comp_left.{u_1, u_2, u_3, u_4} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3}
+2026-12-01T14:27:03.3154762Z   {G : Type u_4} [NontriviallyNormedField 𝕜] [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F]
+2026-12-01T14:27:03.3157205Z   [NormedSpace 𝕜 F] [NormedAddCommGroup G] [NormedSpace 𝕜 G] {x : E} {n : ℕ∞ω} {f : E → F} (g : F →L[𝕜] G)
+2026-12-01T14:27:03.3158050Z   (hf : ContDiffAt 𝕜 n f x) {i : ℕ} (hi : ↑i ≤ n) :
+2026-12-01T14:27:03.3158857Z   iteratedFDeriv 𝕜 i (⇑g ∘ f) x = g.compContinuousMultilinearMap (iteratedFDeriv 𝕜 i f x)
+2026-12-01T14:27:03.3160091Z info: GenericRigidity/Reuse.lean:40:0: HasCompactSupport.exists_bound_iteratedFDeriv.{u_1, u_5, u_6} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {E : Type u_5}
+2026-12-01T14:27:03.3161186Z   {F : Type u_6} [NormedAddCommGroup E] [NormedSpace 𝕜 E] [NormedAddCommGroup F] [NormedSpace 𝕜 F] {f : E → F}
+2026-12-01T14:27:03.3162062Z   (hf : HasCompactSupport f) (hf' : ContDiff 𝕜 ∞ f) (m : ℕ) :
+2026-12-01T14:27:03.3162822Z   ∃ C, 0 ≤ C ∧ ∀ i ≤ m, ∀ (y : E), ‖iteratedFDeriv 𝕜 i f y‖ ≤ C
+2026-12-01T14:27:03.3163816Z info: GenericRigidity/Reuse.lean:41:0: ContMDiffAt.mfderiv_const.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {𝕜 : Type u_1} [NontriviallyNormedField 𝕜] {m n : ℕ∞ω}
+2026-12-01T14:27:03.3165066Z   {E : Type u_2} [NormedAddCommGroup E] [NormedSpace 𝕜 E] {H : Type u_3} [TopologicalSpace H]
+2026-12-01T14:27:03.3165950Z   {I : ModelWithCorners 𝕜 E H} {M : Type u_4} [TopologicalSpace M] [ChartedSpace H M] {E' : Type u_5}
+2026-12-01T14:27:03.3167010Z   [NormedAddCommGroup E'] [NormedSpace 𝕜 E'] {H' : Type u_6} [TopologicalSpace H'] {I' : ModelWithCorners 𝕜 E' H'}
+2026-12-01T14:27:03.3168138Z   {M' : Type u_7} [TopologicalSpace M'] [ChartedSpace H' M'] [Is : IsManifold I 1 M] [I's : IsManifold I' 1 M'] {x₀ : M}
+2026-12-01T14:27:03.3168939Z   {f : M → M'} (hf : ContMDiffAt I I' n f x₀) (hmn : m + 1 ≤ n) :
+2026-12-01T14:27:03.3169699Z   ContMDiffAt I 𝓘(𝕜, E →L[𝕜] E') m (inTangentCoordinates I I' id f (mfderiv% f) x₀) x₀
+2026-12-01T14:27:03.3170749Z info: GenericRigidity/Reuse.lean:42:0: SmoothBumpCovering.exists_isSubordinate.{uE, uH, uM} {E : Type uE} [NormedAddCommGroup E] [NormedSpace ℝ E]
+2026-12-01T14:27:03.3172048Z   {H : Type uH} [TopologicalSpace H] (I : ModelWithCorners ℝ E H) {M : Type uM} [TopologicalSpace M] [ChartedSpace H M]
+2026-12-01T14:27:03.3173013Z   [FiniteDimensional ℝ E] {s : Set M} {U : M → Set M} [T2Space M] [SigmaCompactSpace M] (hs : IsClosed s)
+2026-12-01T14:27:03.3173865Z   (hU : ∀ x ∈ s, U x ∈ 𝓝 x) : ∃ ι f, f.IsSubordinate U
+2026-12-01T14:27:03.3175324Z info: GenericRigidity/Reuse.lean:43:0: refinement_of_locallyCompact_sigmaCompact_of_nhds_basis.{u, v} {X : Type v} [TopologicalSpace X]
+2026-12-01T14:27:03.3177245Z   [WeaklyLocallyCompactSpace X] [SigmaCompactSpace X] [T2Space X] {ι : X → Type u} {p : (x : X) → ι x → Prop}
+2026-12-01T14:27:03.3178104Z   {B : (x : X) → ι x → Set X} (hB : ∀ (x : X), (𝓝 x).HasBasis (p x) (B x)) :
+2026-12-01T14:27:03.3178850Z   ∃ α c r, (∀ (a : α), p (c a) (r a)) ∧ ⋃ a, B (c a) (r a) = univ ∧ LocallyFinite fun a => B (c a) (r a)
+2026-12-01T14:27:03.3179907Z info: GenericRigidity/Reuse.lean:44:0: LocallyFinite.countable_univ.{u_1, u_3} {X : Type u_1} {ι : Type u_3} [TopologicalSpace X] [SigmaCompactSpace X]
+2026-12-01T14:27:03.3181050Z   {f : ι → Set X} (hf : LocallyFinite f) (hne : ∀ (i : ι), (f i).Nonempty) : univ.Countable
+2026-12-01T14:27:03.3182161Z info: GenericRigidity/Reuse.lean:45:0: DifferentiableOn.dense_compl_image_of_dimH_lt_finrank.{u_5, u_6} {E : Type u_5} {F : Type u_6} [NormedAddCommGroup E]
+2026-12-01T14:27:03.3183700Z   [NormedAddCommGroup F] {f : E → F} {t : Set E} [NormedSpace ℝ E] [NormedSpace ℝ F] (h : DifferentiableOn ℝ f t)
+2026-12-01T14:27:03.3184638Z   (htF : dimH t < ↑(Module.finrank ℝ F)) : Dense (f '' t)ᶜ
+2026-12-01T14:27:03.3185283Z ✔ [5849/5863] Built GenericRigidity.Congruence (2.1s)
+2026-12-01T14:27:03.4047795Z ✔ [5852/5913] Built GenericRigidity.Pullback (2.1s)
+2026-12-01T14:27:04.4037354Z ✔ [5901/5985] Built GenericRigidity.Jets.Dimension (1.1s)
+2026-12-01T14:27:04.5080679Z ✔ [5970/6125] Built GenericRigidity.Jets.Basic (1.5s)
+2026-12-01T14:27:05.0208873Z ✔ [6074/6125] Built GenericRigidity.Topology.Basic (1.7s)
+2026-12-01T14:27:05.2217752Z ✔ [6076/6153] Built GenericRigidity.Statement (1.8s)
+2026-12-01T14:27:06.7280020Z ✔ [6224/6339] Built GenericRigidity.Gluing.DenseDerivative (2.3s)
+2026-12-01T14:27:07.5352281Z ✔ [6227/6476] Built GenericRigidity.Jets.Taylor (3.0s)
+2026-12-01T14:27:07.5376609Z ✔ [6233/6476] Built GenericRigidity.Exceptional.PolynomialSymbol (2.2s)
+2026-12-01T14:27:08.0340390Z ✔ [6237/6476] Built GenericRigidity.ScalarModel (3.1s)
+2026-12-01T14:27:08.7363429Z ✔ [6239/6476] Built GenericRigidity.Local.JetElimination (2.0s)
+2026-12-01T14:27:09.2420947Z ✔ [6240/6476] Built GenericRigidity.Exceptional.DenseNonvanishing (1.7s)
+2026-12-01T14:27:09.6427449Z ✔ [6243/6476] Built GenericRigidity.Globalization.MotionDerivatives (2.2s)
+2026-12-01T14:27:10.6567886Z ✔ [6244/6476] Built GenericRigidity.Jets.PolynomialDetermination (2.5s)
+2026-12-01T14:27:11.1550128Z ✔ [6245/6476] Built GenericRigidity.Jets.Metric (2.4s)
+2026-12-01T14:27:11.8557789Z ✔ [6246/6476] Built GenericRigidity.Globalization.DenseConstancy (2.6s)
+2026-12-01T14:27:13.3669754Z ✔ [6247/6476] Built GenericRigidity.Gluing.DerivativeTransport (2.3s)
+2026-12-01T14:27:13.6657609Z ✔ [6248/6476] Built GenericRigidity.Pullback.Coordinates (3.1s)
+2026-12-01T14:27:14.1677618Z ✔ [6249/6476] Built GenericRigidity.Exceptional.TotalDerivative (4.5s)
+2026-12-01T14:27:15.0727791Z ✔ [6250/6476] Built GenericRigidity.Gluing.Frames (3.2s)
+2026-12-01T14:27:15.0728886Z ✔ [6251/6476] Built GenericRigidity.Exceptional.PolynomialDescent (1.7s)
+2026-12-01T14:27:15.7748037Z ✔ [6252/6476] Built GenericRigidity.Exceptional.AvoidanceOpenness (2.1s)
+2026-12-01T14:27:16.0747703Z ✔ [6253/6476] Built GenericRigidity.Padding (1.9s)
+2026-12-01T14:27:16.6817058Z ⚠ [6254/6476] Built GenericRigidity.Jets.Coordinates (1.6s)
+2026-12-01T14:27:16.6837490Z warning: GenericRigidity/Jets/Coordinates.lean:131:2: Unused tactic linter: `all_goals` can be removed.
+2026-12-01T14:27:16.6867012Z 
+2026-12-01T14:27:16.6897444Z Note: This linter can be disabled with `set_option linter.unusedTactic false`
+2026-12-01T14:27:16.6899020Z ✔ [6255/6476] Built GenericRigidity.Jets.MetricLeibniz (1.6s)
+2026-12-01T14:27:17.2947825Z ✔ [6256/6476] Built GenericRigidity.ScalarKernel (1.5s)
+2026-12-01T14:27:18.1018715Z ✔ [6257/6476] Built GenericRigidity.Glue.Frames (2.0s)
+2026-12-01T14:27:18.2029214Z ✔ [6258/6476] Built GenericRigidity.Exceptional.Rank (1.5s)
+2026-12-01T14:27:18.2030845Z ✔ [6259/6476] Built GenericRigidity.Jets.RelationDimension (1.5s)
+2026-12-01T14:27:19.8051870Z ✔ [6260/6476] Built GenericRigidity.Exceptional.RankDimension (2.5s)
+2026-12-01T14:27:20.0055946Z ✔ [6261/6476] Built GenericRigidity.Jets.MetricPolynomial (1.9s)
+2026-12-01T14:27:20.6187706Z ✔ [6262/6476] Built GenericRigidity.Global.DenseGluing (2.4s)
+2026-12-01T14:27:20.9207630Z ✔ [6263/6476] Built GenericRigidity.Jets.Ordinary (2.8s)
+2026-12-01T14:27:22.0237752Z ✔ [6264/6476] Built GenericRigidity.Topology.Neighborhoods (2.3s)
+2026-12-01T14:27:22.4229198Z ✔ [6269/6476] Built GenericRigidity.Topology.ChartCover (2.4s)
+2026-12-01T14:27:23.8287920Z ✔ [6294/6476] Built GenericRigidity.Local.MetricVariation (2.9s)
+2026-12-01T14:27:23.8343894Z ✔ [6295/6476] Built GenericRigidity.Topology.ParametricAvoidance (1.8s)
+2026-12-01T14:27:24.8332514Z ✔ [6296/6476] Built GenericRigidity.Algebra.ScalarModel (2.4s)
+2026-12-01T14:27:25.8408169Z ✔ [6297/6476] Built GenericRigidity.Exceptional.AugmentedSymbol (1.9s)
+2026-12-01T14:27:26.2383997Z ✔ [6301/6476] Built GenericRigidity.Local.PencilPolynomial (2.4s)
+2026-12-01T14:27:27.1397767Z ✔ [6303/6476] Built GenericRigidity.Local.PolynomialRank (2.2s)
+2026-12-01T14:27:27.1507683Z ✔ [6304/6476] Built GenericRigidity.Pullback.Products (6.5s)
+2026-12-01T14:27:27.6407681Z ✔ [6305/6476] Built GenericRigidity.Local.KernelTransfer (1.8s)
+2026-12-01T14:27:28.8448209Z ✔ [6306/6476] Built GenericRigidity.Globalization.Frames (2.6s)
+2026-12-01T14:27:29.7461798Z ✔ [6307/6476] Built GenericRigidity.Local.ScalarToVector (2.1s)
+2026-12-01T14:27:29.7487528Z ✔ [6308/6476] Built GenericRigidity.Local.CoefficientConstancy (2.6s)
+2026-12-01T14:27:29.7507195Z ✔ [6309/6476] Built GenericRigidity.Local.Orthogonality (2.6s)
+2026-12-01T14:27:31.1518356Z ✔ [6310/6476] Built GenericRigidity.Topology.TaylorTranslation (2.3s)
+2026-12-01T14:27:31.3498020Z ✔ [6311/6476] Built GenericRigidity.Jets.Truncation (1.6s)
+2026-12-01T14:27:31.4508183Z ✔ [6312/6476] Built GenericRigidity.Jets.PolynomialRelation (1.8s)
+2026-12-01T14:27:31.5507971Z ✔ [6313/6476] Built GenericRigidity.ScalarJet (1.9s)
+2026-12-01T14:27:33.1577946Z ✔ [6314/6476] Built GenericRigidity.Jets.SmoothJet (1.0s)
+2026-12-01T14:27:33.4568424Z ✔ [6315/6476] Built GenericRigidity.Gluing.ManifoldFrames (1.9s)
+2026-12-01T14:27:33.4607701Z ✔ [6316/6476] Built GenericRigidity.Exceptional.PolynomialBadSet (2.0s)
+2026-12-01T14:27:33.7588111Z ✔ [6317/6476] Built GenericRigidity.Gluing.LocalToGlobal (2.2s)
+2026-12-01T14:27:34.7808983Z ✔ [6318/6476] Built GenericRigidity.JetBridges (1.6s)
+2026-12-01T14:27:35.2774745Z ✔ [6334/6476] Built GenericRigidity.Jets.MetricJet (1.9s)
+2026-12-01T14:27:35.8808127Z ✔ [6338/6476] Built GenericRigidity.Topology.JetConditions (2.2s)
+2026-12-01T14:27:36.3827912Z ✔ [6339/6476] Built GenericRigidity.Global.FrameFields (2.9s)
+2026-12-01T14:27:37.1823180Z ✔ [6342/6476] Built GenericRigidity.Topology.Postcompose (2.5s)
+2026-12-01T14:27:37.7898116Z ✔ [6343/6476] Built GenericRigidity.Jets.FiniteDeterminacy (2.4s)
+2026-12-01T14:27:37.9897523Z ✔ [6344/6476] Built GenericRigidity.Algebra.ScalarDimension (2.1s)
+2026-12-01T14:27:38.1927645Z ✔ [6345/6476] Built GenericRigidity.Local.PencilClearing (1.8s)
+2026-12-01T14:27:39.4967784Z ✔ [6346/6476] Built GenericRigidity.Local.SpanningNeighborhood (1.5s)
+2026-12-01T14:27:39.8948461Z ✔ [6347/6476] Built GenericRigidity.Jets.JointPolynomial (1.7s)
+2026-12-01T14:27:39.8950083Z ✔ [6348/6476] Built GenericRigidity.Globalization.GlobalMotion (2.1s)
+2026-12-01T14:27:41.5024960Z ✔ [6349/6476] Built GenericRigidity.Jets.RelationDerivative (1.9s)
+2026-12-01T14:27:41.8987856Z ✔ [6350/6476] Built GenericRigidity.Pullback.Projection (4.7s)
+2026-12-01T14:27:42.3997637Z ✔ [6351/6476] Built GenericRigidity.Local.OrdinaryToWord (2.6s)
+2026-12-01T14:27:42.6017795Z ✔ [6352/6476] Built GenericRigidity.GraphDerivatives (2.8s)
+2026-12-01T14:27:44.1052575Z ✔ [6364/6476] Built GenericRigidity.Jets.SmoothMetric (2.6s)
+2026-12-01T14:27:44.6047496Z ✔ [6366/6476] Built GenericRigidity.Gluing.GlobalMotion (2.2s)
+2026-12-01T14:27:45.0098544Z ✔ [6368/6476] Built GenericRigidity.Jets.TotalDerivative (3.1s)
+2026-12-01T14:27:45.3078133Z ✔ [6369/6476] Built GenericRigidity.Topology.LocallyFiniteApproximation (2.7s)
+2026-12-01T14:27:45.9088308Z ✔ [6370/6476] Built GenericRigidity.Topology.OrdinaryJets (1.9s)
+2026-12-01T14:27:47.1113836Z ✔ [6371/6476] Built GenericRigidity.Topology.Projection (2.1s)
+2026-12-01T14:27:47.1127322Z ✔ [6372/6476] Built GenericRigidity.Topology.CompactPerturbation (2.5s)
+2026-12-01T14:27:48.1176777Z ✔ [6373/6476] Built GenericRigidity.Local.FromJets (2.2s)
+2026-12-01T14:27:48.2177541Z ✔ [6374/6476] Built GenericRigidity.Algebra.FiniteJetKernel (2.9s)
+2026-12-01T14:27:49.0208938Z ✔ [6375/6476] Built GenericRigidity.Globalization.ChartGluing (1.0s)
+2026-12-01T14:27:49.1184371Z ✔ [6377/6476] Built GenericRigidity.Jets.TopOrderRelation (2.1s)
+2026-12-01T14:27:49.8258405Z ✔ [6386/6476] Built GenericRigidity.Jets.PolynomialDescent (1.8s)
+2026-12-01T14:27:49.8259135Z ✖ [6388/6476] Building GenericRigidity.GraphDimensions (1.6s)
+2026-12-01T14:27:49.8265197Z trace: .> LEAN_PATH=/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/GenericRigidity/GraphDimensions.lean -o /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/GraphDimensions.olean -i /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/GraphDimensions.ilean -c /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/GraphDimensions.c --setup /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/GraphDimensions.setup.json --json
+2026-12-01T14:27:49.8287589Z error: GenericRigidity/GraphDimensions.lean:25:2: omega could not prove the goal:
+2026-12-01T14:27:49.8288034Z a possible counterexample may satisfy the constraints
+2026-12-01T14:27:49.8288460Z   c ≥ 0
+2026-12-01T14:27:49.8288642Z   b ≥ 0
+2026-12-01T14:27:49.8288834Z   a - 3*c ≥ 3
+2026-12-01T14:27:49.8289049Z   -1 ≤ 2*a - b ≤ 0
+2026-12-01T14:27:49.8289227Z where
+2026-12-01T14:27:49.8289433Z  a := ↑((k + 2) * (k + 3)) / 2
+2026-12-01T14:27:49.8289668Z  b := ↑(k + 2) * ↑(k + 3)
+2026-12-01T14:27:49.8289889Z  c := ↑(2 + k - 2)
+2026-12-01T14:27:51.5339897Z ✔ [6390/6476] Built GenericRigidity.Jets.LocalSmoothJet (2.3s)
+2026-12-01T14:27:51.5397336Z ✔ [6391/6476] Built GenericRigidity.GlobalGluing (1.7s)
+2026-12-01T14:27:52.4368051Z ✔ [6392/6476] Built GenericRigidity.GraphConstraints (3.4s)
+2026-12-01T14:27:52.6387536Z ✔ [6393/6476] Built GenericRigidity.Jets.CriticalSymbol (2.8s)
+2026-12-01T14:27:53.8391622Z ✔ [6394/6476] Built GenericRigidity.Complementary (1.4s)
+2026-12-01T14:27:53.8437437Z ✔ [6395/6476] Built GenericRigidity.TargetReduction (2.3s)
+2026-12-01T14:27:54.1379868Z ✔ [6396/6476] Built GenericRigidity.Topology.TaylorPerturbation (2.7s)
+2026-12-01T14:27:54.3383601Z ✔ [6404/6476] Built GenericRigidity.Local.Charts (1.7s)
+2026-12-01T14:27:55.2457987Z ✔ [6406/6476] Built GenericRigidity.Globalization (1.4s)
+2026-12-01T14:27:55.7477646Z ✔ [6408/6476] Built GenericRigidity.Jets.PolynomialTruncation (1.6s)
+2026-12-01T14:27:55.8628647Z ✔ [6409/6476] Built GenericRigidity.Jets.MetricZeroOrder (1.0s)
+2026-12-01T14:27:56.0620798Z ✔ [6410/6476] Built GenericRigidity.Jets.PolynomialAvoidance (1.8s)
+2026-12-01T14:27:58.2727924Z ✔ [6414/6476] Built GenericRigidity.Jets.Prolongation (2.5s)
+2026-12-01T14:27:58.4809013Z ✔ [6416/6476] Built GenericRigidity.Local.OrdinaryRigidity (2.4s)
+2026-12-01T14:27:58.6827803Z ✔ [6418/6476] Built GenericRigidity.Jets.MetricVariation (3.4s)
+2026-12-01T14:27:59.3837562Z ✔ [6420/6476] Built GenericRigidity.GraphPencil (3.5s)
+2026-12-01T14:28:00.1841749Z ✔ [6422/6476] Built GenericRigidity.Jets.CriticalTruncation (1.8s)
+2026-12-01T14:28:00.9877934Z ✔ [6424/6476] Built GenericRigidity.ScalarSmoothJet (2.3s)
+2026-12-01T14:28:01.4897862Z ✔ [6426/6476] Built GenericRigidity.Local.ProlongedElimination (3.0s)
+2026-12-01T14:28:02.1957856Z ✔ [6428/6476] Built GenericRigidity.Jets.MetricSymbol (2.8s)
+2026-12-01T14:28:04.1963450Z ✔ [6430/6476] Built GenericRigidity.Local.EliminationKernel (1.9s)
+2026-12-01T14:28:04.1964354Z ✖ [6432/6476] Building GenericRigidity.Local.CoordinateFrame (2.8s)
+2026-12-01T14:28:04.2006944Z trace: .> LEAN_PATH=/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean /home/runner/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/GenericRigidity/Local/CoordinateFrame.lean -o /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/CoordinateFrame.olean -i /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/lib/lean/GenericRigidity/Local/CoordinateFrame.ilean -c /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/CoordinateFrame.c --setup /home/runner/work/Research-log-/Research-log-/gromov-generic-rigidity/lean/.lake/build/ir/GenericRigidity/Local/CoordinateFrame.setup.json --json
+2026-12-01T14:28:04.2036912Z error: GenericRigidity/Local/CoordinateFrame.lean:25:2: Type mismatch: After simplification, term
+2026-12-01T14:28:04.2037397Z   h
+2026-12-01T14:28:04.2066784Z  has type
+2026-12-01T14:28:04.2097089Z   @Eq ℝ ((ordinaryToWord n 2) (jetAt 2 (⇑t ∘ f) x a) k w)
+2026-12-01T14:28:04.2126990Z     ((L.compContinuousMultilinearMap (iteratedFDeriv ℝ (↑k) f x)) fun i => Pi.single (w i) 1)
+2026-12-01T14:28:04.2127443Z but is expected to have type
+2026-12-01T14:28:04.2157181Z   @Eq ℝ (jetAt 2 (⇑t ∘ f) x a (indexOfBasisWord k w)) (t ((iteratedFDeriv ℝ (↑k) f x) fun i => Pi.single (w i) 1) a)
+2026-12-01T14:28:04.2177880Z error: GenericRigidity/Local/CoordinateFrame.lean:60:10: Unknown constant `Matrix.range_vecMulLinear`
+2026-12-01T14:28:04.2201028Z error: GenericRigidity/Local/CoordinateFrame.lean:69:4: 'change' tactic failed, pattern
+2026-12-01T14:28:04.2217161Z   Membership.mem.{u_1, ?u.135} ?m.231 (t.symm ((derivativeMatrix ⋯ (jetAt 2 (⇑t ∘ f) x)).row (I i)))
+2026-12-01T14:28:04.2246665Z is not definitionally equal to target
+2026-12-01T14:28:04.2277185Z   Membership.mem.{0, 0} (↑(Submodule.comap (↑↑t.symm) (Submodule.span ℝ (range C)))) (A.row i)
+2026-12-01T14:28:04.2976603Z ✔ [6433/6476] Built GenericRigidity.GraphElimination (3.3s)
+2026-12-01T14:28:07.3139289Z ✔ [6436/6476] Built GenericRigidity.Jets.HessianSymbol (3.1s)
+2026-12-01T14:28:07.8197721Z ✔ [6438/6476] Built GenericRigidity.Jets.SymbolPolynomial (3.6s)
+2026-12-01T14:28:08.6169063Z ✔ [6440/6476] Built GenericRigidity.GraphNormal (7.7s)
+2026-12-01T14:28:09.3182470Z ✔ [6442/6476] Built GenericRigidity.Jets.GramHessian (1.9s)
+2026-12-01T14:28:10.1218077Z ✔ [6444/6476] Built GenericRigidity.GraphMinorRows (5.8s)
+2026-12-01T14:28:11.1219596Z ✔ [6446/6476] Built GenericRigidity.Jets.NormalHessian (1.8s)
+2026-12-01T14:28:11.8237711Z ✔ [6448/6476] Built GenericRigidity.GraphKernel (1.8s)
+2026-12-01T14:28:13.0298026Z ✔ [6450/6476] Built GenericRigidity.GraphPencilKernel (2.9s)
+2026-12-01T14:28:13.1296685Z ✔ [6452/6476] Built GenericRigidity.Local.PencilSymbol (2.1s)
+2026-12-01T14:28:13.6291335Z ✔ [6454/6476] Built GenericRigidity.Local.GenericElimination (1.8s)
+2026-12-01T14:28:13.8297286Z ✔ [6456/6476] Built GenericRigidity.Jets.NormalPolynomial (2.7s)
+2026-12-01T14:28:15.3314567Z ✔ [6458/6476] Built GenericRigidity.Local.ScalarJetRecovery (1.7s)
+2026-12-01T14:28:15.5367920Z ✔ [6460/6476] Built GenericRigidity.Local.ResidualElimination (1.7s)
+2026-12-01T14:28:15.7337781Z ✔ [6462/6476] Built GenericRigidity.Jets.GramImmersion (1.9s)
+2026-12-01T14:28:16.1335821Z ✔ [6464/6476] Built GenericRigidity.GraphNormalWeights (2.3s)
+2026-12-01T14:28:17.2359526Z ✔ [6466/6476] Built GenericRigidity.Local.GenericPencil (1.1s)
+2026-12-01T14:28:17.3359864Z Some required targets logged failures:
+2026-12-01T14:28:17.3360188Z - GenericRigidity.GraphDimensions
+2026-12-01T14:28:17.3360467Z - GenericRigidity.Local.CoordinateFrame
+2026-12-01T14:28:17.3366698Z error: build failed
+2026-12-01T14:28:17.3855019Z ##[error]Process completed with exit code 1.
+2026-12-01T14:28:17.3964209Z Post job cleanup.
+2026-12-01T14:28:17.4563992Z [command]/usr/bin/git version
+2026-12-01T14:28:17.4601263Z git version 2.56.1
+2026-12-01T14:28:17.4625768Z Temporarily overriding HOME='/home/runner/work/_temp/5f0c7a32-1e32-44c4-952b-45b5b34213f9' before making global git config changes
+2026-12-01T14:28:17.4626655Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T14:28:17.4629876Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Research-log-/Research-log-
+2026-12-01T14:28:17.4664112Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T14:28:17.4692802Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T14:28:17.4957566Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T14:28:17.4986477Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T14:28:17.5239017Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T14:28:17.5299259Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T14:28:17.5758851Z Cleaning up orphan processes
