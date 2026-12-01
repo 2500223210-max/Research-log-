@@ -1,6 +1,6 @@
-# Handoff — active formalization, three published checkpoints
+# Handoff — active formalization, four published checkpoints
 
-Current authoritative status: active. Latest checked code is **f4e0ff83c9b223911e6e3ae03e3aa1de6540d75d**; its tree is 1dc6d73a11760b4e83d952cd064b741da92a2ab1. The historical sections below retain their original scope and failure records. The user requires continued work until the complete target is proved or they stop.
+Current authoritative status: active. Latest checked code is **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**; its tree is f48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. The historical sections below retain their original scope and failure records. The user requires continued work until the complete target is proved or they stop.
 
 Session 20261201-1941-58c705c4. Branch `lean-jet-algebra-20261201-1941-58c705c4`; draft PR #1: https://github.com/2500223210-max/Research-log-/pull/1. This session completed the two scoped implementation stages. The main generic rigidity theorem remains unproved. Exactly three actual gpt-6.2-astra subagents worked on disjoint modules and then reviewed one another's stated interfaces.
 
@@ -80,3 +80,9 @@ New code closes the local smooth jet/prolongation bridges, positive least order,
 Maina0/coord101 were refreshed again. Relevant external current records at e4cbbadd15ed2eb, globalization6fb1fe4, kernel9d26a4e and bridges45cf761 were read, including their categorized events. Only old literature-endpoint revocations remain; no pertinent new dispute was found. The externally reused code remains e643240 until a separately checked merge. Other sessions' continuing files are not taken over.
 
 Active same three Astra agents: metric — Jets/HessianSymbol and Jets/GramHessian; ordinary — Local/ProlongedElimination; scalar — GraphNormal. Root — Jets/PolynomialTruncation and Local/PencilPolynomial. Their draft files are excluded from the fourth snapshot until separately compiled/audited. The user requires continued implementation; runtime remains active.
+
+## Stage4 publication receipt
+
+Checked code **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**, parent3d1c9bc24f120f00d380fc9cc2269d733cef6851, tree f48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. The fetched remote tree is identical to the local committed tree covered by checks4. All57 changed paths were on this session's explicit whitelist. No force push, foreign source edit, shared root edit, old paper edit or old research edit occurred. Runtime remains active.
+
+Next root module PolynomialTruncation has passed a targeted5037-job build and PencilPolynomial its targeted3289-job build; they are intentionally outside the published fourth checkpoint pending their own aggregate/audit. Their first errors and interface refinements remain in ongoing reports. Other agents continue actual Hessian/Gram, prolonged elimination and normal-graph proofs.

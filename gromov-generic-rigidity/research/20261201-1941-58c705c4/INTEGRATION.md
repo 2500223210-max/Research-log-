@@ -46,3 +46,5 @@ Checked source commit: **f4e0ff83c9b223911e6e3ae03e3aa1de6540d75d**; exact tree1
 ## Stage4 integration proposal
 
 The owned JetAlgebra bundle now additionally imports12 frozen modules: Jets/LocalSmoothJet, Jets/Prolongation, Jets/MetricZeroOrder, Jets/MetricVariation, Jets/MetricSymbol, Jets/CriticalSymbol, GraphConstraints, ScalarSmoothJet, GraphElimination, GraphPencil, Local/JetElimination, Local/KernelTransfer. All30 owned sources and402 names were validated together. Both combined build and actual isolated entry passed6308 jobs. Use checks4/manifest.json and entry-import.patch; direct pinned cache inputs are in checks4/cache-modules.txt. No new main-theorem, full local-rigidity, generic finite-kernel or avoidance node is complete. Exact boundaries and internal source reviews are in PHASE4.md. Primary shared root, CI and blueprint remain coordinator-owned.
+
+Published checked stage4 source: **6b48a4bf22553b5d2850da9a9f2e81b687981bb1**, exact treef48a31012b1cec4c87c07dd5fa2b1e5f5fb43932. Remote branch was fetched and matched to the committed checked tree. Publication does not alter the pending shared import/CI/blueprint boundaries. Work remains active.
