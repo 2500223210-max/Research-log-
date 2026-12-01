@@ -13,3 +13,7 @@ public import GenericRigidity.Local.HessianSymbol
 public import GenericRigidity.Jets.HighestRelation
 public import GenericRigidity.Jets.SmoothMetric
 public import GenericRigidity.Exceptional.RankPerturbations
+public import GenericRigidity.Local.AffineMotion
+public import GenericRigidity.Local.Coefficient
+public import GenericRigidity.Local.MetricSymbol
+public import GenericRigidity.Jets.OrderZero

@@ -79,7 +79,28 @@ names = [
     "GenericRigidity.Jets.inducedMetricJet_eq_eval_metricJetFamily",
     "GenericRigidity.translateQuadraticRows_neg_left",
     "GenericRigidity.contDiff_translateQuadraticRows",
-    "GenericRigidity.dense_row_spanning_quadratic_perturbations"
+    "GenericRigidity.dense_row_spanning_quadratic_perturbations",
+    "GenericRigidity.Local.DirectionalDerivatives.ofContDiff_second_comm",
+    "GenericRigidity.Local.coefficient_eqOn_of_matching",
+    "GenericRigidity.Local.exists_translation_of_first_matching",
+    "GenericRigidity.Local.preserves_inner_of_metric",
+    "GenericRigidity.Local.exists_motion_of_matching",
+    "GenericRigidity.Local.differentiableOn_coefficient_of_spanning",
+    "GenericRigidity.Local.exists_motion_of_pointwise_matching",
+    "GenericRigidity.Local.MetricSymbol.pderiv_linearForm",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_linearForm_pow_mul",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_power_test",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_power_succ_test",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_annihilates_hessian",
+    "GenericRigidity.Local.MetricSymbol.tensorJet_tangent_test",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_annihilates_tangent",
+    "GenericRigidity.Local.MetricSymbol.linearization_annihilates_curve",
+    "GenericRigidity.Local.MetricSymbol.linearization_annihilates_metric_variation",
+    "GenericRigidity.Local.MetricSymbol.polynomialCoordinate_zero",
+    "GenericRigidity.Local.MetricSymbol.principalSymbol_metric_tangent",
+    "GenericRigidity.Jets.metricJetFamily_order_zero_injective",
+    "GenericRigidity.Jets.exists_maximal_metricJet_highest_relation"
 ]
 if not names:
     raise SystemExit("No worker Lean declarations were listed")
