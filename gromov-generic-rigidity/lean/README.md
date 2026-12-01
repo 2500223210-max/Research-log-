@@ -1,6 +1,6 @@
 # Generic metric rigidity — Lean project
 
-This project formalizes the reviewed English manuscript at commit `98f2a08cd9771f65dffec2af562e912dc3ec6385`, path `gromov-generic-rigidity/research/20261130-2317-3570b4ea/generic-metric-rigidity.tex`. The foundations below are implemented. **The main theorem is not yet proved in Lean.**
+This project formalizes the reviewed English manuscript at commit `98f2a08cd9771f65dffec2af562e912dc3ec6385`, path `gromov-generic-rigidity/research/20261130-2317-3570b4ea/generic-metric-rigidity.tex`. **The full theorem is proved by [`GenericRigidity.genericMetricRigidity`](GenericRigidity/GenericMetricRigidity.lean) and is available through `import GenericRigidity`.**
 
 Lean 4.36.0 and mathlib commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` are locked. Do not run `lake update` without coordination.
 
@@ -10,7 +10,7 @@ The source is a Hausdorff, second-countable smooth manifold without boundary, mo
 
 > There is an open dense subset O of the whole smooth mapping space, with its strong Whitney smooth topology, such that every f in O and every smooth map g on the same source with the same pullback Euclidean metric satisfy g(x) = Q(f(x)) + b for all x, for one orthogonal transformation Q and one vector b.
 
-`GenericMetricRigidity` is a named proposition, not an established theorem. It does not assume a proof-specific genericity predicate, an immersion condition, or nondegeneracy of the pullback. The comparison map is arbitrary. The source parametrization is fixed.
+`GenericMetricRigidity` is the named proposition proved by `genericMetricRigidity`. It does not assume a proof-specific genericity predicate, an immersion condition, or nondegeneracy of the pullback. The comparison map is arbitrary. The source parametrization is fixed.
 
 `pullbackMetric` is a field of continuous bilinear forms on tangent spaces. Its formula is the usual inner product of the two differential images. It is built directly from mathlib's `innerSL`, `mvfderiv` and `bilinearComp`. No positive-definite Riemannian metric structure is imposed.
 
@@ -30,7 +30,7 @@ These are explicit `TopologicalSpace` values. The main proposition installs the 
 
 The coordinate formulation is the conventional strong Whitney smooth topology for the finite-dimensional manifolds and vector targets used here. For the bounded-order distinction, see Hjelle and Schmeding, *Strong topologies for spaces of smooth maps with infinite-dimensional target*, Remark 1.11, [arXiv:1603.09127](https://arxiv.org/abs/1603.09127). The correspondence with that formulation is reviewed in the session's `topology-review.md` and `independent-review.md`; the Lean comparison theorems concern the explicit definitions in this project.
 
-## Implemented modules and remaining proof
+## Proof modules
 
 The ordinary project entry imports every integrated bundle. Independent peer implementations are preserved under distinct namespaces; the primary coordinate-jet API is `GenericRigidity.Jets` with finitely supported multi-indices and ordinary, unnormalized partial derivatives.
 
@@ -41,17 +41,17 @@ The ordinary project entry imports every integrated bundle. Independent peer imp
 | `Congruence`, `Pullback/Products`, `Pullback/Projection` | Configuration congruence, actual common-padding pullback identity and descent of a rigid lift |
 | `Topology/Postcompose`, `Projection`; `TargetReduction` | Continuous affine postcomposition, open surjective split projections, and reduction from the maximal target to every smaller target |
 | `JetAlgebra`, `Jets/SmoothJet`, `SmoothMetric`, `TotalDerivative` | Ordinary jet dimensions and Taylor realization; actual smooth metric-jet formula; formal/analytic total derivatives |
-| `Jets/TopOrderRelation` | A surviving highest-order partial at least relation order; positivity of that order remains separate |
-| `ScalarModel`, `ScalarJet`, `GraphDerivatives`; alternate `Complementary` | Explicit finite polynomial-model kernel of dimension N+1 and graph derivative-column independence; generic eliminated-system transfer remains separate |
-| `Jets/PolynomialDescent`, `PolynomialAvoidance`; alternate `Exceptional` modules | Finite closed critical families and avoidance implying a dense good locus for each map; no closed-fiber codimension is inferred |
+| `Jets/TopOrderRelation` | A surviving highest-order partial at least relation order |
+| `ScalarModel`, `ScalarJet`, `GraphDerivatives`; alternate `Complementary` | Explicit finite polynomial-model kernel of dimension N+1 and graph derivative-column independence |
+| `Jets/PolynomialDescent`, `PolynomialAvoidance`; alternate `Exceptional` modules | Finite closed critical families and avoidance implying a dense good locus for each map |
 | `GlobalGluing`, `Globalization`, `Global/FrameFields` | Actual first/second-derivative frame constructions and conditional dense-local-to-global Euclidean motion |
 | `Topology/JetConditions`, `OrdinaryJets` | Openness of finite-order closed avoidance on locally finite compact chart blocks |
 | `Topology/ChartCover`, `CompactPerturbation`, `TaylorPerturbation`, `TaylorTranslation` | Countable supported chart cover, actual smooth extensions, strongly continuous supported Taylor families and smooth moving-center jet translation |
 | `Topology/ParametricAvoidance`, `LocallyFiniteApproximation` | Density from a specified lower-dimensional incidence cover, and global open density from successful supported one-block approximation |
 
-**The main theorem is still unproved.** The remaining mathematical work includes the positive-order relation/common-symbol connection, the Hessian intersection and generic finite-kernel transfer, the resulting local rigidity criterion, and the small-dimensional covers of the *closed* exceptional jet fibers. The local-to-global approximation theorem has explicit local approximation premises; it does not silently assert their existence. The global gluing and target-reduction theorems are genuine implications with the required arbitrary comparison maps, but their hypotheses still need the local and genericity arguments.
+The [local polynomial criterion](GenericRigidity/Local/LocalMotionPolynomial.lean) gives local motions from equal pullback forms. The [closed exceptional-jet estimate](GenericRigidity/Exceptional/CriticalJetClosure.lean) supplies the codimension bound for strong Whitney avoidance. The [assembly](GenericRigidity/GenericRigidityAssembly.lean) gives the open dense set and combines local motions into one global motion at the maximal target dimension. The main theorem then uses `TargetReduction` to cover every smaller positive target dimension.
 
-The latest exact peer inputs and active continuation are recorded in `../research/20261201-2019-bf24bf23/peer-integration-inputs.json` and the corresponding Danus HANDOFF. Separate peer reports distinguish source compilation, statement correspondence, inherited CI and actual root-entry validation. Historical alternatives and failed approaches are retained.
+The [verified proof workflow](https://github.com/2500223210-max/Research-log-/actions/runs/46669884206/attempts/2) built the ordinary project entry and audited all 2,461 imported project declarations at commit `dc246270d876ee35706cf3fa43d4a02ad2c0ceb0`.
 
 ## Build and blueprint
 
