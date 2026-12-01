@@ -34,3 +34,14 @@ Read latest main/coordination refs, all required rules, coordinator SESSION/TASK
 ## Acceptance and limits
 
 Real pinned compilation, axiom inspection, and paper correspondence are recorded separately. No sorry/admit/custom axioms in completed code. Preserve n >= 2, all target dimensions, arbitrary smooth comparison maps, noncompact sources, and strong Whitney scope in any claimed contribution to the final target. Intermediate algebra and calculus lemmas may be more general, but are not the final theorem. We will not alter old papers or old research directories.
+
+## Stage 2 ownership and input freeze
+
+Stage 1 code is frozen for publication and cross-review. Its code hashes are recorded in checks/stage1-checked.json. The following complementary extensions are assigned to the same actual agents, using the compiled stage-1 declarations as inputs. Their exact Lean types must be frozen in each new notes directory before implementation.
+
+- ordinary_jets additionally owns `lean/GenericRigidity/Jets/FiniteDeterminacy.lean` and `research/20261201-1945-36fe445b/finite-determinacy/`: degree-bounded real polynomial determination from partial derivatives through that degree at an arbitrary marked point; specialize toward the D=n+2 model scalar jet argument. No assumption that a finite jet already satisfies the full polynomial equations.
+- scalar_kernel additionally owns `lean/GenericRigidity/Algebra/ScalarDimension.lean` and `research/20261201-1945-36fe445b/scalar-dimension/`: compute the exact cardinality of admitted graph exponents and finrank of the already proved polynomial solution space, including k=0 and k=1.
+- dense_gluing additionally owns `lean/GenericRigidity/Global/FrameFields.lean` and `research/20261201-1945-36fe445b/frame-fields/`: construct C1 local fields C composed with B inverse for invertible frames, prove cancellation against local linear isometries, and use the stage-1 gluing theorem. Selection of actual derivative columns must remain a separate premise unless implemented.
+- root retains metric polynomial and aggregate ownership. A further standard finite-coordinate identification may be added after freezing its interface in metric-polynomial/INTERFACE.md.
+
+The refreshed integration branch a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497 was merged without modifying the coordinator-owned modules. Its latest handoff and ownership were read. The project build plus Complementary target passed together (5894 jobs).

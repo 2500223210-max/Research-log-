@@ -1,0 +1,31 @@
+{
+  "source_commit": "a70eb477b7119c7ea3c8ac5c91cdf8f69fa71497",
+  "main_merge_commit": "53084a5a35f6f381ce21b4fe450ac3a037f0521d",
+  "identical_tree": "679a5d921cf3f025a73ab1801eab2684d2bbe388",
+  "source_run": {
+    "id": 46640728479,
+    "conclusion": "success",
+    "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46640728479"
+  },
+  "main_run": {
+    "id": 46641128242,
+    "conclusion": "success",
+    "url": "https://github.com/2500223210-max/Research-log-/actions/runs/46641128242"
+  },
+  "linked_declarations": 28,
+  "build_jobs": 5856,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "main_theorem_proved": false,
+  "artifacts": [
+    {
+      "id": 15485402685,
+      "name": "generic-rigidity-blueprint",
+      "digest": "sha256:20a20df8a8921eeb688d3e48951b017270cf7e5e167084c0b787561fb2220ffa",
+      "expired": false
+    }
+  ]
+}
