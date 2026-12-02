@@ -1,1 +1,0 @@
-{"id":"organizer-20261129-import:organization","timestamp_utc":"2026-11-29T06:08:28Z","author":"organizer-20261129-import","kind":"elaboration","claim":"已读取三个历史会话索引并建立来源映射；全实数逐点 1/2 目标仍开放。","evidence":"来源索引及本组织层 INDEX、STATUS。当前运行状态未知，未向来源会话分派任务。","verifiable":false,"status":"open","fact_id":null,"links":{"source_commit":"23d52ec8c535deb12aaf54228887558de8612897"},"glossary":{}}

@@ -1,5 +1,0 @@
-# Highest derivative coefficient interface
-
-In namespace `GenericRigidity.Exceptional`, `symbolContraction A` sends arbitrary scalar coordinates indexed by exponents to the vector with entry at i equal to the sum over beta in A.support of A.coeff beta times v(beta + single i 1). The intended theorem `symbolContraction_surjective` assumes only A nonzero over a field on a finite variable type. With A supported in degree t, the formula uses only degree t+1 coordinates; this module will also provide a restriction theorem. No jet structure enters this interface. This is the highest-variable linear calculation in blueprint lem:bad.
-
-The checked degree-specific map is `orderSymbolContraction A k`, with domain `({γ : ι →₀ ℕ // γ.degree = k} → K)`. The theorem `orderSymbolContraction_surjective hA ht` uses `k = t + 1`, where `ht : ∀ β ∈ A.support, β.degree = t`. The auxiliary `exists_order_succ_variation` supplies a full array vanishing outside this block. The companion `symbol_mul_linearForm_injective` states injectivity of `fun c : ι → K => A * ∑ i, c i • X i`.

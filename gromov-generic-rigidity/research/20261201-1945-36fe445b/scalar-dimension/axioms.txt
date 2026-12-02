@@ -1,5 +1,0 @@
-'GenericRigidity.ScalarModel.card_graphExponents' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GenericRigidity.ScalarModel.finrank_solutionSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
-'GenericRigidity.ScalarModel.finrank_solutionSpace_eq_target_succ' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

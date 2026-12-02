@@ -1,1 +1,0 @@
-{"id": "20261129-2046-3523645a:9e8e37e7176247d1b86f07d505ef6552", "timestamp_utc": "2026-11-29T12:56:47.224706+00:00", "session_id": "20261129-2046-3523645a", "type": "proof_dependency", "content": "较短主路线为共用图像→原 §3→有限标量核→二次函数→全局闭集避免。旧 affine.md 的指数阶正交测试可省；n+2 仅为标量分支。", "source_commit": "5c5aa0cdd93f149fe7ce3ed21db752907ae089e9"}

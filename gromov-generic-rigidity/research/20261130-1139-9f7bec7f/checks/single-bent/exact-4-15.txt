@@ -1,2 +1,0 @@
-block 4 15 0 13 2380 1443 937 1
-exact char0 defect 4 15 937

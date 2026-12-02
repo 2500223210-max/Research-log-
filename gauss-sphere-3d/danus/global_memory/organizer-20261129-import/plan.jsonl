@@ -1,1 +1,0 @@
-{"id":"organizer-20261129-import:onboarding","timestamp_utc":"2026-11-29T06:08:28Z","author":"organizer-20261129-import","kind":"plan","claim":"后续研究会话先读取项目规则，以独立 session_id 登记任务和交接，再向自己的共享日志追加记录。","evidence":"用户授权新增组织层；入口为 START_HERE、WORKFLOW 与模板。","verifiable":false,"status":"open","fact_id":null,"links":{"source_commit":"23d52ec8c535deb12aaf54228887558de8612897"},"glossary":{}}

@@ -1,4 +1,0 @@
-6 101 D 108 shape (396, 420) rank 396 corank 0 lift and central difference PASS
-6 103 D 108 shape (396, 420) rank 396 corank 0 lift and central difference PASS
-7 101 D 135 shape (585, 600) rank 579 corank 6 lift and central difference PASS
-7 103 D 135 shape (585, 600) rank 579 corank 6 lift and central difference PASS

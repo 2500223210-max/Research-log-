@@ -1,0 +1,34 @@
+version: v0.4
+project:
+  name: "Smooth Maps into Euclidean Space Are Generically Determined by Their Pullback Metrics up to Rigid Motion"
+  description: >-
+    For a connected, second-countable smooth manifold M without boundary of
+    dimension n at least 2 and 1 <= q < n(n+1)/2, there is an open dense set
+    of smooth maps M to Euclidean q-space in the strong Whitney topology.
+    Every smooth map with the same pullback Euclidean metric as a map in
+    this set differs from it by a single Euclidean rigid motion.
+  authors:
+    - name: "Hanyu Liu"
+  responsible_maintainers:
+    - "Hanyu Liu"
+  license: "MIT"
+classification:
+  arxiv: [math.DG]
+sources:
+  - type: original-proof
+    relationship: other
+    title: "Smooth Maps into Euclidean Space Are Generically Determined by Their Pullback Metrics up to Rigid Motion"
+    url: "https://github.com/2500223210-max/Research-log-/blob/e27587217d403ce7904783f6cb5265af4ee02a2f/gromov-generic-rigidity/research/20261130-2317-3570b4ea/hexagon/hexagon-generic-metric-rigidity.pdf"
+  - type: paper
+    relationship: background
+    title: Isometric immersions of riemannian manifolds
+    authors: [Mikhail Gromov]
+    year: 1985
+    url: "https://www.numdam.org/item/AST_1985__S131__129_0/"
+automation:
+  methods:
+    - method: agent
+  notes: "LLMs assisted with developing the proof, the manuscript, and the Lean formalization."
+review:
+  status: unchecked
+  notes: "The original proof project passed Lean build and an axiom audit. This status makes no claim of independent human review or Palomar Comparator verification."

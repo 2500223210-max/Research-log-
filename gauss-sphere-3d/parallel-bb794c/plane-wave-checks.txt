@@ -1,6 +1,0 @@
-35 plane inversions each: even error 1.71e-13, odd error 5.57e-09
-b=3, det-one Hermitian residues=30, max observed fiber/(b² gcd)=1.3333
-b=5, det-one Hermitian residues=120, max observed fiber/(b² gcd)=1.2000
-b=7, det-one Hermitian residues=350, max observed fiber/(b² gcd)=1.1429
-b=9, det-one Hermitian residues=810, max observed fiber/(b² gcd)=1.3333
-b=15, det-one Hermitian residues=3600, max observed fiber/(b² gcd)=1.6000

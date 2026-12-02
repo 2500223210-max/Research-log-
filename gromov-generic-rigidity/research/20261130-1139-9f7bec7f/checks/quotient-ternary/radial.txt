@@ -1,4 +1,0 @@
-J 6 p 101 shape (504, 420) rank 396 radial equality all columns PASS
-J 6 p 103 shape (504, 420) rank 396 radial equality all columns PASS
-J 7 p 101 shape (720, 600) rank 579 radial equality all columns PASS
-J 7 p 103 shape (720, 600) rank 579 radial equality all columns PASS

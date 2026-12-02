@@ -1,7 +1,0 @@
-# Density from a finite critical-zero chain
-
-Namespace `GenericRigidity.Exceptional`. Define a chain by functions `r : ℕ → M → ℝ` and a terminal index m, using only the first m+1 functions. At x in an open U, assume r_m(x) ≠ 0 and that for j < m, r_j(x) = 0 and its actual manifold derivative being zero imply r_(j+1)(x) = 0. The intended conclusion `subset_closure_nonzero_of_critical_chain` is relative density U ⊆ closure (U ∩ {x | r₀(x) ≠ 0}); the unrestricted and continuous variants give density/open density on M. No exceptional set in the source is identified with the closure of a set in a jet fiber.
-
-The additional checked theorem `subset_closure_nonzero_of_fiber_avoidance` accepts a section σ : M → J into a topological fiber, values R_j : J → ℝ, coordinate functions D_j : J → ι → ℝ and an open U in M. Its avoidance hypothesis takes the closure of {R_j = 0, R_(j+1) ≠ 0, all D_j = 0} in J. Its sole derivative-compatibility hypothesis is that vanishing of the manifold derivative of R_j ∘ σ at x in U implies all D_j(σ x) vanish. No fiber type, jet type or chart conventions are prescribed.
-
-For an open cover, `dense_iUnion_nonzero_of_critical_chains` applies the local theorem to a separate r_i and m_i on each U_i and concludes density of ⋃ i, U_i ∩ {x | r_i(0,x) ≠ 0}. The separate `isOpen_iUnion_nonzero_on` needs only continuity of the respective initial functions on each open set. Neither assertion requires compatibility on overlaps, local finiteness, or countability.

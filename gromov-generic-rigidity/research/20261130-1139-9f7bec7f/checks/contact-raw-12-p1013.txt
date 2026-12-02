@@ -1,9 +1,0 @@
-n 5 K 12 contact 0 side joint rows 92820 columns 145656 rank 92820 stored 13116096 reductions 19551309 extra_AA 0 full_rank 92820 seconds 19.70
-n 5 K 12 contact 1 side joint rows 92820 columns 145656 rank 92490 stored 17026709 reductions 21239932 extra_AA 0 full_rank 92490 seconds 35.66
-n 5 K 12 contact 2 side joint rows 92820 columns 145656 rank 92280 stored 19905257 reductions 23497898 extra_AA 0 full_rank 92280 seconds 48.58
-n 5 K 12 contact 3 side joint rows 92820 columns 145656 rank 92154 stored 20440653 reductions 21499036 extra_AA 0 full_rank 92154 seconds 44.76
-n 5 K 12 contact 4 side joint rows 92820 columns 145656 rank 92084 stored 20395493 reductions 19939585 extra_AA 0 full_rank 92084 seconds 45.22
-n 5 K 12 contact 5 side joint rows 92820 columns 145656 rank 92049 stored 20346589 reductions 18713061 extra_AA 0 full_rank 92049 seconds 43.26
-n 5 K 12 contact 6 side joint rows 92820 columns 145656 rank 92034 stored 20315340 reductions 17463870 extra_AA 0 full_rank 92034 seconds 41.48
-n 5 K 12 contact 7 side joint rows 92820 columns 145656 rank 92029 stored 20307734 reductions 16941976 extra_AA 0 full_rank 92029 seconds 39.42
-n 5 K 12 contact 8 side joint rows 92820 columns 145656 rank 92028 stored 20305021 reductions 16781923 extra_AA 0 full_rank 92028 seconds 37.42

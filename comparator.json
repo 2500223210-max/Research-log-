@@ -1,0 +1,12 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "GenericRigidity.GenericMetricRigidity",
+  "theorem_names": [
+    "GenericRigidity.genericMetricRigidity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
