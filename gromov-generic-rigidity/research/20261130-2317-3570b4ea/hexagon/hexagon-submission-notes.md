@@ -2,7 +2,7 @@
 
 ## Metadata
 
-- **Title**: Generic metric rigidity of smooth maps
+- **Title**: Smooth Maps into Euclidean Space Are Generically Determined by Their Pullback Metrics up to Rigid Motion
 - **Primary subject**: math.DG (Differential Geometry)
 - **Title, abstract and keywords**: If the form asks for keywords, use generic rigidity, pullback metric, Whitney topology, Euclidean motions.
 - **Contributors**: Enter the actual human contributors and their ORCID identities. The manuscript has an empty author field for now. If the form requires names in the TeX, fill the author field with the agreed names and regenerate the preview.
